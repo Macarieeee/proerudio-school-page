@@ -3,7 +3,7 @@ import EventWelcome from '@/components/EventWelcome';
 import { contentTopic, headingIcon, normalizeContentText } from '@/lib/content-icons';
 import '@/styles/content-presentation.css';
 
-type ElementProps = { children?: ReactNode; className?: string; id?: string };
+type ElementProps = { children?: ReactNode; className?: string; id?: string; 'data-introduction-full'?: boolean };
 type Page = { folder: string; title: string };
 type Topic = ReturnType<typeof contentTopic>;
 
@@ -63,11 +63,11 @@ function Introduction({ page, topic, paragraph }: { page: Page; topic: Topic; pa
   const text = nodeText(paragraph.props.children).trim();
   // Keep the full original paragraph below the card when it needs a shorter introduction.
   const firstSentence = text.match(/^.{45,400}?[.!?](?:\s|$)/)?.[0]?.trim();
-  const summary = text.length > 450 ? firstSentence || `${text.slice(0, 397).replace(/\s+\S*$/, '')}…` : undefined;
-  return <section className="content-introduction" aria-label={`Introducere: ${page.title}`}>
+  const summary = text.length > 450 && !paragraph.props['data-introduction-full'] ? firstSentence || `${text.slice(0, 397).replace(/\s+\S*$/, '')}…` : undefined;
+  return <section className={`content-introduction${topic.label === 'Înscrieri Pro Erudio' ? ' content-introduction-without-label' : ''}`} aria-label={`Introducere: ${page.title}`}>
     <div className="content-introduction-art" aria-hidden="true"><Icon strokeWidth={1.3} /></div>
     <div className="content-introduction-copy">
-      <span className="content-introduction-label"><Icon aria-hidden="true" />{topic.label}</span>
+      {topic.label !== 'Înscrieri Pro Erudio' && <span className="content-introduction-label"><Icon aria-hidden="true" />{topic.label}</span>}
       <h2>{page.title.replace(/\\['’]/g, '’')}</h2>
       {summary ? <p>{summary}</p> : paragraph}
     </div>
@@ -106,7 +106,7 @@ function formatArticle(article: ReactElement<ElementProps>, page: Page) {
       if (node === introduction.duplicateTitle) return null;
       if (node === introduction.paragraph) return <>
         <Introduction page={page} topic={topic} paragraph={node} />
-        {nodeText(node.props.children).trim().length > 450 && node}
+        {nodeText(node.props.children).trim().length > 450 && !node.props['data-introduction-full'] && node}
       </>;
       if (customSection.test(node.props.className || '') || protectedTags.has(node.type)) return node;
       if (node.type === 'p') {

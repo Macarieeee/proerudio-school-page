@@ -7,6 +7,7 @@ import { useEffect } from "react";
 import { lazy, Suspense, type ComponentType } from 'react';
 import NotFound from './pages/not-found';
 import SiteRouting from './components/SiteRouting';
+import WhatsAppButton from './components/WhatsAppButton';
 import pages from './data/pages.json';
 import aliases from './data/route-aliases.json';
 
@@ -31,6 +32,7 @@ const App = () => (
       <Toaster /><Sonner />
       <BrowserRouter basename={import.meta.env.BASE_URL}>
         <ScrollToTop /><SiteRouting />
+        <WhatsAppButton />
         <Suspense fallback={<div role="status" className="p-10">Se încarcă pagina…</div>}>
           <Routes>
             {routes.map(({ path, Component }) => <Route key={path} path={path} element={<Component />} />)}

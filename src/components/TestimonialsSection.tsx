@@ -12,12 +12,12 @@ const TestimonialsSection = () => {
     {
       icon: Phone,
       title: "Consultații",
-      text: "Față în față sau telefonice, conform graficului afișat în sala de așteptare.",
+      text: "Față în față sau telefonice, conform graficului afișat în sala de așteptare și trimis pe email.",
     },
     {
       icon: Mail,
       title: "Email",
-      text: "Prin email la office@proerudio.ro, pentru întrebări și informații suplimentare.",
+      text: <>Prin email la secretariat (<a href="mailto:office@proerudio.ro" className="text-primary underline underline-offset-4 hover:text-primary/80">office@proerudio.ro</a>) sau folosind emailul profesorului (comunicat la înscriere).</>,
     },
     {
       icon: MessageSquare,
@@ -27,17 +27,14 @@ const TestimonialsSection = () => {
   ];
 
   return (
-    <section className="py-20 bg-muted/20">
+    <section className="pt-10 pb-20 bg-muted/20">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
-          <p className="text-primary text-sm font-semibold tracking-wider mb-4 uppercase">
-            Comunicare cu familia
-          </p>
           <h2 className="text-3xl lg:text-5xl font-bold text-foreground mb-4">
-            Rămâneți informați despre progresul copilului
+            Comunicarea cu familia
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
-            Punem la dispoziție mai multe modalități prin care puteți urmări evoluția fiului sau fiicei dumneavoastră
+            Punem la dispoziție mai multe modalități prin care puteți urmări evoluția fiului sau a fiicei dumneavoastră.
           </p>
         </div>
 

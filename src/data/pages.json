@@ -307,7 +307,7 @@
     "path": "/test-de-plasare/",
     "url": "https://www.proerudio.ro/test-de-plasare/",
     "type": "page",
-    "title": "test de plasare",
+    "title": "Test de plasare",
     "excerpt": "[vc_row css=”.vc_custom_1467840675741{margin-bottom: 100px!important;}”][vc_column width=”2/12″][/vc_column][vc_column width=”8/12″][vc_column_text] [/vc_column_text][/vc_column][vc_column width=”2/12″][/vc_column][/vc_row]",
     "date": "2016-07-04T16:37:13",
     "image": "",
@@ -315,7 +315,7 @@
     "categories": [],
     "tags": [],
     "author": 2,
-    "seoTitle": "test de plasare - Pro Erudio - School of English",
+    "seoTitle": "Test de plasare - Pro Erudio - School of English",
     "folder": "test-de-plasare"
   },
   {
@@ -4112,5 +4112,22 @@
     "author": 2,
     "seoTitle": "Cum sa-i cultiv copilului meu dragul de lectura - Pro Erudio - School of English",
     "folder": "cum-sa-i-cultiv-copilului-meu-dragul-de-lectura"
+  },
+  {
+    "id": 990001,
+    "slug": "pro-erudio-2",
+    "path": "/pro-erudio-2/",
+    "url": "https://www.proerudio.ro/pro-erudio-2/",
+    "type": "page",
+    "title": "Pro Erudio — Cursuri de engleză pentru copii",
+    "excerpt": "Engleză pentru copii si adolescenti. Cursuri de limba germana, limba spaniola, teatru, dezvoltare personala. Engleză pentru copii - pregatire pentru examene",
+    "date": "2016-01-12T11:19:15",
+    "image": "",
+    "description": "Engleză pentru copii si adolescenti. Cursuri de limba germana, limba spaniola, teatru, dezvoltare personala. Engleză pentru copii - pregatire pentru examene",
+    "categories": [],
+    "tags": [],
+    "author": 2,
+    "seoTitle": "Pro Erudio | Cursuri de engleză pentru copii și adolescenți",
+    "folder": "pro-erudio-2"
   }
 ]

@@ -13,6 +13,8 @@
   color: white;
 }
 .content-introduction-copy { position: relative; z-index: 1; }
+.page-content .content-introduction-without-label { padding-top: 1.5rem; }
+.page-content .content-introduction-without-label h2 { margin-top: 0; }
 .content-introduction-label { display: inline-flex; align-items: center; gap: .65rem; max-width: 100%; color: hsl(34 100% 77%); font-size: .8rem; font-weight: 700; line-height: 1.6; letter-spacing: .06em; text-transform: uppercase; }
 .page-content .content-introduction-label svg { width: 1.4rem; height: 1.4rem; flex-shrink: 0; }
 .page-content .content-introduction h2 { max-width: 25ch; margin: 1.5rem 0 1.25rem; padding: 0; border: 0; color: white; font-size: clamp(1.7rem, 3vw, 2.75rem); line-height: 1.15; letter-spacing: -.025em; text-wrap: balance; }

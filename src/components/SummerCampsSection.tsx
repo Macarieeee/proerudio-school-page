@@ -29,7 +29,7 @@ const SummerCampsSection = () => {
         "Discuții și activități pe teme de film",
         "Vocabular și comunicare în engleză",
         "Creativitate și analiză",
-        "Activități potrivite adolescenților",
+        "Gândire critică",
       ],
       href: "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/cinematics-copii-13-18-ani/",
     },
@@ -41,8 +41,8 @@ const SummerCampsSection = () => {
         "Taberele de limba engleză și aventură combină comunicarea în limba engleză cu experiențe memorabile, activități în aer liber și socializare.",
       features: [
         "Limba engleză în contexte reale",
-        "Activități de aventură",
-        "Socializare și autonomie",
+        "Activități în natură",
+        "Socializare și lucru în echipă",
         "Experiențe educaționale de vacanță",
       ],
       href: "https://tabere.proerudio.ro",
@@ -53,13 +53,10 @@ const SummerCampsSection = () => {
     <section className="py-20 bg-muted/30">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
-          <p className="text-primary text-sm font-semibold tracking-wider mb-4 uppercase">
-            Cursuri de vară și tabere
-          </p>
           <h2 className="text-3xl lg:text-5xl font-bold text-foreground mb-4">
             Cursuri de vară și tabere de limba engleză
           </h2>
-          <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
+          <p className="text-muted-foreground max-w-4xl mx-auto text-lg md:text-xl font-medium leading-relaxed">
             Programe de vacanță pentru copii și adolescenți, cu engleză, creativitate și aventură
           </p>
         </div>

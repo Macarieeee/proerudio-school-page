@@ -66,13 +66,6 @@ export default function Page() {
                                 <div>
                                   <div>
                                     <div>
-                                      <h2>
-                                        {"Înscriere cursuri"}
-                                        <br />
-                                        <span>
-                                          {"2026 – 2027"}
-                                        </span>
-                                      </h2>
                                     </div>
                                   </div>
                                   <CourseRegistrationForm />

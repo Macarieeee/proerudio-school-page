@@ -4,12 +4,28 @@ import { Languages, Music, Palmtree, Sparkles } from "lucide-react";
 const PersonalDevelopmentSection = () => {
   const courses = [
     {
+      icon: Sparkles,
+      title: "Educație completă",
+      description:
+        "Cursuri de limbi străine și activități care dezvoltă calitățile native, echilibrul emoțional și valorile estetice și morale.",
+      color: "bg-brand-cyan",
+      href: "/cine-suntem/",
+    },
+    {
       icon: Music,
       title: "Cursuri de dans",
       description:
         "Pentru copii de 5 - 9 ani completează oferta noastră educațională, contribuind prin mișcare și expresie artistică la dezvoltarea coordonării, creativității și încrederii în sine a copiilor.",
       color: "bg-primary",
       href: "/descopera-magia-dansului/",
+    },
+    {
+      icon: Languages,
+      title: "Wieso nicht?",
+      description:
+        "Cursuri de limba germană pentru copii și adolescenți (4–16 ani), o provocare pentru cei care cred că germana este greu accesibilă copiilor.",
+      color: "bg-secondary",
+      href: "/alte-cursuri-pentru-copii/cursuri-de-limba-germana-pentru-copii-si-adolescenti/",
     },
     {
       icon: Palmtree,
@@ -19,36 +35,19 @@ const PersonalDevelopmentSection = () => {
       color: "bg-brand-cyan",
       href: "/cursuri-de-vara/",
     },
-    {
-      icon: Languages,
-      title: "Wieso nicht?",
-      description:
-        "Curs de limba germană pentru copii de 4 - 16 ani, o provocare pentru cei care cred că germana este inaccesibilă copiilor.",
-      color: "bg-secondary",
-      href: "/alte-cursuri-pentru-copii/cursuri-de-limba-germana-pentru-copii-si-adolescenti/",
-    },
-    {
-      icon: Sparkles,
-      title: "Educație completă",
-      description:
-        "Cursuri de limbi străine și activități care dezvoltă calitățile native, echilibrul emoțional și valorile estetice și morale.",
-      color: "bg-brand-cyan",
-      href: "/cine-suntem/",
-    },
   ];
 
   return (
-    <section className="py-20 bg-background">
+    <section className="pt-10 pb-20 bg-background">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
-          <p className="text-primary text-sm font-semibold tracking-wider mb-4 uppercase">
-            Cursuri de dezvoltare personală
-          </p>
           <h2 className="text-3xl lg:text-5xl font-bold text-foreground mb-4">
             Educație pentru viață
           </h2>
-          <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
-            Pe lângă limba engleză, oferim cursuri și activități care contribuie la dezvoltarea armonioasă a copiilor
+          <p className="text-muted-foreground max-w-4xl mx-auto text-lg leading-relaxed">
+            Pe lângă limba engleză, oferim cursuri și activități care contribuie la dezvoltarea armonioasă a copiilor:
+            cursuri de alte limbi străine (germană, japoneză, franceză), cursuri de inițiere în lumea dansului,
+            cursuri de vară și tabere de limba engleză în România și Marea Britanie.
           </p>
         </div>
 

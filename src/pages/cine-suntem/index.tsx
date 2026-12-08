@@ -1,4 +1,4 @@
-import { getPageImage } from "@/lib/page-images";
+import TeamGrid from "@/components/TeamGrid";
 import ContentPageLayout from '@/components/ContentPageLayout';
 import image0 from "@/assets/about-classroom.jpg";
 
@@ -67,14 +67,10 @@ export default function Page() {
                           </div>
                           <div>
                             <div>
-                              <p>
-                                {"Suntem o echipa formata din profesori tineri și pasionati de meseria noastra. Avand cel putin 10 ani de experienta atat in sistemul public, cat și in cel privat, cunoastem in detaliu atat avantajele, cat și dezavantajele ambelor sisteme de invatamant si va putem astfel oferi cursuri de buna calitate prin imbinarea metodelor traditionale specifice primului, cu cele moderne pentru accelerarea invatarii."}
-                              </p>
-                              <p>
-                                {"Ca și formare academica, ne mandrim cu participarea la numeroase cursuri de dezvoltare profesionala in tara și strainatate, precum și cu gradele didactice obtinute cu note mari."}
-                              </p>
-                              <p>
-                                {"Metoda noastra de predare a limbilor straine este una prietenoasa și eficienta in acelasi timp. Cu zambetul mereu pe buze și cu entuziasm, ne place sa vedem lucrul bine facut. Propunem, asadar, un cadru propice de invatare a limbilor straine."}
+                              <p data-introduction-full>
+                                {"Suntem o echipă de profesori pasionați de meseria noastră, cu experiență în lucrul cu copii și adolescenți, atât în învățământul public, cât și în cel privat."}
+                                <br /><br />
+                                {"Predăm limbile străine cu entuziasm, răbdare și atenție la progresul fiecărui elev. La cursurile noastre, copiii și adolescenții sunt încurajați să pună întrebări, să exerseze și să vorbească fără teama de a greși. Astfel, își dezvoltă treptat încrederea de a folosi limba străină în situații de zi cu zi."}
                               </p>
                             </div>
                           </div>
@@ -96,99 +92,7 @@ export default function Page() {
                           <div>
                             <div>
                               <div>
-                                <div className="team-grid">
-<a className="team-card" href={"/cine-suntem/roxana-popescu/"}>
-<img decoding="async" loading="lazy" alt={"Roxana Popescu"} src={getPageImage("/cine-suntem/roxana-popescu/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/roxanapopescu.jpg"} />
-<h3>{"Roxana Popescu"}</h3>
-<span className="team-card-role">{"PROFESOR DE LIMBA ENGLEZĂ"}</span>
-<span className="team-card-badge">DIRECTOR OF STUDIES</span>
-<span className="team-card-action">Vezi profilul</span>
-</a>
-<a className="team-card" href={"/cine-suntem/adelinda-selaru/"}>
-<img decoding="async" loading="lazy" alt={"Adelinda Șelaru"} src={getPageImage("/cine-suntem/adelinda-selaru/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/adelindaselaru1.jpg"} />
-<h3>{"Adelinda Șelaru"}</h3>
-<span className="team-card-role">{"PROFESOR LIMBA ENGLEZĂ"}</span>
-
-<span className="team-card-action">Vezi profilul</span>
-</a>
-<a className="team-card" href={"/cine-suntem/ioana-zabava/"}>
-<img decoding="async" loading="lazy" alt={"Ioana Zăbavă"} src={getPageImage("/cine-suntem/ioana-zabava/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/Ioana-Zabava.jpg"} />
-<h3>{"Ioana Zăbavă"}</h3>
-<span className="team-card-role">{"PROFESOR DE LIMBĂ GERMANĂ ȘI ENGLEZĂ"}</span>
-
-<span className="team-card-action">Vezi profilul</span>
-</a>
-<a className="team-card" href={"/cine-suntem/monica-arsenie/"}>
-<img decoding="async" loading="lazy" alt={"Monica Arsenie"} src={getPageImage("/cine-suntem/monica-arsenie/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/monicaarsenie.jpg"} />
-<h3>{"Monica Arsenie"}</h3>
-<span className="team-card-role">{"PROFESOR LIMBA ENGLEZĂ"}</span>
-
-<span className="team-card-action">Vezi profilul</span>
-</a>
-<a className="team-card" href={"/cine-suntem/adelina-chirieci/"}>
-<img decoding="async" loading="lazy" alt={"Adelina Chirieci"} src={getPageImage("/cine-suntem/adelina-chirieci/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/Adelina-Chirieci.jpg"} />
-<h3>{"Adelina Chirieci"}</h3>
-<span className="team-card-role">{"PROFESOR LIMBA ENGLEZĂ"}</span>
-
-<span className="team-card-action">Vezi profilul</span>
-</a>
-<a className="team-card" href={"https://www.proerudio.ro/cine-suntem/mihaela-miu/"}>
-<img decoding="async" loading="lazy" alt={"Mihaela Miu"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/mihaelamiu.jpg"} />
-<h3>{"Mihaela Miu"}</h3>
-<span className="team-card-role">{"INSTRUCTOR ȘAH"}</span>
-
-<span className="team-card-action">Vezi profilul</span>
-</a>
-<a className="team-card" href={"/cine-suntem/alexandru-lica/"}>
-<img decoding="async" loading="lazy" alt={"Alexandru Lică"} src={getPageImage("/cine-suntem/alexandru-lica/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/alexandrulica.jpg"} />
-<h3>{"Alexandru Lică"}</h3>
-<span className="team-card-role">{"INSTRUCTOR JONGLERIE"}</span>
-
-<span className="team-card-action">Vezi profilul</span>
-</a>
-<a className="team-card" href={"/cine-suntem/elena-marin/"}>
-<img decoding="async" loading="lazy" alt={"Elena Marin"} src={getPageImage("/cine-suntem/elena-marin/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/elenamarin.jpg"} />
-<h3>{"Elena Marin"}</h3>
-<span className="team-card-role">{"PROFESOR LIMBA ENGLEZĂ"}</span>
-
-<span className="team-card-action">Vezi profilul</span>
-</a>
-<a className="team-card" href={"/cine-suntem/ana-maria-barbu/"}>
-<img decoding="async" loading="lazy" alt={"Ana Maria Barbu"} src={getPageImage("/cine-suntem/ana-maria-barbu/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/anamaria.jpg"} />
-<h3>{"Ana Maria Barbu"}</h3>
-<span className="team-card-role">{"PROFESOR LIMBA ENGLEZĂ"}</span>
-
-<span className="team-card-action">Vezi profilul</span>
-</a>
-<a className="team-card" href={"/cine-suntem/aura-taranu/"}>
-<img decoding="async" loading="lazy" alt={"Aura Țăranu"} src={getPageImage("/cine-suntem/aura-taranu/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/aurataranu.jpg"} />
-<h3>{"Aura Țăranu"}</h3>
-<span className="team-card-role">{"PROFESOR LIMBA ENGLEZĂ"}</span>
-
-<span className="team-card-action">Vezi profilul</span>
-</a>
-<a className="team-card" href={"/cine-suntem/ionela-alina-croitoru/"}>
-<img decoding="async" loading="lazy" alt={"Ionela-Alina Croitoru"} src={getPageImage("/cine-suntem/ionela-alina-croitoru/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/Ionela-Alina-Croitoru.jpg"} />
-<h3>{"Ionela-Alina Croitoru"}</h3>
-<span className="team-card-role">{"PROFESOR DE LIMBA ENGLEZĂ"}</span>
-
-<span className="team-card-action">Vezi profilul</span>
-</a>
-<a className="team-card" href={"/cine-suntem/luis-fernandez/"}>
-<img decoding="async" loading="lazy" alt={"Luis Fernandez"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/luisfernandez.jpg"} />
-<h3>{"Luis Fernandez"}</h3>
-<span className="team-card-role">{"PROFESOR LIMBA SPANIOLĂ"}</span>
-
-<span className="team-card-action">Vezi profilul</span>
-</a>
-<a className="team-card" href={"/cine-suntem/loreta-neculai/"}>
-<img decoding="async" loading="lazy" alt={"Loreta Neculai"} src={getPageImage("/cine-suntem/loreta-neculai/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/loretaneculai.jpg"} />
-<h3>{"Loreta Neculai"}</h3>
-<span className="team-card-role">{"PROFESOR TEATRU"}</span>
-
-<span className="team-card-action">Vezi profilul</span>
-</a>
-</div>
+                                <TeamGrid />
                               </div>
                             </div>
                             <div>
@@ -335,138 +239,5 @@ export default function Page() {
         </div>
       </div>
     </article>
-    <section className={"mt-14 border-t pt-10"}>
-      <h2 className={"mb-6 text-2xl font-bold"}>
-        {"Descoperă mai multe"}
-      </h2>
-      <div id={":r0:"} className={"related-content-grid"}>
-        <a className={"related-content-card"} href={"/cine-suntem/titica-iasmina/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cine-suntem/titica-iasmina/")}")`}}>
-            <h3>
-              {"Iasmina-Valeria Titică"}
-            </h3>
-          </div>
-          <div className={"related-content-body"}>
-            <span className={"related-content-badge"}>
-              {"Pro Erudio"}
-            </span>
-            <p>
-              {"Licențiată în jurnalism și științele comunicării, Universitatea București, 2010Absolventă a Cursului de formator, GS Consulting, 2013 Studii postuniversitare, Programul de Masterat “Administrarea afacerilor” cu predare bilingvă engleză-română, Academia de Studii Economice, Universitatea din București, 2014"}
-            </p>
-            <span className={"related-content-action"}>
-              {"Vezi detaliile"}
-              <span aria-hidden={"true"}>
-                {"→"}
-              </span>
-            </span>
-          </div>
-        </a>
-        <a className={"related-content-card"} href={"/cine-suntem/paula-vasii/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cine-suntem/paula-vasii/")}")`}}>
-            <h3>
-              {"Paula Văsii"}
-            </h3>
-          </div>
-          <div className={"related-content-body"}>
-            <span className={"related-content-badge"}>
-              {"Pro Erudio"}
-            </span>
-            <p>
-              {"Paula Văsii Formare profesională Absolventă a Colegiului Național Gheorghe Lazăr, București, Filologie, 2001-2005; Licențiată în Filologie, Facultatea"}
-            </p>
-            <span className={"related-content-action"}>
-              {"Vezi detaliile"}
-              <span aria-hidden={"true"}>
-                {"→"}
-              </span>
-            </span>
-          </div>
-        </a>
-        <a className={"related-content-card"} href={"/cine-suntem/hunter-wilson/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cine-suntem/hunter-wilson/")}")`}}>
-            <h3>
-              {"Hunter Wilson"}
-            </h3>
-          </div>
-          <div className={"related-content-body"}>
-            <span className={"related-content-badge"}>
-              {"Pro Erudio"}
-            </span>
-            <p>
-              {"Hunter Wilson Formare profesională Absolvent al Facultatii de Lingvistică, Co-major REES (Russian and East European Studies, Studii ale limbilor Rusa si Est Europene), Universitatea din"}
-            </p>
-            <span className={"related-content-action"}>
-              {"Vezi detaliile"}
-              <span aria-hidden={"true"}>
-                {"→"}
-              </span>
-            </span>
-          </div>
-        </a>
-        <a className={"related-content-card"} href={"/cine-suntem/catalina-irimia/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cine-suntem/catalina-irimia/")}")`}}>
-            <h3>
-              {"Cătălina Irimia"}
-            </h3>
-          </div>
-          <div className={"related-content-body"}>
-            <span className={"related-content-badge"}>
-              {"Pro Erudio"}
-            </span>
-            <p>
-              {"Cătălina Irimia Formare profesională Absolventă a Facultății de Litere și Științe, specializarea limbă și literatura română – limbă"}
-            </p>
-            <span className={"related-content-action"}>
-              {"Vezi detaliile"}
-              <span aria-hidden={"true"}>
-                {"→"}
-              </span>
-            </span>
-          </div>
-        </a>
-        <a className={"related-content-card"} href={"/cine-suntem/miguel-angel-villaescusa/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cine-suntem/miguel-angel-villaescusa/")}")`}}>
-            <h3>
-              {"Miguel Angel Villaescusa"}
-            </h3>
-          </div>
-          <div className={"related-content-body"}>
-            <span className={"related-content-badge"}>
-              {"Pro Erudio"}
-            </span>
-            <p>
-              {"Miguel Angel Villaescusau Formare profesională Licențiat in filologie 2020, Secția Traducere și Interpretariat – limba engleză și limba rusă, Universitatea din Basque, Spania În timpul"}
-            </p>
-            <span className={"related-content-action"}>
-              {"Vezi detaliile"}
-              <span aria-hidden={"true"}>
-                {"→"}
-              </span>
-            </span>
-          </div>
-        </a>
-        <a className={"related-content-card"} href={"/cine-suntem/ioana-marin/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cine-suntem/ioana-marin/")}")`}}>
-            <h3>
-              {"Ioana Marin"}
-            </h3>
-          </div>
-          <div className={"related-content-body"}>
-            <span className={"related-content-badge"}>
-              {"Pro Erudio"}
-            </span>
-            <p>
-              {"Ioana Marin Formare profesională A absolvit Liceul Teoretic Callatis, intensiv engleză, 2006 A urmat cursurile Facultății de Arhitectură"}
-            </p>
-            <span className={"related-content-action"}>
-              {"Vezi detaliile"}
-              <span aria-hidden={"true"}>
-                {"→"}
-              </span>
-            </span>
-          </div>
-        </a>
-      </div>
-    </section>
   </ContentPageLayout>;
 }

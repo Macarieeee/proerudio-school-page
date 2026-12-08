@@ -63,8 +63,8 @@ export default function Page() {
                                 <p>
                                   {"Pentru a completa formularul, accesează pagina originală."}
                                 </p>
-                                <a href={"https://www.proerudio.ro/test-de-plasare/"} data-original-form={"true"} target={"_blank"} rel={"noopener noreferrer"}>
-                                  {"Deschide formularul"}
+                                <a href={"https://tabere.proerudio.ro/test-de-plasare"} target={"_blank"} rel={"noopener noreferrer"}>
+                                  {"Începe testul de plasare"}
                                 </a>
                               </div>
                               <p></p>

@@ -3,7 +3,7 @@ import { Award, BookOpen, BriefcaseBusiness, CalendarDays, Camera, ClipboardChec
 export const normalizeContentText = (text: string) => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
 
 export function contentTopic(folder: string, isProfile = false): { icon: LucideIcon; theme: string; label: string } {
-  if (isProfile || folder === 'echipa-pro-erudio' || folder === 'cine-suntem') return { icon: UsersRound, theme: 'teal', label: 'Oamenii Pro Erudio' };
+  if (isProfile || folder === 'echipa-pro-erudio' || folder === 'cine-suntem') return { icon: UsersRound, theme: 'teal', label: 'Profesorii Pro Erudio' };
   if (/structura-anului-scolar/.test(folder)) return { icon: CalendarDays, theme: 'blue', label: 'Calendar școlar' };
   if (/jurnal-de-tabara|british-camps.*ziua|tabara.*ziua/.test(folder)) return { icon: Compass, theme: 'green', label: 'Jurnal de tabără' };
   if (/tabar|dublin/.test(folder)) return { icon: Tent, theme: 'green', label: 'Tabere și experiențe' };

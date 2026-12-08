@@ -1,4 +1,4 @@
-import { ArrowUpRight, Clock3, Globe, Mail, MapPin, MessageSquare, Phone, UsersRound } from 'lucide-react';
+import { ArrowUpRight, Clock3, Globe, Mail, MapPin, MessageSquare, Phone, UsersRound, Video } from 'lucide-react';
 import '@/styles/contact-page.css';
 
 const officeHours = [
@@ -34,33 +34,54 @@ export default function ContactDetails() {
       <span className="contact-eyebrow"><MessageSquare aria-hidden="true" /> Suntem aici pentru tine</span>
       <h2 id="contact-title">Întrebări sau nelămuriri?<br /><span>Hai să vorbim.</span></h2>
       <p>Găsește mai jos datele de contact, programul secretariatului și informațiile despre cele două sedii Pro Erudio.</p>
-      <a className="contact-primary-action" href="mailto:office@proerudio.ro"><Mail aria-hidden="true" /> Scrie-ne un email <ArrowUpRight aria-hidden="true" /></a>
+      <div className="flex flex-wrap gap-3">
+        <a className="contact-primary-action" href="mailto:office@proerudio.ro"><Mail aria-hidden="true" /> Scrie-ne un email <ArrowUpRight aria-hidden="true" /></a>
+        <a className="contact-primary-action" href="https://wa.me/40724527838" target="_blank" rel="noopener noreferrer"><MessageSquare aria-hidden="true" /> Contactează-ne pe WhatsApp <ArrowUpRight aria-hidden="true" /></a>
+      </div>
     </section>
 
     <section className="contact-quick" aria-label="Contact rapid, valabil pentru ambele sedii">
+      <div className="contact-phone-list">
       <div className="contact-quick-card">
-        <span className="contact-icon"><Phone aria-hidden="true" /></span>
-        <h3>Înscrieri, plăți și absențe</h3>
-        <a href="tel:0771753323">0771 753 323</a>
+        <div className="contact-inline-heading"><span className="contact-icon"><Phone aria-hidden="true" /></span><h3>Secretariat</h3></div>
+        <a href="tel:+40771753323">0771 753 323</a>
         <p>Disponibil doar în timpul programului pentru informații referitoare la plăți și absențe.</p>
       </div>
       <div className="contact-quick-card">
-        <span className="contact-icon"><Phone aria-hidden="true" /></span>
-        <h3>Informații despre evoluția cursanților</h3>
-        <a href="tel:0724527838">0724 527 838</a>
+        <div className="contact-inline-heading"><span className="contact-icon"><Phone aria-hidden="true" /></span><h3>Informații despre evoluția cursanților</h3></div>
+        <a href="tel:+40724527838">0724 527 838</a>
         <p>Disponibil și în afara orelor de program pentru situații de urgență.</p>
       </div>
-      <div className="contact-quick-card">
-        <span className="contact-icon"><Mail aria-hidden="true" /></span>
-        <h3>Întrebări pe email</h3>
-        <a href="mailto:office@proerudio.ro">office@proerudio.ro</a>
-        <p>Datele de contact sunt valabile pentru ambele sedii.</p>
       </div>
+      <section className="contact-hours" aria-labelledby="office-hours-title">
+        <div className="contact-inline-heading"><span className="contact-icon"><Clock3 aria-hidden="true" /></span><h2 id="office-hours-title">Program secretariat</h2></div>
+        <p>Adelina · etajul 2, sediul Coșbuc</p>
+        <dl>{officeHours.map(([day, hours]) => <div key={day}><dt>{day}</dt><dd>{hours}</dd></div>)}</dl>
+      </section>
     </section>
+
+    <div className="contact-practical">
+
+
+      <section className="contact-parents" aria-labelledby="parents-title">
+        <span className="contact-eyebrow"><UsersRound aria-hidden="true" /> Pentru cursanți și părinți</span>
+        <h2 id="parents-title">Păstrăm legătura</h2>
+        <div className="contact-parent-item">
+          <h3>Vrei să discuți cu un profesor?</h3>
+          <p>Sunteți cursant/părinte Pro Erudio și doriți să discutați cu unul dintre profesorii noștri? Sunați la <a href="tel:+40771753323">0771 753 323</a> în intervalele puse la dispoziție pentru consultații (orarul îl găsiți afișat în sala de așteptare și trimis pe email la înscriere) sau trimiteți un mesaj pe WhatsApp pentru a solicita o programare.</p>
+          <a className="contact-text-action" href="https://wa.me/40724527838" target="_blank" rel="noopener noreferrer"><MessageSquare aria-hidden="true" /> Solicită o programare pe WhatsApp <ArrowUpRight aria-hidden="true" /></a>
+        </div>
+        <div className="contact-parent-item">
+          <h3>Anunță absența copilului</h3>
+          <p>Doriți să anunțați absența copilului la curs? Trimiteți un SMS la numărul <a href="sms:+40771753323">0771 753 323</a> și vi se va răspunde <strong>în maximum 24 de ore, de luni până vineri</strong>.</p>
+          <a className="contact-text-action" href="sms:+40771753323"><MessageSquare aria-hidden="true" /> Trimite un SMS <ArrowUpRight aria-hidden="true" /></a>
+        </div>
+      </section>
+    </div>
 
     <section className="contact-section" aria-labelledby="locations-title">
       <span className="contact-eyebrow">Ne găsești în București</span>
-      <h2 id="locations-title">Două sedii. Aceeași pasiune pentru învățare.</h2>
+      <h2 id="locations-title">Două sedii. Aceeași pasiune pentru predare.</h2>
       <div className="contact-locations">
         {locations.map((location, index) => <section className="contact-location" key={location.name} aria-labelledby={`location-${index}`}>
           <div className="contact-location-heading">
@@ -68,7 +89,18 @@ export default function ContactDetails() {
             <div><span className="contact-area">{location.area}</span><h3 id={`location-${index}`}>Sediul Pro Erudio {location.name}</h3></div>
           </div>
           <address>{location.address}</address>
-          <a className="contact-map-action" href={location.maps} target="_blank" rel="noopener noreferrer">Vezi pe Google Maps <ArrowUpRight aria-hidden="true" /></a>
+          <iframe
+            title={`Google Maps — sediul Pro Erudio ${location.name}`}
+            src={`https://www.google.com/maps?q=${encodeURIComponent(`Pro Erudio ${location.address}`)}&output=embed`}
+            className="my-5 block h-[280px] w-full rounded-xl border-0"
+            loading="lazy"
+            allowFullScreen
+            referrerPolicy="no-referrer-when-downgrade"
+          />
+          <div className="contact-inline-heading mt-6">
+            <span className="contact-icon"><Video aria-hidden="true" /></span>
+            <h3>Descoperă sediul {location.name}</h3>
+          </div>
           <div className="contact-location-media">
             {index === 0 ? <iframe
               title="Prezentarea sediului Pro Erudio Coșbuc"
@@ -91,30 +123,6 @@ export default function ContactDetails() {
       </div>
     </section>
 
-    <div className="contact-practical">
-      <section className="contact-hours" aria-labelledby="office-hours-title">
-        <span className="contact-icon"><Clock3 aria-hidden="true" /></span>
-        <h2 id="office-hours-title">Program secretariat</h2>
-        <p>Adelina · etajul 2, sediul Coșbuc</p>
-        <dl>{officeHours.map(([day, hours]) => <div key={day}><dt>{day}</dt><dd>{hours}</dd></div>)}</dl>
-        <a href="tel:0771753323"><Phone aria-hidden="true" /> 0771 753 323</a>
-      </section>
-
-      <section className="contact-parents" aria-labelledby="parents-title">
-        <span className="contact-eyebrow"><UsersRound aria-hidden="true" /> Pentru cursanți și părinți</span>
-        <h2 id="parents-title">Păstrăm legătura</h2>
-        <div className="contact-parent-item">
-          <h3>Vrei să discuți cu un profesor?</h3>
-          <p>Sunteți cursant/părinte Pro Erudio și doriți să discutați cu unul dintre profesorii noștri? Sunați la <a href="tel:0771753323">0771 753 323</a> în intervalele puse la dispoziție pentru consultații (orarul îl găsiți afișat în sala de așteptare) sau trimiteți un SMS pentru a solicita o programare.</p>
-          <a className="contact-text-action" href="sms:0771753323"><MessageSquare aria-hidden="true" /> Solicită o programare prin SMS <ArrowUpRight aria-hidden="true" /></a>
-        </div>
-        <div className="contact-parent-item">
-          <h3>Anunță absența copilului</h3>
-          <p>Doriți să anunțați absența copilului la curs? Trimiteți un SMS la numărul <a href="sms:0771753323">0771 753 323</a> și vi se va răspunde în aceeași zi în intervalul <strong>14.00–20.00, de luni până vineri</strong>.</p>
-          <a className="contact-text-action" href="sms:0771753323"><MessageSquare aria-hidden="true" /> Trimite un SMS <ArrowUpRight aria-hidden="true" /></a>
-        </div>
-      </section>
-    </div>
 
     <footer className="contact-footer"><Globe aria-hidden="true" /><a href="/">www.proerudio.ro</a><span>Pro Erudio · School of English</span></footer>
   </article>;

@@ -6,18 +6,18 @@ const Footer = () => {
   const phoneNumbers = ["0724.527.838", "0771.753.323"];
 
   return (
-    <footer className="bg-foreground text-background">
-      <div className="container mx-auto px-4 py-16">
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+    <footer className="bg-foreground text-background text-sm">
+      <div className="container mx-auto px-4 py-9">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-6">
           <div>
-            <Link to="/" className="mb-6 inline-flex rounded-lg bg-background p-3">
+            <Link to="/" className="mb-4 inline-flex rounded-lg bg-background p-2">
               <img
                 src={logoImage}
                 alt="Pro Erudio School of English"
-                className="h-16 w-auto max-w-[220px] object-contain"
+                className="h-12 w-auto max-w-[180px] object-contain"
               />
             </Link>
-            <p className="text-background/80 mb-6 leading-relaxed">
+            <p className="text-background/80 mb-4 leading-relaxed">
               Cursuri de limba engleză pentru copii și adolescenți, pregătire Cambridge, cursuri de vară și tabere
               de limba engleză.
             </p>
@@ -35,8 +35,8 @@ const Footer = () => {
           </div>
 
           <div>
-            <h4 className="text-lg font-bold mb-6">Link-uri rapide</h4>
-            <ul className="space-y-3">
+            <h4 className="text-base font-bold mb-3">Link-uri rapide</h4>
+            <ul className="space-y-2">
               <li>
                 <Link to="/cursuri-engleza" className="text-background/80 hover:text-primary transition-colors">
                   Cursuri de limba engleză
@@ -66,8 +66,8 @@ const Footer = () => {
           </div>
 
           <div>
-            <h4 className="text-lg font-bold mb-6">Resurse</h4>
-            <ul className="space-y-3">
+            <h4 className="text-base font-bold mb-3">Resurse</h4>
+            <ul className="space-y-2">
               <li>
                 <Link to="/examene-cambridge" className="text-background/80 hover:text-primary transition-colors">
                   Examene Cambridge
@@ -97,8 +97,8 @@ const Footer = () => {
           </div>
 
           <div>
-            <h4 className="text-lg font-bold mb-6">Contact</h4>
-            <ul className="space-y-4">
+            <h4 className="text-base font-bold mb-3">Contact</h4>
+            <ul className="space-y-2.5">
               <li className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
                 <span className="text-background/80">
@@ -135,7 +135,7 @@ const Footer = () => {
           </div>
         </div>
 
-        <div className="pt-8 border-t border-background/10">
+        <div className="pt-4 border-t border-background/10">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-background/70 text-sm">
               © 2026 Pro Erudio English School. Toate drepturile rezervate.

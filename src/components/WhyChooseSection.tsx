@@ -4,13 +4,13 @@ const WhyChooseSection = () => {
   const advantages = [
     {
       icon: GraduationCap,
-      title: "Pregătire examene Cambridge",
+      title: "Pregătire Cambridge",
       description:
         "Din 2011 pregătim cursanți pentru examenele Cambridge English, iar din 2024 suntem GOLD Preparation Center, o recunoaștere a rezultatelor excelente obținute de candidații noștri.",
     },
     {
       icon: Trophy,
-      title: "Feedback și evaluare",
+      title: "Evaluare și feedback",
       description:
         "Evaluăm progresul copiilor la sfârșitul fiecărei unități de învățare și, de două ori într-un an școlar, urmărim progresul pe fiecare competență lingvistică.",
     },
@@ -22,7 +22,7 @@ const WhyChooseSection = () => {
     },
     {
       icon: MessageCircle,
-      title: "Comunicare cu familia",
+      title: "Comunicare",
       description:
         "Părinții primesc periodic informații referitoare la progresul copiilor și sunt invitați să ne contacteze telefonic sau prin email de fiecare dată când este nevoie.",
     },
@@ -35,16 +35,13 @@ const WhyChooseSection = () => {
   ];
 
   return (
-    <section className="py-20 bg-background">
+    <section className="pt-10 pb-20 bg-background">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
-          <p className="text-primary text-sm font-semibold tracking-wider mb-4 uppercase">
-            De ce cursuri la Pro Erudio?
-          </p>
           <h2 className="text-3xl lg:text-5xl font-bold text-foreground mb-4">
-            Avantajele Pro Erudio
+            De ce cursuri la Pro Erudio?
           </h2>
-          <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
+          <p className="text-muted-foreground max-w-4xl mx-auto text-xl md:text-2xl font-medium leading-relaxed">
             Pregătire solidă, evaluare constantă și comunicare deschisă cu familia
           </p>
         </div>

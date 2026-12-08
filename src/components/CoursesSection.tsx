@@ -18,8 +18,8 @@ const CoursesSection = () => {
       title: "Join Us for English",
       level: "8 - 11 ani",
       description:
-        "Continuă parcursul început la Join Us in Englishland și dezvoltă abilități mai complexe de comunicare, înțelegere și folosire a limbii engleze.",
-      features: ["Clasele II - IV", "Vocabular extins", "Comunicare ghidată"],
+        <>Continuă parcursul început la <em>Join Us in Englishland</em> și dezvoltă abilități mai complexe de comunicare, înțelegere și folosire a limbii engleze.</>,
+      features: ["Clasele II - IV", "Vocabular extins", "Comunicare ghidată", "Pregătire Cambridge (YLE)"],
       href: "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-for-english/",
     },
     {
@@ -43,16 +43,13 @@ const CoursesSection = () => {
   ];
 
   return (
-    <section className="py-20 bg-muted/30">
+    <section className="pt-10 pb-20 bg-muted/30">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
-          <p className="text-primary text-sm font-semibold tracking-wider mb-4 uppercase">
-            Cursuri de limba engleză
-          </p>
           <h2 className="text-3xl lg:text-5xl font-bold text-foreground mb-4">
             Cursuri de engleză pentru copii și adolescenți
           </h2>
-          <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
+          <p className="text-muted-foreground max-w-4xl mx-auto text-xl md:text-2xl font-medium leading-relaxed">
             Programe adaptate vârstei, nivelului și obiectivelor fiecărui copil
           </p>
         </div>
