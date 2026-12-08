@@ -29,7 +29,7 @@ function SelectField({ name, label, options }: { name: string; label: string; op
 export default function CourseRegistrationForm() {
   return <form action="https://www.proerudio.ro/inscriere-cursuri-pro-erudio/#wpcf7-f10423-p700-o1" method="post" acceptCharset="UTF-8" className="course-registration-form" aria-label="Formular de înscriere la cursuri">
     <div className="registration-welcome">
-      <span className="registration-eyebrow"><BookOpen size={16} aria-hidden="true" /> UN NOU PAS ÎN ÎNVĂȚARE</span>
+      <span className="registration-eyebrow"><BookOpen size={16} aria-hidden="true" /> AN ȘCOLAR 2026–2027</span>
       <h3>Înscrie-te la Pro Erudio</h3>
       <p>Alege cursul potrivit și completează datele de mai jos. Câmpurile marcate cu * sunt obligatorii.</p>
     </div>
@@ -80,7 +80,6 @@ export default function CourseRegistrationForm() {
     </div>
     </fieldset>
     <div className="registration-footer">
-      <span>Mai aproape de următoarea aventură în învățare.</span>
       <button type="submit">Trimite înscrierea <ArrowRight size={18} aria-hidden="true" /></button>
     </div>
   </form>;
