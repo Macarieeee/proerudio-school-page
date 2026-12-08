@@ -13,7 +13,7 @@ const Header = () => {
     { to: "/cursuri-copii", label: "Alte cursuri pentru copii" },
     { to: "/cursuri-vara", label: "Cursuri de vară" },
     { to: "/evenimente", label: "Evenimente" },
-    { to: "/tabere", label: "Tabere" },
+    { to: "https://tabere.proerudio.ro", label: "Tabere" },
     { to: "/contact", label: "Contact" },
   ];
 

@@ -1,3 +1,5 @@
+import { getPageImage } from "@/lib/page-images";
+import EventWelcome from '@/components/EventWelcome';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
@@ -73,13 +75,9 @@ export default function Page() {
             </div>
           </header>
 
-<section className="event-welcome">
-<h2>
-                                  <span>
-                                    {"Jurnalul unui puști "}
-                                  </span>
-                                  {"(The Diary of a Wimpy Kid)"}
-                                </h2>
+<EventWelcome event="jurnalul-unui-pusti" />
+<section className="event-section" id="event-content">
+
 <p>
                                   {"Întâlnire de gradul trei pentru copiii din grupul nostru de teatru cu autorul seriei – fenomen "}
                                   <strong>
@@ -124,7 +122,7 @@ export default function Page() {
                                           {" cu cei peste 100 de copii invitați. Ce cărți citesc? Câte volume din Jurnalul unui puști au citit? În cât timp citesc o carte? Ce părere au despre personajul principal?"}
                                         </p>
 <p>
-                                          <img decoding={"async"} alt={"Jurnalul-unui-pusti-08-169x300"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnalul-unui-pusti-08-169x300.jpg 169w, https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnalul-unui-pusti-08-169x300-82x146.jpg 82w, https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnalul-unui-pusti-08-169x300-28x50.jpg 28w, https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnalul-unui-pusti-08-169x300-42x75.jpg 42w"} sizes={"(max-width:767px) 169px, 169px"} src={"http://pigproduction.ro/wp-content/uploads/2016/01/Jurnalul-unui-pusti-08-169x300.jpg"} />
+                                          <img decoding={"async"} alt={"Jurnalul-unui-pusti-08-169x300"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnalul-unui-pusti-08-169x300.jpg"} className="article-photo" />
                                           {"În aplauzele copiilor "}
                                           <span contextMenu={"true"}>
                                             {"își"}
@@ -394,7 +392,7 @@ export default function Page() {
                                           {"-un lungmetraj?"}
                                         </p>
 <p>
-                                          <img decoding={"async"} alt={"Jurnalul-unui-pusti-07-300x169"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnalul-unui-pusti-07-300x169.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnalul-unui-pusti-07-300x169-260x146.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnalul-unui-pusti-07-300x169-50x28.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnalul-unui-pusti-07-300x169-133x75.jpg 133w"} sizes={"(max-width:767px) 300px, 300px"} src={"http://pigproduction.ro/wp-content/uploads/2016/01/Jurnalul-unui-pusti-07-300x169.jpg"} />
+                                          <img decoding={"async"} alt={"Jurnalul-unui-pusti-07-300x169"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnalul-unui-pusti-07-300x169.jpg"} className="article-photo" />
                                         </p>
 <p>
                                           {"Imediat după ce copiii au aflat raspunsurile la întrebările care îi frământau, au intrat în scena micii noștri actori. Filip l-a întruchipat pe Greg care se opune inițiativei mamei de a semna o petiție prin care să interzică folosirea telefoanelor mobile si a tuturor celorlalte tehnologii timp de 48 de ore, dar și adoptarii unui purceluș pe post de animal de companie. Totul, mai mult sugerat prin mimică"}
@@ -409,7 +407,7 @@ export default function Page() {
 <section className="event-section">
 <p></p>
 <p>
-                                          <img decoding={"async"} alt={"Jurnalul-unui-pusti-010-150x150"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnalul-unui-pusti-010-150x150.jpg 150w, https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnalul-unui-pusti-010-150x150-146x146.jpg 146w, https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnalul-unui-pusti-010-150x150-50x50.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnalul-unui-pusti-010-150x150-80x80.jpg 80w, https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnalul-unui-pusti-010-150x150-75x75.jpg 75w, https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnalul-unui-pusti-010-150x150-85x85.jpg 85w"} sizes={"(max-width:767px) 150px, 150px"} src={"http://pigproduction.ro/wp-content/uploads/2016/01/Jurnalul-unui-pusti-010-150x150.jpg"} />
+                                          <img decoding={"async"} alt={"Jurnalul-unui-pusti-010-150x150"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnalul-unui-pusti-010-150x150.jpg"} className="article-photo" />
                                           {"Evenimentul s-a încheiat cu împărțirea cărților (toți participanții au primit un volum ) și a autografelor. Cei mici au avut ocazia să pună"}
                                           {" întrebările pe care nu au avut curajul să le adreseze"}
                                           {" în public."}
@@ -535,7 +533,7 @@ export default function Page() {
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
         <a className={"related-content-card"} href={"/tabara-in-anglia-2018/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2018/08/jurnal-marea-britanie.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/tabara-in-anglia-2018/")}")`}}>
             <h3>
               {"Tabără în Anglia 2018"}
             </h3>
@@ -556,7 +554,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2018/01/Atelierele-lui-Mos-Craciun.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/")}")`}}>
             <h3>
               {"Atelierele lui Moș Crăciun (9 și 10 decembrie 2017)"}
             </h3>
@@ -577,7 +575,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/petreceri-halloween-2017/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2017/11/Petreceri-Halloween-2017.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/petreceri-halloween-2017/")}")`}}>
             <h3>
               {"Petreceri Halloween 2017"}
             </h3>
@@ -598,7 +596,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/halloween-party-2016/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/11/haloween-party-2016.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/halloween-party-2016/")}")`}}>
             <h3>
               {"Halloween Party 2016"}
             </h3>
@@ -619,7 +617,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/distractie-la-caldurica/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Distractia-la-caldurica.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/distractie-la-caldurica/")}")`}}>
             <h3>
               {"Distracție la căldurică"}
             </h3>
@@ -640,7 +638,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/christmas-is-coming/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Christmas-is-coming.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/christmas-is-coming/")}")`}}>
             <h3>
               {"Christmas is coming…"}
             </h3>

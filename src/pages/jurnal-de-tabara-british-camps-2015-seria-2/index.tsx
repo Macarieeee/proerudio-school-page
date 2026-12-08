@@ -1,3 +1,4 @@
+import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 import image0 from "@/assets/about-classroom.jpg";
 
@@ -62,7 +63,7 @@ export default function Page() {
                           <div>
                             <div className={"related-content-grid"} id={"card-grid-0"}>
                               <a href={"/tabara-de-limba-engleza-british-camps-seria-2-ziua-1/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Tabara-de-limba-engleza-BRITISH-CAMPS-seria-2-Ziua-1-1024x410.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/tabara-de-limba-engleza-british-camps-seria-2-ziua-1/")}")`}}>
                                   <h3>
                                     {"Tabăra de limba engleză BRITISH CAMPS seria 2 – Ziua 1"}
                                   </h3>
@@ -83,7 +84,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/tabara-de-limba-engleza-british-camps-seria-2-ziua-2/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Tabara-de-limba-engleza-BRITISH-CAMPS-seria-2-Ziua-2-1024x410.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/tabara-de-limba-engleza-british-camps-seria-2-ziua-2/")}")`}}>
                                   <h3>
                                     {"Tabăra de limba engleză BRITISH CAMPS seria 2 – Ziua 2"}
                                   </h3>
@@ -104,7 +105,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/tabara-de-limba-engleza-british-camps-seria-2-ziua-3/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Tabara-de-limba-engleza-BRITISH-CAMPS-seria-2-Ziua-3-1024x410.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/tabara-de-limba-engleza-british-camps-seria-2-ziua-3/")}")`}}>
                                   <h3>
                                     {"Tabăra de limba engleză BRITISH CAMPS seria 2 – Ziua 3"}
                                   </h3>
@@ -125,7 +126,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/tabara-de-limba-engleza-british-camps-seria-2-ziua-4/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Tabara-de-limba-engleza-BRITISH-CAMPS-seria-2-Ziua-4-1024x410.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/tabara-de-limba-engleza-british-camps-seria-2-ziua-4/")}")`}}>
                                   <h3>
                                     {"Tabăra de limba engleză BRITISH CAMPS seria 2 – Ziua 4"}
                                   </h3>
@@ -146,7 +147,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/tabara-de-limba-engleza-british-camps-seria-2-ziua-5/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Tabara-de-limba-engleza-BRITISH-CAMPS-seria-2-Ziua-5-1024x410.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/tabara-de-limba-engleza-british-camps-seria-2-ziua-5/")}")`}}>
                                   <h3>
                                     {"Tabăra de limba engleză BRITISH CAMPS seria 2 – Ziua 5"}
                                   </h3>
@@ -167,7 +168,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/tabara-de-limba-engleza-british-camps-seria-2-ziua-6/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Tabara-de-limba-engleza-BRITISH-CAMPS-seria-2-Ziua-6-1024x410.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/tabara-de-limba-engleza-british-camps-seria-2-ziua-6/")}")`}}>
                                   <h3>
                                     {"Tabăra de limba engleză BRITISH CAMPS seria 2 – Ziua 6"}
                                   </h3>
@@ -188,7 +189,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/tabara-de-limba-engleza-british-camps-seria-2-ziua-7/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Tabara-de-limba-engleza-BRITISH-CAMPS-seria-2-Ziua-7-1024x410.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/tabara-de-limba-engleza-british-camps-seria-2-ziua-7/")}")`}}>
                                   <h3>
                                     {"Tabăra de limba engleză BRITISH CAMPS seria 2 – Ziua 7"}
                                   </h3>

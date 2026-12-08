@@ -1,3 +1,4 @@
+import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/cursuri-de-limba-engleza-pentru-copii-si-adolescenti.jpg';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
@@ -87,7 +88,7 @@ export default function Page() {
           </p>
           <a className={"course-overview-card"} href={"/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/"}>
             <div className={"course-overview-photo"}>
-              <img decoding={"async"} alt={""} title={"join-us-in-englishland"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/join-us-in-englishland.jpg 504w, https://www.proerudio.ro/wp-content/uploads/2016/01/join-us-in-englishland-300x187.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2016/01/join-us-in-englishland-234x146.jpg 234w, https://www.proerudio.ro/wp-content/uploads/2016/01/join-us-in-englishland-50x31.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/join-us-in-englishland-120x75.jpg 120w"} sizes={"(max-width: 640px) 90vw, 280px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/join-us-in-englishland.jpg"} loading={"lazy"} />
+              <img decoding={"async"} alt={""} title={"join-us-in-englishland"} src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/join-us-in-englishland.jpg"} loading={"lazy"} />
             </div>
             <div className={"course-overview-body"}>
               <h3>
@@ -109,7 +110,7 @@ export default function Page() {
           </a>
           <a className={"course-overview-card"} href={"/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-for-english/"}>
             <div className={"course-overview-photo"}>
-              <img decoding={"async"} alt={""} title={"join-us-for-english"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/join-us-for-english.jpg 504w, https://www.proerudio.ro/wp-content/uploads/2016/01/join-us-for-english-300x187.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2016/01/join-us-for-english-234x146.jpg 234w, https://www.proerudio.ro/wp-content/uploads/2016/01/join-us-for-english-50x31.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/join-us-for-english-120x75.jpg 120w"} sizes={"(max-width: 640px) 90vw, 280px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/join-us-for-english.jpg"} loading={"lazy"} />
+              <img decoding={"async"} alt={""} title={"join-us-for-english"} src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-for-english/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/join-us-for-english.jpg"} loading={"lazy"} />
             </div>
             <div className={"course-overview-body"}>
               <h3>
@@ -172,7 +173,7 @@ export default function Page() {
           </p>
           <a className={"course-overview-card"} href={"/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/"}>
             <div className={"course-overview-photo"}>
-              <img decoding={"async"} alt={""} title={"head-for-ket-pet"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/head-for-ket-pet.jpg 504w, https://www.proerudio.ro/wp-content/uploads/2016/01/head-for-ket-pet-300x187.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2016/01/head-for-ket-pet-234x146.jpg 234w, https://www.proerudio.ro/wp-content/uploads/2016/01/head-for-ket-pet-50x31.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/head-for-ket-pet-120x75.jpg 120w"} sizes={"(max-width: 640px) 90vw, 280px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/head-for-ket-pet.jpg"} loading={"lazy"} />
+              <img decoding={"async"} alt={""} title={"head-for-ket-pet"} src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/head-for-ket-pet.jpg"} loading={"lazy"} />
             </div>
             <div className={"course-overview-body"}>
               <h3>
@@ -194,7 +195,7 @@ export default function Page() {
           </a>
           <a className={"course-overview-card"} href={"/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-fce-cae-cpe/"}>
             <div className={"course-overview-photo"}>
-              <img decoding={"async"} alt={""} title={"head-for-cae"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/head-for-cae.jpg 504w, https://www.proerudio.ro/wp-content/uploads/2016/01/head-for-cae-300x187.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2016/01/head-for-cae-234x146.jpg 234w, https://www.proerudio.ro/wp-content/uploads/2016/01/head-for-cae-50x31.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/head-for-cae-120x75.jpg 120w"} sizes={"(max-width: 640px) 90vw, 280px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/head-for-cae.jpg"} loading={"lazy"} />
+              <img decoding={"async"} alt={""} title={"head-for-cae"} src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-fce-cae-cpe/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/head-for-cae.jpg"} loading={"lazy"} />
             </div>
             <div className={"course-overview-body"}>
               <h3>
@@ -217,7 +218,7 @@ export default function Page() {
           </a>
           <a className={"course-overview-card"} href={"/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ielts/"}>
             <div className={"course-overview-photo"}>
-              <img decoding={"async"} alt={""} title={"ielts1"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/ielts1.jpg 504w, https://www.proerudio.ro/wp-content/uploads/2016/01/ielts1-300x187.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2016/01/ielts1-234x146.jpg 234w, https://www.proerudio.ro/wp-content/uploads/2016/01/ielts1-50x31.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/ielts1-120x75.jpg 120w"} sizes={"(max-width: 640px) 90vw, 280px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/ielts1.jpg"} loading={"lazy"} />
+              <img decoding={"async"} alt={""} title={"ielts1"} src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ielts/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/ielts1.jpg"} loading={"lazy"} />
             </div>
             <div className={"course-overview-body"}>
               <h3>
@@ -239,7 +240,7 @@ export default function Page() {
           </a>
           <a className={"course-overview-card"} href={"/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-pentru-tineri-head-for-toefl/"}>
             <div className={"course-overview-photo"}>
-              <img decoding={"async"} alt={""} title={"toefl"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/toefl.jpg 504w, https://www.proerudio.ro/wp-content/uploads/2016/01/toefl-300x187.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2016/01/toefl-234x146.jpg 234w, https://www.proerudio.ro/wp-content/uploads/2016/01/toefl-50x31.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/toefl-120x75.jpg 120w"} sizes={"(max-width: 640px) 90vw, 280px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/toefl.jpg"} loading={"lazy"} />
+              <img decoding={"async"} alt={""} title={"toefl"} src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-pentru-tineri-head-for-toefl/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/toefl.jpg"} loading={"lazy"} />
             </div>
             <div className={"course-overview-body"}>
               <h3>
@@ -265,7 +266,7 @@ export default function Page() {
             </h2>
             <a className={"course-overview-card"} href={"/modul-optional-de-pregatire-pentru-examenele-cambridge-english/"}>
               <div className={"course-overview-photo"}>
-                <img src={"https://www.proerudio.ro/wp-content/uploads/2019/02/Modul-de-pregatire-pentru-examenele-Cambridge-English.jpg"} alt={""} loading={"lazy"} />
+                <img src={getPageImage("/modul-optional-de-pregatire-pentru-examenele-cambridge-english/") || "https://www.proerudio.ro/wp-content/uploads/2019/02/Modul-de-pregatire-pentru-examenele-Cambridge-English.jpg"} alt={""} loading={"lazy"} />
               </div>
               <div className={"course-overview-body"}>
                 <h3>
@@ -284,7 +285,7 @@ export default function Page() {
             </a>
             <a className={"course-overview-card"} href={"/cambridge-mock-tests/"}>
               <div className={"course-overview-photo"}>
-                <img src={"https://www.proerudio.ro/wp-content/uploads/2026/04/ProErudio-English-Mock-Tests.png"} alt={""} loading={"lazy"} />
+                <img src={getPageImage("/cambridge-mock-tests/") || "https://www.proerudio.ro/wp-content/uploads/2026/04/ProErudio-English-Mock-Tests.png"} alt={""} loading={"lazy"} />
               </div>
               <div className={"course-overview-body"}>
                 <h3>
@@ -303,7 +304,7 @@ export default function Page() {
             </a>
             <a className={"course-overview-card"} href={"/cursuri-de-weekend-in-limba-engleza/cursuri-interactive-de-conversatie-cu-profesori-internationali/"}>
               <div className={"course-overview-photo"}>
-                <img src={"https://www.proerudio.ro/wp-content/uploads/2024/11/cursuri-de-conversatie.jpg"} alt={""} loading={"lazy"} />
+                <img src={getPageImage("/cursuri-de-weekend-in-limba-engleza/cursuri-interactive-de-conversatie-cu-profesori-internationali/") || "https://www.proerudio.ro/wp-content/uploads/2024/11/cursuri-de-conversatie.jpg"} alt={""} loading={"lazy"} />
               </div>
               <div className={"course-overview-body"}>
                 <h3>

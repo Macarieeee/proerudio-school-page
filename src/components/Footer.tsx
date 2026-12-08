@@ -53,7 +53,7 @@ const Footer = () => {
                 </Link>
               </li>
               <li>
-                <Link to="/tabere" className="text-background/80 hover:text-primary transition-colors">
+                <Link to="https://tabere.proerudio.ro" className="text-background/80 hover:text-primary transition-colors">
                   Tabere
                 </Link>
               </li>

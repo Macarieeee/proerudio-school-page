@@ -32,6 +32,7 @@ export default function SiteRouting() {
       const internal = url.origin === location.origin || ['www.proerudio.ro', 'proerudio.ro'].includes(url.hostname);
       if (!internal || localPath.startsWith('/wp-content/')) return;
       const alias = aliases[(localPath.replace(/\/$/, '') || '') + '/' as keyof typeof aliases];
+      if (alias && /^https?:/.test(alias)) { anchor.setAttribute('href', alias); return; }
       let target = pages.find(p => p.path === alias) || pages.find(p => p.path === localPath || p.path.replace(/\/$/, '') === localPath.replace(/\/$/, ''));
       if (!target) target = pages.find(p => p.slug === localPath.replace(/^\//, '').replace(/\/$/, ''));
       const schoolYear = /^\/structura-anului-scolar-(\d{4}-\d{4})\/?$/.exec(localPath)?.[1];

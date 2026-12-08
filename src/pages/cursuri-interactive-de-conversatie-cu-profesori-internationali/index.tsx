@@ -1,3 +1,4 @@
+import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/cursuri-interactive-de-conversatie-cu-profesori-internationali.jpg';
 import ContentPageLayout from '@/components/ContentPageLayout';
 import image1 from "@/assets/cursuri-de-conversatie.jpg";
@@ -313,7 +314,7 @@ export default function Page() {
         </div>
         <div id={":r0:"} className={"related-content-grid"}>
           <a className={"related-content-card"} href={"/modul-optional-de-pregatire-pentru-examenele-cambridge-english/"}>
-            <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2019/02/Modul-de-pregatire-pentru-examenele-Cambridge-English.jpg\")"}}>
+            <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/modul-optional-de-pregatire-pentru-examenele-cambridge-english/")}")`}}>
               <h3>
                 {"Modul opțional de pregătire pentru examenele Cambridge English"}
               </h3>
@@ -334,7 +335,7 @@ export default function Page() {
             </div>
           </a>
           <a className={"related-content-card"} href={"/cambridge-mock-tests/"}>
-            <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2026/04/ProErudio-English-Mock-Tests.png\")"}}>
+            <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cambridge-mock-tests/")}")`}}>
               <h3>
                 {"Cambridge Mock Tests"}
               </h3>

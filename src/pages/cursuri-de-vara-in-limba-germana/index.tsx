@@ -1,3 +1,4 @@
+import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 import image0 from "@/assets/about-classroom.jpg";
 
@@ -97,7 +98,7 @@ export default function Page() {
                           <div>
                             <div className={"related-content-grid"}>
                               <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-1-copii-8-11-ani/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Deutsch-durch-Geschichten-1-Copii-6-9-ani.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-1-copii-8-11-ani/")}")`}}>
                                   <h3>
                                     <strong>{"Deutsch durch Geschichten"}</strong>{" – Copii 6 - 9 ani"}
                                   </h3>
@@ -118,7 +119,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-2-copii-8-11-ani/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Deutsch-durch-Geschichten-2-Copii-9-11-ani.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-2-copii-8-11-ani/")}")`}}>
                                   <h3>
                                     <strong>{"Deutsch durch Geschichten"}</strong>{" – Copii 9 - 11 ani"}
                                   </h3>
@@ -139,7 +140,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-5-8-ani/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/sprechen-1.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-5-8-ani/")}")`}}>
                                   <h3>
                                     <strong>{"Sprechen Sie Deutsch?"}</strong>{" – Copii 5 - 8 ani"}
                                   </h3>
@@ -160,7 +161,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-9-13-ani/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Sprechen-und-Schreiben-Sie-Deutsch.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-9-13-ani/")}")`}}>
                                   <h3>
                                     <strong>{"Sprechen und Schreiben Sie Deutsch?"}</strong>{" – Copii 9 - 13 ani"}
                                   </h3>

@@ -1,3 +1,4 @@
+import { getPageImage } from "@/lib/page-images";
 import CourseRegistrationForm from '@/components/CourseRegistrationForm';
 import ContentPageLayout from '@/components/ContentPageLayout';
 import heroImage from "@/assets/inscriere-cursuri-pro-erudio.webp";
@@ -115,7 +116,7 @@ export default function Page() {
                             <div className={"registration-course-grid"} id={"card-grid-0"}>
                               <a className={"registration-course-card"} href={"/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/"}>
                                 <div className={"registration-course-media"}>
-                                  <img src={"https://www.proerudio.ro/wp-content/uploads/2021/10/join-us-in-englishland-1.jpg.webp"} alt={"Curs de limba engleza - JOIN US IN ENGLISHLAND"} loading={"lazy"} decoding={"async"} />
+                                  <img src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/")} alt={"Curs de limba engleza - JOIN US IN ENGLISHLAND"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -131,7 +132,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/"}>
                                 <div className={"registration-course-media"}>
-                                  <img src={"https://www.proerudio.ro/wp-content/uploads/2021/10/Curs-de-limba-engleza-HEAD-FOR-KET-PET-ProErudio1-1.webp"} alt={"Curs de limba engleza HEAD FOR KET/PET"} loading={"lazy"} decoding={"async"} />
+                                  <img src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/")} alt={"Curs de limba engleza HEAD FOR KET/PET"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -147,7 +148,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-fce-cae-cpe/"}>
                                 <div className={"registration-course-media"}>
-                                  <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Curs-de-limba-engleza-HEAD-FOR-FCE-CAE-CPE.jpg"} alt={"Curs de limba engleză HEAD FOR FCE/CAE/CPE"} loading={"lazy"} decoding={"async"} />
+                                  <img src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-fce-cae-cpe/")} alt={"Curs de limba engleză HEAD FOR FCE/CAE/CPE"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -163,7 +164,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ielts/"}>
                                 <div className={"registration-course-media"}>
-                                  <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Curs-de-limba-engleza-HEAD-FOR-IELTS.jpg"} alt={"Curs de limba engleză HEAD FOR IELTS"} loading={"lazy"} decoding={"async"} />
+                                  <img src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ielts/")} alt={"Curs de limba engleză HEAD FOR IELTS"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -179,7 +180,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-pentru-tineri-head-for-toefl/"}>
                                 <div className={"registration-course-media"}>
-                                  <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Curs-de-limba-engleza-TOEFL-iBT.jpg"} alt={"Curs de limba engleză TOEFL iBT®"} loading={"lazy"} decoding={"async"} />
+                                  <img src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-pentru-tineri-head-for-toefl/")} alt={"Curs de limba engleză TOEFL iBT®"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -195,7 +196,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-weekend-in-limba-engleza/curs-de-limba-engleza-style-up/"}>
                                 <div className={"registration-course-media"}>
-                                  <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Curs-de-creatie-in-limba-engleza-STYLE-UP.jpg"} alt={"Curs de creație în limba engleză STYLE UP!"} loading={"lazy"} decoding={"async"} />
+                                  <img src={getPageImage("/cursuri-de-weekend-in-limba-engleza/curs-de-limba-engleza-style-up/")} alt={"Curs de creație în limba engleză STYLE UP!"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -211,7 +212,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-weekend-in-limba-engleza/curs-de-limba-engleza-act-out/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-weekend-in-limba-engleza-ACT-OUT2.jpg"} alt={"Curs în limba engleză ACT OUT!"} loading={"lazy"} decoding={"async"} />
+                                  <img src={getPageImage("/cursuri-de-weekend-in-limba-engleza/curs-de-limba-engleza-act-out/")} alt={"Curs în limba engleză ACT OUT!"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -227,7 +228,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-weekend-in-limba-engleza/curs-in-limba-engleza-speak-up/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={"https://www.proerudio.ro/wp-content/uploads/2021/10/Curs-de-weekend-in-limba-engleza-SPEAK-UP-.webp"} alt={"Curs în limba engleză SPEAK UP!"} loading={"lazy"} decoding={"async"} />
+                                  <img src={getPageImage("/cursuri-de-weekend-in-limba-engleza/curs-in-limba-engleza-speak-up/")} alt={"Curs în limba engleză SPEAK UP!"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -243,7 +244,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/alte-cursuri-pentru-copii/cursuri-de-limba-germana-pentru-copii-si-adolescenti/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Wieso-nicht-Cursuri-de-limba-germana.jpg"} alt={"Cursuri de limba germană pentru copii și adolescenți"} loading={"lazy"} decoding={"async"} />
+                                  <img src={getPageImage("/alte-cursuri-pentru-copii/cursuri-de-limba-germana-pentru-copii-si-adolescenti/")} alt={"Cursuri de limba germană pentru copii și adolescenți"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -259,7 +260,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/alte-cursuri-pentru-copii/cursuri-de-limba-spaniola-pentru-copii/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Curs-de-limba-spaniola-Hablas-espanol.jpg"} alt={"Cursuri de limba spaniolă pentru copii"} loading={"lazy"} decoding={"async"} />
+                                  <img src={getPageImage("/alte-cursuri-pentru-copii/cursuri-de-limba-spaniola-pentru-copii/")} alt={"Cursuri de limba spaniolă pentru copii"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -275,7 +276,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-teatru-pentru-copii/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-dezvoltare-personala-copii-Cursuri-de-teatru-pentru-copii.jpg"} alt={"Teatru pentru copii - Cursuri actorie Pro Erudio"} loading={"lazy"} decoding={"async"} />
+                                  <img src={getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-teatru-pentru-copii/")} alt={"Teatru pentru copii - Cursuri actorie Pro Erudio"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -291,7 +292,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-sah-pentru-copii/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/cursuri-de-sah-pentru-copii.jpg"} alt={"Cursuri de șah pentru copii"} loading={"lazy"} decoding={"async"} />
+                                  <img src={getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-sah-pentru-copii/")} alt={"Cursuri de șah pentru copii"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -307,7 +308,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-for-english/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={"https://www.proerudio.ro/wp-content/uploads/2021/10/join-us-in-english.webp"} alt={"Curs de limba engleză JOIN US FOR ENGLISH"} loading={"lazy"} decoding={"async"} />
+                                  <img src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-for-english/")} alt={"Curs de limba engleză JOIN US FOR ENGLISH"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>

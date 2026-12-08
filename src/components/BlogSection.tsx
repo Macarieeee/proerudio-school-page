@@ -1,3 +1,4 @@
+import { getPageImage } from "@/lib/page-images";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Calendar, User } from "lucide-react";
 import { Link } from "react-router-dom";
@@ -11,7 +12,6 @@ const BlogSection = () => {
       author: "Pro Erudio",
       date: "Articol publicat",
       category: "Examene Cambridge",
-      image: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=800&q=80",
       href: "/examen-cambridge-english-de-ce-sa-il-sustii/",
     },
     {
@@ -21,7 +21,6 @@ const BlogSection = () => {
       author: "Pro Erudio",
       date: "Articol publicat",
       category: "Tabere",
-      image: "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&q=80",
       href: "/8-motive-sa-mi-trimit-copilul-tabara",
     },
     {
@@ -31,7 +30,6 @@ const BlogSection = () => {
       author: "Pro Erudio",
       date: "Articol publicat",
       category: "Limbi străine",
-      image: "https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=800&q=80",
       href: "/expresii-din-limbi-straine-folosite-in-viata-de-zi-cu-zi/",
     },
     {
@@ -41,7 +39,6 @@ const BlogSection = () => {
       author: "Pro Erudio",
       date: "Articol publicat",
       category: "Educație",
-      image: "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
       href: "/copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite/",
     },
   ];
@@ -74,7 +71,7 @@ const BlogSection = () => {
               />
               <div className="relative h-56 overflow-hidden">
                 <img
-                  src={article.image}
+                  src={getPageImage(article.href)}
                   alt={article.title}
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                 />

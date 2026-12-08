@@ -1,3 +1,4 @@
+import EventWelcome from '@/components/EventWelcome';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
@@ -73,7 +74,8 @@ export default function Page() {
             </div>
           </header>
 
-<section className="event-welcome">
+<EventWelcome event="atelierul-lui-mos-craciun" />
+<section className="event-section" id="event-content">
 <p className="event-partners">
                                   <span>
                                     {"Sezonul sărbătorilor se apropie cu pași grăbiți. Așa cum v-am obișnuit, luna decembrie este luna cadourilor și la Pro Erudio. Astfel, îi invităm pe copilași"}
@@ -162,138 +164,5 @@ export default function Page() {
                                 </p>
 </section>
 </article>
-    <section className={"mt-14 border-t pt-10"}>
-      <h2 className={"mb-6 text-2xl font-bold"}>
-        {"Alte articole"}
-      </h2>
-      <div id={":r0:"} className={"related-content-grid"}>
-        <a className={"related-content-card"} href={"/atelier-de-dansuri-populare/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2026/01/dansuri-24-ian-Orizont.jpg\")"}}>
-            <h3>
-              {"Atelierul de dansuri populare"}
-            </h3>
-          </div>
-          <div className={"related-content-body"}>
-            <span className={"related-content-badge"}>
-              {"Articole"}
-            </span>
-            <p>
-              {"De Ziua Unirii, ne prindem de mâini și jucăm românește! 💃🕺 🎶 Atelier GRATUIT de dansuri tradiționale pentru copii În spiritul acestei zile pline de semnificație, te invităm gratuit la un atelier de dansuri tradiționale românești – un prilej de bucurie, tradiție și comuniune prin mișcare și muzică populară. ✨ De ce este special acest atelier? Pentru că este gândit ca o activitate distractivă și accesibilă copiilor neinițiați în dansurile populare. Așadar, vino fără teamă să „dăm mână cu mână” într-o horă a prieteniei și a tradiției! 📅 Când: Sâmbătă, 24 ianuarie 2026 📍 Unde: Sediul Pro Erudio Orizont (https://maps.app.goo.gl/naCZdCYF6gEhfKmQ7) ⏰ Ora: Va fi anunțată prin email în data de 22 ianuarie 👧 Vârste: copii 5–12 ani (grupe de vârste apropiate) 🎵 Ce facem la atelier? • Învățăm dansuri populare românești prin demonstrații și explicații pas cu pas •"}
-            </p>
-            <span className={"related-content-action"}>
-              {"Citește articolul"}
-              <span aria-hidden={"true"}>
-                {"→"}
-              </span>
-            </span>
-          </div>
-        </a>
-        <a className={"related-content-card"} href={"/atelier-de-dansuri-de-craciun/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2026/01/Atelier-dansuri-Pro-Erudio-gratuit.jpg\")"}}>
-            <h3>
-              {"Atelierul de dansuri de Craciun"}
-            </h3>
-          </div>
-          <div className={"related-content-body"}>
-            <span className={"related-content-badge"}>
-              {"Articole"}
-            </span>
-            <p>
-              {"🎄 Atelier de Sărbători Zurgălăi pe Beat și HaHaHa pe Repeat! Ho-ho-ho! Duminică, 7 decembrie 2026, spiridușii cu vârste cuprinse între 5 și 11 ani, înscriși la cursurile noastre, sunt invitați"}
-            </p>
-            <span className={"related-content-action"}>
-              {"Citește articolul"}
-              <span aria-hidden={"true"}>
-                {"→"}
-              </span>
-            </span>
-          </div>
-        </a>
-        <a className={"related-content-card"} href={"/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2018/01/Atelierele-lui-Mos-Craciun.jpg\")"}}>
-            <h3>
-              {"Atelierele lui Moș Crăciun (9 și 10 decembrie 2017)"}
-            </h3>
-          </div>
-          <div className={"related-content-body"}>
-            <span className={"related-content-badge"}>
-              {"Articole"}
-            </span>
-            <p>
-              {"Atelierele lui Moș Crăciun (9 și 10 decembrie 2017) Distracția din Atelierul lui Moș Crăciun, alături de Rudolph și spiridușul Ioana,"}
-            </p>
-            <span className={"related-content-action"}>
-              {"Citește articolul"}
-              <span aria-hidden={"true"}>
-                {"→"}
-              </span>
-            </span>
-          </div>
-        </a>
-        <a className={"related-content-card"} href={"/ziua-certificatelor-cambridge/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2026/01/Atelier-dansuri-Pro-Erudio-gratuit.jpg\")"}}>
-            <h3>
-              {"ZIUA CERTIFICATELOR CAMBRIDGE!"}
-            </h3>
-          </div>
-          <div className={"related-content-body"}>
-            <span className={"related-content-badge"}>
-              {"Articole"}
-            </span>
-            <p>
-              {"ZIUA CERTIFICATELOR CAMBRIDGE! Fiecare examen Cambridge reprezintă mult mai mult decât un rezultat. În spatele fiecărui certificat se află luni de învățare, exercițiu,"}
-            </p>
-            <span className={"related-content-action"}>
-              {"Citește articolul"}
-              <span aria-hidden={"true"}>
-                {"→"}
-              </span>
-            </span>
-          </div>
-        </a>
-        <a className={"related-content-card"} href={"/structura-anului-scolar-2026-2027/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2026/04/1-scaled.jpg\")"}}>
-            <h3>
-              {"Structura anului școlar 2026-2027"}
-            </h3>
-          </div>
-          <div className={"related-content-body"}>
-            <span className={"related-content-badge"}>
-              {"Articole"}
-            </span>
-            <p>
-              {"Structura anului școlar 2026-2027 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro Erudio"}
-            </p>
-            <span className={"related-content-action"}>
-              {"Citește articolul"}
-              <span aria-hidden={"true"}>
-                {"→"}
-              </span>
-            </span>
-          </div>
-        </a>
-        <a className={"related-content-card"} href={"/copilul-asculta-doar-daca-tipi-mit-sau-realitate/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2025/11/Picture1.jpg\")"}}>
-            <h3>
-              {"Copilul ascultă doar dacă țipi. Mit sau realitate?"}
-            </h3>
-          </div>
-          <div className={"related-content-body"}>
-            <span className={"related-content-badge"}>
-              {"Articole"}
-            </span>
-            <p>
-              {"O tabăra este un mod ideal de a experimenta activități noi (inclusiv exersarea limbii engleze cu trainer nativ),de a se distra și a-și face prieteni noi."}
-            </p>
-            <span className={"related-content-action"}>
-              {"Citește articolul"}
-              <span aria-hidden={"true"}>
-                {"→"}
-              </span>
-            </span>
-          </div>
-        </a>
-      </div>
-    </section>
   </ContentPageLayout>;
 }

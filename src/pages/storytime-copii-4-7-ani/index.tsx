@@ -16,7 +16,7 @@ import {
   Sparkles,
   Users,
 } from "lucide-react";
-import classroomImage from "@/assets/about-classroom.jpg";
+import { getPageImage } from '@/lib/page-images';
 
 const outcomes = [
   "Vor descoperi placerea de a asculta povesti in limba engleza",
@@ -101,7 +101,7 @@ const Storytime = () => {
           </div>
         </section>
 
-      <MobilePageIntro slug="storytime-copii-4-7-ani" title="Storytime!" summary="Engleza prin povești pentru copii de 4–7 ani, cu jocuri, cântece, activități creative și aventuri care îi ajută pe cei mici să învețe natural." />
+      <MobilePageIntro hideImage slug="storytime-copii-4-7-ani" title="Storytime!" summary="Engleza prin povești pentru copii de 4–7 ani, cu jocuri, cântece, activități creative și aventuri care îi ajută pe cei mici să învețe natural." />
       <DetailLayout>
         <section id="detalii" className="detail-page-body bg-background py-16">
           <div className="container mx-auto px-4">
@@ -140,9 +140,9 @@ const Storytime = () => {
               </div>
               <div className="relative overflow-hidden rounded-2xl shadow-xl">
                 <img
-                  src={classroomImage}
-                  alt="Copii la cursul de engleza"
-                  className="h-[420px] w-full object-cover"
+                  src={getPageImage('/cursuri-vara/storytime/')}
+                  alt="Cărți și personaje de poveste — Storytime"
+                  className="max-h-[420px] w-full object-contain"
                 />
               </div>
             </div>

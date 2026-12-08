@@ -1,0 +1,56 @@
+{
+  "atelier-de-dansuri-de-craciun": {
+    "icon": "music", "label": "Dansuri de Crăciun · Pro Erudio",
+    "title": "Zurgălăi pe beat.", "highlight": "Bucurie în fiecare pas!",
+    "description": "Cântece de Crăciun, coregrafii și joacă: descoperă atelierul care aduce spiritul sărbătorilor pe ringul de dans.",
+    "action": "Descoperă atelierul"
+  },
+  "atelier-de-dansuri-populare": {
+    "icon": "music", "label": "Dansuri populare · Pro Erudio",
+    "title": "Ne prindem de mâini.", "highlight": "Jucăm românește!",
+    "description": "O întâlnire cu dansurile tradiționale, în care copiii descoperă bucuria mișcării și a jocului împreună.",
+    "action": "Descoperă atelierul"
+  },
+  "atelierul-lui-mos-craciun": {
+    "icon": "craft", "label": "Atelier de creație · Pro Erudio",
+    "title": "Mâini creative.", "highlight": "Magie de Crăciun!",
+    "description": "Culori, imaginație și bucuria de a crea: intră în atmosfera atelierelor de sărbători pentru copii.",
+    "action": "Detalii despre atelier"
+  },
+  "bring-a-friend-week": {
+    "icon": "friends", "label": "Bring a friend week · Pro Erudio",
+    "title": "Adu un prieten.", "highlight": "Învățăm împreună!",
+    "description": "O lecție e și mai frumoasă cu un prieten alături. Descoperă cum poți invita prietenii să cunoască Pro Erudio.",
+    "action": "Cum îți inviți prietenii"
+  },
+  "halloween-party-2015": {
+    "icon": "ghost", "label": "Halloween 2015 · File de poveste",
+    "title": "Costume de poveste.", "highlight": "Amintiri de Halloween!",
+    "description": "Fantome, vrăjitoare, dovleci și jocuri: retrăiește atmosfera petrecerii noastre de Halloween din 2015.",
+    "action": "Citește povestea"
+  },
+  "jurnalul-unui-pusti": {
+    "icon": "book", "label": "Jurnalul unui puști · File de poveste",
+    "title": "Din paginile cărții.", "highlight": "Față în față cu autorul!",
+    "description": "Copiii din grupul nostru de teatru îl întâlnesc pe autorul seriei «Jurnalul unui puști». Descoperă povestea întâlnirii.",
+    "action": "Citește povestea"
+  },
+  "mos-nicolae-vine-cu-surprize-la-pro-erudio": {
+    "icon": "gift", "label": "Moș Nicolae · File de poveste",
+    "title": "O surpriză în ghetuțe.", "highlight": "Un cadou de învățat!",
+    "description": "De Moș Nicolae, bucuria de a primi un cadou se întâlnește cu plăcerea conversației în limba engleză.",
+    "action": "Descoperă surpriza"
+  },
+  "playday-pro-erudio": {
+    "icon": "sun", "label": "Playday · Pro Erudio",
+    "title": "Zile de vacanță.", "highlight": "Timp pentru joacă!",
+    "description": "Activități pentru copii și timp petrecut împreună: descoperă programul Playday și detaliile de participare.",
+    "action": "Descoperă programul"
+  },
+  "simulare-cambridge-english-exams": {
+    "icon": "exam", "label": "Simulări Cambridge · Pro Erudio",
+    "title": "Exersează astăzi.", "highlight": "Mai multă încredere la examen!",
+    "description": "Cunoaște formatul examenului, evaluează-ți pregătirea și află ce mai ai de exersat înainte de examenul Cambridge English.",
+    "action": "Program și participare"
+  }
+}

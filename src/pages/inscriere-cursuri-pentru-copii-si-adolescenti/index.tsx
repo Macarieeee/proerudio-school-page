@@ -1,4 +1,5 @@
 import ContentPageLayout from '@/components/ContentPageLayout';
+import SummerRegistrationForm from '@/components/SummerRegistrationForm';
 import heroImage from "@/assets/inscriere-cursuri-pentru-copii-si-adolescenti.jpg";
 
 export default function Page() {
@@ -40,10 +41,8 @@ export default function Page() {
         <p>Copiii își exersează comunicarea, își consolidează cunoștințele acumulate în timpul anului și descoperă lucruri noi alături de alți copii. Oferta cuprinde cursuri de limbi străine și activități de dezvoltare personală, pentru o vacanță activă, cu loc pentru curiozitate și prietenii noi.</p>
         <p><strong>Completați formularul de mai jos pentru a înscrie copilul la cursurile de vară Pro Erudio. Vă așteptăm să învățăm și să ne bucurăm împreună de vacanță!</strong></p>
       </section>
-      <section className="content-callout" aria-labelledby="summer-registration-title">
-        <h2 id="summer-registration-title">Înscriere la cursurile de vară</h2>
-        <p>Completează formularul de înscriere pentru cursul ales pe site-ul Pro Erudio.</p>
-        <a className="content-action" href="https://www.proerudio.ro/inscriere-cursuri-pentru-copii-si-adolescenti/" data-original-form="true" target="_blank" rel="noopener noreferrer">Deschide formularul de înscriere</a>
+      <section className="registration-container">
+        <SummerRegistrationForm />
         <p>Locul se consideră ocupat doar după completarea fișei de înscriere / reînscriere și achitarea primei taxe.</p>
       </section>
     </article>

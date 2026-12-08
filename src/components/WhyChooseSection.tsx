@@ -1,4 +1,4 @@
-import { GraduationCap, Heart, MessageCircle, Sparkles, Trophy } from "lucide-react";
+import { GraduationCap, UsersRound, MessageCircle, Sparkles, Trophy } from "lucide-react";
 
 const WhyChooseSection = () => {
   const advantages = [
@@ -15,7 +15,7 @@ const WhyChooseSection = () => {
         "Evaluăm progresul copiilor la sfârșitul fiecărei unități de învățare și, de două ori într-un an școlar, urmărim progresul pe fiecare competență lingvistică.",
     },
     {
-      icon: Heart,
+      icon: UsersRound,
       title: "Dragoste pentru copii",
       description:
         "Suntem profesori din dragoste pentru copii, deci nu ne lipsesc zâmbetul de pe buze și entuziasmul în lucrul cu cei mici.",

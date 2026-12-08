@@ -1,3 +1,5 @@
+import { getPageImage } from "@/lib/page-images";
+import EventWelcome from '@/components/EventWelcome';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
@@ -73,15 +75,9 @@ export default function Page() {
             </div>
           </header>
 
-<section className="event-welcome">
-<h2>
-                                  {"Halloween "}
-                                  <span>
-                                    {"Party"}
-                                  </span>
-                                  {"–"}
-                                  {"2015"}
-                                </h2>
+<EventWelcome event="halloween-party-2015" />
+<section className="event-section" id="event-content">
+
 <p>
                                   <strong>
                                     {"Sâmbătă"}
@@ -101,7 +97,7 @@ export default function Page() {
 
 <section className="event-section">
 <p>
-                                  <img decoding={"async"} alt={"DSC00823-150x150"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/DSC00823-150x150.jpg 150w, https://www.proerudio.ro/wp-content/uploads/2016/01/DSC00823-150x150-146x146.jpg 146w, https://www.proerudio.ro/wp-content/uploads/2016/01/DSC00823-150x150-50x50.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/DSC00823-150x150-80x80.jpg 80w, https://www.proerudio.ro/wp-content/uploads/2016/01/DSC00823-150x150-75x75.jpg 75w, https://www.proerudio.ro/wp-content/uploads/2016/01/DSC00823-150x150-85x85.jpg 85w"} sizes={"(max-width:767px) 150px, 150px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/DSC00823-150x150.jpg"} />
+                                  <img decoding={"async"} alt={"DSC00823-150x150"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/DSC00823-150x150.jpg"} className="article-photo" />
                                   {"Mai întâi ne-am împărțit în două tabere: cei care au venit cu dovleacul gata pregătit și cei ce urmează să-l scobească pe loc. Primul grup va participa la “Dansul magic al dovlecilor” alături de Loreta, iar ceilalți împărțiți în săli diferite încep marea mozoleală: miez și semințe de dovleac împrăștiate peste tot, mânuțe murdare, degete lipicioase – nimic din toate acestea nu contează când zâmbetele se întind de la o ureche la altă… După 30 de minute de lucru intens încep să apară faimoșii Jack-o-Lanterns. La sugestia profesorilor, cei care nu au terminat vor continuă acasă pentru a avea timp și de alte activități."}
                                 </p>
 <p>
@@ -246,7 +242,7 @@ export default function Page() {
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
         <a className={"related-content-card"} href={"/halloween-party-2016/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/11/haloween-party-2016.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/halloween-party-2016/")}")`}}>
             <h3>
               {"Halloween Party 2016"}
             </h3>
@@ -267,7 +263,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/petreceri-halloween-2017/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2017/11/Petreceri-Halloween-2017.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/petreceri-halloween-2017/")}")`}}>
             <h3>
               {"Petreceri Halloween 2017"}
             </h3>
@@ -288,7 +284,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/tabara-in-anglia-2018/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2018/08/jurnal-marea-britanie.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/tabara-in-anglia-2018/")}")`}}>
             <h3>
               {"Tabără în Anglia 2018"}
             </h3>
@@ -309,7 +305,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2018/01/Atelierele-lui-Mos-Craciun.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/")}")`}}>
             <h3>
               {"Atelierele lui Moș Crăciun (9 și 10 decembrie 2017)"}
             </h3>
@@ -330,7 +326,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/distractie-la-caldurica/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Distractia-la-caldurica.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/distractie-la-caldurica/")}")`}}>
             <h3>
               {"Distracție la căldurică"}
             </h3>
@@ -351,7 +347,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/christmas-is-coming/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Christmas-is-coming.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/christmas-is-coming/")}")`}}>
             <h3>
               {"Christmas is coming…"}
             </h3>

@@ -1,3 +1,4 @@
+import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
@@ -192,7 +193,7 @@ export default function Page() {
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
         <a className={"related-content-card"} href={"/examen-cambridge-english-de-ce-sa-il-sustii/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/02/Examen-Cambridge-English-de-ce-sa-il-sustii.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/examen-cambridge-english-de-ce-sa-il-sustii/")}")`}}>
             <h3>
               {"Examen Cambridge English – De ce să îl susții?"}
             </h3>
@@ -213,7 +214,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-7/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-ENGLISH-ADVENTURE-CAMP-Ziua-7.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-7/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 7"}
             </h3>
@@ -234,7 +235,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-6/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-ENGLISH-ADVENTURE-CAMP-Ziua-6.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-6/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 6"}
             </h3>
@@ -255,7 +256,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-5/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-ENGLISH-ADVENTURE-CAMP-Ziua-5.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-5/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 5"}
             </h3>
@@ -276,7 +277,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-4/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-English-Adventure-Camp-2015-Ziua-4.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-4/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 4"}
             </h3>
@@ -297,7 +298,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-3/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-English-Adventure-Camp-2015-Ziua-3.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-3/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 3"}
             </h3>

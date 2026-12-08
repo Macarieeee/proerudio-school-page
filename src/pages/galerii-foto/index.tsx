@@ -1,10 +1,11 @@
+import { getPageImage } from "@/lib/page-images";
+import SchoolYearArchive from '@/components/SchoolYearArchive';
 import ContentPageLayout from '@/components/ContentPageLayout';
-import heroImage from "@/assets/galerii-foto.jpg";
 
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
-    <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={heroImage} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+    <section className={"desktop-page-hero relative isolate overflow-hidden bg-foreground text-background"}>
+
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -22,16 +23,16 @@ export default function Page() {
           {"Pro Erudio · School of English"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          {"Galerii foto"}
+          {"File de poveste"}
         </h1>
       </div>
     </section>
   }>
     <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
-      <section className={"mobile-page-intro"} aria-label={"Galerii foto"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Galerie-Foto.jpg"} alt={"Galerii foto"} decoding={"async"} />
+      <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"File de poveste"}>
+
         <h1>
-          {"Galerii foto"}
+          {"File de poveste"}
         </h1>
       </section>
       <div>
@@ -47,16 +48,52 @@ export default function Page() {
                         <div>
                           <div>
                             <div className={"related-content-grid"} id={"card-grid-0"}>
+<a href={"/atelier-de-dansuri-de-craciun/"} className={"related-content-card"}>
+                                        <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/atelier-de-dansuri-de-craciun/")}")`}}>
+                                          <h3>
+                                            {"Atelierul de dansuri de Craciun"}
+                                          </h3>
+                                        </div>
+                                        <div className={"related-content-body"}>
+                                          <span className={"related-content-badge"}>{"File de poveste"}</span>
+                                          <p>
+                                            {"🎄 Atelier de Sărbători Zurgălăi pe Beat și HaHaHa pe Repeat! Ho-ho-ho! Duminică, 7 decembrie 2026, spiridușii cu vârste cuprinse între 5 și 11 ani, înscriși la cursurile noastre, sunt invitați"}
+                                          </p>
+                                          <span className={"related-content-action"}>
+                                            {"Citește articolul"}
+                                            <span aria-hidden={"true"}>
+                                              {"→"}
+                                            </span>
+                                          </span>
+                                        </div>
+                                      </a>
+<a href={"/mos-nicolae-vine-cu-surprize-la-pro-erudio/"} className={"related-content-card"}>
+                                        <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/mos-nicolae-vine-cu-surprize-la-pro-erudio/")}")`}}>
+                                          <h3>
+                                            {"Moș Nicolae vine cu surprize la Pro Erudio"}
+                                          </h3>
+                                        </div>
+                                        <div className={"related-content-body"}>
+                                          <span className={"related-content-badge"}>{"File de poveste"}</span>
+                                          <p>
+                                            {"Moș Nicolae vine cu surprize la Pro Erudio Dragi părinți, Sărbătorile de iarnă încep cu Sfântul Nicolae, iar noi, la Pro Erudio, ne"}
+                                          </p>
+                                          <span className={"related-content-action"}>
+                                            {"Vezi detaliile"}
+                                            <span aria-hidden={"true"}>
+                                              {"→"}
+                                            </span>
+                                          </span>
+                                        </div>
+                                      </a>
 <a href={"/atelier-de-dansuri-populare/"} className={"related-content-card"}>
-                                        <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2026/01/dansuri-24-ian-Orizont-1024x576.jpg\")"}}>
+                                        <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/atelier-de-dansuri-populare/")}")`}}>
                                           <h3>
                                             {"Atelierul de dansuri populare"}
                                           </h3>
                                         </div>
                                         <div className={"related-content-body"}>
-                                          <span className={"related-content-badge"}>
-                                            {"Articole"}
-                                          </span>
+                                          <span className={"related-content-badge"}>{"File de poveste"}</span>
                                           <p>
                                             {"De Ziua Unirii, ne prindem de mâini și jucăm românește! 💃🕺 🎶 Atelier GRATUIT de dansuri tradiționale pentru copii În spiritul acestei zile pline de semnificație, te invităm gratuit la un atelier de dansuri tradiționale românești – un prilej de bucurie, tradiție și comuniune prin mișcare și muzică populară. ✨ De ce este special acest atelier? Pentru că este gândit ca o activitate distractivă și accesibilă copiilor neinițiați în dansurile populare. Așadar, vino fără teamă să „dăm mână cu mână” într-o horă a prieteniei și a tradiției! 📅 Când: Sâmbătă, 24 ianuarie 2026 📍 Unde: Sediul Pro Erudio Orizont (https://maps.app.goo.gl/naCZdCYF6gEhfKmQ7) ⏰ Ora: Va fi anunțată prin email în data de 22 ianuarie 👧 Vârste: copii 5–12 ani (grupe de vârste apropiate) 🎵 Ce facem la atelier? • Învățăm dansuri populare românești prin demonstrații și explicații pas cu pas •"}
                                           </p>
@@ -70,8 +107,9 @@ export default function Page() {
                                       </a>
 
 
+
                               <a href={"/parinti-informati-copii-motivati-galerie-foto/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/18926483793_5a06806a2b_b-1024x480-1024x480.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/parinti-informati-copii-motivati-galerie-foto/")}")`}}>
                                   <h3>
                                     {"Părinți informați, copii motivați – Galerie foto"}
                                   </h3>
@@ -92,7 +130,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/storytime-5-6-ani-galerie-foto/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Curs-de-vara-de-limba-engleza-Storytime-5-6-ani2-1024x410.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/storytime-5-6-ani-galerie-foto/")}")`}}>
                                   <h3>
                                     <strong>{"Storytime"}</strong>{" (5 - 6 ani) – Galerie foto"}
                                   </h3>
@@ -113,7 +151,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/playday-la-pro-erudio/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/prima-sesiune-playday-1024x410.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/playday-la-pro-erudio/")}")`}}>
                                   <h3>
                                     {"Playday la Pro Erudio"}
                                   </h3>
@@ -133,8 +171,8 @@ export default function Page() {
                                   </span>
                                 </div>
                               </a>
-                              <a href={"/storytime-13-24-iulie/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/storytime-1024x410.jpg\")"}}>
+                              <a href={"/storytime-13-24-iulie/"} className={"related-content-card"} hidden={true}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/storytime-13-24-iulie/")}")`}}>
                                   <h3>
                                     {"Curs de vara de limba engleza "}<strong>{"STORYTIME"}</strong>{" – (8 - 10 ani)"}
                                   </h3>
@@ -154,8 +192,8 @@ export default function Page() {
                                   </span>
                                 </div>
                               </a>
-                              <a href={"/jurnalul-unui-pusti/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/jurnalul-unui-pusti.jpg\")"}}>
+                              <a href={"/jurnalul-unui-pusti/"} className={"related-content-card"} hidden={true}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnalul-unui-pusti/")}")`}}>
                                   <h3>
                                     {"Jurnalul unui pusti"}
                                   </h3>
@@ -175,8 +213,8 @@ export default function Page() {
                                   </span>
                                 </div>
                               </a>
-                              <a href={"/distractie-la-caldurica/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Distractia-la-caldurica-1024x410.jpg\")"}}>
+                              <a href={"/distractie-la-caldurica/"} className={"related-content-card"} hidden={true}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/distractie-la-caldurica/")}")`}}>
                                   <h3>
                                     {"Distracție la căldurică"}
                                   </h3>
@@ -197,7 +235,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/halloween-party-2015/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Halloween-Party-2015-1024x410.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/halloween-party-2015/")}")`}}>
                                   <h3>
                                     {"Halloween Party 2015"}
                                   </h3>
@@ -218,7 +256,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-vara-in-limba-engleza-Cinematics-sesiunea-1-1024x410.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1/")}")`}}>
                                   <h3>
                                     {"Cursuri de vara in limba engleza "}<strong>{"Cinematics"}</strong>{" – sesiunea 1"}
                                   </h3>
@@ -239,7 +277,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/puppet-theatre-13-24-iulie/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/puppet-theatre-1024x410.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/puppet-theatre-13-24-iulie/")}")`}}>
                                   <h3>
                                     {"Curs de vară de limba engleză "}<strong>{"PUPPET THEATRE"}</strong>{" (4 - 6 ani)"}
                                   </h3>
@@ -260,7 +298,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/storytime-6-8-ani-galerie-foto/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Curs-de-vara-de-limba-engleza-Storytime-6-8-ani-1024x410.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/storytime-6-8-ani-galerie-foto/")}")`}}>
                                   <h3>
                                     {"Curs de vara de limba engleza "}<strong>{"STORYTIME"}</strong>{" (6 - 8 ani)"}
                                   </h3>
@@ -281,7 +319,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/christmas-is-coming/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Christmas-is-coming-1024x410.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/christmas-is-coming/")}")`}}>
                                   <h3>
                                     {"Christmas is coming…"}
                                   </h3>
@@ -302,7 +340,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/halloween-party-2016/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/11/haloween-party-2016-1024x536.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/halloween-party-2016/")}")`}}>
                                   <h3>
                                     {"Halloween Party 2016"}
                                   </h3>
@@ -323,7 +361,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/petreceri-halloween-2017/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2017/11/Petreceri-Halloween-2017-1024x536.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/petreceri-halloween-2017/")}")`}}>
                                   <h3>
                                     {"Petreceri Halloween 2017"}
                                   </h3>
@@ -344,7 +382,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2018/01/Atelierele-lui-Mos-Craciun-1024x536.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/")}")`}}>
                                   <h3>
                                     {"Atelierele lui Moș Crăciun (9 și 10 decembrie 2017)"}
                                   </h3>
@@ -365,7 +403,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/conversatie-cu-profesor-nativ-englez-cadoul-meu-de-mos-nicolae/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Conversatie-cu-profesor-nativ-englez-Cadoul-meu-de-Mos-Nicolae-1024x410.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/conversatie-cu-profesor-nativ-englez-cadoul-meu-de-mos-nicolae/")}")`}}>
                                   <h3>
                                     {"Conversație cu profesor nativ englez – Cadoul meu de Moș Nicolae"}
                                   </h3>
@@ -386,7 +424,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/tabara-in-anglia-2018/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2018/08/jurnal-marea-britanie-1024x536.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/tabara-in-anglia-2018/")}")`}}>
                                   <h3>
                                     {"Tabără în Anglia 2018"}
                                   </h3>
@@ -415,8 +453,8 @@ export default function Page() {
                           </div>
                           <div>
                             <div className={"related-content-grid"}>
-                              <a href={"/jurnal-de-tabara-english-explorers-camp-2021/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2021/09/211984187_3670286393072842_1476355694493328414_n-1024x768.jpg\")"}}>
+                              <a href={"/jurnal-de-tabara-english-explorers-camp-2021/"} className={"related-content-card"} hidden={true}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-explorers-camp-2021/")}")`}}>
                                   <h3>
                                     {"Jurnal de tabără English Explorers Camp 2021"}
                                   </h3>
@@ -436,8 +474,8 @@ export default function Page() {
                                   </span>
                                 </div>
                               </a>
-                              <a href={"/jurnal-de-tabara-british-camps-2016/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/07/British-Camps-2016-Jurnal-de-tabara-Ziua-1-1024x410.jpg\")"}}>
+                              <a href={"/jurnal-de-tabara-british-camps-2016/"} className={"related-content-card"} hidden={true}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-british-camps-2016/")}")`}}>
                                   <h3>
                                     {"Jurnal de tabara BRITISH CAMPS 2016"}
                                   </h3>
@@ -457,8 +495,8 @@ export default function Page() {
                                   </span>
                                 </div>
                               </a>
-                              <a href={"/jurnal-de-tabara-british-camps-2015-seria-2/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Tabara-de-limba-engleza-BRITISH-CAMPS-seria-2-Ziua-1-1024x410.jpg\")"}}>
+                              <a href={"/jurnal-de-tabara-british-camps-2015-seria-2/"} className={"related-content-card"} hidden={true}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-british-camps-2015-seria-2/")}")`}}>
                                   <h3>
                                     {"Jurnal de tabara BRITISH CAMPS 2015 (seria 2)"}
                                   </h3>
@@ -478,8 +516,8 @@ export default function Page() {
                                   </span>
                                 </div>
                               </a>
-                              <a href={"/jurnal-de-tabara-british-camps-2015-seria-1/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/British-Camps-2015-Jurnal-de-tabara-Ziua-1-1024x410.jpg\")"}}>
+                              <a href={"/jurnal-de-tabara-british-camps-2015-seria-1/"} className={"related-content-card"} hidden={true}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-british-camps-2015-seria-1/")}")`}}>
                                   <h3>
                                     {"Jurnal de tabara BRITISH CAMPS 2015 (seria 1)"}
                                   </h3>
@@ -518,6 +556,7 @@ export default function Page() {
           </section>
         </div>
       </div>
+      <SchoolYearArchive />
     </article>
   </ContentPageLayout>;
 }

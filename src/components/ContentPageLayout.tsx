@@ -3,10 +3,18 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import DetailLayout from '@/components/DetailLayout';
 import { expandCardGrid } from '@/lib/expand-card-grids';
+import { useLocation } from 'react-router-dom';
+import EventCards from '@/components/EventCards';
+import events from '@/data/events.json';
+import pages from '@/data/pages.json';
+import ContentPresentation from '@/components/ContentPresentation';
 
 type Props = { hero: ReactNode; children: ReactNode; bodyClass: string };
 
 export default function ContentPageLayout({ hero, children, bodyClass }: Props) {
+  const { pathname } = useLocation();
+  const page = pages.find(entry => entry.path.replace(/\/$/, '') === pathname.replace(/\/$/, ''));
+  const currentEvent = events.find(event => pathname.replace(/\/$/, '') === `/evenimente/${event.folder}`);
   const [image, setImage] = useState<string | null>(null);
   useEffect(() => {
     if (!image) return;
@@ -27,7 +35,13 @@ export default function ContentPageLayout({ hero, children, bodyClass }: Props) 
     <Header />
     <main className="pt-[var(--site-header-height,88px)]" onClick={onClick}>
       {hero}
-      <section className={bodyClass}><DetailLayout>{children}</DetailLayout></section>
+      <section className={bodyClass}><DetailLayout>
+        <ContentPresentation page={page}>{children}</ContentPresentation>
+        {currentEvent && <section className="mt-14 border-t pt-10" aria-labelledby="other-events-title">
+          <h2 id="other-events-title" className="mb-6 text-2xl font-bold">Alte evenimente Pro Erudio</h2>
+          <EventCards currentFolder={currentEvent.folder} />
+        </section>}
+      </DetailLayout></section>
     </main>
     <Footer />
     {image && <div className="fixed inset-0 z-[100] flex items-center justify-center bg-foreground/90 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-label="Imagine mărită" onClick={() => setImage(null)}>

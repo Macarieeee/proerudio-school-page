@@ -1,3 +1,5 @@
+import { getPageImage } from "@/lib/page-images";
+import EventWelcome from '@/components/EventWelcome';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
@@ -52,8 +54,9 @@ export default function Page() {
         </h1>
       </section>
 
-<section className="event-welcome">
-<h2>🎄 Atelier de Sărbători <em>Zurgălăi pe Beat și HaHaHa pe Repeat</em>!</h2>
+<EventWelcome event="atelier-de-dansuri-de-craciun" />
+<section className="event-section" id="event-content">
+
 <p>Ho-ho-ho! <strong>Duminică, 7 decembrie 2026</strong>, spiridușii cu vârste cuprinse între <strong>5 și 11 ani</strong>, înscriși la cursurile noastre, sunt invitați la un <strong>super atelier GRATUIT</strong> la <strong><a href="https://maps.app.goo.gl/naCZdCYF6gEhfKmQ7" target="_blank" rel="noopener noreferrer">Sediul Pro Erudio Orizont</a></strong>, unde, timp de <strong>45 de minute,</strong> vor tropăi și țopăi pe ritmurile celor mai îndrăgite cântece de Crăciun, ca să aibă energie tot sezonul sărbătorilor!</p>
 </section>
 
@@ -81,29 +84,9 @@ export default function Page() {
         {"Alte articole"}
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
-        <a className={"related-content-card"} href={"/atelier-de-dansuri-populare/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2026/01/dansuri-24-ian-Orizont.jpg\")"}}>
-            <h3>
-              {"Atelierul de dansuri populare"}
-            </h3>
-          </div>
-          <div className={"related-content-body"}>
-            <span className={"related-content-badge"}>
-              {"Articole"}
-            </span>
-            <p>
-              {"De Ziua Unirii, ne prindem de mâini și jucăm românește! 💃🕺 🎶 Atelier GRATUIT de dansuri tradiționale pentru copii În spiritul acestei zile pline de semnificație, te invităm gratuit la un atelier de dansuri tradiționale românești – un prilej de bucurie, tradiție și comuniune prin mișcare și muzică populară. ✨ De ce este special acest atelier? Pentru că este gândit ca o activitate distractivă și accesibilă copiilor neinițiați în dansurile populare. Așadar, vino fără teamă să „dăm mână cu mână” într-o horă a prieteniei și a tradiției! 📅 Când: Sâmbătă, 24 ianuarie 2026 📍 Unde: Sediul Pro Erudio Orizont (https://maps.app.goo.gl/naCZdCYF6gEhfKmQ7) ⏰ Ora: Va fi anunțată prin email în data de 22 ianuarie 👧 Vârste: copii 5–12 ani (grupe de vârste apropiate) 🎵 Ce facem la atelier? • Învățăm dansuri populare românești prin demonstrații și explicații pas cu pas •"}
-            </p>
-            <span className={"related-content-action"}>
-              {"Citește articolul"}
-              <span aria-hidden={"true"}>
-                {"→"}
-              </span>
-            </span>
-          </div>
-        </a>
-        <a className={"related-content-card"} href={"/atelierul-lui-mos-craciun/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/12/atelier-1.jpg\")"}}>
+
+        <a className={"related-content-card"} href={"/evenimente/atelierul-lui-mos-craciun/"}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/evenimente/atelierul-lui-mos-craciun/")}")`}}>
             <h3>
               {"Atelierul lui Moș Crăciun"}
             </h3>
@@ -124,7 +107,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/ziua-certificatelor-cambridge/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2026/01/Atelier-dansuri-Pro-Erudio-gratuit.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/ziua-certificatelor-cambridge/")}")`}}>
             <h3>
               {"ZIUA CERTIFICATELOR CAMBRIDGE!"}
             </h3>
@@ -145,7 +128,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2026-2027/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2026/04/1-scaled.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2026-2027/")}")`}}>
             <h3>
               {"Structura anului școlar 2026-2027"}
             </h3>
@@ -166,7 +149,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/copilul-asculta-doar-daca-tipi-mit-sau-realitate/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2025/11/Picture1.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/copilul-asculta-doar-daca-tipi-mit-sau-realitate/")}")`}}>
             <h3>
               {"Copilul ascultă doar dacă țipi. Mit sau realitate?"}
             </h3>
@@ -187,7 +170,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/8-motive-sa-mi-trimit-copilul-in-tabara/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/8-motive-sa-mi-trimit-copilul-in-tabara.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/8-motive-sa-mi-trimit-copilul-in-tabara/")}")`}}>
             <h3>
               {"8 motive să-mi trimit copilul în tabără"}
             </h3>

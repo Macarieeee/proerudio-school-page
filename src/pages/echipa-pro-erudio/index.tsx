@@ -1,3 +1,4 @@
+import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
@@ -198,7 +199,7 @@ export default function Page() {
                                 <div>
                                   <div className={"team-grid"}>
                                     <a className={"team-card"} href={"/cine-suntem/roxana-popescu/"}>
-                                      <img decoding={"async"} alt={""} src={"https://www.proerudio.ro/wp-content/uploads/2026/09/roxana.jpg"} loading={"lazy"} />
+                                      <img decoding={"async"} alt={""} src={getPageImage("/cine-suntem/roxana-popescu/") || "https://www.proerudio.ro/wp-content/uploads/2026/09/roxana.jpg"} loading={"lazy"} />
                                       <h3>
                                         {"Roxana Popescu"}
                                       </h3>
@@ -216,7 +217,7 @@ export default function Page() {
                                       </span>
                                     </a>
                                     <a className={"team-card"} href={"/cine-suntem/elena-marin/"}>
-                                      <img decoding={"async"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/elenamarin-226x300.jpg"} alt={""} loading={"lazy"} />
+                                      <img decoding={"async"} src={getPageImage("/cine-suntem/elena-marin/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/elenamarin-226x300.jpg"} alt={""} loading={"lazy"} />
                                       <h3>
                                         {"Elena Marin"}
                                       </h3>
@@ -231,7 +232,7 @@ export default function Page() {
                                       </span>
                                     </a>
                                     <a className={"team-card"} href={"/speranta-atasiei-2/"}>
-                                      <img decoding={"async"} src={"https://www.proerudio.ro/wp-content/uploads/2017/09/Speranta-Atasiei.jpg"} alt={""} loading={"lazy"} />
+                                      <img decoding={"async"} src={getPageImage("/speranta-atasiei-2/") || "https://www.proerudio.ro/wp-content/uploads/2017/09/Speranta-Atasiei.jpg"} alt={""} loading={"lazy"} />
                                       <h3>
                                         {"Speranța Atasiei"}
                                       </h3>
@@ -246,7 +247,7 @@ export default function Page() {
                                       </span>
                                     </a>
                                     <a className={"team-card"} href={"/cine-suntem/ioana-marin/"}>
-                                      <img decoding={"async"} src={"https://www.proerudio.ro/wp-content/uploads/2018/09/Ioana-Marin.jpg"} alt={""} loading={"lazy"} />
+                                      <img decoding={"async"} src={getPageImage("/cine-suntem/ioana-marin/") || "https://www.proerudio.ro/wp-content/uploads/2018/09/Ioana-Marin.jpg"} alt={""} loading={"lazy"} />
                                       <h3>
                                         {"Ioana Marin"}
                                       </h3>
@@ -261,7 +262,7 @@ export default function Page() {
                                       </span>
                                     </a>
                                     <a className={"team-card"} href={"/cine-suntem/paula-vasii/"}>
-                                      <img decoding={"async"} src={"https://www.proerudio.ro/wp-content/uploads/2026/09/Paula-Vasii.jpeg"} alt={""} loading={"lazy"} />
+                                      <img decoding={"async"} src={getPageImage("/cine-suntem/paula-vasii/") || "https://www.proerudio.ro/wp-content/uploads/2026/09/Paula-Vasii.jpeg"} alt={""} loading={"lazy"} />
                                       <h3>
                                         {"Paula Văsii"}
                                       </h3>
@@ -276,7 +277,7 @@ export default function Page() {
                                       </span>
                                     </a>
                                     <a className={"team-card"} href={"/simona-luncasu/"}>
-                                      <img decoding={"async"} alt={""} src={"https://www.proerudio.ro/wp-content/uploads/2024/09/Imagine1.jpg"} loading={"lazy"} />
+                                      <img decoding={"async"} alt={""} src={getPageImage("/simona-luncasu/") || "https://www.proerudio.ro/wp-content/uploads/2024/09/Imagine1.jpg"} loading={"lazy"} />
                                       <h3>
                                         {"Simona Luncașu"}
                                       </h3>
@@ -291,7 +292,7 @@ export default function Page() {
                                       </span>
                                     </a>
                                     <a className={"team-card"} href={"/cristina-raluca-oprea/"}>
-                                      <img decoding={"async"} alt={""} src={"https://www.proerudio.ro/wp-content/uploads/2025/08/cristina-c.jpg"} loading={"lazy"} />
+                                      <img decoding={"async"} alt={""} src={getPageImage("/cristina-raluca-oprea/") || "https://www.proerudio.ro/wp-content/uploads/2025/08/cristina-c.jpg"} loading={"lazy"} />
                                       <h3>
                                         {"Cristina Raluca Oprea"}
                                       </h3>
@@ -306,7 +307,7 @@ export default function Page() {
                                       </span>
                                     </a>
                                     <a className={"team-card"} href={"/corina-gugulus/"}>
-                                      <img decoding={"async"} alt={""} src={"https://www.proerudio.ro/wp-content/uploads/2025/08/corina-g.jpg"} loading={"lazy"} />
+                                      <img decoding={"async"} alt={""} src={getPageImage("/corina-gugulus/") || "https://www.proerudio.ro/wp-content/uploads/2025/08/corina-g.jpg"} loading={"lazy"} />
                                       <h3>
                                         {"Corina Guguluș"}
                                       </h3>
@@ -321,7 +322,7 @@ export default function Page() {
                                       </span>
                                     </a>
                                     <a className={"team-card"} href={"/adelina-gheorghe/"}>
-                                      <img decoding={"async"} alt={""} src={"https://www.proerudio.ro/wp-content/uploads/2021/10/Adelina-Gheorghe.webp"} loading={"lazy"} />
+                                      <img decoding={"async"} alt={""} src={getPageImage("/adelina-gheorghe/") || "https://www.proerudio.ro/wp-content/uploads/2021/10/Adelina-Gheorghe.webp"} loading={"lazy"} />
                                       <h3>
                                         {"Adelina Gheorghe"}
                                       </h3>
@@ -336,7 +337,7 @@ export default function Page() {
                                       </span>
                                     </a>
                                     <a className={"team-card"} href={"/alexandra-florina-matei/"}>
-                                      <img decoding={"async"} src={"https://www.proerudio.ro/wp-content/uploads/2022/11/20221122_123336.jpg"} alt={""} loading={"lazy"} />
+                                      <img decoding={"async"} src={getPageImage("/alexandra-florina-matei/") || "https://www.proerudio.ro/wp-content/uploads/2022/11/20221122_123336.jpg"} alt={""} loading={"lazy"} />
                                       <h3>
                                         {"Alexandra Florina Matei"}
                                       </h3>
@@ -351,7 +352,7 @@ export default function Page() {
                                       </span>
                                     </a>
                                     <a className={"team-card"} href={"/cine-suntem/sorina-dumitru/"}>
-                                      <img decoding={"async"} src={"https://www.proerudio.ro/wp-content/uploads/2017/07/Sorina-Dumitru.jpg"} alt={""} loading={"lazy"} />
+                                      <img decoding={"async"} src={getPageImage("/cine-suntem/sorina-dumitru/") || "https://www.proerudio.ro/wp-content/uploads/2017/07/Sorina-Dumitru.jpg"} alt={""} loading={"lazy"} />
                                       <h3>
                                         {"Sorina Dumitru"}
                                       </h3>
@@ -366,7 +367,7 @@ export default function Page() {
                                       </span>
                                     </a>
                                     <a className={"team-card"} href={"/andra-vasile/"}>
-                                      <img decoding={"async"} src={"https://www.proerudio.ro/wp-content/uploads/2026/09/andra-vasile.jpeg"} alt={""} loading={"lazy"} />
+                                      <img decoding={"async"} src={getPageImage("/andra-vasile/") || "https://www.proerudio.ro/wp-content/uploads/2026/09/andra-vasile.jpeg"} alt={""} loading={"lazy"} />
                                       <h3>
                                         {"Andra Vasile"}
                                       </h3>
@@ -381,7 +382,7 @@ export default function Page() {
                                       </span>
                                     </a>
                                     <a className={"team-card"} href={"/dilan-yalcin/"}>
-                                      <img decoding={"async"} src={"https://www.proerudio.ro/wp-content/uploads/2026/09/dilan.jpg"} alt={""} loading={"lazy"} />
+                                      <img decoding={"async"} src={getPageImage("/dilan-yalcin/") || "https://www.proerudio.ro/wp-content/uploads/2026/09/dilan.jpg"} alt={""} loading={"lazy"} />
                                       <h3>
                                         {"Dilan Yalçin"}
                                       </h3>
@@ -396,7 +397,7 @@ export default function Page() {
                                       </span>
                                     </a>
                                     <a className={"team-card"} href={"/maria-mirabela-chirculete/"}>
-                                      <img decoding={"async"} alt={""} src={"https://www.proerudio.ro/wp-content/uploads/2026/09/maria-scaled.jpg"} loading={"lazy"} />
+                                      <img decoding={"async"} alt={""} src={getPageImage("/maria-mirabela-chirculete/") || "https://www.proerudio.ro/wp-content/uploads/2026/09/maria-scaled.jpg"} loading={"lazy"} />
                                       <h3>
                                         {"Maria-Mirabela Chirculete"}
                                       </h3>

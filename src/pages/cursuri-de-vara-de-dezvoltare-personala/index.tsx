@@ -1,3 +1,4 @@
+import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 import image0 from "@/assets/about-classroom.jpg";
 
@@ -96,7 +97,7 @@ export default function Page() {
                           <div>
                             <div className={"related-content-grid"}>
                               <a href={"/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/planeta-animalelor/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2018/01/planeta-animalelor.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/planeta-animalelor/")}")`}}>
                                   <h3>
                                     {"Planeta animalelor"}
                                   </h3>
@@ -117,7 +118,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/creioane-si-culori/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2018/01/Creioane-si-culori.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/creioane-si-culori/")}")`}}>
                                   <h3>
                                     {"Creioane și culori"}
                                   </h3>
@@ -138,7 +139,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog-3/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/05/dezvoltare-personala-11-15-1-ani.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog-3/")}")`}}>
                                   <h3>
                                     {"Curs de dezvoltare personală cu psiholog"}
                                   </h3>
@@ -159,7 +160,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog-2/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/05/dezvoltare-personala-7-11-ani_.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog-2/")}")`}}>
                                   <h3>
                                     {"Curs de dezvoltare personală cu psiholog"}
                                   </h3>
@@ -180,7 +181,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/05/dezvoltare-personala-4-7-ani-1.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog/")}")`}}>
                                   <h3>
                                     {"Curs de dezvoltare personală cu psiholog"}
                                   </h3>

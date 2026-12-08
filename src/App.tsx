@@ -14,6 +14,11 @@ const modules = import.meta.glob<{ default: ComponentType }>('./pages/*/index.ts
 const routes = pages.map(page => ({ path: page.path, Component: lazy(modules[`./pages/${page.folder}/index.tsx`]) }));
 const queryClient = new QueryClient();
 
+function ExternalRedirect({ to }: { to: string }) {
+  useEffect(() => { window.location.replace(to); }, [to]);
+  return <a href={to}>Deschide Tabere Pro Erudio</a>;
+}
+
 const ScrollToTop = () => {
   const { pathname } = useLocation();
   useEffect(() => { window.scrollTo({ top: 0, left: 0, behavior: 'instant' }); }, [pathname]);
@@ -29,7 +34,7 @@ const App = () => (
         <Suspense fallback={<div role="status" className="p-10">Se încarcă pagina…</div>}>
           <Routes>
             {routes.map(({ path, Component }) => <Route key={path} path={path} element={<Component />} />)}
-            {Object.entries(aliases).filter(([from]) => !pages.some(page => page.path === from)).map(([from, to]) => <Route key={from} path={from} element={<Navigate replace to={to} />} />)}
+            {Object.entries(aliases).filter(([from]) => !pages.some(page => page.path === from)).map(([from, to]) => <Route key={from} path={from} element={/^https?:/.test(to) ? <ExternalRedirect to={to} /> : <Navigate replace to={to} />} />)}
             <Route path="*" element={<NotFound />} />
           </Routes>
         </Suspense>

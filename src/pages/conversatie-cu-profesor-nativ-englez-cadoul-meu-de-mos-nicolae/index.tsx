@@ -1,3 +1,4 @@
+import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
@@ -103,9 +104,9 @@ export default function Page() {
                               <div>
                                 <p>
                                   {"De unde o fi știut "}
-                                  <a href={"/mos-nicolae-vine-cu-surprize-la-pro-erudio/"}>
+
                                     {"Moș Nicolae"}
-                                  </a>
+
                                   {" că eu îmi doresc să cunosc un "}
                                   <a href={"/cursuri-de-limba-engleza-pentru-copii-si-adolescenti/"}>
                                     {"englez adevărat"}
@@ -121,7 +122,7 @@ export default function Page() {
                                     <div>
                                       <div>
                                         <p>
-                                          <img decoding={"async"} alt={"Conversatie-cu-profesor-nativ-englez-150x150"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/Conversatie-cu-profesor-nativ-englez-150x150.jpg 150w, https://www.proerudio.ro/wp-content/uploads/2016/01/Conversatie-cu-profesor-nativ-englez-150x150-146x146.jpg 146w, https://www.proerudio.ro/wp-content/uploads/2016/01/Conversatie-cu-profesor-nativ-englez-150x150-50x50.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/Conversatie-cu-profesor-nativ-englez-150x150-80x80.jpg 80w, https://www.proerudio.ro/wp-content/uploads/2016/01/Conversatie-cu-profesor-nativ-englez-150x150-75x75.jpg 75w, https://www.proerudio.ro/wp-content/uploads/2016/01/Conversatie-cu-profesor-nativ-englez-150x150-85x85.jpg 85w"} sizes={"(max-width:767px) 150px, 150px"} src={"http://pigproduction.ro/wp-content/uploads/2016/01/Conversatie-cu-profesor-nativ-englez-150x150.jpg"} />
+                                          <img decoding={"async"} alt={"Conversatie-cu-profesor-nativ-englez-150x150"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Conversatie-cu-profesor-nativ-englez-150x150.jpg"} className="article-photo" />
                                           {"Când am ajuns, se auzeau glasuri vesele de copii care jucau “"}
                                           <span>
                                             {"Simon says"}
@@ -353,7 +354,7 @@ export default function Page() {
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
         <a className={"related-content-card"} href={"/tabara-in-anglia-2018/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2018/08/jurnal-marea-britanie.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/tabara-in-anglia-2018/")}")`}}>
             <h3>
               {"Tabără în Anglia 2018"}
             </h3>
@@ -374,7 +375,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2018/01/Atelierele-lui-Mos-Craciun.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/")}")`}}>
             <h3>
               {"Atelierele lui Moș Crăciun (9 și 10 decembrie 2017)"}
             </h3>
@@ -395,7 +396,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/petreceri-halloween-2017/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2017/11/Petreceri-Halloween-2017.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/petreceri-halloween-2017/")}")`}}>
             <h3>
               {"Petreceri Halloween 2017"}
             </h3>
@@ -416,7 +417,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/halloween-party-2016/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/11/haloween-party-2016.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/halloween-party-2016/")}")`}}>
             <h3>
               {"Halloween Party 2016"}
             </h3>
@@ -437,7 +438,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/distractie-la-caldurica/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Distractia-la-caldurica.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/distractie-la-caldurica/")}")`}}>
             <h3>
               {"Distracție la căldurică"}
             </h3>
@@ -458,7 +459,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/christmas-is-coming/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Christmas-is-coming.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/christmas-is-coming/")}")`}}>
             <h3>
               {"Christmas is coming…"}
             </h3>

@@ -1,3 +1,4 @@
+import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 import image0 from "@/assets/images.jpeg";
 
@@ -129,7 +130,7 @@ export default function Page() {
         </div>
         <div id={":r0:"} className={"related-content-grid"}>
           <a className={"related-content-card"} href={"/modul-optional-de-pregatire-pentru-examenele-cambridge-english/"}>
-            <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2019/02/Modul-de-pregatire-pentru-examenele-Cambridge-English.jpg\")"}}>
+            <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/modul-optional-de-pregatire-pentru-examenele-cambridge-english/")}")`}}>
               <h3>
                 {"Modul opțional de pregătire pentru examenele Cambridge English"}
               </h3>
@@ -150,7 +151,7 @@ export default function Page() {
             </div>
           </a>
           <a className={"related-content-card"} href={"/cursuri-de-weekend-in-limba-engleza/cursuri-interactive-de-conversatie-cu-profesori-internationali/"}>
-            <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2024/11/cursuri-de-conversatie.jpg\")"}}>
+            <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-weekend-in-limba-engleza/cursuri-interactive-de-conversatie-cu-profesori-internationali/")}")`}}>
               <h3>
                 {"Cursuri interactive cu profesori internaționali"}
               </h3>

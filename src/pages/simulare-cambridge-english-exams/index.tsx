@@ -1,3 +1,4 @@
+import EventWelcome from '@/components/EventWelcome';
 import heroImage from '@/assets/simulare-cambridge-english-exams.jpg';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
@@ -42,14 +43,9 @@ export default function Page() {
                               </div>
                             </figure>
 
-<section className="event-welcome">
-<h2>
-                                {"KEEP CALM AND GET READY FOR"}
-                                <br />
-                                <span>
-                                  {"MOCK CAMBRIDGE ENGLISH EXAMS"}
-                                </span>
-                              </h2>
+<EventWelcome event="simulare-cambridge-english-exams" />
+<section className="event-section" id="event-content">
+
 <p>
                                 <span>
                                   {"Doriți să vă înscrieți la examenele Cambridge English, dar nu sunteți siguri că ați ajuns la nivelul de cunoștințe de limba engleză necesar promovării?"}
@@ -212,34 +208,22 @@ export default function Page() {
                                 </li>
                               </ul>
 <p className="event-participation">
-                                {"După rezervarea locului,"}
+                                {"După rezervarea locului, "}
                                 <strong>
-                                  {"se achita taxa de simulare odată cu plata lunii februarie"}
+                                  {"se achită taxa de simulare odată cu plata lunii februarie"}
                                 </strong>
                                 {". Taxa de simulare (toate probele de examen) este după cum urmează:"}
                               </p>
-<ul className="event-activity-list">
-                                <li>
-                                  {"YLE Starters – 70 lei"}
-                                </li>
-                                <li>
-                                  {"YLE – Movers și Flyers – 80 lei"}
-                                </li>
-                                <li>
-                                  {"Key/KET – 100 lei"}
-                                </li>
-                                <li>
-                                  {"Preliminary/PET – 110 lei"}
-                                </li>
-                                <li>
-                                  {"First/FCE – 120 lei"}
-                                </li>
-                                <li>
-                                  {"CAE/CPE – 130 lei"}
-                                </li>
-                              </ul>
+<dl className="exam-fees" aria-label="Taxe de simulare">
+  <div><dt>YLE Starters</dt><dd>70 lei</dd></div>
+  <div><dt>YLE – Movers și Flyers</dt><dd>80 lei</dd></div>
+  <div><dt>Key/KET</dt><dd>100 lei</dd></div>
+  <div><dt>Preliminary/PET</dt><dd>110 lei</dd></div>
+  <div><dt>First/FCE</dt><dd>120 lei</dd></div>
+  <div><dt>CAE/CPE</dt><dd>130 lei</dd></div>
+</dl>
 <p>
-                                {"Candidații care urmează cursurile noastre vor primi o deducere din ultima taxă de curs (30 lei pentru candidații YLE și 50 lei pentru nivelurile A2-C2)"}
+                                {"Candidații care urmează cursurile noastre vor primi o deducere din ultima taxă de curs (30 lei pentru candidații YLE și 50 lei pentru nivelurile A2-C2) "}
                                 <strong>
                                   {"dacă se înscriu la examen în sesiunile noastre private din lunile iunie și iulie"}
                                 </strong>
@@ -330,7 +314,7 @@ export default function Page() {
                                             <br />
                                             <ul className={"course-share-links"}>
                                               <li>
-                                                <a data-site={"facebook"} href={"https://www.facebook.com/sharer.php?t=Simulare Cambridge English Exams&u=https://www.proerudio.ro/simulare-cambridge-english-exams/"} target={"_blank"} rel={"noopener noreferrer"}>
+                                                <a data-site={"facebook"} href={"https://www.facebook.com/sharer.php?t=Simulare Cambridge English Exams&u=https://www.proerudio.ro/evenimente/simulare-cambridge-english-exams/"} target={"_blank"} rel={"noopener noreferrer"}>
                                                   <span>
                                                     <svg xmlns={"http://www.w3.org/2000/svg"} fill={"#fff"} preserveAspectRatio={"xMidYMid meet"} viewBox={"0 0 40 40"}>
                                                       <g>
@@ -349,7 +333,7 @@ export default function Page() {
                                                 </a>
                                               </li>
                                               <li>
-                                                <a data-site={"pinterest"} href={"https://pinterest.com/pin/create/button/?description=Simulare Cambridge English Exams&media=&url=https://www.proerudio.ro/simulare-cambridge-english-exams/"} target={"_blank"} rel={"noopener noreferrer"}>
+                                                <a data-site={"pinterest"} href={"https://pinterest.com/pin/create/button/?description=Simulare Cambridge English Exams&media=&url=https://www.proerudio.ro/evenimente/simulare-cambridge-english-exams/"} target={"_blank"} rel={"noopener noreferrer"}>
                                                   <span>
                                                     <svg xmlns={"http://www.w3.org/2000/svg"} fill={"#fff"} preserveAspectRatio={"xMidYMid meet"} viewBox={"0 0 40 40"}>
                                                       <g>
@@ -368,7 +352,7 @@ export default function Page() {
                                                 </a>
                                               </li>
                                               <li>
-                                                <a data-site={"twitter"} href={"https://twitter.com/intent/tweet?text=Simulare Cambridge English Exams&url=https://www.proerudio.ro/simulare-cambridge-english-exams/&via="} target={"_blank"} rel={"noopener noreferrer"}>
+                                                <a data-site={"twitter"} href={"https://twitter.com/intent/tweet?text=Simulare Cambridge English Exams&url=https://www.proerudio.ro/evenimente/simulare-cambridge-english-exams/&via="} target={"_blank"} rel={"noopener noreferrer"}>
                                                   <span>
                                                     <svg viewBox={"0 0 25 25"} fill={"none"} xmlns={"http://www.w3.org/2000/svg"}>
                                                       <path d={"M14.4821 11.6218L21.0389 4H19.4852L13.7919 10.6179L9.24467 4H4L10.8763 14.0074L4 22H5.55385L11.5661 15.0113L16.3683 22H21.613L14.4821 11.6218ZM6.11371 5.16972H8.50031L19.4859 20.8835H17.0993L6.11371 5.16972Z"} fill={"white"}></path>
@@ -385,7 +369,7 @@ export default function Page() {
                                                 </a>
                                               </li>
                                               <li>
-                                                <a data-site={"linkedin"} href={"https://www.linkedin.com/shareArticle?title=Simulare Cambridge English Exams&url=https://www.proerudio.ro/simulare-cambridge-english-exams/"} target={"_blank"} rel={"noopener noreferrer"}>
+                                                <a data-site={"linkedin"} href={"https://www.linkedin.com/shareArticle?title=Simulare Cambridge English Exams&url=https://www.proerudio.ro/evenimente/simulare-cambridge-english-exams/"} target={"_blank"} rel={"noopener noreferrer"}>
                                                   <span>
                                                     <svg xmlns={"http://www.w3.org/2000/svg"} fill={"#fff"} preserveAspectRatio={"xMidYMid meet"} viewBox={"0 0 40 40"}>
                                                       <g>

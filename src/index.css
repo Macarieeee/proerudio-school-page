@@ -226,7 +226,8 @@ div.photo-gallery > a > img {
     .related-content-card:hover, .related-content-card:hover .related-content-action span { transform: none; }
   }
   .page-content {
-    @apply text-base leading-8 text-muted-foreground;
+    @apply text-base text-foreground;
+    line-height: 1.8;
   }
 
   .page-content > *:first-child {
@@ -240,23 +241,19 @@ div.photo-gallery > a > img {
     @apply mt-10 mb-4 font-bold leading-tight text-foreground;
   }
 
-  .page-content h2 { @apply border-l-4 border-primary pl-4 text-4xl text-primary; }
-  .page-content h3 { @apply text-primary; font-size: 2rem; }
-  .page-content h4 { @apply text-2xl text-primary; }
-  .page-content h5 { @apply text-xl text-primary; }
+  .page-content h2 { font-size: clamp(1.5rem, 2.2vw, 2rem); letter-spacing: -.025em; }
+  .page-content h3 { font-size: clamp(1.25rem, 1.8vw, 1.5rem); }
+  .page-content h4 { font-size: 1.125rem; }
+  .page-content h5 { font-size: 1rem; }
   .page-content p { @apply my-5; }
-  .page-content > div > p:first-of-type {
-    @apply rounded-r-lg border-l-4 border-primary px-5 py-4 text-foreground;
-    background-color: hsl(213 85% 91%);
-  }
-  .page-content strong { @apply font-semibold text-primary; }
+  .page-content strong { @apply font-semibold; color: inherit; }
   .page-content a { @apply font-medium text-primary underline decoration-primary/30 underline-offset-4 transition-colors hover:decoration-primary; }
   .page-content ul,
   .page-content ol { @apply my-5 space-y-2 pl-6; }
   .page-content ul { @apply list-disc; }
   .page-content ol { @apply list-decimal; }
   .page-content li::marker { @apply text-primary; }
-  .page-content blockquote { @apply my-8 rounded-r-lg border-l-4 border-secondary bg-secondary/10 px-6 py-4 text-lg italic text-foreground; }
+  .page-content blockquote { @apply my-8 border-l-2 border-secondary pl-5 text-lg italic text-foreground; }
   .page-content img { @apply my-8 h-auto max-w-full rounded-xl border object-cover shadow-sm; }
   .page-content .photo-gallery {
     display: grid !important;
@@ -774,9 +771,9 @@ div.photo-gallery > a > img {
 .page-content .registration-poster { display: block; width: 100%; max-width: 100%; margin: 0 auto 2rem; object-fit: contain; }
 .page-content .event-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-block: 1.5rem; }
 .event-facts > div { padding: 1.25rem; border: 1px solid hsl(var(--border)); border-radius: .75rem; background: hsl(var(--muted) / .5); }
-.event-facts dt { margin-bottom: .5rem; font-weight: 700; color: hsl(var(--primary)); }
+.event-facts dt { margin-bottom: .5rem; font-size: clamp(1.125rem, 1.5vw, 1.25rem); font-weight: 700; line-height: 1.4; color: hsl(var(--primary)); }
 .event-facts dd { margin: 0; line-height: 1.7; }
-.page-content .content-callout { margin-block: 2rem; padding: clamp(1rem, 3vw, 2rem); border: 1px solid hsl(var(--primary) / .2); border-radius: 1rem; background: hsl(var(--primary) / .05); }
+.page-content .content-callout { margin-block: 2rem; padding: .25rem 0 .25rem 1.25rem; border-left: 2px solid hsl(var(--border)); }
 .page-content .content-callout h2 { margin-top: 0; }
 .page-content .content-callout > :last-child { margin-bottom: 0; }
 .page-content a.content-action { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: .8rem 1.25rem; border-radius: .65rem; background: hsl(var(--primary)); color: white; text-decoration: none; line-height: 1.5; }
@@ -803,7 +800,7 @@ div.photo-gallery > a > img {
 .halloween-page .halloween-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 1.25rem 0 3rem; }
 .halloween-facts > div { padding: 1.5rem; border: 1px solid #f0dfcc; border-radius: 1rem; background: #fff8ef; }
 .page-content .halloween-facts svg { width: 1.75rem; height: 1.75rem; margin-bottom: .75rem; color: #9a4a14; }
-.halloween-facts dt { font-size: .8rem; color: #78553e; }
+.halloween-facts dt { font-size: clamp(1.125rem, 1.5vw, 1.25rem); font-weight: 700; line-height: 1.4; color: var(--party-ink); }
 .halloween-facts dd { margin: .5rem 0 0; font-size: 1.125rem; font-weight: 700; line-height: 1.5; color: var(--party-ink); }
 .halloween-facts dd span { display: block; margin-top: .65rem; font-size: .9rem; font-weight: 400; }
 .halloween-page .halloween-section > h2, .halloween-page .halloween-memories > h2 { margin-top: .75rem; }
@@ -853,3 +850,104 @@ div.photo-gallery > a > img {
 .playday-prices dd { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem; margin: .5rem 0 0; color: white; }
 .playday-prices dd > span { font-size: 2.5rem; font-weight: 750; line-height: 1.2; }
 .playday-prices small { font-size: .9rem; }
+
+/* Consistent, compact information layouts across the interior pages. */
+.detail-layout .page-content {
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 0;
+}
+.page-content :is(h2, h3, h4, h5) { line-height: 1.35; }
+.page-content :is(p, li):empty { display: none; }
+.page-content .course-details-panel {
+  min-height: 0;
+  grid-template-rows: auto auto;
+  border-radius: .75rem;
+  box-shadow: none;
+}
+.page-content .course-details-facts ul {
+  flex: none;
+  grid-template-columns: minmax(0, 1fr);
+  grid-auto-rows: auto;
+  gap: 0;
+}
+.page-content .course-fact {
+  min-height: 0;
+  padding: .9rem 0 .9rem 2rem;
+  border: 0;
+  border-bottom: 1px solid hsl(var(--border));
+  border-radius: 0;
+  background: transparent;
+  line-height: 1.65;
+}
+.page-content .course-fact strong { margin-bottom: .35rem; font-size: 1.125rem; font-weight: 700; line-height: 1.4; color: hsl(var(--foreground)); }
+.page-content .course-fact-icon {
+  top: 1.05rem;
+  left: 0;
+  transform: none;
+  width: 1.1rem;
+  height: 1.1rem;
+  background: transparent;
+  border-radius: 0;
+}
+.page-content .course-fact-icon svg { width: 1.1rem; height: 1.1rem; }
+.page-content .course-schedule {
+  padding: .25rem 0 .25rem 1.25rem;
+  border: 0;
+  border-left: 2px solid hsl(var(--border));
+  border-radius: 0;
+  background: transparent;
+}
+.page-content .event-facts > div {
+  padding: 1rem 0;
+  border: 0;
+  border-bottom: 1px solid hsl(var(--border));
+  border-radius: 0;
+  background: transparent;
+}
+.page-content .mock-tests-grid { grid-template-columns: minmax(0, 1fr); gap: 0; }
+.page-content .mock-test-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(12rem, .65fr);
+  column-gap: 2rem;
+  align-items: start;
+  padding: 1.5rem 0;
+  border: 0;
+  border-bottom: 1px solid hsl(var(--border));
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.page-content .mock-test-card h3 { margin: 0 0 .5rem; }
+.page-content .mock-test-card p { margin: 0; }
+.page-content .mock-test-card p:last-child { grid-column: 2; grid-row: 1 / span 2; margin: 0; }
+.page-content a.mock-test-button { min-height: 44px; border-radius: .5rem; }
+.page-content .halloween-facts > div,
+.page-content .halloween-activities > section {
+  padding: 1.25rem 0;
+  border: 0;
+  border-top: 1px solid hsl(var(--border));
+  border-radius: 0;
+  background: transparent;
+}
+.page-content .halloween-ticket { border: 1px solid hsl(var(--border)); background: transparent; }
+@media (max-width: 639px) {
+  .detail-layout { padding-inline: 1.25rem; }
+  .page-content h2 { font-size: 1.5rem; }
+  .page-content h3 { font-size: 1.25rem; }
+  .page-content h4 { font-size: 1.125rem; }
+  .page-content .mock-test-card { grid-template-columns: minmax(0, 1fr); gap: .75rem; }
+  .page-content .mock-test-card p:last-child { grid-column: auto; grid-row: auto; }
+}
+
+/* Standalone article photographs must be readable, centered and uncropped. */
+.page-content img.article-photo {
+  display: block;
+  float: none;
+  width: min(100%, 30rem);
+  max-width: 100%;
+  height: auto;
+  margin: 2rem auto;
+  object-fit: contain;
+}

@@ -1,3 +1,5 @@
+import { getPageImage } from "@/lib/page-images";
+import EventWelcome from '@/components/EventWelcome';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
@@ -41,14 +43,9 @@ export default function Page() {
                               </div>
                             </figure>
 
-<section className="event-welcome">
-<h2>
-                                {"Moș Nicolae vine cu "}
-                                <span>
-                                  {"surprize"}
-                                </span>
-                                {"la Pro Erudio"}
-                              </h2>
+<EventWelcome event="mos-nicolae-vine-cu-surprize-la-pro-erudio" />
+<section className="event-section" id="event-content">
+
 <p>
                                 <span>
                                   {"Dragi părinți,"}
@@ -197,7 +194,7 @@ export default function Page() {
                                       </h4>
 <figure>
                                       <a href={"/conversatie-cu-profesor-nativ-englez-cadoul-meu-de-mos-nicolae/"} target={"_blank"}>
-                                        <img decoding={"async"} alt={""} title={"Conversatie-cu-profesor-nativ-englez-Cadoul-meu-de-Mos-Nicolae"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/Conversatie-cu-profesor-nativ-englez-Cadoul-meu-de-Mos-Nicolae.jpg 1200w, https://www.proerudio.ro/wp-content/uploads/2016/01/Conversatie-cu-profesor-nativ-englez-Cadoul-meu-de-Mos-Nicolae-300x120.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2016/01/Conversatie-cu-profesor-nativ-englez-Cadoul-meu-de-Mos-Nicolae-768x307.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2016/01/Conversatie-cu-profesor-nativ-englez-Cadoul-meu-de-Mos-Nicolae-1024x410.jpg 1024w, https://www.proerudio.ro/wp-content/uploads/2016/01/Conversatie-cu-profesor-nativ-englez-Cadoul-meu-de-Mos-Nicolae-260x104.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2016/01/Conversatie-cu-profesor-nativ-englez-Cadoul-meu-de-Mos-Nicolae-50x20.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/Conversatie-cu-profesor-nativ-englez-Cadoul-meu-de-Mos-Nicolae-150x60.jpg 150w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Conversatie-cu-profesor-nativ-englez-Cadoul-meu-de-Mos-Nicolae.jpg"} />
+                                        <img decoding={"async"} alt={""} title={"Conversatie-cu-profesor-nativ-englez-Cadoul-meu-de-Mos-Nicolae"} src={getPageImage("/conversatie-cu-profesor-nativ-englez-cadoul-meu-de-mos-nicolae/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/Conversatie-cu-profesor-nativ-englez-Cadoul-meu-de-Mos-Nicolae.jpg"} />
                                       </a>
                                     </figure>
 <p>

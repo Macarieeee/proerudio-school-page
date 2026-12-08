@@ -1,3 +1,4 @@
+import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
@@ -104,7 +105,7 @@ export default function Page() {
                                   {"Orice părinte își dorește ca micuțul să se descurce foarte bine la școală și nu numai. Secretul pentru ca acest lucru să se întâmple poate părea paradoxal: jocul."}
                                   <br />
                                   {"\nMulți părinți consideră că "}
-                                  <a href={"/playday-pro-erudio/"} target={"_blank"}>
+                                  <a href={"/evenimente/playday-pro-erudio/"} target={"_blank"}>
                                     {"jocul și învățătura"}
                                   </a>
                                   {" nu au nimic în comun și îl asociază cu lenea, timp pierdut, lipsa de activitate, iar doar în cazul cel mai bun recreere."}
@@ -139,7 +140,7 @@ export default function Page() {
                                       <div>
                                         <p></p>
                                         <p>
-                                          <img decoding={"async"} alt={"jocul-216x300"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/jocul-216x300.jpg 216w, https://www.proerudio.ro/wp-content/uploads/2016/01/jocul-216x300-105x146.jpg 105w, https://www.proerudio.ro/wp-content/uploads/2016/01/jocul-216x300-36x50.jpg 36w, https://www.proerudio.ro/wp-content/uploads/2016/01/jocul-216x300-54x75.jpg 54w"} sizes={"(max-width:767px) 216px, 216px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/jocul-216x300.jpg"} />
+                                          <img decoding={"async"} alt={"jocul-216x300"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/jocul-216x300.jpg"} className="article-photo" />
                                           {"Înainte de orice altă formă de educație, un copil va deprinde aptitudinile cu care va rămâne toată viață prin joc și interacțiune cu alți copii. Este demonstrat că o activitate distractivă, plăcută pentru cei mici are mai mult potențial de învățare decât orice altă activitate. Importanța"}
                                           {" distracției devine aparentă dacă luăm în considerare deschiderea și motivația copiilor de a învăța atunci când învățarea se face indirect, prin joc, într-un grup social în care copilul interacționează ușor și cu plăcere."}
                                         </p>
@@ -178,7 +179,7 @@ export default function Page() {
                                       <div>
                                         <p></p>
                                         <p>
-                                          <img decoding={"async"} alt={"jocul-plictiselii-150x150"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/jocul-plictiselii-150x150.jpg 150w, https://www.proerudio.ro/wp-content/uploads/2016/01/jocul-plictiselii-150x150-146x146.jpg 146w, https://www.proerudio.ro/wp-content/uploads/2016/01/jocul-plictiselii-150x150-50x50.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/jocul-plictiselii-150x150-80x80.jpg 80w, https://www.proerudio.ro/wp-content/uploads/2016/01/jocul-plictiselii-150x150-75x75.jpg 75w, https://www.proerudio.ro/wp-content/uploads/2016/01/jocul-plictiselii-150x150-85x85.jpg 85w"} sizes={"(max-width:767px) 150px, 150px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/jocul-plictiselii-150x150.jpg"} />
+                                          <img decoding={"async"} alt={"jocul-plictiselii-150x150"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/jocul-plictiselii-150x150.jpg"} className="article-photo" />
                                           {"În era tehnologiei și a internetului, permitem din ce în ce mai puțin copiilor să-și manifeste creativitatea și spiritul inovator, iar în absența jocului pe calculator, aceștia declara prea repede că s-au plictisit. Paradoxal sau nu, „plictiseală” joacă un rol vital în educația copiilor. În momentele de plictiseală create de singurătate sau de absența stimulilor externi, copiii creează jocuri din orice au la îndemână: creioanele stau în picioare și devin personaje, obiectele de îmbrăcăminte devin peisaje, o măzgăleală prinde viață într-o poveste inventată etc. În plus, în solitudine copilul își dezvoltă gândirea și imaginația prin simplă analiză (joacă cu ideile) a evenimentelor pe care le-a trăit, prin restructurare și reorganizare lor, prin fantasmare în dialoguri cu diferite persoane reale, personaje din povești sau chiar imaginare. În absența sentimentului de plictiseală, copilul nu are șansă să-și dezvolte toate aceste abilități, ci dimpotrivă își cultivă nevoia de diversitate continuă și imediată, iar sentimentul de nemulțumire nu va întârzia să apară."}
                                         </p>
                                         <p>
@@ -404,7 +405,7 @@ export default function Page() {
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
         <a className={"related-content-card"} href={"/copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite/")}")`}}>
             <h3>
               {"Copii fericiți versus copii de succes – secretele unei copilării fericite"}
             </h3>
@@ -425,7 +426,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2026-2027/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2026/04/1-scaled.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2026-2027/")}")`}}>
             <h3>
               {"Structura anului școlar 2026-2027"}
             </h3>
@@ -446,7 +447,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/copilul-asculta-doar-daca-tipi-mit-sau-realitate/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2025/11/Picture1.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/copilul-asculta-doar-daca-tipi-mit-sau-realitate/")}")`}}>
             <h3>
               {"Copilul ascultă doar dacă țipi. Mit sau realitate?"}
             </h3>
@@ -467,7 +468,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/8-motive-sa-mi-trimit-copilul-in-tabara/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/8-motive-sa-mi-trimit-copilul-in-tabara.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/8-motive-sa-mi-trimit-copilul-in-tabara/")}")`}}>
             <h3>
               {"8 motive să-mi trimit copilul în tabără"}
             </h3>
@@ -488,7 +489,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2025/10/shutterstock_2471109127-scaled.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar/")}")`}}>
             <h3>
               {"Structura anului școlar 2025-2026"}
             </h3>
@@ -509,7 +510,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2024-2025/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2024/09/Structura-anului-scolar-2024-2025.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2024-2025/")}")`}}>
             <h3>
               {"Structura anului școlar 2024-2025"}
             </h3>

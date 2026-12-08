@@ -10,6 +10,7 @@ process.chdir(path.resolve(__dirname, '..'));
   const template = fs.readFileSync('dist/index.html', 'utf8').replace(/<meta\s+(?:property|name)="(?:og:|twitter:)[^"]*"[^>]*>/gi, '');
   const escape = value => value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
   const base = (process.env.VITE_BASE_PATH || '/').replace(/\/$/, '');
+  const redirectTarget = to => /^https?:/.test(to) ? to : `${base}${to}`;
   const localize = html => html.replace(/<a\b[^>]*>/g, anchor => {
     if (/\bdata-original-form=/.test(anchor)) return anchor;
     return anchor.replace(/href="([^"]+)"/g, (match, href) => {
@@ -17,6 +18,7 @@ process.chdir(path.resolve(__dirname, '..'));
       if (!['proerudio.ro', 'www.proerudio.ro'].includes(url.hostname)) return match;
       const route = url.pathname.replace(/\/$/, '') + '/';
       const target = aliases[route] || route;
+      if (/^https?:/.test(target)) return `href="${escape(target)}"`;
       return pages.some(page => page.path === target) ? `href="${base}${target}${url.search}${url.hash}"` : match;
     });
   });
@@ -38,11 +40,11 @@ process.chdir(path.resolve(__dirname, '..'));
   const redirects = Object.entries(aliases).filter(([from]) => !pages.some(p => p.path === from));
   let htaccess = 'Options -MultiViews\nDirectoryIndex index.html\n<IfModule mod_rewrite.c>\nRewriteEngine On\n';
   for (const [from, to] of redirects) {
-    htaccess += `RewriteRule ^${from.slice(1).replace(/\/$/, '')}/?$ ${base}${to} [R=301,L]\n`;
-    fs.writeFileSync(path.join(directoryFor(from), 'index.html'), `<!doctype html><html lang="ro"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=${base}${to}"><title>Pro Erudio</title></head><body><a href="${base}${to}">Deschide pagina</a></body></html>`);
+    htaccess += `RewriteRule ^${from.slice(1).replace(/\/$/, '')}/?$ ${redirectTarget(to)} [R=301,L]\n`;
+    fs.writeFileSync(path.join(directoryFor(from), 'index.html'), `<!doctype html><html lang="ro"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=${redirectTarget(to)}"><title>Pro Erudio</title></head><body><a href="${redirectTarget(to)}">Deschide pagina</a></body></html>`);
   }
   fs.writeFileSync('dist/.htaccess', htaccess + '</IfModule>\n');
-  fs.writeFileSync('dist/_redirects', redirects.map(([from,to])=>`${base}${from} ${base}${to} 301`).join('\n')+'\n');
+  fs.writeFileSync('dist/_redirects', redirects.map(([from,to])=>`${base}${from} ${redirectTarget(to)} 301`).join('\n')+'\n');
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map(p=>`  <url><loc>${escape(p.url)}</loc></url>`).join('\n')}\n</urlset>\n`;
   fs.writeFileSync('public/sitemap.xml', sitemap);
   fs.writeFileSync('dist/sitemap.xml', sitemap);

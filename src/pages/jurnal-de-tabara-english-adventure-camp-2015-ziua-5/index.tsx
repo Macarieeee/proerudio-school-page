@@ -1,3 +1,4 @@
+import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
@@ -113,7 +114,7 @@ export default function Page() {
                                 </p>
                                 <p>
                                   {"A venit în sfârșit ziua a cincea a "}
-                                  <a href={"/tabere/tabara-de-limba-engleza-si-aventura-in-romania/"}>
+                                  <a href={"https://tabere.proerudio.ro"}>
                                     {"taberei "}
                                   </a>
                                   {"și mult așteptată excursie! După micul dejun, ne-am pregătit rucsacurile pentru plecare: pelerine de ploaie, o haina mai groasă, apă și eventual o șapcă și Jerry, unul dintre ghizi, ne-a făcut o prezentare scurtă a obiectivelor pe care le vom vizită și a regulilor de comportament pe durata excursiei. Ne-am pus toți bandanele colorate pe cap pentru a ne feri de soare și a fi ușor de recunoscut și numărat. Siguranță este desigur prioritară."}
@@ -123,7 +124,7 @@ export default function Page() {
                             <div>
                               <div>
                                 <p>
-                                  <img decoding={"async"} alt={"tabara_poiana_brasov_atgr_oldline-7791-150x150"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-7791-150x150.jpg 150w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-7791-150x150-146x146.jpg 146w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-7791-150x150-50x50.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-7791-150x150-80x80.jpg 80w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-7791-150x150-75x75.jpg 75w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-7791-150x150-85x85.jpg 85w"} sizes={"(max-width:767px) 150px, 150px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-7791-150x150.jpg"} />
+                                  <img decoding={"async"} alt={"tabara_poiana_brasov_atgr_oldline-7791-150x150"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-7791-150x150.jpg"} className="article-photo" />
                                   {"Ne-am îmbarcat în autocar alături de patru ghizi și, evident, doamnele profesoare însoțitoare, apoi am pornit la drum spre prima destinație: "}
                                   <a href={"https://en.wikipedia.org/wiki/R%C3%A2%C8%99nov_Citadel"} target={"_blank"}>
                                     {"Cetatea Râșnov"}
@@ -131,16 +132,16 @@ export default function Page() {
                                   {". În autocar ghizii ne-au provocat să împărtășim informații despre zona în care ne aflăm cu colegii noștri în schimbul unor puncte pentru echipa. Ne-au pus și întrebări acolo unde informațiile erau incomplete și am fost recompensați pe măsură răspunsurilor. Autocarul ne-a lăsat la vreo 20 de minute de mers pe jos de cetate, apoi am înfruntat urcușul pe picioarele noastre. La intrarea în cetate ne-am oprit pentru că unul din ghizi să ne povestească despre istoria cetății și să ne pună câteva întrebări despre motivele pentru care cetatea a fost construită atât de sus, avantajele și dezavantajele acestei amplasări, precum și importantă ei. În ‘camera slăninii’ ne-a întâmpinat un domn în vârstă costumat și înarmat că în secolul XV, pesemne gardianul cetății. Ne-a povestit despre acea încăpere cu dublu rol : în vreme de pace cămară pentru provizii și în vreme de război punct strategic de supraveghere a cetății și împrejurimilor. Am urcat și în cel mai înalt punct al Cetății Râșnov de unde se pot vedea masivii ce o înconjoară: Munții Piatră Craiului, Munții Bucegi, Masivul Postăvarul și Măgura Codlei."}
                                 </p>
                                 <p>
-                                  <img decoding={"async"} alt={"tabara_poiana_brasov_atgr_oldline-7845-150x150"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-7845-150x150.jpg 150w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-7845-150x150-146x146.jpg 146w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-7845-150x150-50x50.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-7845-150x150-80x80.jpg 80w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-7845-150x150-75x75.jpg 75w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-7845-150x150-85x85.jpg 85w"} sizes={"(max-width:767px) 150px, 150px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-7845-150x150.jpg"} />
+                                  <img decoding={"async"} alt={"tabara_poiana_brasov_atgr_oldline-7845-150x150"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-7845-150x150.jpg"} className="article-photo" />
                                   {"A urmat în itineraiul nostru o incursiune în lumea de mult apusă a Jurasicului: Dino Park. Un ghid ne-a condus pe traseul amenajat și ne-a povestit câte ceva despre fiecare dinozaur. Am văzut un vulcan pregătit să erupă, am învățat despre dinozauri ierbivori și carnivori, despre caracteristicile lor și modul de viață, am văzut strămoșul broaștei țestoase și pe cel al crocodilului, am văzut o sumedenie de dinozauri mai puțin cunoscuți, dar și câțiva pe care i-am putut numi chiar noi: Diplodocus, Triceratops și Tiranozaur."}
                                   {" Am făcut poze cu unii dintre ei, iar pe unii i-am admirat de la distanță. Până la sfârșitul turului cei mai mulți dintre noi eram deja flamanzi, așa că următoarea oprire a fost într-o poieniță pentru masă de prânz."}
                                 </p>
                                 <p>
-                                  <img decoding={"async"} alt={"tabara_poiana_brasov_atgr_oldline-7899-150x150"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-7899-150x150.jpg 150w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-7899-150x150-146x146.jpg 146w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-7899-150x150-50x50.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-7899-150x150-80x80.jpg 80w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-7899-150x150-75x75.jpg 75w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-7899-150x150-85x85.jpg 85w"} sizes={"(max-width:767px) 150px, 150px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-7899-150x150.jpg"} />
+                                  <img decoding={"async"} alt={"tabara_poiana_brasov_atgr_oldline-7899-150x150"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-7899-150x150.jpg"} className="article-photo" />
                                   {"După ce ne-am potolit foamea, a venit momentul îmbarcării pentru a porni spre Brașov. Ghizii ne-au întreținut tot drumul verificând dacă am fost atenți la ce ni s-a povestit despre locațiile vizitate și nici nu ne-am dat seama când am ajuns la destinație. Am avut ceva de mers pe jos până la prima oprire din Brașov, însă a meritat tot efortul. La Muzeul ‘Prima Școală Românească’ am fost întâmpinați de dl. Profesor Teolog Vasile Oltean, director al muzeului. Ne-a așezat în băncile din sala ‘Anton Pann’, bănci în care a stat chiar marele scriitor, și ne-a povestit despre școală ‘de atunci’, despre elevi și învățătură care se oferea în școli, despre modalitatea de disciplinare – binecunoscutul « Sfântul Nicolae » din poveștile lui Ion Creangă, despre manuale și tot felul de documente unice și extrem de valoroase pentru istoria noastră, cum ar fi o harta a Daciei, o serie de manuscrise, pergamente din piele de ied nenăscut și ediții princeps ale unor cărți de mare importantă istorică, prima Biblie tipărită în România, steagul de la încoronarea Regelui Ferdinand al ÎI-lea și multe altele. Ne-a arătat cum funcționează tiparnița folosită de Diaconul Coresi, precum și o parte din cărțile tipărite chiar de el în secolul al XVI-lea."}
                                 </p>
                                 <p>
-                                  <img decoding={"async"} alt={"tabara_poiana_brasov_atgr_oldline-7947-150x150"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-7947-150x150.jpg 150w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-7947-150x150-146x146.jpg 146w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-7947-150x150-50x50.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-7947-150x150-80x80.jpg 80w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-7947-150x150-75x75.jpg 75w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-7947-150x150-85x85.jpg 85w"} sizes={"(max-width:767px) 150px, 150px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-7947-150x150.jpg"} />
+                                  <img decoding={"async"} alt={"tabara_poiana_brasov_atgr_oldline-7947-150x150"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-7947-150x150.jpg"} className="article-photo" />
                                   {"Următoarea destinație: Stradă Sforii. Am aflat că a fost construită pentru a ușura accesul pompierilor în centrul Brașovului și am făcut câteva poze, apoi ne-am îndreptat către Biserica Neagră și Piață Sfatului unde am avut 20 de minute pentru a cumpără suveniruri. După expirarea timpului stabilit ne-am întors cu toții la locul de întâlnire, ne-am încolonat, ne-am numărat și am pornit din nou spre autocar."}
                                 </p>
                                 <p>
@@ -325,7 +326,7 @@ export default function Page() {
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-7/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-ENGLISH-ADVENTURE-CAMP-Ziua-7.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-7/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 7"}
             </h3>
@@ -346,7 +347,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-6/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-ENGLISH-ADVENTURE-CAMP-Ziua-6.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-6/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 6"}
             </h3>
@@ -367,7 +368,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-4/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-English-Adventure-Camp-2015-Ziua-4.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-4/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 4"}
             </h3>
@@ -388,7 +389,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-3/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-English-Adventure-Camp-2015-Ziua-3.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-3/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 3"}
             </h3>
@@ -409,7 +410,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-2/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-English-Adventure-Camp-2015-Ziua-2.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-2/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 2"}
             </h3>
@@ -430,7 +431,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-1/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-English-Adventure-Camp-2015-Ziua-1.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-1/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 1"}
             </h3>

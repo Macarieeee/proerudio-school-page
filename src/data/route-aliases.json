@@ -1,4 +1,5 @@
 {
+  "/galerii-foto/": "/file-de-poveste/",
   "/articole/": "/articole-pro-erudio/",
   "/cursuri-vara/storytime/": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-4-7-ani/",
   "/cursuri-engleza/": "/cursuri-de-limba-engleza-pentru-copii-si-adolescenti/",
@@ -36,7 +37,7 @@
   "/curs-de-dezvoltare-emotionala-cu-psiholog/": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-de-dezvoltare-emotionala-cu-psiholog/",
   "/arts-and-crafts/": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/",
   "/calatorie-in-pasi-de-dans/": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/calatorie-in-pasi-de-dans/",
-  "/tabara-de-limba-engleza-si-aventura-in-romania/": "/tabere/tabara-de-limba-engleza-si-aventura-in-romania/",
+  "/tabara-de-limba-engleza-si-aventura-in-romania/": "https://tabere.proerudio.ro",
   "/curs-de-limba-engleza-style-up/": "/cursuri-de-weekend-in-limba-engleza/curs-de-limba-engleza-style-up/",
   "/curs-de-limba-engleza-act-out/": "/cursuri-de-weekend-in-limba-engleza/curs-de-limba-engleza-act-out/",
   "/curs-in-limba-engleza-speak-up/": "/cursuri-de-weekend-in-limba-engleza/curs-in-limba-engleza-speak-up/",
@@ -88,5 +89,12 @@
   "/curs-de-dezvoltare-personala-cu-psiholog-2/": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog-2/",
   "/curs-de-dezvoltare-personala-cu-psiholog/": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog/",
   "/anamaria-mihai/": "/cine-suntem/anamaria-mihai/",
-  "/structura-anului-scolar-2025-2026/": "/structura-anului-scolar/"
+  "/structura-anului-scolar-2025-2026/": "/structura-anului-scolar/",
+  "/halloween-party/": "/evenimente/halloween-party/",
+  "/bring-a-friend-week/": "/evenimente/bring-a-friend-week/",
+  "/atelierul-lui-mos-craciun/": "/evenimente/atelierul-lui-mos-craciun/",
+  "/simulare-cambridge-english-exams/": "/evenimente/simulare-cambridge-english-exams/",
+  "/playday-pro-erudio/": "/evenimente/playday-pro-erudio/",
+  "/tabere/tabara-de-limba-engleza-si-aventura-in-romania/": "https://tabere.proerudio.ro",
+  "/tabere/": "https://tabere.proerudio.ro"
 }

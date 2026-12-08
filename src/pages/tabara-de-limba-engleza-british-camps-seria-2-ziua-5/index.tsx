@@ -1,3 +1,4 @@
+import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 import image0 from "@/assets/about-classroom.jpg";
 
@@ -120,7 +121,7 @@ export default function Page() {
                                   {"5"}
                                 </h4>
                                 <p>
-                                  <img decoding={"async"} alt={"activitati-150x150"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/activitati-150x150.jpg 150w, https://www.proerudio.ro/wp-content/uploads/2016/01/activitati-150x150-146x146.jpg 146w, https://www.proerudio.ro/wp-content/uploads/2016/01/activitati-150x150-50x50.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/activitati-150x150-80x80.jpg 80w, https://www.proerudio.ro/wp-content/uploads/2016/01/activitati-150x150-75x75.jpg 75w, https://www.proerudio.ro/wp-content/uploads/2016/01/activitati-150x150-85x85.jpg 85w"} sizes={"(max-width:767px) 150px, 150px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/activitati-150x150.jpg"} />
+                                  <img decoding={"async"} alt={"activitati-150x150"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/activitati-150x150.jpg"} className="article-photo" />
                                   {"După micul dejun, copiii s-au indreptat către "}
                                   <a href={"/cursuri-de-limba-engleza-pentru-copii-si-adolescenti/"}>
                                     {"cursuri"}
@@ -135,7 +136,7 @@ export default function Page() {
                                   {"La masa de prânz am avut ciorbă de văcuță, tocăniță de roșii cu pui, piure și salată de varză, iar că desert, evident fructe, de această dată nectarine."}
                                 </p>
                                 <p>
-                                  <img decoding={"async"} alt={"fotbal-150x150"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/fotbal-150x150.jpg 150w, https://www.proerudio.ro/wp-content/uploads/2016/01/fotbal-150x150-146x146.jpg 146w, https://www.proerudio.ro/wp-content/uploads/2016/01/fotbal-150x150-50x50.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/fotbal-150x150-80x80.jpg 80w, https://www.proerudio.ro/wp-content/uploads/2016/01/fotbal-150x150-75x75.jpg 75w, https://www.proerudio.ro/wp-content/uploads/2016/01/fotbal-150x150-85x85.jpg 85w"} sizes={"(max-width:767px) 150px, 150px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/fotbal-150x150.jpg"} />
+                                  <img decoding={"async"} alt={"fotbal-150x150"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/fotbal-150x150.jpg"} className="article-photo" />
                                   {"Programul de după-amiază a fost plin de surprize. În afara workshopurilor clasice, am avut programate un campionat de fotbal, echitație, precum și un atelier de zbor și pilotaj cu drone. Campionatul de fotbal a început la scurt timp după masă, iar jucătorii au avut parte de încurajări calde și aplauze din partea suporterilor. La echitație, copiii care au vrut să călărească au dat o tură la pas, însoțiți mereu de către un instructor. Bucuria acestei experiențe a făcut-o pe o fetiță de 7 ani să spună „Sunt atât de fericită că îmi vine să plâng!”. Cei care au vrut să participe la atelierul de pilotaj au fost mai întâi instruiți, li s-a făcut o demonstrație, apoi au avut și ei ocazia să controleze o "}
                                   <a href={"https://ro.wikipedia.org/wiki/Aeronav%C4%83_f%C4%83r%C4%83_pilot"} target={"_blank"}>
                                     {"dronă"}
@@ -147,7 +148,7 @@ export default function Page() {
                             <div>
                               <div>
                                 <p>
-                                  <img decoding={"async"} alt={"talent-150x150"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/talent-150x150.jpg 150w, https://www.proerudio.ro/wp-content/uploads/2016/01/talent-150x150-146x146.jpg 146w, https://www.proerudio.ro/wp-content/uploads/2016/01/talent-150x150-50x50.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/talent-150x150-80x80.jpg 80w, https://www.proerudio.ro/wp-content/uploads/2016/01/talent-150x150-75x75.jpg 75w, https://www.proerudio.ro/wp-content/uploads/2016/01/talent-150x150-85x85.jpg 85w"} sizes={"(max-width:767px) 150px, 150px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/talent-150x150.jpg"} />
+                                  <img decoding={"async"} alt={"talent-150x150"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/talent-150x150.jpg"} className="article-photo" />
                                   {"Ca de obicei, au fost programate patru ateliere începând cu ora 16.00: origami pentru diferite categorii de vârstă (unde au folosit hârtie folosită anterior la cursuri), pictură, construcție de parașute din hârtie și un joc de cricket. Pentru a doua serie de workshopuri (17.30) au fost programate sporturi: tir cu arme medievale, dodgeball (un fel de „rațele și vânătorii”), hockey pe iarbă și volei, dar din păcate vremea ne-a împiedicat din nou să participăm, așa că le-am dat copiilor voie să se odihnească, să se joace sau să discute în interior, să joace cărți în living sau să exerseze pentru marele eveniment al serii TALENT SHOW."}
                                 </p>
                               </div>
@@ -331,7 +332,7 @@ export default function Page() {
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
         <a className={"related-content-card"} href={"/tabara-de-limba-engleza-british-camps-seria-2-ziua-7/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Tabara-de-limba-engleza-BRITISH-CAMPS-seria-2-Ziua-7.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/tabara-de-limba-engleza-british-camps-seria-2-ziua-7/")}")`}}>
             <h3>
               {"Tabăra de limba engleză BRITISH CAMPS seria 2 – Ziua 7"}
             </h3>
@@ -352,7 +353,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/tabara-de-limba-engleza-british-camps-seria-2-ziua-6/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Tabara-de-limba-engleza-BRITISH-CAMPS-seria-2-Ziua-6.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/tabara-de-limba-engleza-british-camps-seria-2-ziua-6/")}")`}}>
             <h3>
               {"Tabăra de limba engleză BRITISH CAMPS seria 2 – Ziua 6"}
             </h3>
@@ -373,7 +374,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/tabara-de-limba-engleza-british-camps-seria-2-ziua-4/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Tabara-de-limba-engleza-BRITISH-CAMPS-seria-2-Ziua-4.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/tabara-de-limba-engleza-british-camps-seria-2-ziua-4/")}")`}}>
             <h3>
               {"Tabăra de limba engleză BRITISH CAMPS seria 2 – Ziua 4"}
             </h3>
@@ -394,7 +395,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/tabara-de-limba-engleza-british-camps-seria-2-ziua-3/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Tabara-de-limba-engleza-BRITISH-CAMPS-seria-2-Ziua-3.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/tabara-de-limba-engleza-british-camps-seria-2-ziua-3/")}")`}}>
             <h3>
               {"Tabăra de limba engleză BRITISH CAMPS seria 2 – Ziua 3"}
             </h3>
@@ -415,7 +416,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/tabara-de-limba-engleza-british-camps-seria-2-ziua-2/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Tabara-de-limba-engleza-BRITISH-CAMPS-seria-2-Ziua-2.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/tabara-de-limba-engleza-british-camps-seria-2-ziua-2/")}")`}}>
             <h3>
               {"Tabăra de limba engleză BRITISH CAMPS seria 2 – Ziua 2"}
             </h3>
@@ -436,7 +437,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/tabara-de-limba-engleza-british-camps-seria-2-ziua-1/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/tabara-de-limba-engleza-british-camps-seria-2-ziua-1/")}")`}}>
             <h3>
               {"Tabăra de limba engleză BRITISH CAMPS seria 2 – Ziua 1"}
             </h3>

@@ -1,3 +1,4 @@
+import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
@@ -132,7 +133,7 @@ export default function Page() {
                                   {" avalanșă etc. 8 echipe, 8 stații de jocuri, 8 aventuri diferite, 8 rotații consecutive în așa fel încât fiecare echipa să participe la toate jocurile."}
                                 </p>
                                 <p>
-                                  <img decoding={"async"} alt={"tabara_poiana_brasov_atgr_oldline-0124-150x150"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0124-150x150.jpg 150w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0124-150x150-146x146.jpg 146w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0124-150x150-50x50.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0124-150x150-80x80.jpg 80w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0124-150x150-75x75.jpg 75w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0124-150x150-85x85.jpg 85w"} sizes={"(max-width:767px) 150px, 150px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0124-150x150.jpg"} />
+                                  <img decoding={"async"} alt={"tabara_poiana_brasov_atgr_oldline-0124-150x150"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0124-150x150.jpg"} className="article-photo" />
                                   {"Fiecare activitate trebuie să unească echipa și să ne învețe să ne coordonăm ca și grup, să ascultăm de liderul nostru, să"}
                                   {" ținem cont de indicațiile ghidului și ale colegilor. Partea cea mai interesantă este că la sfârșitul fiecărei activități primim puncte în funcție de răspunsuri și performanță, dar și un cuvânt cheie pe care să-l folosim într-o compunere despre aventurile prin care am trecut. Ultimul joc înainte de masă (Splat!) este cu câte doi reprezentanți din fiecare echipa până participa toți copii, deci o nouă șansă să se cunoască și să se împrietenească."}
                                   {" Suntem atât de concentrați să câștigăm puncte și cuvinte magice, să ne cunoaștem între noi, să ne coordonăm în timpii precizați încât nici nu știm când a trecut vremea. Mai responsabili și mai disciplinați, ne încolonăm din nou pentru a merge la masă."}
@@ -328,7 +329,7 @@ export default function Page() {
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-7/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-ENGLISH-ADVENTURE-CAMP-Ziua-7.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-7/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 7"}
             </h3>
@@ -349,7 +350,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-6/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-ENGLISH-ADVENTURE-CAMP-Ziua-6.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-6/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 6"}
             </h3>
@@ -370,7 +371,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-5/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-ENGLISH-ADVENTURE-CAMP-Ziua-5.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-5/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 5"}
             </h3>
@@ -391,7 +392,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-4/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-English-Adventure-Camp-2015-Ziua-4.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-4/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 4"}
             </h3>
@@ -412,7 +413,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-3/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-English-Adventure-Camp-2015-Ziua-3.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-3/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 3"}
             </h3>
@@ -433,7 +434,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-1/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-English-Adventure-Camp-2015-Ziua-1.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-1/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 1"}
             </h3>

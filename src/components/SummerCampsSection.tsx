@@ -1,8 +1,7 @@
+import { getPageImage } from "@/lib/page-images";
 import { Button } from "@/components/ui/button";
 import { Calendar, MapPin } from "lucide-react";
 import { Link } from "react-router-dom";
-import romaniaImage from "@/assets/summer-camp-romania.jpg";
-import ukImage from "@/assets/summer-camp-uk.jpg";
 
 const SummerCampsSection = () => {
   const camps = [
@@ -18,7 +17,6 @@ const SummerCampsSection = () => {
         "Dezvoltarea comunicării",
         "Învățare prin joc și imaginație",
       ],
-      image: romaniaImage,
       href: "/cursuri-vara/storytime",
     },
     {
@@ -33,7 +31,6 @@ const SummerCampsSection = () => {
         "Creativitate și analiză",
         "Activități potrivite adolescenților",
       ],
-      image: ukImage,
       href: "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/cinematics-copii-13-18-ani/",
     },
     {
@@ -48,8 +45,7 @@ const SummerCampsSection = () => {
         "Socializare și autonomie",
         "Experiențe educaționale de vacanță",
       ],
-      image: romaniaImage,
-      href: "/tabere/tabara-de-limba-engleza-si-aventura-in-romania/",
+      href: "https://tabere.proerudio.ro",
     },
   ];
 
@@ -77,7 +73,7 @@ const SummerCampsSection = () => {
               <div className={`${index % 2 === 1 ? "lg:col-start-2" : ""}`}>
                 <div className="relative rounded-2xl overflow-hidden shadow-xl group">
                   <img
-                    src={camp.image}
+                    src={getPageImage(camp.href)}
                     alt={camp.title}
                     className="w-full h-[400px] object-cover group-hover:scale-105 transition-transform duration-500"
                   />

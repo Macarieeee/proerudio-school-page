@@ -1,3 +1,4 @@
+import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
@@ -274,7 +275,7 @@ export default function Page() {
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
         <a className={"related-content-card"} href={"/british-camps-2015-jurnal-de-tabara-ziua-6/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/DSC007781-1200x480.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/british-camps-2015-jurnal-de-tabara-ziua-6/")}")`}}>
             <h3>
               {"British Camps 2015 – Jurnal de tabara – Ziua 6"}
             </h3>
@@ -295,7 +296,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/british-camps-2015-jurnal-de-tabara-ziua-5/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/British-Camps-2015-Jurnal-de-tabara-Ziua-51.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/british-camps-2015-jurnal-de-tabara-ziua-5/")}")`}}>
             <h3>
               {"British Camps 2015 – Jurnal de tabara – Ziua 5"}
             </h3>
@@ -316,7 +317,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/british-camps-2015-jurnal-de-tabara-ziua-4/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/British-Camps-2015-Jurnal-de-tabara-Ziua-41.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/british-camps-2015-jurnal-de-tabara-ziua-4/")}")`}}>
             <h3>
               {"British Camps 2015 – Jurnal de tabara – Ziua 4"}
             </h3>
@@ -337,7 +338,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/british-camps-2015-jurnal-de-tabara-ziua-3/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/British-Camps-2015-Jurnal-de-tabara-Ziua-3a-1.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/british-camps-2015-jurnal-de-tabara-ziua-3/")}")`}}>
             <h3>
               {"British Camps 2015 – Jurnal de tabara – Ziua 3"}
             </h3>
@@ -358,7 +359,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/british-camps-2015-jurnal-de-tabara-ziua-2/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/British-Camps-2015-Jurnal-de-tabara-Ziua-2.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/british-camps-2015-jurnal-de-tabara-ziua-2/")}")`}}>
             <h3>
               {"British Camps 2015 – Jurnal de tabara – Ziua 2"}
             </h3>
@@ -379,7 +380,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/british-camps-2015-jurnal-de-tabara-ziua-1/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/British-Camps-2015-Jurnal-de-tabara-Ziua-1.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/british-camps-2015-jurnal-de-tabara-ziua-1/")}")`}}>
             <h3>
               {"British Camps 2015 – Jurnal de tabără – Ziua 1"}
             </h3>

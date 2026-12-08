@@ -1,15 +1,15 @@
+import { getPageImage } from "@/lib/page-images";
 import { useEffect, useRef, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowUpRight } from 'lucide-react';
 import pages from '@/data/pages.json';
-import campImage from '@/assets/summer-camp-uk.jpg';
 import articlesImage from '@/assets/facility-library.jpg';
 
 const schoolYear = pages.find(page => page.path === '/structura-anului-scolar-2026-2027/')!;
 const cards = [
   { title: 'Structura anului școlar 2026–2027', image: schoolYear.image, path: schoolYear.path, label: 'Calendar școlar' },
-  { title: 'Tabere Pro Erudio', image: campImage, path: 'https://tabere.proerudio.ro', label: 'Experiențe de neuitat' },
-  { title: 'Articolele noastre', image: articlesImage, path: '/articole-pro-erudio/', label: 'Inspirație și educație' },
+  { title: 'Tabere Pro Erudio', image: "https://tabere.proerudio.ro/og/herohome.jpeg", path: 'https://tabere.proerudio.ro', label: 'Experiențe de neuitat' },
+  { title: 'Articolele noastre', image: getPageImage("/articole-pro-erudio/") || articlesImage, path: '/articole-pro-erudio/', label: 'Inspirație și educație' },
 ];
 
 export default function DetailLayout({ children }: { children: ReactNode }) {

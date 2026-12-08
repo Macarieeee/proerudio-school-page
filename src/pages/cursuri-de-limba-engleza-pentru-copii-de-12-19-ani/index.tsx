@@ -1,3 +1,4 @@
+import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 import image0 from "@/assets/facility-auditorium.jpg";
 import image1 from "@/assets/facility-library.jpg";
@@ -51,7 +52,7 @@ export default function Page() {
                           <div>
                             <div className={"related-content-grid"}>
                               <a href={"/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-fce-cae-cpe/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-fce-cae-cpe/")}")`}}>
                                   <h3>
                                     {"Curs de limba engleza "}<strong>{"HEAD FOR FCE/CAE/CPE"}</strong>
                                   </h3>
@@ -72,7 +73,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ielts/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"" + image1 + "\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ielts/")}")`}}>
                                   <h3>
                                     {"Curs de limba engleza "}<strong>{"HEAD FOR IELTS"}</strong>
                                   </h3>
@@ -93,7 +94,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-pentru-tineri-head-for-toefl/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"" + image2 + "\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-pentru-tineri-head-for-toefl/")}")`}}>
                                   <h3>
                                     {"Curs de limba engleza pentru tineri "}<strong>{"HEAD FOR TOEFL"}</strong>
                                   </h3>
@@ -114,7 +115,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"" + image3 + "\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/")}")`}}>
                                   <h3>
                                     {"Curs de limba engleza "}<strong>{"HEAD FOR KET/PET"}</strong>
                                   </h3>

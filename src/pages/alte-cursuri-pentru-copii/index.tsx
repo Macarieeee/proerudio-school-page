@@ -1,3 +1,4 @@
+import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/alte-cursuri-pentru-copii.jpg';
 import ContentPageLayout from '@/components/ContentPageLayout';
 import image1 from "@/assets/about-classroom.jpg";
@@ -103,7 +104,7 @@ export default function Page() {
                                   <div>
                                     <figure>
                                       <a href={"/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-teatru-pentru-copii/"} target={"_blank"}>
-                                        <img decoding={"async"} alt={""} title={"ateliere-de-dezvoltare-emotionala-2"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2023/11/ateliere-de-dezvoltare-emotionala-2.jpg 1200w, https://www.proerudio.ro/wp-content/uploads/2023/11/ateliere-de-dezvoltare-emotionala-2-300x157.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2023/11/ateliere-de-dezvoltare-emotionala-2-1024x536.jpg 1024w, https://www.proerudio.ro/wp-content/uploads/2023/11/ateliere-de-dezvoltare-emotionala-2-768x402.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2023/11/ateliere-de-dezvoltare-emotionala-2-143x75.jpg 143w, https://www.proerudio.ro/wp-content/uploads/2023/11/ateliere-de-dezvoltare-emotionala-2-480x251.jpg 480w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"https://www.proerudio.ro/wp-content/uploads/2023/11/ateliere-de-dezvoltare-emotionala-2.jpg"} />
+                                        <img decoding={"async"} alt={""} title={"ateliere-de-dezvoltare-emotionala-2"} src={getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-teatru-pentru-copii/") || "https://www.proerudio.ro/wp-content/uploads/2023/11/ateliere-de-dezvoltare-emotionala-2.jpg"} />
                                       </a>
                                     </figure>
                                   </div>
@@ -262,7 +263,7 @@ export default function Page() {
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
         <a className={"related-content-card"} href={"/alte-cursuri-pentru-copii/proiectul-arta/pictaaam/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2018/10/pictam.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/pictaaam/")}")`}}>
             <h3>
               {"Pictăăăm"}
             </h3>
@@ -283,7 +284,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/alte-cursuri-pentru-copii/proiectul-arta/cutiuta-magica/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2018/10/cutiuta-magica.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/cutiuta-magica/")}")`}}>
             <h3>
               {"Cutiuța magică"}
             </h3>
@@ -304,7 +305,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/alte-cursuri-pentru-copii/proiectul-arta/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"" + image1 + "\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/")}")`}}>
             <h3>
               {"Proiectul ARTA"}
             </h3>
@@ -325,7 +326,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/alte-cursuri-pentru-copii/proiectul-arta/clubul-iubeste-arta/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2018/10/clubul-iubeste-arta.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/clubul-iubeste-arta/")}")`}}>
             <h3>
               {"Clubul Iubeste ARTA"}
             </h3>
@@ -346,7 +347,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/planeta-animalelor/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2018/01/planeta-animalelor.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/planeta-animalelor/")}")`}}>
             <h3>
               {"Planeta animalelor"}
             </h3>
@@ -367,7 +368,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/o-lume-de-poveste/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2018/01/o-lume-de-poveste.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/o-lume-de-poveste/")}")`}}>
             <h3>
               {"O lume de poveste"}
             </h3>

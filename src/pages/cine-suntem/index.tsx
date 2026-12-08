@@ -1,3 +1,4 @@
+import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 import image0 from "@/assets/about-classroom.jpg";
 
@@ -95,461 +96,104 @@ export default function Page() {
                           <div>
                             <div>
                               <div>
-                                <div>
-                                  <div>
-                                    <div>
-                                      <div>
-                                        <div>
-                                          <div>
-                                            <a href={"/cine-suntem/roxana-popescu/"} title={""}>
-                                              <img decoding={"async"} alt={"Roxana Popescu"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/roxanapopescu.jpg"} />
-                                            </a>
-                                          </div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                    <div>
-                                      <div>
-                                        <div>
-                                          <h4>
-                                            <a href={"/cine-suntem/roxana-popescu/"} title={""}>
-                                              {"Roxana Popescu"}
-                                            </a>
-                                          </h4>
-                                          <p>
-                                            {"PROFESOR DE LIMBA ENGLEZĂ"}
-                                          </p>
-                                          <hr />
-                                          <div>
-                                            {"DIRECTOR OF STUDIES"}
-                                          </div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                    <div>
-                                      <div>
-                                        <div></div>
-                                      </div>
-                                    </div>
-                                  </div>
-                                  <div>
-                                    <div>
-                                      <div>
-                                        <div>
-                                          <div>
-                                            <a href={"/cine-suntem/adelinda-selaru/"} title={""}>
-                                              <img decoding={"async"} alt={"Adelinda Șelaru"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/adelindaselaru1.jpg"} />
-                                            </a>
-                                          </div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                    <div>
-                                      <div>
-                                        <div>
-                                          <h4>
-                                            <a href={"/cine-suntem/adelinda-selaru/"} title={""}>
-                                              {"Adelinda Șelaru"}
-                                            </a>
-                                          </h4>
-                                          <p>
-                                            {"PROFESOR LIMBA ENGLEZĂ"}
-                                          </p>
-                                          <hr />
-                                          <div></div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                    <div>
-                                      <div>
-                                        <div></div>
-                                      </div>
-                                    </div>
-                                  </div>
-                                  <div>
-                                    <div>
-                                      <div>
-                                        <div>
-                                          <div>
-                                            <a href={"/cine-suntem/ioana-zabava/"} title={""}>
-                                              <img decoding={"async"} alt={"Ioana Zăbavă"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Ioana-Zabava.jpg"} />
-                                            </a>
-                                          </div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                    <div>
-                                      <div>
-                                        <div>
-                                          <h4>
-                                            <a href={"/cine-suntem/ioana-zabava/"} title={""}>
-                                              {"Ioana Zăbavă"}
-                                            </a>
-                                          </h4>
-                                          <p>
-                                            {"PROFESOR DE LIMBĂ GERMANĂ ȘI ENGLEZĂ"}
-                                          </p>
-                                          <hr />
-                                          <div></div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                    <div>
-                                      <div>
-                                        <div></div>
-                                      </div>
-                                    </div>
-                                  </div>
-                                  <div>
-                                    <div>
-                                      <div>
-                                        <div>
-                                          <div>
-                                            <a href={"/cine-suntem/monica-arsenie/"} title={""}>
-                                              <img decoding={"async"} alt={"Monica Arsenie"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/monicaarsenie.jpg"} />
-                                            </a>
-                                          </div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                    <div>
-                                      <div>
-                                        <div>
-                                          <h4>
-                                            <a href={"/cine-suntem/monica-arsenie/"} title={""}>
-                                              {"Monica Arsenie"}
-                                            </a>
-                                          </h4>
-                                          <p>
-                                            {"PROFESOR LIMBA ENGLEZĂ"}
-                                          </p>
-                                          <hr />
-                                          <div></div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                    <div>
-                                      <div>
-                                        <div></div>
-                                      </div>
-                                    </div>
-                                  </div>
-                                  <div>
-                                    <div>
-                                      <div>
-                                        <div>
-                                          <div>
-                                            <a href={"/cine-suntem/adelina-chirieci/"} title={""}>
-                                              <img decoding={"async"} alt={"Adelina Chirieci"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Adelina-Chirieci.jpg"} />
-                                            </a>
-                                          </div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                    <div>
-                                      <div>
-                                        <div>
-                                          <h4>
-                                            <a href={"/cine-suntem/adelina-chirieci/"} title={""}>
-                                              {"Adelina Chirieci"}
-                                            </a>
-                                          </h4>
-                                          <p>
-                                            {"PROFESOR LIMBA ENGLEZĂ"}
-                                          </p>
-                                          <hr />
-                                          <div></div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                    <div>
-                                      <div>
-                                        <div></div>
-                                      </div>
-                                    </div>
-                                  </div>
-                                  <div>
-                                    <div>
-                                      <div>
-                                        <div>
-                                          <div>
-                                            <a href={"https://www.proerudio.ro/cine-suntem/mihaela-miu/"} title={""}>
-                                              <img decoding={"async"} alt={"Mihaela Miu"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/mihaelamiu.jpg"} />
-                                            </a>
-                                          </div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                    <div>
-                                      <div>
-                                        <div>
-                                          <h4>
-                                            <a href={"https://www.proerudio.ro/cine-suntem/mihaela-miu/"} title={""}>
-                                              {"Mihaela Miu"}
-                                            </a>
-                                          </h4>
-                                          <p>
-                                            {"INSTRUCTOR ȘAH"}
-                                          </p>
-                                          <hr />
-                                          <div></div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                    <div>
-                                      <div>
-                                        <div></div>
-                                      </div>
-                                    </div>
-                                  </div>
-                                  <div>
-                                    <div>
-                                      <div>
-                                        <div>
-                                          <div>
-                                            <a href={"/cine-suntem/alexandru-lica/"} title={""}>
-                                              <img decoding={"async"} alt={"Alexandru Lică"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/alexandrulica.jpg"} />
-                                            </a>
-                                          </div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                    <div>
-                                      <div>
-                                        <div>
-                                          <h4>
-                                            <a href={"/cine-suntem/alexandru-lica/"} title={""}>
-                                              {"Alexandru Lică"}
-                                            </a>
-                                          </h4>
-                                          <p>
-                                            {"INSTRUCTOR JONGLERIE"}
-                                          </p>
-                                          <hr />
-                                          <div></div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                    <div>
-                                      <div>
-                                        <div></div>
-                                      </div>
-                                    </div>
-                                  </div>
-                                </div>
+                                <div className="team-grid">
+<a className="team-card" href={"/cine-suntem/roxana-popescu/"}>
+<img decoding="async" loading="lazy" alt={"Roxana Popescu"} src={getPageImage("/cine-suntem/roxana-popescu/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/roxanapopescu.jpg"} />
+<h3>{"Roxana Popescu"}</h3>
+<span className="team-card-role">{"PROFESOR DE LIMBA ENGLEZĂ"}</span>
+<span className="team-card-badge">DIRECTOR OF STUDIES</span>
+<span className="team-card-action">Vezi profilul</span>
+</a>
+<a className="team-card" href={"/cine-suntem/adelinda-selaru/"}>
+<img decoding="async" loading="lazy" alt={"Adelinda Șelaru"} src={getPageImage("/cine-suntem/adelinda-selaru/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/adelindaselaru1.jpg"} />
+<h3>{"Adelinda Șelaru"}</h3>
+<span className="team-card-role">{"PROFESOR LIMBA ENGLEZĂ"}</span>
+
+<span className="team-card-action">Vezi profilul</span>
+</a>
+<a className="team-card" href={"/cine-suntem/ioana-zabava/"}>
+<img decoding="async" loading="lazy" alt={"Ioana Zăbavă"} src={getPageImage("/cine-suntem/ioana-zabava/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/Ioana-Zabava.jpg"} />
+<h3>{"Ioana Zăbavă"}</h3>
+<span className="team-card-role">{"PROFESOR DE LIMBĂ GERMANĂ ȘI ENGLEZĂ"}</span>
+
+<span className="team-card-action">Vezi profilul</span>
+</a>
+<a className="team-card" href={"/cine-suntem/monica-arsenie/"}>
+<img decoding="async" loading="lazy" alt={"Monica Arsenie"} src={getPageImage("/cine-suntem/monica-arsenie/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/monicaarsenie.jpg"} />
+<h3>{"Monica Arsenie"}</h3>
+<span className="team-card-role">{"PROFESOR LIMBA ENGLEZĂ"}</span>
+
+<span className="team-card-action">Vezi profilul</span>
+</a>
+<a className="team-card" href={"/cine-suntem/adelina-chirieci/"}>
+<img decoding="async" loading="lazy" alt={"Adelina Chirieci"} src={getPageImage("/cine-suntem/adelina-chirieci/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/Adelina-Chirieci.jpg"} />
+<h3>{"Adelina Chirieci"}</h3>
+<span className="team-card-role">{"PROFESOR LIMBA ENGLEZĂ"}</span>
+
+<span className="team-card-action">Vezi profilul</span>
+</a>
+<a className="team-card" href={"https://www.proerudio.ro/cine-suntem/mihaela-miu/"}>
+<img decoding="async" loading="lazy" alt={"Mihaela Miu"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/mihaelamiu.jpg"} />
+<h3>{"Mihaela Miu"}</h3>
+<span className="team-card-role">{"INSTRUCTOR ȘAH"}</span>
+
+<span className="team-card-action">Vezi profilul</span>
+</a>
+<a className="team-card" href={"/cine-suntem/alexandru-lica/"}>
+<img decoding="async" loading="lazy" alt={"Alexandru Lică"} src={getPageImage("/cine-suntem/alexandru-lica/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/alexandrulica.jpg"} />
+<h3>{"Alexandru Lică"}</h3>
+<span className="team-card-role">{"INSTRUCTOR JONGLERIE"}</span>
+
+<span className="team-card-action">Vezi profilul</span>
+</a>
+<a className="team-card" href={"/cine-suntem/elena-marin/"}>
+<img decoding="async" loading="lazy" alt={"Elena Marin"} src={getPageImage("/cine-suntem/elena-marin/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/elenamarin.jpg"} />
+<h3>{"Elena Marin"}</h3>
+<span className="team-card-role">{"PROFESOR LIMBA ENGLEZĂ"}</span>
+
+<span className="team-card-action">Vezi profilul</span>
+</a>
+<a className="team-card" href={"/cine-suntem/ana-maria-barbu/"}>
+<img decoding="async" loading="lazy" alt={"Ana Maria Barbu"} src={getPageImage("/cine-suntem/ana-maria-barbu/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/anamaria.jpg"} />
+<h3>{"Ana Maria Barbu"}</h3>
+<span className="team-card-role">{"PROFESOR LIMBA ENGLEZĂ"}</span>
+
+<span className="team-card-action">Vezi profilul</span>
+</a>
+<a className="team-card" href={"/cine-suntem/aura-taranu/"}>
+<img decoding="async" loading="lazy" alt={"Aura Țăranu"} src={getPageImage("/cine-suntem/aura-taranu/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/aurataranu.jpg"} />
+<h3>{"Aura Țăranu"}</h3>
+<span className="team-card-role">{"PROFESOR LIMBA ENGLEZĂ"}</span>
+
+<span className="team-card-action">Vezi profilul</span>
+</a>
+<a className="team-card" href={"/cine-suntem/ionela-alina-croitoru/"}>
+<img decoding="async" loading="lazy" alt={"Ionela-Alina Croitoru"} src={getPageImage("/cine-suntem/ionela-alina-croitoru/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/Ionela-Alina-Croitoru.jpg"} />
+<h3>{"Ionela-Alina Croitoru"}</h3>
+<span className="team-card-role">{"PROFESOR DE LIMBA ENGLEZĂ"}</span>
+
+<span className="team-card-action">Vezi profilul</span>
+</a>
+<a className="team-card" href={"/cine-suntem/luis-fernandez/"}>
+<img decoding="async" loading="lazy" alt={"Luis Fernandez"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/luisfernandez.jpg"} />
+<h3>{"Luis Fernandez"}</h3>
+<span className="team-card-role">{"PROFESOR LIMBA SPANIOLĂ"}</span>
+
+<span className="team-card-action">Vezi profilul</span>
+</a>
+<a className="team-card" href={"/cine-suntem/loreta-neculai/"}>
+<img decoding="async" loading="lazy" alt={"Loreta Neculai"} src={getPageImage("/cine-suntem/loreta-neculai/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/loretaneculai.jpg"} />
+<h3>{"Loreta Neculai"}</h3>
+<span className="team-card-role">{"PROFESOR TEATRU"}</span>
+
+<span className="team-card-action">Vezi profilul</span>
+</a>
+</div>
                               </div>
                             </div>
                             <div>
                               <div>
-                                <div>
-                                  <div>
-                                    <div>
-                                      <div>
-                                        <div>
-                                          <div>
-                                            <a href={"/cine-suntem/elena-marin/"} title={""}>
-                                              <picture>
-                                                <source type={"image/webp"} data-lazy-srcset={"https://www.proerudio.ro/wp-content/uploads/2016/01/elenamarin.jpg.webp"} />
-                                                <img decoding={"async"} alt={"Elena Marin"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/elenamarin.jpg"} />
-                                              </picture>
-                                            </a>
-                                          </div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                    <div>
-                                      <div>
-                                        <div>
-                                          <h4>
-                                            <a href={"/cine-suntem/elena-marin/"} title={""}>
-                                              {"Elena Marin"}
-                                            </a>
-                                          </h4>
-                                          <p>
-                                            {"PROFESOR LIMBA ENGLEZĂ"}
-                                          </p>
-                                          <hr />
-                                          <div></div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                    <div>
-                                      <div>
-                                        <div></div>
-                                      </div>
-                                    </div>
-                                  </div>
-                                  <div>
-                                    <div>
-                                      <div>
-                                        <div>
-                                          <div>
-                                            <a href={"/cine-suntem/ana-maria-barbu/"} title={""}>
-                                              <img decoding={"async"} alt={"Ana Maria Barbu"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/anamaria.jpg"} />
-                                            </a>
-                                          </div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                    <div>
-                                      <div>
-                                        <div>
-                                          <h4>
-                                            <a href={"/cine-suntem/ana-maria-barbu/"} title={""}>
-                                              {"Ana-Maria Barbu"}
-                                            </a>
-                                          </h4>
-                                          <p>
-                                            {"PROFESOR LIMBA ENGLEZĂ"}
-                                          </p>
-                                          <hr />
-                                          <div></div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                    <div>
-                                      <div>
-                                        <div></div>
-                                      </div>
-                                    </div>
-                                  </div>
-                                  <div>
-                                    <div>
-                                      <div>
-                                        <div>
-                                          <div>
-                                            <a href={"/cine-suntem/aura-taranu/"} title={""}>
-                                              <img decoding={"async"} alt={"Aura Țăranu"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/aurataranu.jpg"} />
-                                            </a>
-                                          </div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                    <div>
-                                      <div>
-                                        <div>
-                                          <h4>
-                                            <a href={"/cine-suntem/aura-taranu/"} title={""}>
-                                              {"Aura Țăranu"}
-                                            </a>
-                                          </h4>
-                                          <p>
-                                            {"PROFESOR LIMBA ENGLEZĂ"}
-                                          </p>
-                                          <hr />
-                                          <div></div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                    <div>
-                                      <div>
-                                        <div></div>
-                                      </div>
-                                    </div>
-                                  </div>
-                                  <div>
-                                    <div>
-                                      <div>
-                                        <div>
-                                          <div>
-                                            <a href={"/cine-suntem/ionela-alina-croitoru/"} title={""}>
-                                              <img decoding={"async"} alt={"Ionela-Alina Croitoru"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Ionela-Alina-Croitoru.jpg"} />
-                                            </a>
-                                          </div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                    <div>
-                                      <div>
-                                        <div>
-                                          <h4>
-                                            <a href={"/cine-suntem/ionela-alina-croitoru/"} title={""}>
-                                              {" Ionela-Alina Croitoru"}
-                                            </a>
-                                          </h4>
-                                          <p>
-                                            {"PROFESOR DE LIMBA ENGLEZĂ"}
-                                          </p>
-                                          <hr />
-                                          <div></div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                    <div>
-                                      <div>
-                                        <div></div>
-                                      </div>
-                                    </div>
-                                  </div>
-                                  <div>
-                                    <div>
-                                      <div>
-                                        <div>
-                                          <div>
-                                            <a href={"/cine-suntem/luis-fernandez/"} title={""}>
-                                              <img decoding={"async"} alt={"Luis Fernandez"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/luisfernandez.jpg"} />
-                                            </a>
-                                          </div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                    <div>
-                                      <div>
-                                        <div>
-                                          <h4>
-                                            <a href={"/cine-suntem/luis-fernandez/"} title={""}>
-                                              {"Luis Fernandez"}
-                                            </a>
-                                          </h4>
-                                          <p>
-                                            {"PROFESOR LIMBA SPANIOLĂ"}
-                                          </p>
-                                          <hr />
-                                          <div></div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                    <div>
-                                      <div>
-                                        <div></div>
-                                      </div>
-                                    </div>
-                                  </div>
-                                  <div>
-                                    <div>
-                                      <div>
-                                        <div>
-                                          <div>
-                                            <a href={"/cine-suntem/loreta-neculai/"} title={""}>
-                                              <img decoding={"async"} alt={"Loreta Neculai"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/loretaneculai.jpg"} />
-                                            </a>
-                                          </div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                    <div>
-                                      <div>
-                                        <div>
-                                          <h4>
-                                            <a href={"/cine-suntem/loreta-neculai/"} title={""}>
-                                              {" Loreta Neculai"}
-                                            </a>
-                                          </h4>
-                                          <p>
-                                            {"PROFESOR TEATRU"}
-                                          </p>
-                                          <hr />
-                                          <div></div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                    <div>
-                                      <div>
-                                        <div></div>
-                                      </div>
-                                    </div>
-                                  </div>
-                                </div>
+                                
                               </div>
                             </div>
                           </div>
@@ -697,7 +341,7 @@ export default function Page() {
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
         <a className={"related-content-card"} href={"/cine-suntem/titica-iasmina/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2026/09/Titica-Iasmina-Valeria-poza-descriere-scaled.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cine-suntem/titica-iasmina/")}")`}}>
             <h3>
               {"Iasmina-Valeria Titică"}
             </h3>
@@ -718,7 +362,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/cine-suntem/paula-vasii/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2026/09/Paula-Vasii.jpeg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cine-suntem/paula-vasii/")}")`}}>
             <h3>
               {"Paula Văsii"}
             </h3>
@@ -739,7 +383,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/cine-suntem/hunter-wilson/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cine-suntem/hunter-wilson/")}")`}}>
             <h3>
               {"Hunter Wilson"}
             </h3>
@@ -760,7 +404,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/cine-suntem/catalina-irimia/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2019/09/Catalina-Irimia.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cine-suntem/catalina-irimia/")}")`}}>
             <h3>
               {"Cătălina Irimia"}
             </h3>
@@ -781,7 +425,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/cine-suntem/miguel-angel-villaescusa/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cine-suntem/miguel-angel-villaescusa/")}")`}}>
             <h3>
               {"Miguel Angel Villaescusa"}
             </h3>
@@ -802,7 +446,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/cine-suntem/ioana-marin/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2018/09/Ioana-Marin.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cine-suntem/ioana-marin/")}")`}}>
             <h3>
               {"Ioana Marin"}
             </h3>

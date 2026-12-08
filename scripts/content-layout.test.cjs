@@ -14,7 +14,7 @@ for (const route of routes) {
   if (!body) continue;
   const seen = new Set();
   for (const image of body.querySelectorAll('img')) {
-    if (image.closest('.photo-gallery, .team-card, .team-profile-header, .course-overview-card, .registration-course-card')) continue;
+    if (image.closest('.photo-gallery, .team-card, .team-profile-header, .course-overview-card, .registration-course-card, .article-card')) continue;
     const src = image.getAttribute('src').replace(/-\d+x\d+(?=\.(?:png|jpe?g|webp))/g, '');
     assert(!seen.has(src), `Repeated content image on ${route}: ${src}`);
     seen.add(src);

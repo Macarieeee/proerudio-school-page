@@ -1,3 +1,4 @@
+import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 import image0 from "@/assets/about-classroom.jpg";
 
@@ -117,7 +118,7 @@ export default function Page() {
                           <div>
                             <figure>
                               <a href={"/alte-cursuri-pentru-copii/proiectul-arta/clubul-iubeste-arta/"} target={"_self"}>
-                                <img decoding={"async"} alt={""} title={"clubul-iubeste-arta-b"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2018/10/clubul-iubeste-arta-b.jpg 1200w, https://www.proerudio.ro/wp-content/uploads/2018/10/clubul-iubeste-arta-b-300x157.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2018/10/clubul-iubeste-arta-b-768x402.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2018/10/clubul-iubeste-arta-b-1024x536.jpg 1024w, https://www.proerudio.ro/wp-content/uploads/2018/10/clubul-iubeste-arta-b-260x136.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2018/10/clubul-iubeste-arta-b-50x26.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2018/10/clubul-iubeste-arta-b-143x75.jpg 143w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"https://www.proerudio.ro/wp-content/uploads/2018/10/clubul-iubeste-arta-b.jpg"} />
+                                <img decoding={"async"} alt={""} title={"clubul-iubeste-arta-b"} src={getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/clubul-iubeste-arta/") || "https://www.proerudio.ro/wp-content/uploads/2018/10/clubul-iubeste-arta-b.jpg"} />
                               </a>
                             </figure>
                           </div>
@@ -166,7 +167,7 @@ export default function Page() {
                           <div>
                             <figure>
                               <a href={"/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/creioane-si-culori/"} target={"_self"}>
-                                <img decoding={"async"} alt={""} title={"Creioane-si-culori-brut"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2018/01/Creioane-si-culori-brut.jpg 1200w, https://www.proerudio.ro/wp-content/uploads/2018/01/Creioane-si-culori-brut-300x157.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2018/01/Creioane-si-culori-brut-768x402.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2018/01/Creioane-si-culori-brut-1024x536.jpg 1024w, https://www.proerudio.ro/wp-content/uploads/2018/01/Creioane-si-culori-brut-260x136.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2018/01/Creioane-si-culori-brut-50x26.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2018/01/Creioane-si-culori-brut-143x75.jpg 143w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"https://www.proerudio.ro/wp-content/uploads/2018/01/Creioane-si-culori-brut.jpg"} />
+                                <img decoding={"async"} alt={""} title={"Creioane-si-culori-brut"} src={getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/creioane-si-culori/") || "https://www.proerudio.ro/wp-content/uploads/2018/01/Creioane-si-culori-brut.jpg"} />
                               </a>
                             </figure>
                           </div>
@@ -215,7 +216,7 @@ export default function Page() {
                           <div>
                             <figure>
                               <a href={"/alte-cursuri-pentru-copii/proiectul-arta/cutiuta-magica/"} target={"_self"}>
-                                <img decoding={"async"} alt={""} title={"cutiuta-magica-b"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2018/10/cutiuta-magica-b.jpg 1200w, https://www.proerudio.ro/wp-content/uploads/2018/10/cutiuta-magica-b-300x157.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2018/10/cutiuta-magica-b-768x402.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2018/10/cutiuta-magica-b-1024x536.jpg 1024w, https://www.proerudio.ro/wp-content/uploads/2018/10/cutiuta-magica-b-260x136.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2018/10/cutiuta-magica-b-50x26.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2018/10/cutiuta-magica-b-143x75.jpg 143w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"https://www.proerudio.ro/wp-content/uploads/2018/10/cutiuta-magica-b.jpg"} />
+                                <img decoding={"async"} alt={""} title={"cutiuta-magica-b"} src={getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/cutiuta-magica/") || "https://www.proerudio.ro/wp-content/uploads/2018/10/cutiuta-magica-b.jpg"} />
                               </a>
                             </figure>
                           </div>
@@ -266,7 +267,7 @@ export default function Page() {
                           <div>
                             <figure>
                               <a href={"/alte-cursuri-pentru-copii/proiectul-arta/pictaaam/"} target={"_self"}>
-                                <img decoding={"async"} alt={""} title={"pictam-b"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2018/10/pictam-b.jpg 1200w, https://www.proerudio.ro/wp-content/uploads/2018/10/pictam-b-300x157.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2018/10/pictam-b-768x402.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2018/10/pictam-b-1024x536.jpg 1024w, https://www.proerudio.ro/wp-content/uploads/2018/10/pictam-b-260x136.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2018/10/pictam-b-50x26.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2018/10/pictam-b-143x75.jpg 143w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"https://www.proerudio.ro/wp-content/uploads/2018/10/pictam-b.jpg"} />
+                                <img decoding={"async"} alt={""} title={"pictam-b"} src={getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/pictaaam/") || "https://www.proerudio.ro/wp-content/uploads/2018/10/pictam-b.jpg"} />
                               </a>
                             </figure>
                           </div>
@@ -330,7 +331,7 @@ export default function Page() {
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
         <a className={"related-content-card"} href={"/alte-cursuri-pentru-copii/proiectul-arta/pictaaam/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2018/10/pictam.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/pictaaam/")}")`}}>
             <h3>
               {"Pictăăăm"}
             </h3>
@@ -351,7 +352,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/alte-cursuri-pentru-copii/proiectul-arta/cutiuta-magica/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2018/10/cutiuta-magica.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/cutiuta-magica/")}")`}}>
             <h3>
               {"Cutiuța magică"}
             </h3>
@@ -372,7 +373,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/alte-cursuri-pentru-copii/proiectul-arta/clubul-iubeste-arta/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2018/10/clubul-iubeste-arta.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/clubul-iubeste-arta/")}")`}}>
             <h3>
               {"Clubul Iubeste ARTA"}
             </h3>

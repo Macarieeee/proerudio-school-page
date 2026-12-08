@@ -1,3 +1,4 @@
+import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/curs-de-limba-engleza-pentru-tineri-head-for-toefl.jpg';
 import ContentPageLayout from '@/components/ContentPageLayout';
 import image1 from "@/assets/about-classroom.jpg";
@@ -479,7 +480,7 @@ export default function Page() {
         </div>
         <div id={":r0:"} className={"related-content-grid"}>
           <a className={"related-content-card"} href={"/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/"}>
-            <div className={"related-content-media"} style={{"backgroundImage": "url(\"" + image2 + "\")"}}>
+            <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/")}")`}}>
               <h3>
                 <strong>{"Head for Key/Preliminary"}</strong>{" — pregătire pentru examenele Cambridge English"}
               </h3>
@@ -500,7 +501,7 @@ export default function Page() {
             </div>
           </a>
           <a className={"related-content-card"} href={"/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-fce-cae-cpe/"}>
-            <div className={"related-content-media"} style={{"backgroundImage": "url(\"" + image3 + "\")"}}>
+            <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-fce-cae-cpe/")}")`}}>
               <h3>
                 <strong>{"Head for FCE/CAE/CPE"}</strong>{" — engleză pentru noi perspective"}
               </h3>
@@ -521,7 +522,7 @@ export default function Page() {
             </div>
           </a>
           <a className={"related-content-card"} href={"/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ielts/"}>
-            <div className={"related-content-media"} style={{"backgroundImage": "url(\"" + image4 + "\")"}}>
+            <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ielts/")}")`}}>
               <h3>
                 <strong>{"Head for IELTS"}</strong>{" — pregătire pentru următorul pas"}
               </h3>

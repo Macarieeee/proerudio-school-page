@@ -1,3 +1,5 @@
+import { getPageImage } from "@/lib/page-images";
+import EventWelcome from '@/components/EventWelcome';
 import PlaydayDetails from '@/components/PlaydayDetails';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
@@ -45,13 +47,9 @@ export default function Page() {
                                       </div>
                                     </figure>
 
-<section className="event-welcome">
-<h2>
-                                        {"PLAYDAY"}
-                                        <span>
-                                          {"@ Pro Erudio"}
-                                        </span>
-                                      </h2>
+<EventWelcome event="playday-pro-erudio" />
+<section className="event-section" id="event-content">
+
 <p>
                                 {"Este vacanță, dumneavoastră sunteți încă la serviciu și aveți impresia că timpul nu va permite să vă ocupați suficient de copilul dumneavoastră? Căutați să-i ocupați timpul cu altceva decât televizor și tabletă, dar nu știți cum să procedați? Atunci este posibil să vă ajutăm să rezolvați, chiar dacă doar parțial, această problemă."}
                               </p>
@@ -93,7 +91,7 @@ export default function Page() {
                                       </h5>
 <figure>
                                       <a href={"/playday-la-pro-erudio/"} target={"_blank"}>
-                                        <img decoding={"async"} alt={""} title={"prima-sesiune-playday"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/prima-sesiune-playday.jpg 1200w, https://www.proerudio.ro/wp-content/uploads/2016/01/prima-sesiune-playday-300x120.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2016/01/prima-sesiune-playday-768x307.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2016/01/prima-sesiune-playday-1024x410.jpg 1024w, https://www.proerudio.ro/wp-content/uploads/2016/01/prima-sesiune-playday-260x104.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2016/01/prima-sesiune-playday-50x20.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/prima-sesiune-playday-150x60.jpg 150w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/prima-sesiune-playday.jpg"} />
+                                        <img decoding={"async"} alt={""} title={"prima-sesiune-playday"} src={getPageImage("/playday-la-pro-erudio/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/prima-sesiune-playday.jpg"} />
                                       </a>
                                     </figure>
 <p>
@@ -171,7 +169,7 @@ export default function Page() {
                                             <br />
                                             <ul className={"course-share-links"}>
                                               <li>
-                                                <a data-site={"facebook"} href={"https://www.facebook.com/sharer.php?t=Playday @ Pro Erudio&u=https://www.proerudio.ro/playday-pro-erudio/"} target={"_blank"} rel={"noopener noreferrer"}>
+                                                <a data-site={"facebook"} href={"https://www.facebook.com/sharer.php?t=Playday @ Pro Erudio&u=https://www.proerudio.ro/evenimente/playday-pro-erudio/"} target={"_blank"} rel={"noopener noreferrer"}>
                                                   <span>
                                                     <svg xmlns={"http://www.w3.org/2000/svg"} fill={"#fff"} preserveAspectRatio={"xMidYMid meet"} viewBox={"0 0 40 40"}>
                                                       <g>
@@ -190,7 +188,7 @@ export default function Page() {
                                                 </a>
                                               </li>
                                               <li>
-                                                <a data-site={"pinterest"} href={"https://pinterest.com/pin/create/button/?description=Playday @ Pro Erudio&media=&url=https://www.proerudio.ro/playday-pro-erudio/"} target={"_blank"} rel={"noopener noreferrer"}>
+                                                <a data-site={"pinterest"} href={"https://pinterest.com/pin/create/button/?description=Playday @ Pro Erudio&media=&url=https://www.proerudio.ro/evenimente/playday-pro-erudio/"} target={"_blank"} rel={"noopener noreferrer"}>
                                                   <span>
                                                     <svg xmlns={"http://www.w3.org/2000/svg"} fill={"#fff"} preserveAspectRatio={"xMidYMid meet"} viewBox={"0 0 40 40"}>
                                                       <g>
@@ -209,7 +207,7 @@ export default function Page() {
                                                 </a>
                                               </li>
                                               <li>
-                                                <a data-site={"twitter"} href={"https://twitter.com/intent/tweet?text=Playday @ Pro Erudio&url=https://www.proerudio.ro/playday-pro-erudio/&via="} target={"_blank"} rel={"noopener noreferrer"}>
+                                                <a data-site={"twitter"} href={"https://twitter.com/intent/tweet?text=Playday @ Pro Erudio&url=https://www.proerudio.ro/evenimente/playday-pro-erudio/&via="} target={"_blank"} rel={"noopener noreferrer"}>
                                                   <span>
                                                     <svg viewBox={"0 0 25 25"} fill={"none"} xmlns={"http://www.w3.org/2000/svg"}>
                                                       <path d={"M14.4821 11.6218L21.0389 4H19.4852L13.7919 10.6179L9.24467 4H4L10.8763 14.0074L4 22H5.55385L11.5661 15.0113L16.3683 22H21.613L14.4821 11.6218ZM6.11371 5.16972H8.50031L19.4859 20.8835H17.0993L6.11371 5.16972Z"} fill={"white"}></path>
@@ -226,7 +224,7 @@ export default function Page() {
                                                 </a>
                                               </li>
                                               <li>
-                                                <a data-site={"linkedin"} href={"https://www.linkedin.com/shareArticle?title=Playday @ Pro Erudio&url=https://www.proerudio.ro/playday-pro-erudio/"} target={"_blank"} rel={"noopener noreferrer"}>
+                                                <a data-site={"linkedin"} href={"https://www.linkedin.com/shareArticle?title=Playday @ Pro Erudio&url=https://www.proerudio.ro/evenimente/playday-pro-erudio/"} target={"_blank"} rel={"noopener noreferrer"}>
                                                   <span>
                                                     <svg xmlns={"http://www.w3.org/2000/svg"} fill={"#fff"} preserveAspectRatio={"xMidYMid meet"} viewBox={"0 0 40 40"}>
                                                       <g>

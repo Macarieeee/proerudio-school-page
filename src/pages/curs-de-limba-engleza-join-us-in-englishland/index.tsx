@@ -1,3 +1,4 @@
+import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/curs-de-limba-engleza-join-us-in-englishland.jpeg';
 import ContentPageLayout from '@/components/ContentPageLayout';
 import image1 from "@/assets/about-classroom.jpg";
@@ -275,17 +276,17 @@ export default function Page() {
         </p>
         <ul>
           <li>
-            {"Integral până pe"}
+            {"Integral până pe "}
             <strong>
               {"28 septembrie"}
             </strong>
-            {"(10% reducere),"}
+            {" (10% reducere), "}
             <strong>
               {"3780 lei"}
             </strong>
           </li>
           <li>
-            {"în 5 tranșe egale (septembrie, noiembrie, ianuarie, martie si mai) (5% reducere),"}
+            {"în 5 tranșe egale (septembrie, noiembrie, ianuarie, martie si mai) (5% reducere), "}
             <strong>
               {"798 lei"}
             </strong>
@@ -308,7 +309,7 @@ export default function Page() {
         </div>
         <div id={":r0:"} className={"related-content-grid"}>
           <a className={"related-content-card"} href={"/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-for-english/"}>
-            <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2021/10/join-us-in-english.webp\")"}}>
+            <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-for-english/")}")`}}>
               <h3>
                 {"Curs de limba engleză – "}<strong>{"JOIN US FOR ENGLISH"}</strong>
               </h3>

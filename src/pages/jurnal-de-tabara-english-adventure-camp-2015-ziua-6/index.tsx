@@ -1,3 +1,4 @@
+import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
@@ -119,11 +120,11 @@ export default function Page() {
                             <div>
                               <div>
                                 <p>
-                                  <img decoding={"async"} alt={"tabara_poiana_brasov_atgr_oldline-0022-150x150"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0022-150x150.jpg 150w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0022-150x150-146x146.jpg 146w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0022-150x150-50x50.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0022-150x150-80x80.jpg 80w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0022-150x150-75x75.jpg 75w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0022-150x150-85x85.jpg 85w"} sizes={"(max-width:767px) 150px, 150px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0022-150x150.jpg"} />
+                                  <img decoding={"async"} alt={"tabara_poiana_brasov_atgr_oldline-0022-150x150"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0022-150x150.jpg"} className="article-photo" />
                                   {"Am mers pe jos până la telecabina și privind în sus, către masivul Postăvaru, unii dintre noi s-au simțit intimididati, iar alții mai curajoși că niciodată. În telecabina ni s-a povestit despre diferența de presiune de la diferite înălțimi și cum modificarea rapidă a acesteia ne provoacă acea senzație de urechi înfundate, am văzut de sus lacul de acumulare și am învățat despre importantă distribuției grupului în telecabina atunci când această urmează să ajungă la stația de sus. Odată ajunși, ne-am separat pe echipe și conduși de câte un ghid, am pornit înapoi către poalele muntelui. Priveliștea este grozavă, așa că nu ne-am putut abține și ne-am oprit de câteva ori să facem poze. Până jos am făcut câteva pauze pentru a bea apă și a ne odihni. Drumetia a durat între jur de 2 ore, în funcție de componentă fiecărei echipe. Cei mai mici dintre noi au obosit mai repede, dar toată lumea a dus la bun sfârșit aventură."}
                                 </p>
                                 <p>
-                                  <img decoding={"async"} alt={"tabara_poiana_brasov_atgr_oldline-0095-150x150"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0095-150x150.jpg 150w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0095-150x150-146x146.jpg 146w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0095-150x150-50x50.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0095-150x150-80x80.jpg 80w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0095-150x150-75x75.jpg 75w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0095-150x150-85x85.jpg 85w"} sizes={"(max-width:767px) 150px, 150px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0095-150x150.jpg"} />
+                                  <img decoding={"async"} alt={"tabara_poiana_brasov_atgr_oldline-0095-150x150"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0095-150x150.jpg"} className="article-photo" />
                                   {"Ajunși înapoi la hotel, am înfulecat cu poftă, iar la 15.10 a început ultimul set de "}
                                   <a href={"/cursuri-de-limba-engleza-pentru-copii-si-adolescenti/"} target={"_blank"}>
                                     {"lecții de limba engleză."}
@@ -131,7 +132,7 @@ export default function Page() {
                                   {" Pe lângă programul normal, copiii au avut parte de o nouă provocare: crearea unei scurte scenete în care să folosească anumite cuvinte sau expresii, precum „foc de tabăra”, „piscină”, „frumusețe mică” etc. Ultimul curs cu profesorii de engleză a fost emoționant pentru toată lumea fiindcă a fost urmat de o ceremonie de premiere în cadrul căreia toți copiii au primit diplome de merit pentru eforturile depuse în timpul acestor cursuri toată săptămâna. În plus, le-au rămas o mulțime de materiale care să le aducă aminte de toate cele învățate: jurnale de tabăra, desene și colaje, precum și o mulțime de poze."}
                                 </p>
                                 <p>
-                                  <img decoding={"async"} alt={"tabara_poiana_brasov_atgr_oldline-0297-150x150"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0297-150x150.jpg 150w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0297-150x150-146x146.jpg 146w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0297-150x150-50x50.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0297-150x150-80x80.jpg 80w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0297-150x150-75x75.jpg 75w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0297-150x150-85x85.jpg 85w"} sizes={"(max-width:767px) 150px, 150px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0297-150x150.jpg"} />
+                                  <img decoding={"async"} alt={"tabara_poiana_brasov_atgr_oldline-0297-150x150"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0297-150x150.jpg"} className="article-photo" />
                                   {"Activitatea de seară a fost tare distractivă. Fiecare echipa a avut ocazia să prezinte pozele făcute în ziua a patra în cadrul provocării de "}
                                   <a href={"https://luca-photography.blogspot.ro/2011/08/10-reguli-de-compozitie-in-fotografie.html"} target={"_blank"}>
                                     {"compoziție fotografică"}
@@ -139,7 +140,7 @@ export default function Page() {
                                   {", precum și scenetele pregătite. În râsetele și aplauzele publicului am vizionat fotografii cu tematici precum: „Viață la țară”, „Banană”, „Serviți, va rog”, „La vânătoare”, „Animale sălbatice”, „Sunt un copil normal” și altele. Felicitări tuturor pentru imaginație, creativitate și muncă în echipa! Apoi am trecut la scenete. Unii au fost mai încrezători, alții mai timizi, dar susținere a existat pentru toată lumea. Un mesaj s-a repetat de mai multe ori: „ce bine ne-am distrat în tabăra!”, iar scenetă ghizilor, care a sintetizat rolurile fiecăruia în tabăra, a făcut deliciul întregii seri. Felicitări!"}
                                 </p>
                                 <p>
-                                  <img decoding={"async"} alt={"tabara_poiana_brasov_atgr_oldline-0324-150x150"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0324-150x150.jpg 150w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0324-150x150-146x146.jpg 146w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0324-150x150-50x50.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0324-150x150-80x80.jpg 80w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0324-150x150-75x75.jpg 75w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0324-150x150-85x85.jpg 85w"} sizes={"(max-width:767px) 150px, 150px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0324-150x150.jpg"} />
+                                  <img decoding={"async"} alt={"tabara_poiana_brasov_atgr_oldline-0324-150x150"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0324-150x150.jpg"} className="article-photo" />
                                   {"Am avut câteva minute să fugim în camere să ne îmbrăcăm mai gros pentru un alt moment mult așteptat: focul de tabăra. Pe fundalul flăcărilor din ce în ce mai mari, ghizii ne-au încântat cu câteva cântece la chitară, iar noi ne-am alăturat imediat. Câțiva colegi mai curajoși chiar au trecut „pe scenă” și au cântat la chitară și voce. Bravo, Karina! Ne-ai impresionat pe toți! Pe la ora 11.00 focul s-a domolit și înainte să se stîngă complet, copiii s-au retras la culcare."}
                                 </p>
                               </div>
@@ -318,7 +319,7 @@ export default function Page() {
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-7/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-ENGLISH-ADVENTURE-CAMP-Ziua-7.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-7/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 7"}
             </h3>
@@ -339,7 +340,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-5/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-ENGLISH-ADVENTURE-CAMP-Ziua-5.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-5/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 5"}
             </h3>
@@ -360,7 +361,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-4/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-English-Adventure-Camp-2015-Ziua-4.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-4/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 4"}
             </h3>
@@ -381,7 +382,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-3/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-English-Adventure-Camp-2015-Ziua-3.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-3/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 3"}
             </h3>
@@ -402,7 +403,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-2/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-English-Adventure-Camp-2015-Ziua-2.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-2/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 2"}
             </h3>
@@ -423,7 +424,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-1/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-English-Adventure-Camp-2015-Ziua-1.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-1/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 1"}
             </h3>

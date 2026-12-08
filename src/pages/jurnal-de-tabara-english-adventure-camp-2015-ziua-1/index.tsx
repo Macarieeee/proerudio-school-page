@@ -1,3 +1,4 @@
+import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
@@ -123,7 +124,7 @@ export default function Page() {
                                   {"La ora 19.50 ne-am aliniat pe terenul din față, fiecare în echipa lui, am intrat pe rând la masă, în șir indian, câte două echipe. Încă sentimentul de apartenența nu este consolidat și sunt câțiva nemulțumiți care doresc să stea la masă cu prietenii de acasă, dar regulile sunt reguli și fiecare a stat cu echipa. Am mâncat copănele de pui pregătite la cuptor cu orez și salată asortată, iar la desert o prăjiturică de casă."}
                                 </p>
                                 <p>
-                                  <img decoding={"async"} alt={"tabara_poiana_brasov_atgr_oldline-0148-150x150"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0148-150x150.jpg 150w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0148-150x150-146x146.jpg 146w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0148-150x150-50x50.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0148-150x150-80x80.jpg 80w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0148-150x150-75x75.jpg 75w, https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0148-150x150-85x85.jpg 85w"} sizes={"(max-width:767px) 150px, 150px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0148-150x150.jpg"} />
+                                  <img decoding={"async"} alt={"tabara_poiana_brasov_atgr_oldline-0148-150x150"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/tabara_poiana_brasov_atgr_oldline-0148-150x150.jpg"} className="article-photo" />
                                   {"După masă am continuat activitatea pe echipe: confecționarea steagului. Sub îndrumarea unui ghid, fiecare copil a contribuit la crearea poveștii din spatele desenelor de pe "}
                                   <a href={"https://en.wikipedia.org/wiki/Flag"} target={"_blank"}>
                                     {"steag"}
@@ -314,7 +315,7 @@ export default function Page() {
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-7/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-ENGLISH-ADVENTURE-CAMP-Ziua-7.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-7/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 7"}
             </h3>
@@ -335,7 +336,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-6/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-ENGLISH-ADVENTURE-CAMP-Ziua-6.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-6/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 6"}
             </h3>
@@ -356,7 +357,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-5/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-ENGLISH-ADVENTURE-CAMP-Ziua-5.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-5/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 5"}
             </h3>
@@ -377,7 +378,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-4/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-English-Adventure-Camp-2015-Ziua-4.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-4/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 4"}
             </h3>
@@ -398,7 +399,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-3/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-English-Adventure-Camp-2015-Ziua-3.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-3/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 3"}
             </h3>
@@ -419,7 +420,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-2/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-English-Adventure-Camp-2015-Ziua-2.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-2/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 2"}
             </h3>

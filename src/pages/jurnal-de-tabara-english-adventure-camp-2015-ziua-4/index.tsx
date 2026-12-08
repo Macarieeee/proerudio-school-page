@@ -1,3 +1,4 @@
+import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
@@ -121,7 +122,7 @@ export default function Page() {
                                   {"Coordonarea și acuratețea, puterea de concentrare și lucrul în echipă, toate acestea ne vor fi puse la încercare. Ne-am aliniat, ca de obicei, pe echipe și am fost repartizați pe diferite stații. Au fost două stații pentru tirul cu arcul, unde am fost instruiți de un ghid în privința tehnicii de tragere, dar mai ales referitor la regulile de siguranță. Pe rând, am venit în fața țintei și am avut ocazia să exersăm, apoi să tragem trei săgeți pentru a strânge puncte. Restul echipei a așteptat cuminte în spatele zonei de ‘foc’."}
                                 </p>
                                 <p>
-                                  <img decoding={"async"} alt={"English-Adventure-Camp-2015-Ziua-4_043-150x150"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/English-Adventure-Camp-2015-Ziua-4_043-150x150.jpg 150w, https://www.proerudio.ro/wp-content/uploads/2016/01/English-Adventure-Camp-2015-Ziua-4_043-150x150-146x146.jpg 146w, https://www.proerudio.ro/wp-content/uploads/2016/01/English-Adventure-Camp-2015-Ziua-4_043-150x150-50x50.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/English-Adventure-Camp-2015-Ziua-4_043-150x150-80x80.jpg 80w, https://www.proerudio.ro/wp-content/uploads/2016/01/English-Adventure-Camp-2015-Ziua-4_043-150x150-75x75.jpg 75w, https://www.proerudio.ro/wp-content/uploads/2016/01/English-Adventure-Camp-2015-Ziua-4_043-150x150-85x85.jpg 85w"} sizes={"(max-width:767px) 150px, 150px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/English-Adventure-Camp-2015-Ziua-4_043-150x150.jpg"} />
+                                  <img decoding={"async"} alt={"English-Adventure-Camp-2015-Ziua-4_043-150x150"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/English-Adventure-Camp-2015-Ziua-4_043-150x150.jpg"} className="article-photo" />
                                   {"La stațiile de tragere cu "}
                                   <a href={"https://en.wikipedia.org/wiki/Blowgun"} target={"_blank"}>
                                     {"blowgun"}
@@ -136,7 +137,7 @@ export default function Page() {
                                   {" printr-un joc: Castelul. O echipa apăra castelul (un turnuleț format din 7 pietre suprapuse), iar o echipa încerca să-l distrugă. Armă disponibilă: o minge. După prima lovitură trimisă de atacatori, echipa apărătorilor trebuie să scoată adversarii din joc prin a-i atinge cu mingea. Coordonarea este cuvânt de ordine, iar noi ne-am străduit să profităm de încă o șansă pentru a câștigă puncte."}
                                 </p>
                                 <p>
-                                  <img decoding={"async"} alt={"English-Adventure-Camp-2015-Ziua-4_072-150x150"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/English-Adventure-Camp-2015-Ziua-4_072-150x150.jpg 150w, https://www.proerudio.ro/wp-content/uploads/2016/01/English-Adventure-Camp-2015-Ziua-4_072-150x150-146x146.jpg 146w, https://www.proerudio.ro/wp-content/uploads/2016/01/English-Adventure-Camp-2015-Ziua-4_072-150x150-50x50.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/English-Adventure-Camp-2015-Ziua-4_072-150x150-80x80.jpg 80w, https://www.proerudio.ro/wp-content/uploads/2016/01/English-Adventure-Camp-2015-Ziua-4_072-150x150-75x75.jpg 75w, https://www.proerudio.ro/wp-content/uploads/2016/01/English-Adventure-Camp-2015-Ziua-4_072-150x150-85x85.jpg 85w"} sizes={"(max-width:767px) 150px, 150px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/English-Adventure-Camp-2015-Ziua-4_072-150x150.jpg"} />
+                                  <img decoding={"async"} alt={"English-Adventure-Camp-2015-Ziua-4_072-150x150"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/English-Adventure-Camp-2015-Ziua-4_072-150x150.jpg"} className="article-photo" />
                                   {"După ce fiecare echipa a trecut pe la fiecare stație, a urmat o nouă provocare: un concurs de compoziție fotografică. Am tras bilete cu tot felul de teme și ne-am pus pe pozat. La prânz ni s-a servit ciorbă de pui, apoi piept de pui, cartofi copți și o nectarină. La"}
                                   <a href={"/cursuri-de-limba-engleza-pentru-copii-si-adolescenti/"} target={"_blank"}>
                                     {" cursurile de engleză"}
@@ -323,7 +324,7 @@ export default function Page() {
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-7/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-ENGLISH-ADVENTURE-CAMP-Ziua-7.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-7/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 7"}
             </h3>
@@ -344,7 +345,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-6/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-ENGLISH-ADVENTURE-CAMP-Ziua-6.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-6/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 6"}
             </h3>
@@ -365,7 +366,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-5/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-ENGLISH-ADVENTURE-CAMP-Ziua-5.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-5/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 5"}
             </h3>
@@ -386,7 +387,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-3/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-English-Adventure-Camp-2015-Ziua-3.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-3/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 3"}
             </h3>
@@ -407,7 +408,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-2/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-English-Adventure-Camp-2015-Ziua-2.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-2/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 2"}
             </h3>
@@ -428,7 +429,7 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-1/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnal-de-tabara-English-Adventure-Camp-2015-Ziua-1.jpg\")"}}>
+          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-1/")}")`}}>
             <h3>
               {"Jurnal de tabara English Adventure Camp 2015 – Ziua 1"}
             </h3>

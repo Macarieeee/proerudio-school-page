@@ -1,3 +1,4 @@
+import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 import image0 from "@/assets/about-classroom.jpg";
 
@@ -310,7 +311,7 @@ export default function Page() {
                               <h4>
                                 <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/be-dramatic-copii-9-12-ani/"}>
                                   <span>
-                                    <img decoding={"async"} alt={"dramatic-brut"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/dramatic-brut.jpg 870w, https://www.proerudio.ro/wp-content/uploads/2016/01/dramatic-brut-300x157.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2016/01/dramatic-brut-768x401.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2016/01/dramatic-brut-260x136.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2016/01/dramatic-brut-50x26.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/dramatic-brut-144x75.jpg 144w"} sizes={"(max-width:767px) 480px, (max-width:870px) 100vw, 870px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/dramatic-brut.jpg"} />
+                                    <img decoding={"async"} alt={"dramatic-brut"} src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/be-dramatic-copii-9-12-ani/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/dramatic-brut.jpg"} />
                                   </span>
                                 </a>
                               </h4>
@@ -352,7 +353,7 @@ export default function Page() {
                               <h4>
                                 <span>
                                   <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-through-songs-copii-9-12-ani/"}>
-                                    <img decoding={"async"} alt={"music-brut"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/music-brut.jpg 870w, https://www.proerudio.ro/wp-content/uploads/2016/01/music-brut-300x157.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2016/01/music-brut-768x401.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2016/01/music-brut-260x136.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2016/01/music-brut-50x26.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/music-brut-144x75.jpg 144w"} sizes={"(max-width:767px) 480px, (max-width:870px) 100vw, 870px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/music-brut.jpg"} />
+                                    <img decoding={"async"} alt={"music-brut"} src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-through-songs-copii-9-12-ani/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/music-brut.jpg"} />
                                   </a>
                                 </span>
                               </h4>
@@ -398,7 +399,7 @@ export default function Page() {
                           <div>
                             <div className={"related-content-grid"} id={"card-grid-0"}>
                               <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/puppet-theatre-copii-4-6-ani/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/puppet-theatre-6-8-ani.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/puppet-theatre-copii-4-6-ani/")}")`}}>
                                   <h3>
                                     <strong>{"Puppet Theatre"}</strong>{" – Copii 6 - 8 ani"}
                                   </h3>
@@ -419,7 +420,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-4-7-ani/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/story-brut.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-4-7-ani/")}")`}}>
                                   <h3>
                                     <strong>{"Storytime!"}</strong>{" – Copii 4 - 7 ani"}
                                   </h3>
@@ -440,7 +441,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-8-11-ani/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/story-brut.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-8-11-ani/")}")`}}>
                                   <h3>
                                     <strong>{"Storytime!"}</strong>{" – Copii 8 - 11 ani"}
                                   </h3>
@@ -461,7 +462,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/be-dramatic-copii-9-12-ani/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/dramatic-brut-1.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/be-dramatic-copii-9-12-ani/")}")`}}>
                                   <h3>
                                     <strong>{"Be DRAMAtic!"}</strong>{" – Copii 9 - 12 ani"}
                                   </h3>
@@ -482,7 +483,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-through-songs-copii-9-12-ani/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-vara-de-limba-engleza-English-through-Songs.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-through-songs-copii-9-12-ani/")}")`}}>
                                   <h3>
                                     <strong>{"English through Songs"}</strong>{" Copii 9 - 12 ani"}
                                   </h3>
@@ -503,7 +504,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-over-a-glass-of-lemonade-copii-13-18-ani/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2019/05/find-your-voice-1024x536.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-over-a-glass-of-lemonade-copii-13-18-ani/")}")`}}>
                                   <h3>
                                     <strong>{"Find Your Voice"}</strong>{" – Copii 13 - 18 ani"}
                                   </h3>
@@ -524,7 +525,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/cinematics-copii-13-18-ani/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-vara-de-limba-engleza-Cinematics.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/cinematics-copii-13-18-ani/")}")`}}>
                                   <h3>
                                     <strong>{"Cinematics"}</strong>{" – Copii 13 - 18 ani"}
                                   </h3>
@@ -545,7 +546,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/british-games-cursuri-intensive-de-vara/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2016/05/british-games.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/british-games-cursuri-intensive-de-vara/")}")`}}>
                                   <h3>
                                     <strong>{"British Games"}</strong>{" – cursuri intensive de vară"}
                                   </h3>
@@ -566,7 +567,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/animal-kingdom/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2020/05/Animal-Kingdom.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/animal-kingdom/")}")`}}>
                                   <h3>
                                     <strong>{"Animal Kingdom"}</strong>
                                   </h3>
@@ -587,7 +588,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/dig-into-reading/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2023/05/Curs-dig-into-reading-1024x536.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/dig-into-reading/")}")`}}>
                                   <h3>
                                     <strong>{"Dig into Reading"}</strong>
                                   </h3>
@@ -608,7 +609,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words-2/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2026/05/A-World-of-Words-9-12-ani-1024x536.png\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words-2/")}")`}}>
                                   <h3>
                                     <strong>{"A World Of Words"}</strong>{" 2"}
                                   </h3>
@@ -629,7 +630,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/head-for-exams-copii-13-18-ani/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2021/10/Cursuri-de-vara-in-limba-engleza-Engleza-pentru-examene-Head-for-Exams.webp\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/head-for-exams-copii-13-18-ani/")}")`}}>
                                   <h3>
                                     <strong>{"Head for Exams"}</strong>{" – Copii 13 - 18 ani"}
                                   </h3>
@@ -650,7 +651,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/be-your-own-kind-of-beautiful/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2020/05/Be-your-own-kind-of-beautiful.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/be-your-own-kind-of-beautiful/")}")`}}>
                                   <h3>
                                     {"Be your own kind of beautiful!"}
                                   </h3>
@@ -671,7 +672,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/love-gaming-learn-english/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2020/05/LOVE-GAMING-Learn-English.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/love-gaming-learn-english/")}")`}}>
                                   <h3>
                                     {"LOVE GAMING? Learn English!"}
                                   </h3>
@@ -692,7 +693,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/english-summer-courses/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2018/04/English-Summer-Courses-1024x536.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/english-summer-courses/")}")`}}>
                                   <h3>
                                     {"English Summer Courses"}
                                   </h3>
@@ -713,7 +714,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/tomorrows-leaders/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2020/05/Tomorrows-Leaders.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/tomorrows-leaders/")}")`}}>
                                   <h3>
                                     {"Tomorrow’s Leaders"}
                                   </h3>
@@ -734,7 +735,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/summer-school-perfect-fit/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2021/05/Summer-school-perfect-fit.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/summer-school-perfect-fit/")}")`}}>
                                   <h3>
                                     <strong>{"Summer School PERFECT FIT"}</strong>
                                   </h3>
@@ -755,7 +756,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/happy-confident-me/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2023/05/happy-confident-me-1024x536.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/happy-confident-me/")}")`}}>
                                   <h3>
                                     {"Happy Confident Me"}
                                   </h3>
@@ -776,7 +777,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2026/05/A-World-of-Words-6-8-ani-1024x537.png\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words/")}")`}}>
                                   <h3>
                                     <strong>{"A World Of Words"}</strong>
                                   </h3>
@@ -797,7 +798,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-summer-boost/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2026/05/English-Summer-Boost-Pregatire-Cambridge-ProErudio-3.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-summer-boost/")}")`}}>
                                   <h3>
                                     {"ENGLISH SUMMER BOOST – Pregătire pentru examenele Cambridge"}
                                   </h3>
@@ -818,7 +819,7 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/calatorie-in-pasi-de-dans/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": "url(\"https://www.proerudio.ro/wp-content/uploads/2026/06/Curs-de-Vara-ProErudio-Dans-1024x576.jpg\")"}}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/calatorie-in-pasi-de-dans/")}")`}}>
                                   <h3>
                                     {"Călătorie în jurul lumii în pași de dans!"}
                                   </h3>

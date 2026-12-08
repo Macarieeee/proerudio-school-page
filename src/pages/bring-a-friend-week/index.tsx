@@ -1,3 +1,4 @@
+import EventWelcome from '@/components/EventWelcome';
 import heroImage from '@/assets/bring-a-friend-week.jpg';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
@@ -42,13 +43,9 @@ export default function Page() {
                               </div>
                             </figure>
 
-<section className="event-welcome">
-<h2>
-                                <span>
-                                  {"Bring a friend week"}
-                                  <br />
-                                </span>
-                              </h2>
+<EventWelcome event="bring-a-friend-week" />
+<section className="event-section" id="event-content">
+
 <h3>
                                 {"Prietenii prietenilor noștri sunt și prietenii noștri"}
                               </h3>

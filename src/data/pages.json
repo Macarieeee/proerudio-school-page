@@ -388,19 +388,19 @@
   },
   {
     "id": 703,
-    "slug": "galerii-foto",
-    "path": "/galerii-foto/",
-    "url": "https://www.proerudio.ro/galerii-foto/",
+    "slug": "file-de-poveste",
+    "path": "/file-de-poveste/",
+    "url": "https://www.proerudio.ro/file-de-poveste/",
     "type": "page",
-    "title": "Galerii foto",
+    "title": "File de poveste",
     "excerpt": "[vc_row container=”no”][vc_column][vc_basic_grid post_type=”post” max_items=”-1″ show_filter=”yes” element_width=”3″ orderby=”modified” order=”ASC” filter_color=”green” filter_size=”xs” item=”722″ filter_source=”category” grid_id=”vc_gid:1673112711872-350c462c-2007-1″ taxonomies=”80″][vc_basic_grid post_type=”page” max_items=”-1″ show_filter=”yes” element_width=”3″ orderby=”ID” filter_color=”green” filter_size=”xs” item=”722″ filter_source=”post_tag” grid_id=”vc_gid:1673112711873-9f1692d0-6e18-9″ taxonomies=”80″][/vc_column][/vc_row]",
     "date": "2016-01-13T19:58:13",
-    "image": "https://www.proerudio.ro/wp-content/uploads/2016/01/Galerie-Foto.jpg",
+    "image": "",
     "description": "Galeria foto contine imagini de la activitatile Pro Erudio. Imagini de la cursurile de limba engleza sau arte, teatru si dezvoltare personala",
     "categories": [],
     "tags": [],
     "author": 2,
-    "seoTitle": "Galerii foto - Pro Erudio - School of English",
+    "seoTitle": "File de poveste - Pro Erudio - School of English",
     "folder": "galerii-foto"
   },
   {
@@ -412,7 +412,7 @@
     "title": "Articole Pro Erudio",
     "excerpt": "[vc_row][vc_column][vc_column_text css=”.vc_custom_1441727250038{padding-top: 40px!important;padding-bottom: 40px!important;}”] Articole Pro Erudio [/vc_column_text][vc_basic_grid post_type=”post” max_items=”” element_width=”3″ item=”722″ css=”” grid_id=”vc_gid:1772450967306-ce51a95d6e5758fee242ac04f56be5c7-8″ taxonomies=”83″][/vc_column][/vc_row]",
     "date": "2016-01-13T19:59:28",
-    "image": "https://www.proerudio.ro/wp-content/uploads/2016/01/Articole.jpg",
+    "image": "",
     "description": "Articolele Pro Erudio sunt scrise pe baza unor cercetari - research-uri facute international. Cumuleaza concluziile cercetatorilor si aplicatiile din experienta noastra",
     "categories": [],
     "tags": [],
@@ -1351,8 +1351,8 @@
   {
     "id": 12081,
     "slug": "halloween-party",
-    "path": "/halloween-party/",
-    "url": "https://www.proerudio.ro/halloween-party/",
+    "path": "/evenimente/halloween-party/",
+    "url": "https://www.proerudio.ro/evenimente/halloween-party/",
     "type": "page",
     "title": "Halloween Party",
     "excerpt": "[vc_row container=”no”][vc_column][vc_single_image source=”featured_image” img_size=”full”][vc_column_text css=””] NO TRICKS! JUST TREATS! @ Pro Erudio [/vc_column_text][vc_column_text css=””] Join us for a Spooktacular HALLOWEEN Costume Party!* Te invităm la cea […]",
@@ -1368,8 +1368,8 @@
   {
     "id": 11069,
     "slug": "bring-a-friend-week",
-    "path": "/bring-a-friend-week/",
-    "url": "https://www.proerudio.ro/bring-a-friend-week/",
+    "path": "/evenimente/bring-a-friend-week/",
+    "url": "https://www.proerudio.ro/evenimente/bring-a-friend-week/",
     "type": "page",
     "title": "Bring a friend week",
     "excerpt": "[vc_row container=”no”][vc_column][vc_single_image source=”featured_image” img_size=”full”][vc_column_text] Bring a friend week [/vc_column_text][vc_column_text] [/vc_column_text][vc_column_text] Prietenii prietenilor noștri sunt și prietenii noștri Ai prieteni care vor să ne cunoască? Minunat! În […]",
@@ -1385,8 +1385,8 @@
   {
     "id": 9781,
     "slug": "atelierul-lui-mos-craciun",
-    "path": "/atelierul-lui-mos-craciun/",
-    "url": "https://www.proerudio.ro/atelierul-lui-mos-craciun/",
+    "path": "/evenimente/atelierul-lui-mos-craciun/",
+    "url": "https://www.proerudio.ro/evenimente/atelierul-lui-mos-craciun/",
     "type": "post",
     "title": "Atelierul lui Moș Crăciun",
     "excerpt": "[vc_row][vc_column][vc_column_text]Sezonul sărbătorilor se apropie cu pași grăbiți. Așa cum v-am obișnuit, luna decembrie este luna cadourilor și la Pro Erudio. Astfel, îi invităm pe copilași sâmbătă, 9 […]",
@@ -1404,8 +1404,8 @@
   {
     "id": 8538,
     "slug": "simulare-cambridge-english-exams",
-    "path": "/simulare-cambridge-english-exams/",
-    "url": "https://www.proerudio.ro/simulare-cambridge-english-exams/",
+    "path": "/evenimente/simulare-cambridge-english-exams/",
+    "url": "https://www.proerudio.ro/evenimente/simulare-cambridge-english-exams/",
     "type": "page",
     "title": "Simulare Cambridge English Exams",
     "excerpt": "[vc_row container=”no”][vc_column][vc_single_image source=”featured_image” img_size=”full” alignment=”center”][vc_column_text] KEEP CALM AND GET READY FOR MOCK CAMBRIDGE ENGLISH EXAMS [/vc_column_text][vc_column_text css=”.vc_custom_1456134375463{padding-top: 20px!important;}”] [/vc_column_text][vc_column_text css=”.vc_custom_1456132082467{padding-top: 10px!important;padding-right: 20px!important;padding-bottom: 10px […]",
@@ -1438,8 +1438,8 @@
   {
     "id": 456,
     "slug": "playday-pro-erudio",
-    "path": "/playday-pro-erudio/",
-    "url": "https://www.proerudio.ro/playday-pro-erudio/",
+    "path": "/evenimente/playday-pro-erudio/",
+    "url": "https://www.proerudio.ro/evenimente/playday-pro-erudio/",
     "type": "page",
     "title": "Playday @ Pro Erudio",
     "excerpt": "[vc_row container=”no”][vc_column][vc_row_inner][vc_column_inner][vc_single_image image=”457″ img_size=”full”][vc_column_text] PLAYDAY @ Pro Erudio [/vc_column_text][vc_column_text] [/vc_column_text][/vc_column_inner][/vc_row_inner][vc_column_text] ste vacanță, dumneavoastră sunteți încă la serviciu și aveți impresia că timpul nu va permite să vă […]",
@@ -1451,25 +1451,6 @@
     "author": 2,
     "seoTitle": "Playday @ Pro Erudio - Pro Erudio - School of English",
     "folder": "playday-pro-erudio"
-  },
-  {
-    "id": 151,
-    "slug": "tabere",
-    "path": "/tabere/",
-    "url": "https://www.proerudio.ro/tabere/",
-    "type": "page",
-    "title": "Tabere",
-    "excerpt": "[vc_row container=”no”][vc_column][vc_row_inner][vc_column_inner][vc_basic_grid post_type=”page” max_items=”10″ item=”722″ initial_loading_animation=”none” grid_id=”vc_gid:1530090238801-1d337ef8-5742-3″ taxonomies=”70″][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row]",
-    "date": "2016-01-12T15:49:02",
-    "image": "",
-    "description": "[vc_row container=”no”][vc_column][vc_row_inner][vc_column_inner][vc_basic_grid post_type=”page” max_items=”10″ item=”722″ initial_loading_animation=”none” grid_id=”vc_gid:1530090238801-1d337ef8-5742-3″ taxonomies=”70″][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row]",
-    "categories": [
-      70
-    ],
-    "tags": [],
-    "author": 2,
-    "seoTitle": "Pro Erudio - Cursuri Premium de Limba Engleză pentru Copii și Adolescenți",
-    "folder": "tabere"
   },
   {
     "id": 157,
@@ -1506,28 +1487,6 @@
     "author": 2,
     "seoTitle": "Cine suntem - Pro Erudio - School of English",
     "folder": "cine-suntem"
-  },
-  {
-    "id": 438,
-    "slug": "tabara-de-limba-engleza-si-aventura-in-romania",
-    "path": "/tabere/tabara-de-limba-engleza-si-aventura-in-romania/",
-    "url": "https://www.proerudio.ro/tabere/tabara-de-limba-engleza-si-aventura-in-romania/",
-    "type": "page",
-    "title": "Tabără de limba engleză și aventură în România",
-    "excerpt": "[vc_row container=”no”][vc_column][vc_single_image source=”featured_image” img_size=”full”][vc_column_text] [/vc_column_text][vc_column_text] Tabăra de limba engleză și aventură English Explorers Camp 9 – 14 iulie 2023 16 – 21 iulie 2023 Poiana Mărului, Județul […]",
-    "date": "2016-01-13T13:56:56",
-    "image": "https://www.proerudio.ro/wp-content/uploads/2023/01/Tabara-poiana-marului.jpg",
-    "description": "9-14 iulie, 16-21 iulie 2023 Pro Erudio organizează taberele de engleză English Explorers Camp la Cheia. 7 zile de limba engleză și aventură.",
-    "categories": [
-      70,
-      73
-    ],
-    "tags": [
-      74
-    ],
-    "author": 2,
-    "seoTitle": "Pro Erudio - Cursuri Premium de Limba Engleză pentru Copii și Adolescenți",
-    "folder": "tabara-de-limba-engleza-si-aventura-in-romania"
   },
   {
     "id": 8601,
