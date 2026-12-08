@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Award, BookOpen, TrendingUp, Users } from "lucide-react";
 
-const CoursesSection = () => {
+const CoursesSection = ({ englishlandHref }: { englishlandHref?: string }) => {
   const courses = [
     {
       icon: BookOpen,
@@ -81,7 +81,7 @@ const CoursesSection = () => {
                 ))}
               </ul>
               <Button asChild className="w-full bg-primary hover:bg-primary/90" size="lg">
-                <Link to={course.href}>Detalii curs</Link>
+                <Link to={index === 0 && englishlandHref ? englishlandHref : course.href}>Detalii curs</Link>
               </Button>
             </div>
           ))}

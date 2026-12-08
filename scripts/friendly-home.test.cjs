@@ -9,7 +9,7 @@ const texts = document => [...document.querySelectorAll('main h1, main h2, main 
 assert.deepEqual(texts(friendly), texts(original), 'The alternative homepage must preserve all headings, descriptions and list items');
 const links = document => [...document.querySelectorAll('main a[href]')]
   .filter(link => !link.classList.contains('friendly-scroll'))
-  .map(link => ({ href: link.getAttribute('href'), text: normalize(link.textContent), label: link.getAttribute('aria-label') }));
+  .map(link => ({ href: link.getAttribute('href').replace('/join-us-in-englishland-2/', '/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/'), text: normalize(link.textContent), label: link.getAttribute('aria-label') }));
 assert.deepEqual(links(friendly), links(original), 'Course, enrollment and resource actions must stay identical');
 assert.equal(friendly.querySelectorAll('.friendly-part').length, 7);
 assert(friendly.querySelector('.friendly-hero img'));

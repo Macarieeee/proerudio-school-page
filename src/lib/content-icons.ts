@@ -25,7 +25,7 @@ export function contentTopic(folder: string, isProfile = false): { icon: LucideI
   if (/conversatie|speak-up|lemonade/.test(folder)) return { icon: MessageCircle, theme: 'teal', label: 'Conversație în limba engleză' };
   if (/sah|gam|jocul|funny/.test(folder)) return { icon: Puzzle, theme: 'teal', label: 'Învățare prin joacă' };
   if (/vara|summer|playday/.test(folder)) return { icon: Sun, theme: 'teal', label: 'Experiențe de vacanță' };
-  if (/curs|francais|deutsch|spaniola|japonia/.test(folder)) return { icon: Languages, theme: 'blue', label: 'Cursuri Pro Erudio' };
+  if (/curs|englishland|francais|deutsch|spaniola|japonia/.test(folder)) return { icon: Languages, theme: 'blue', label: 'Cursuri Pro Erudio' };
   return { icon: BookOpen, theme: 'blue', label: 'Idei și povești Pro Erudio' };
 }
 

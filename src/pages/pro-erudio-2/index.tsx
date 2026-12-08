@@ -44,7 +44,7 @@ export default function FriendlyHome() {
     <main ref={content} className="pt-[var(--site-header-height,88px)]">
       <FriendlyHero />
       <div className="friendly-stats"><StatsSection /></div>
-      <div id="friendly-courses" className="friendly-part friendly-courses"><CoursesSection /></div>
+      <div id="friendly-courses" className="friendly-part friendly-courses"><CoursesSection englishlandHref="/join-us-in-englishland-2/" /></div>
       <div className="friendly-part friendly-advantages"><WhyChooseSection /></div>
       <div className="friendly-part friendly-gold"><AboutUsSection /></div>
       <div className="friendly-part friendly-life"><PersonalDevelopmentSection /></div>

@@ -1,0 +1,8 @@
+import OriginalCourse from '@/pages/curs-de-limba-engleza-join-us-in-englishland';
+import '@/styles/friendly-home.css';
+import '@/styles/friendly-course.css';
+
+/** Shared course content keeps both presentations in sync. */
+export default function FriendlyEnglishland() {
+  return <div className="friendly-home friendly-course"><OriginalCourse /></div>;
+}
