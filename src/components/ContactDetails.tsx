@@ -1,3 +1,4 @@
+import FriendlyDoodles from '@/components/FriendlyDoodles';
 import { ArrowUpRight, Clock3, Globe, Mail, MapPin, MessageSquare, Phone, UsersRound, Video } from 'lucide-react';
 import '@/styles/contact-page.css';
 
@@ -24,8 +25,19 @@ const locations = [
   },
 ];
 
-export default function ContactDetails() {
+export function ContactActions() {
+  return <>
+      <p>Găsește mai jos datele de contact, programul secretariatului și informațiile despre cele două sedii Pro Erudio.</p>
+      <div className="flex flex-wrap gap-3">
+        <a className="contact-primary-action" href="mailto:office@proerudio.ro"><Mail aria-hidden="true" /> Scrie-ne un email <ArrowUpRight aria-hidden="true" /></a>
+        <a className="contact-primary-action" href="https://wa.me/40724527838" target="_blank" rel="noopener noreferrer"><MessageSquare aria-hidden="true" /> Contactează-ne pe WhatsApp <ArrowUpRight aria-hidden="true" /></a>
+      </div>
+  </>;
+}
+
+export default function ContactDetails({ showIntro = true }: { showIntro?: boolean }) {
   return <article className="page-content contact-page min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10">
+    {showIntro && <>
     <section className="mobile-page-intro mobile-page-intro-no-image" aria-label="Contact">
       <h1>Contact</h1>
     </section>
@@ -33,13 +45,9 @@ export default function ContactDetails() {
     <section className="contact-welcome" aria-labelledby="contact-title">
       <span className="contact-eyebrow"><MessageSquare aria-hidden="true" /> Suntem aici pentru tine</span>
       <h2 id="contact-title">Întrebări sau nelămuriri?<br /><span>Hai să vorbim.</span></h2>
-      <p>Găsește mai jos datele de contact, programul secretariatului și informațiile despre cele două sedii Pro Erudio.</p>
-      <div className="flex flex-wrap gap-3">
-        <a className="contact-primary-action" href="mailto:office@proerudio.ro"><Mail aria-hidden="true" /> Scrie-ne un email <ArrowUpRight aria-hidden="true" /></a>
-        <a className="contact-primary-action" href="https://wa.me/40724527838" target="_blank" rel="noopener noreferrer"><MessageSquare aria-hidden="true" /> Contactează-ne pe WhatsApp <ArrowUpRight aria-hidden="true" /></a>
-      </div>
+      <ContactActions />
     </section>
-
+    </>}
     <section className="contact-quick" aria-label="Contact rapid, valabil pentru ambele sedii">
       <div className="contact-phone-list">
       <div className="contact-quick-card">
@@ -61,6 +69,7 @@ export default function ContactDetails() {
     </section>
 
     <div className="contact-practical">
+      {!showIntro && <FriendlyDoodles theme="play" flip />}
 
 
       <section className="contact-parents" aria-labelledby="parents-title">
@@ -80,6 +89,7 @@ export default function ContactDetails() {
     </div>
 
     <section className="contact-section" aria-labelledby="locations-title">
+      {!showIntro && <FriendlyDoodles theme="explore" />}
       <span className="contact-eyebrow">Ne găsești în București</span>
       <h2 id="locations-title">Două sedii. Aceeași pasiune pentru predare.</h2>
       <div className="contact-locations">

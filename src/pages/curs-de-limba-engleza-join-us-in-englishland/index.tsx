@@ -1,9 +1,11 @@
+import FriendlyDoodles from '@/components/FriendlyDoodles';
+import { Drama, Magnet, BookOpen, Images, Presentation, Headphones, Film } from 'lucide-react';
 import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/curs-de-limba-engleza-join-us-in-englishland.jpeg';
 import ContentPageLayout from '@/components/ContentPageLayout';
 import image1 from "@/assets/about-classroom.jpg";
 
-export default function Page() {
+export default function Page({ friendly = false }: { friendly?: boolean }) {
   return <ContentPageLayout bodyClass="detail-page-body py-16 md:py-20" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground"}>
       <img src={heroImage} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
@@ -67,6 +69,7 @@ export default function Page() {
             {" — pentru copii de 6 - 7 ani."}
           </li>
         </ul>
+        {friendly && <FriendlyDoodles theme="explore" />}
         <h2>
           {"Ce ne propunem?"}
         </h2>
@@ -84,6 +87,7 @@ export default function Page() {
             {"dezvoltarea capacității de a reproduce și de a formula mesaje orale în limba engleză."}
           </li>
         </ul>
+        {friendly && <FriendlyDoodles theme="play" flip />}
         <h2>
           {"Învățăm prin joc, povești și cântece"}
         </h2>
@@ -116,32 +120,33 @@ export default function Page() {
         <p>
           {"Astfel, cei mici învață cuvinte, expresii și propoziții în contexte cu sens, inspirate din viața de zi cu zi sau din lumea imaginației. Limba engleză devine treptat un mijloc firesc de participare la joc și de exprimare."}
         </p>
+        {friendly && <FriendlyDoodles theme="study" />}
         <h2>
           {"Materiale care aduc învățarea la viață"}
         </h2>
         <p>
           {"Pentru a transforma fiecare lecție într-o experiență atractivă, folosim o varietate de materiale didactice, alături de tabla interactivă pe care alegem să o folosim moderat:"}
         </p>
-        <ul>
-          <li>
+        <ul data-materials="">
+          <li><Drama aria-hidden="true" className="hidden material-icon" />
             {"marionete și păpuși;"}
           </li>
-          <li>
+          <li><Magnet aria-hidden="true" className="hidden material-icon" />
             {"forme magnetice;"}
           </li>
-          <li>
+          <li><BookOpen aria-hidden="true" className="hidden material-icon" />
             {"carduri cu povești;"}
           </li>
-          <li>
+          <li><Images aria-hidden="true" className="hidden material-icon" />
             {"cartonașe și imagini tematice de mari dimensiuni;"}
           </li>
-          <li>
+          <li><Presentation aria-hidden="true" className="hidden material-icon" />
             {"postere cu povești ilustrate;"}
           </li>
-          <li>
+          <li><Headphones aria-hidden="true" className="hidden material-icon" />
             {"materiale audio;"}
           </li>
-          <li>
+          <li><Film aria-hidden="true" className="hidden material-icon" />
             {"materiale video cu povești și activități adaptate vârstei."}
           </li>
         </ul>

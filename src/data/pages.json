@@ -4152,5 +4152,22 @@
     "author": 2,
     "seoTitle": "Curs de limba engleza - JOIN US IN ENGLISHLAND - Pro Erudio - School of English",
     "folder": "join-us-in-englishland-2"
+  },
+  {
+    "id": 990003,
+    "slug": "contact-2",
+    "path": "/contact-2/",
+    "url": "https://www.proerudio.ro/contact-2/",
+    "type": "page",
+    "title": "Contact",
+    "excerpt": "",
+    "date": "2016-01-12T15:52:28",
+    "image": "",
+    "description": "",
+    "categories": [],
+    "tags": [],
+    "author": 2,
+    "seoTitle": "Contact - Pro Erudio - School of English",
+    "folder": "contact-2"
   }
 ]

@@ -1,0 +1,143 @@
+﻿.friendly-contact main { background: var(--friendly-cream); }
+.contact-banner {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: center;
+  gap: 6%;
+  max-width: 1440px;
+  margin: auto;
+  padding: clamp(36px, 5vw, 74px) 5%;
+}
+.contact-banner .school-doodles { margin-top: 0; }
+.contact-banner h1 {
+  font-size: clamp(3.5rem, 6vw, 6rem);
+  line-height: 1.1;
+  letter-spacing: -.045em;
+  color: var(--friendly-blue);
+  font-weight: 800;
+  margin: 18px 0 24px;
+}
+.contact-banner h1::after {
+  content: '';
+  display: block;
+  width: 2em;
+  height: .1em;
+  margin-top: .1em;
+  border-radius: 100%;
+  transform: rotate(-3deg);
+  background: var(--friendly-yellow);
+}
+.contact-banner h2 { font-size: clamp(1.45rem, 2.2vw, 2.1rem); line-height: 1.2; font-weight: 700; }
+.contact-banner h2 span { display: block; color: var(--friendly-green); }
+.contact-banner p { margin: 16px 0 25px; max-width: 48ch; font-size: 1.1rem; line-height: 1.65; }
+.contact-banner .contact-primary-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 18px;
+  border-radius: 32px;
+  font-weight: 700;
+  font-size: .95rem;
+  color: white;
+  background: var(--friendly-blue);
+  box-shadow: 0 4px #163c8e;
+}
+.contact-banner .contact-primary-action + a { background: var(--friendly-green); box-shadow: 0 4px #10573e; }
+.contact-banner .contact-primary-action svg { width: 18px; height: 18px; flex: none; }
+.contact-portrait { position: relative; margin: 0 5% 32px; }
+.contact-portrait img {
+  width: 100%;
+  aspect-ratio: 1.22;
+  object-fit: cover;
+  border-radius: 48% 48% 13% 13%;
+  border: 7px solid white;
+  outline: 2px solid #aed7bc;
+  box-shadow: 8px 10px #bedfca;
+  transform: rotate(2deg);
+}
+.contact-portrait > svg {
+  position: absolute;
+  width: clamp(52px, 6vw, 86px);
+  height: auto;
+  padding: 3%;
+  border: 4px solid white;
+}
+.contact-portrait > .hello-sun { top: -4%; right: -3%; width: clamp(80px, 9vw, 132px); border: none; padding: 0; filter: drop-shadow(0 3px 0 white); }
+.contact-portrait > svg:last-of-type { bottom: 0; left: -6%; background: var(--friendly-blue); color: white; border-radius: 30%; rotate: -12deg; }
+.contact-portrait .school-doodles { position: absolute; bottom: -48px; right: 0; }
+.friendly-contact .page-content.contact-page {
+  --contact-ink: var(--friendly-navy);
+  --contact-blue: var(--friendly-blue);
+  background: transparent;
+  padding: 0;
+  border: none;
+  box-shadow: none;
+}
+.friendly-contact .contact-quick { margin-top: 0; gap: 24px; }
+.friendly-contact .contact-quick-card:first-child { border: none; }
+.friendly-contact .contact-quick-card > a { font-size: 1.35rem; }
+.friendly-contact .contact-quick-card p { font-size: .96rem; }
+.friendly-contact .contact-hours, .friendly-contact .contact-parents, .friendly-contact .contact-location {
+  border-radius: 28px;
+  padding: clamp(18px, 2vw, 32px);
+  box-shadow: 0 6px #dce7fa;
+}
+.friendly-contact .contact-hours { background: var(--friendly-mint); border-color: #b6dfc7; box-shadow: 0 6px #bfdecc; }
+.friendly-contact .contact-hours dl > div { border-color: #bbdccd; font-size: 1rem; }
+.friendly-contact .contact-parents { background: var(--friendly-sky); }
+.friendly-contact .contact-icon { background: #ffeda3; color: #885900; rotate: -6deg; }
+.friendly-contact .contact-section #locations-title { max-width: none; white-space: normal; text-wrap: balance; }
+.friendly-contact .contact-location:nth-child(2) .contact-icon { background: var(--friendly-mint); color: var(--friendly-green); }
+@media (max-width: 800px) {
+  .contact-banner { grid-template-columns: 1fr; gap: 32px; }
+  .contact-portrait { width: 82%; max-width: 380px; margin: 0 auto 36px; }
+  .contact-banner .contact-primary-action { justify-content: center; flex: 1 1 100%; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .contact-portrait > svg { animation: friendly-bob 2.6s ease-in-out infinite; }
+  .contact-portrait > svg:last-of-type { animation-delay: -2s; }
+  .contact-banner a, .friendly-contact .contact-icon { transition: transform .25s ease; }
+  .contact-banner a:hover { transform: translateY(-3px); }
+  .friendly-contact .contact-inline-heading:hover .contact-icon { transform: rotate(12deg); }
+}
+.friendly-contact .contact-footer {
+  color: var(--friendly-blue);
+  padding-block: 1.25rem;
+  border-color: #cbd9ed;
+  font-size: .95rem;
+}
+.friendly-contact .contact-footer a { color: inherit; font-weight: 700; }
+.friendly-contact .contact-footer a:hover { color: var(--friendly-green); }
+.friendly-contact .contact-footer > span { color: var(--friendly-navy); }
+@media (max-width: 640px) {
+  .friendly-contact .contact-footer { justify-content: center; text-align: center; }
+}
+.friendly-contact .contact-page .school-doodles { margin-block: 0 12px; }
+.friendly-contact .contact-practical { gap: 0; }
+.friendly-contact .contact-hours .contact-icon { border-radius: 50%; }
+@media (prefers-reduced-motion: no-preference) {
+  .hello-sun g { transform-origin: center; animation: sun-spin 14s linear infinite; }
+  .sun-eyes { transform-origin: center; animation: sunshine-blink 3.2s infinite; }
+  .friendly-contact .school-doodles span { animation: sticker-hop 2.6s ease-in-out infinite; }
+  .friendly-contact .school-doodles span:nth-child(2) { animation-delay: .18s; }
+  .friendly-contact .school-doodles span:nth-child(3) { animation-delay: .36s; }
+  .friendly-contact .school-doodles > svg path { stroke-dasharray: 1; animation: draw-note 5s ease-in-out infinite; }
+  .friendly-contact .contact-hours .contact-icon svg path { transform-origin: center; animation: sun-spin 8s linear infinite; }
+  .friendly-contact .contact-quick-card .contact-icon { animation: phone-ring 4s infinite; }
+  .friendly-contact .contact-quick-card + .contact-quick-card .contact-icon { animation-delay: 2s; }
+  .friendly-contact .contact-location-heading .contact-icon { animation: sticker-hop 3s ease-in-out infinite; }
+  .friendly-contact .contact-location:nth-child(2) .contact-icon { animation-delay: .5s; }
+}
+@keyframes sun-spin { to { transform: rotate(360deg); } }
+@keyframes sunshine-blink { 0%, 42%, 49%, 100% { transform: scaleY(1); } 46% { transform: scaleY(.05); } }
+@keyframes sticker-hop {
+  0%, 45%, 100% { transform: none; }
+  20% { transform: translateY(-10px) rotate(14deg); }
+  35% { transform: translateY(2px) rotate(-6deg); }
+}
+@keyframes phone-ring {
+  0%, 20%, 100% { transform: none; }
+  4%, 12% { transform: rotate(18deg); }
+  8%, 16% { transform: rotate(-12deg); }
+}
+@keyframes draw-note { 0% { stroke-dashoffset: 1; } 24%, 84% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -1; } }

@@ -30,7 +30,7 @@ const navigation: Item[] = [
   ] },
   { label: "Evenimente", to: "/evenimente/", align: "right-0 w-80", children: [c("Halloween Party", "/evenimente/halloween-party/"), c("Bring a friend week", "/evenimente/bring-a-friend-week/"), c("Atelierul lui Moș Crăciun", "/evenimente/atelierul-lui-mos-craciun/"), c("Simulare Cambridge English Exams", "/evenimente/simulare-cambridge-english-exams/"), c("Playday @ Pro Erudio", "/evenimente/playday-pro-erudio/")] },
   { label: "Tabere", to: "https://tabere.proerudio.ro", align: "right-0", children: [c("Tabere de vară", "https://tabere.proerudio.ro"), c("Jurnale de tabără – foto & video", "https://tabere.proerudio.ro/jurnale")] },
-  { label: "Contact", to: "/contact/" },
+  { label: "Contact", to: "/contact/", align: "right-0", children: [c("Contact (design nou)", "/contact-2/")] },
 ];
 
 const BasicEntry = ({ item, close }: { item: Child; close?: () => void }) => /^https?:\/\//.test(item.to)
