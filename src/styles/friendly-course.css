@@ -8,7 +8,7 @@
 .friendly-course .page-hero .container { padding-block: 54px; }
 .friendly-course .mobile-page-intro { display: none; }
 .friendly-course .detail-page-body { padding-block: 48px 64px; }
-.friendly-course .detail-layout { display: block; max-width: 1200px; margin: auto; padding-inline: clamp(20px, 4vw, 48px); }
+.friendly-course .detail-layout { margin: auto; padding-inline: clamp(20px, 4vw, 48px); }
 .friendly-course .page-content { background: transparent; padding: 0; border: 0; box-shadow: none; }
 .friendly-course .page-content .content-introduction { background: #e6f5e8; color: #173d3c; border: 2px solid #b8d7c3; border-radius: 32px 32px 32px 8px; box-shadow: 0 7px 0 #d2e8d7; padding: clamp(24px, 4vw, 48px); }
 .friendly-course .page-content .content-introduction :is(h2, strong) { color: #177d59; }
@@ -32,8 +32,7 @@
 .friendly-course .course-fact-icon { color: #2058c8; background: #edf4ff; border-radius: 14px; }
 .friendly-course .course-enroll-button { border-radius: 100px; background: #2058c8; color: white; box-shadow: 0 4px 0 #163c8a; padding: 16px 30px; }
 .friendly-course .related-content-card { border-radius: 24px; border: 2px solid #bed0f3; box-shadow: 0 6px 0 #d9e5fa; overflow: hidden; }
-.friendly-course .detail-sidebar { position: static; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 64px; }
-.friendly-course .detail-sidebar-card { border-radius: 24px; min-height: 190px; }
+.friendly-course .detail-sidebar-card { border-radius: 24px; }
 @media (max-width: 767px) {
   .friendly-course .page-hero { border-radius: 0 0 32px 32px; min-height: 0; }
   .friendly-course .page-hero .container { padding-block: 32px; }
