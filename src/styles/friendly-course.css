@@ -1,4 +1,4 @@
-.friendly-course > div { background: var(--friendly-cream); }
+.friendly-course > div:not([role="dialog"]) { background: var(--friendly-cream); }
 .friendly-course .page-hero { display: block !important; aspect-ratio: auto; height: auto; min-height: 430px; border-radius: 0 0 64px 64px; background: var(--friendly-green); }
 .friendly-course .page-hero > img { object-position: center 40%; }
 .friendly-course .page-hero > div.absolute { background: linear-gradient(90deg, rgb(15 57 49 / 94%), rgb(20 65 54 / 70%) 50%, rgb(20 65 54 / 12%)); }

@@ -1,3 +1,5 @@
+import CourseComparison from '@/components/CourseComparison';
+import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/newbannerirl.jpg';
 import ContentPageLayout from '@/components/ContentPageLayout';
@@ -215,7 +217,8 @@ export default function Page() {
                             <div>
                               <div>
                                 <div>
-                                  <div className={"course-details-panel"}>
+                                  <CourseComparison labels={["O ședință","5 ședințe"]}>
+<CourseDetailsCard>
                                     <div className={"course-details-header"}>
                                       <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
                                         <img decoding={"async"} alt={"editors-choice-B"} src={"https://www.proerudio.ro/wp-content/uploads/2025/05/editors-choice-B.jpg"} />
@@ -311,14 +314,8 @@ export default function Page() {
                                         </span>
                                       </a>
                                     </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
-                            <div>
-                              <div>
-                                <div>
-                                  <div className={"course-details-panel"}>
+                                  </CourseDetailsCard>
+<CourseDetailsCard>
                                     <div className={"course-details-header"}>
                                       <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
 
@@ -414,7 +411,15 @@ export default function Page() {
                                         </span>
                                       </a>
                                     </div>
-                                  </div>
+                                  </CourseDetailsCard>
+</CourseComparison>
+                                </div>
+                              </div>
+                            </div>
+                            <div>
+                              <div>
+                                <div>
+
                                 </div>
                               </div>
                             </div>

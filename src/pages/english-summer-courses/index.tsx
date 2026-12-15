@@ -1,3 +1,5 @@
+import CourseComparison from '@/components/CourseComparison';
+import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/english-summer-courses.jpg';
 import ContentPageLayout from '@/components/ContentPageLayout';
@@ -197,7 +199,8 @@ export default function Page() {
                             <div>
                               <div>
                                 <div>
-                                  <div className={"course-details-panel"}>
+                                  <CourseComparison labels={["5-7 ani","8-10 ani","11-13 ani"]}>
+<CourseDetailsCard>
                                     <div className={"course-details-header"}>
                                       <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
                                         <img decoding={"async"} alt={"English-Summer-Courses-clean"} src={"https://www.proerudio.ro/wp-content/uploads/2018/04/English-Summer-Courses-clean.jpg"} />
@@ -301,14 +304,8 @@ export default function Page() {
                                         </span>
                                       </a>
                                     </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
-                            <div>
-                              <div>
-                                <div>
-                                  <div className={"course-details-panel"}>
+                                  </CourseDetailsCard>
+<CourseDetailsCard>
                                     <div className={"course-details-header"}>
                                       <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
 
@@ -412,16 +409,8 @@ export default function Page() {
                                         </span>
                                       </a>
                                     </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <div>
-                                <div>
-                                  <div className={"course-details-panel"}>
+                                  </CourseDetailsCard>
+<CourseDetailsCard>
                                     <div className={"course-details-header"}>
                                       <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
 
@@ -537,7 +526,24 @@ export default function Page() {
                                         </span>
                                       </a>
                                     </div>
-                                  </div>
+                                  </CourseDetailsCard>
+</CourseComparison>
+                                </div>
+                              </div>
+                            </div>
+                            <div>
+                              <div>
+                                <div>
+
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div>
+                            <div>
+                              <div>
+                                <div>
+
                                 </div>
                               </div>
                             </div>

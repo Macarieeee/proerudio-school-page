@@ -13,7 +13,7 @@ import BlogSection from '@/components/BlogSection';
 import TestimonialsSection from '@/components/TestimonialsSection';
 import '@/styles/friendly-home.css';
 
-/** Same live content and actions as the original homepage, with an independent presentation. */
+/** Shared homepage presentation, including the legacy preview route. */
 export default function FriendlyHome() {
   const content = useFriendlyReveal<HTMLElement>('.friendly-part > section > .container > *, .friendly-stats > section, .school-doodles');
 
@@ -22,7 +22,7 @@ export default function FriendlyHome() {
     <main ref={content} className="pt-[var(--site-header-height,88px)]">
       <FriendlyHero />
       <div className="friendly-stats"><StatsSection /></div>
-      <div id="friendly-courses" className="friendly-part friendly-courses"><FriendlyDoodles theme="study" /><CoursesSection englishlandHref="/join-us-in-englishland-2/" /></div>
+      <div id="friendly-courses" className="friendly-part friendly-courses"><FriendlyDoodles theme="study" /><CoursesSection /></div>
       <div className="friendly-part friendly-advantages"><FriendlyDoodles theme="explore" flip /><WhyChooseSection /></div>
       <div className="friendly-part friendly-gold"><AboutUsSection /></div>
       <div className="friendly-part friendly-life"><FriendlyDoodles theme="play" /><PersonalDevelopmentSection /></div>

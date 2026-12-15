@@ -1,3 +1,5 @@
+import ImportantNotice from '@/components/ImportantNotice';
+import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/curs-de-limba-engleza-join-us-for-english.jpg';
 import ContentPageLayout from '@/components/ContentPageLayout';
@@ -201,7 +203,7 @@ export default function Page() {
           {"Detalii organizatorice:"}
         </h4>
         <p></p>
-        <div className={"course-details-panel"}>
+        <CourseDetailsCard>
           <div className={"course-details-header"}>
             <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image1 + "\")"}}>
               <img src={image1 + ""} alt={""} />
@@ -290,13 +292,9 @@ export default function Page() {
               {"Inscrie-te la acest curs"}
             </a>
           </div>
-        </div>
+        </CourseDetailsCard>
         <p></p>
-        <h3>
-          <strong>
-            {"Important!"}
-          </strong>
-        </h3>
+        <ImportantNotice>
         <p>
           {"Taxa cursurilor se poate achita în cont sau la casierie sediu Coșbuc:"}
         </p>
@@ -314,6 +312,7 @@ export default function Page() {
             {"Lunar până pe data de 5 a fiecarei luni prin înmulțirea numărului maxim de cursuri din lună cu prețul pe curs."}
           </li>
         </ul>
+</ImportantNotice>
       </div>
       <section className={"not-prose mt-14 border-t pt-10"}>
         <div className={"mb-6"}>

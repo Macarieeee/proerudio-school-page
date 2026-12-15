@@ -1,3 +1,6 @@
+import CourseComparison from '@/components/CourseComparison';
+import ImportantNotice from '@/components/ImportantNotice';
+import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 import image0 from "@/assets/about-classroom.jpg";
@@ -153,7 +156,8 @@ export default function Page() {
                             <div>
                               <div>
                                 <div>
-                                  <div className={"course-details-panel"}>
+                                  <CourseComparison labels={["3 cursanți","4-6 cursanți"]}>
+<CourseDetailsCard>
                                     <div className={"course-details-header"}>
                                       <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
                                         <img decoding={"async"} alt={"Cursuri de limba spaniolă pentru copii: ¿Hablas español?"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/spaniola-brut.jpg"} />
@@ -245,14 +249,8 @@ export default function Page() {
                                         </span>
                                       </a>
                                     </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
-                            <div>
-                              <div>
-                                <div>
-                                  <div className={"course-details-panel"}>
+                                  </CourseDetailsCard>
+<CourseDetailsCard>
                                     <div className={"course-details-header"}>
                                       <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
                                         <img decoding={"async"} alt={"Cursuri de limba spaniolă pentru copii: ¿Hablas español?"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/spaniola-brut.jpg"} />
@@ -344,7 +342,15 @@ export default function Page() {
                                         </span>
                                       </a>
                                     </div>
-                                  </div>
+                                  </CourseDetailsCard>
+</CourseComparison>
+                                </div>
+                              </div>
+                            </div>
+                            <div>
+                              <div>
+                                <div>
+
                                 </div>
                               </div>
                             </div>
@@ -353,11 +359,7 @@ export default function Page() {
                                 <div>
                                   <div>
                                     <div>
-                                      <h3>
-                                        <strong>
-                                          {"Important!"}
-                                        </strong>
-                                      </h3>
+                                      <ImportantNotice>
                                       <ul>
                                         <li>
                                           {"Abonamentul lunar se calculează prin înmulțirea numărului maxim de cursuri din lună cu prețul pe curs."}
@@ -369,6 +371,7 @@ export default function Page() {
                                           {"Toate materiale folosite în timpul cursului (mai puțin manualele care se vor achita separat la înscriere) intrăîn taxa de curs."}
                                         </li>
                                       </ul>
+</ImportantNotice>
                                     </div>
                                   </div>
                                 </div>

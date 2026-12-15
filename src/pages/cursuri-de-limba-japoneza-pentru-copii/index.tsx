@@ -1,3 +1,5 @@
+import ImportantNotice from '@/components/ImportantNotice';
+import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/Delete.webp';
 import ContentPageLayout from '@/components/ContentPageLayout';
@@ -389,7 +391,7 @@ export default function Page() {
                             <div>
                               <div>
                                 <div>
-                                  <div className={"course-details-panel"}>
+                                  <CourseDetailsCard>
                                     <div className={"course-details-header"}>
                                       <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
                                         <img decoding={"async"} alt={"pexels-rdne-7605966"} src={"https://www.proerudio.ro/wp-content/uploads/2026/08/pexels-rdne-7605966-scaled.jpg"} />
@@ -493,7 +495,7 @@ export default function Page() {
                                         </span>
                                       </a>
                                     </div>
-                                  </div>
+                                  </CourseDetailsCard>
                                 </div>
                               </div>
                             </div>
@@ -537,17 +539,19 @@ export default function Page() {
                                   {" grupa copiilor cu vârste între 9 și 11 ani."}
                                 </li>
                               </ul>
-                              <h3>
+                              <ImportantNotice>
+                                <p>
                                 <strong>
                                   {"Modalitatea de plată"}
                                 </strong>
-                              </h3>
+                              </p>
                               <p>
                                 {"Plata cursului se face lunar, prin transfer bancar sau la casieria sediului Coșbuc."}
                               </p>
                               <p>
                                 {"Plata se efectuează la începutul fiecărei luni, pentru toate cursurile organizate în luna respectivă, conform calendarului școlar Pro Erudio."}
                               </p>
+                              </ImportantNotice>
                               <p>
                                 {"💥 "}
                                 <strong>

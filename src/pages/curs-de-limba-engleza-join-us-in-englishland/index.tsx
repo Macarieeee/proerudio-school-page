@@ -1,3 +1,5 @@
+import ImportantNotice from '@/components/ImportantNotice';
+import CourseDetailsCard from '@/components/CourseDetailsCard';
 import FriendlyDoodles from '@/components/FriendlyDoodles';
 import { Drama, Magnet, BookOpen, Images, Presentation, Headphones, Film } from 'lucide-react';
 import { getPageImage } from "@/lib/page-images";
@@ -5,7 +7,7 @@ import heroImage from '@/assets/curs-de-limba-engleza-join-us-in-englishland.jpe
 import ContentPageLayout from '@/components/ContentPageLayout';
 import image1 from "@/assets/about-classroom.jpg";
 
-export default function Page({ friendly = false }: { friendly?: boolean }) {
+export default function Page({ friendly = true }: { friendly?: boolean }) {
   return <ContentPageLayout bodyClass="detail-page-body py-16 md:py-20" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground"}>
       <img src={heroImage} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
@@ -180,7 +182,7 @@ export default function Page({ friendly = false }: { friendly?: boolean }) {
           {"Detalii organizatorice:"}
         </h4>
         <p></p>
-        <div className={"course-details-panel"}>
+        <CourseDetailsCard>
           <div className={"course-details-header"}>
             <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image1 + "\")"}}>
               <img src={image1 + ""} alt={""} />
@@ -269,13 +271,9 @@ export default function Page({ friendly = false }: { friendly?: boolean }) {
               {"Înscrie-te la acest curs"}
             </a>
           </div>
-        </div>
+        </CourseDetailsCard>
         <p></p>
-        <h3>
-          <strong>
-            {"Important!"}
-          </strong>
-        </h3>
+        <ImportantNotice>
         <p>
           {"Taxa cursurilor se poate achita în cont sau la casierie sediu Coșbuc:"}
         </p>
@@ -301,6 +299,7 @@ export default function Page({ friendly = false }: { friendly?: boolean }) {
             {"Lunar până pe data de 5 a fiecarei luni prin înmulțirea numărului maxim de cursuri din lună cu prețul pe curs."}
           </li>
         </ul>
+</ImportantNotice>
         <div data-href={"https://www.facebook.com/proerudio"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"false"}></div>
       </div>
       <section className={"not-prose mt-14 border-t pt-10"}>

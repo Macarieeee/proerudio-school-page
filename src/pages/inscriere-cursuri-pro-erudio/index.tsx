@@ -125,11 +125,11 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/"}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/")} alt={"Curs de limba engleza HEAD FOR KET/PET"} loading={"lazy"} decoding={"async"} />
+                                  <img src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/")} alt={"Curs de limba engleza Head For Key/Preliminary"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
-                                    {"Curs de limba engleza "}<strong>{"HEAD FOR KET/PET"}</strong>
+                                    {"Curs de limba engleza "}<strong>{"Head For Key/Preliminary"}</strong>
                                   </h3>
                                   <span className={"registration-course-action"}>
                                     {"Descoperă cursul"}

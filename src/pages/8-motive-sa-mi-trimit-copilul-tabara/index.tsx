@@ -1,3 +1,4 @@
+import '@/styles/friendly-site.css';
 import MobilePageIntro from '@/components/MobilePageIntro';
 import DetailLayout from '@/components/DetailLayout';
 import ExpandableCardGrid from '@/components/ExpandableCardGrid';
@@ -70,7 +71,7 @@ const reasons = [
 ];
 
 const CampBenefitsArticle = () => (
-  <div className="min-h-screen bg-background">
+  <div className="friendly-home friendly-course friendly-site min-h-screen">
     <Header />
     <main className="pt-[var(--site-header-height,88px)]">
       <section className="desktop-page-hero relative isolate min-h-[560px] overflow-hidden">

@@ -11,6 +11,7 @@ const documents = new Map(pages.map(page => [page.path,
   parseHTML(fs.readFileSync(`dist${page.path}index.html`, 'utf8')).document]));
 const base = (process.env.VITE_BASE_PATH || '').replace(/\/$/, '');
 let checked = 0;
+let courseOffersChecked = 0;
 for (const [path, document] of documents) {
   for (const card of document.querySelectorAll('.related-content-card, .registration-course-card, .article-card, .detail-sidebar-card')) {
     const link = card.matches('a') ? card : card.querySelector('a[href]');
@@ -27,8 +28,16 @@ for (const [path, document] of documents) {
       card.querySelector('.related-content-media')?.style.backgroundImage?.match(/url\(["']?(.*?)["']?\)/)?.[1];
     if (!primary || !source) continue;
     assert.equal(source, primary.getAttribute('src'), `Incorrect card image on ${path} linking to ${url.pathname}`);
+    if (card.matches('.related-content-card')) {
+      for (const offerImage of target.querySelectorAll('.course-summary .course-details-photo img, .course-comparison-intro img, .german-options-intro img')) {
+        assert.equal(offerImage.getAttribute('src'), source, `Course price image differs from its preview: ${url.pathname}`);
+        courseOffersChecked++;
+      }
+    }
     checked++;
   }
 }
 assert(checked > 2000, 'Expected a site-wide card audit');
+assert(courseOffersChecked > 0, 'Expected course price cards to match their previews');
 console.log(`Verified ${checked} card images against their rendered destination pages.`);
+console.log(`Verified ${courseOffersChecked} course price images against their preview cards.`);

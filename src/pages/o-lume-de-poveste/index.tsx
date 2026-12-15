@@ -1,3 +1,5 @@
+import CourseComparison from '@/components/CourseComparison';
+import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 import image0 from "@/assets/about-classroom.jpg";
@@ -400,7 +402,8 @@ export default function Page() {
                             <div>
                               <div>
                                 <div>
-                                  <div className={"course-details-panel"}>
+                                  <CourseComparison labels={["4-5 ani","7-8 ani"]}>
+<CourseDetailsCard>
                                     <div className={"course-details-header"}>
                                       <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
                                         <img decoding={"async"} alt={"o-lume-de-poveste-brut"} src={"https://www.proerudio.ro/wp-content/uploads/2018/01/o-lume-de-poveste-brut.jpg"} />
@@ -504,14 +507,8 @@ export default function Page() {
                                         </span>
                                       </a>
                                     </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
-                            <div>
-                              <div>
-                                <div>
-                                  <div className={"course-details-panel"}>
+                                  </CourseDetailsCard>
+<CourseDetailsCard>
                                     <div className={"course-details-header"}>
                                       <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
                                         <img decoding={"async"} alt={"o-lume-de-poveste-brut"} src={"https://www.proerudio.ro/wp-content/uploads/2018/01/o-lume-de-poveste-brut.jpg"} />
@@ -615,7 +612,15 @@ export default function Page() {
                                         </span>
                                       </a>
                                     </div>
-                                  </div>
+                                  </CourseDetailsCard>
+</CourseComparison>
+                                </div>
+                              </div>
+                            </div>
+                            <div>
+                              <div>
+                                <div>
+
                                 </div>
                               </div>
                             </div>

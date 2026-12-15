@@ -302,7 +302,7 @@ export default function Page() {
                                   </li>
                                   <li>
                                     <span>
-                                      {"KET/PET/FCE/CAE – duminică, 17 februarie 2019"}
+                                      {"Key/Preliminary/FCE/CAE – duminică, 17 februarie 2019"}
                                     </span>
                                   </li>
                                   <li>

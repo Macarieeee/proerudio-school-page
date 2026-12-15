@@ -1,9 +1,11 @@
 ﻿import { CalendarDays, Clock, Sun } from 'lucide-react';
 
+import CourseDetailsCard from '@/components/CourseDetailsCard';
+
 export default function PlaydayDetails() {
   return <section aria-labelledby="playday-details-title">
     <h2 id="playday-details-title">Detalii organizatorice</h2>
-    <div className="course-details-panel playday-details">
+    <CourseDetailsCard className="playday-details">
       <div className="course-details-header">
         <div className="course-details-photo">
           <img src="https://www.proerudio.ro/wp-content/uploads/2016/01/playday-brut.jpg" alt="Activități de joacă la Play Day" loading="lazy" decoding="async" />
@@ -25,6 +27,6 @@ export default function PlaydayDetails() {
       <div className="course-details-footer">
         <a className="course-enroll-button" href="https://www.facebook.com/proerudio" target="_blank" rel="noopener noreferrer">Vezi programul pe Facebook</a>
       </div>
-    </div>
+    </CourseDetailsCard>
   </section>;
 }

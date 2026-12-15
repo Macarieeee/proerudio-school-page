@@ -1,3 +1,4 @@
+import ImportantNotice from '@/components/ImportantNotice';
 import EventWelcome from '@/components/EventWelcome';
 import heroImage from '@/assets/simulare-cambridge-english-exams.jpg';
 import ContentPageLayout from '@/components/ContentPageLayout';
@@ -277,14 +278,13 @@ export default function Page() {
 </section>
 
 <section className="event-section">
-<h3>
-                                {"Important!"}
-                              </h3>
+<ImportantNotice>
 <p>
                                 <span>
                                   {"Dacă nu cunoașteti nivelul la care ar trebui să se înscrie fiul/fiica dumneavoastră, vă rugăm să cereți părerea profesorului de la curs."}
                                 </span>
                               </p>
+</ImportantNotice>
 </section>
 
 <section className="event-section">

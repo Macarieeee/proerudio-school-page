@@ -1,3 +1,4 @@
+import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/3afd7962e92217458ad4e0ec5e0e03f32e9d02ca_1600x1200.jpg';
 import ContentPageLayout from '@/components/ContentPageLayout';
@@ -221,7 +222,7 @@ export default function Page() {
                             <div>
                               <div>
                                 <div>
-                                  <div className={"course-details-panel"}>
+                                  <CourseDetailsCard>
                                     <div className={"course-details-header"}>
                                       <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
                                         <img decoding={"async"} alt={"find-your-voice-b"} src={"https://www.proerudio.ro/wp-content/uploads/2019/05/find-your-voice-b.jpg"} />
@@ -323,7 +324,7 @@ export default function Page() {
                                         </span>
                                       </a>
                                     </div>
-                                  </div>
+                                  </CourseDetailsCard>
                                 </div>
                               </div>
                             </div>

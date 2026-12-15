@@ -8,6 +8,7 @@ import EventCards from '@/components/EventCards';
 import events from '@/data/events.json';
 import pages from '@/data/pages.json';
 import ContentPresentation from '@/components/ContentPresentation';
+import '@/styles/friendly-site.css';
 
 type Props = { hero: ReactNode; children: ReactNode; bodyClass: string };
 
@@ -31,7 +32,7 @@ export default function ContentPageLayout({ hero, children, bodyClass }: Props) 
     event.preventDefault();
     setImage(link.href);
   };
-  return <div className="min-h-screen bg-background">
+  return <div className="friendly-home friendly-course friendly-site min-h-screen">
     <Header />
     <main className="pt-[var(--site-header-height,88px)]" onClick={onClick}>
       {hero}

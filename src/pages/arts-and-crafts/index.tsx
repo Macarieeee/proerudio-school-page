@@ -1,3 +1,4 @@
+import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/arts-and-crafts.jpg';
 import ContentPageLayout from '@/components/ContentPageLayout';
@@ -197,7 +198,7 @@ export default function Page() {
                             <div>
                               <div>
                                 <div>
-                                  <div className={"course-details-panel"}>
+                                  <CourseDetailsCard>
                                     <div className={"course-details-header"}>
                                       <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
                                         <img decoding={"async"} alt={"arts-and-craftsB"} src={"https://www.proerudio.ro/wp-content/uploads/2025/05/arts-and-craftsB.jpg"} />
@@ -287,7 +288,7 @@ export default function Page() {
                                         </span>
                                       </a>
                                     </div>
-                                  </div>
+                                  </CourseDetailsCard>
                                 </div>
                               </div>
                             </div>

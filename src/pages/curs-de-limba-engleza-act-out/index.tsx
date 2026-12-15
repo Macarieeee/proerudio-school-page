@@ -1,3 +1,4 @@
+import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 import image0 from "@/assets/about-classroom.jpg";
@@ -142,7 +143,7 @@ export default function Page() {
                                   <div>
                                     <span></span>
                                   </div>
-                                  <div className={"course-details-panel"}>
+                                  <CourseDetailsCard>
                                     <div className={"course-details-header"}>
                                       <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
                                         <img decoding={"async"} alt={"Curs în limba engleză ACT OUT!"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/ACT-OUT-BRUT.jpg"} />
@@ -232,7 +233,7 @@ export default function Page() {
                                         </span>
                                       </a>
                                     </div>
-                                  </div>
+                                  </CourseDetailsCard>
                                   <div>
                                     <div>
                                       <div data-href={"https://www.facebook.com/proerudio"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"false"}></div>

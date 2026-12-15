@@ -117,7 +117,7 @@ export default function Page() {
                               <a href={"/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/"} className={"related-content-card"}>
                                 <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/")}")`}}>
                                   <h3>
-                                    {"Curs de limba engleza "}<strong>{"HEAD FOR KET/PET"}</strong>
+                                    {"Curs de limba engleza "}<strong>{"Head For Key/Preliminary"}</strong>
                                   </h3>
                                 </div>
                                 <div className={"related-content-body"}>

@@ -1,3 +1,5 @@
+import CourseComparison from '@/components/CourseComparison';
+import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/2_School-kids-in-classroom.avif';
 import '@/styles/summer-language-pages.css';
@@ -186,7 +188,8 @@ export default function Page() {
                             <div>
                               <div>
                                 <div>
-                                  <div className={"course-details-panel"}>
+                                  <CourseComparison labels={["7-9 ani","9-13 ani"]}>
+<CourseDetailsCard>
                                     <div className={"course-details-header"}>
                                       <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
 
@@ -283,7 +286,106 @@ export default function Page() {
                                         </span>
                                       </a>
                                     </div>
-                                  </div>
+                                  </CourseDetailsCard>
+<CourseDetailsCard>
+                                    <div className={"course-details-header"}>
+                                      <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
+
+                                      </div>
+                                      <h2>
+                                        {"Japonia Cool - Introducere în limba și cultura japoneză"}
+                                      </h2>
+                                      <div className={"course-price"}>
+                                        <sup>
+                                          {"Lei"}
+                                        </sup>
+                                        <span>
+                                          {"450"}
+                                        </span>
+                                        <sup>
+                                          {"Modul"}
+                                        </sup>
+                                      </div>
+                                      <hr />
+                                      <p>
+                                        <big>
+                                          {"CURS DE VARĂ PENTRU COPII ȘI ADOLESCENȚI"}
+                                        </big>
+                                      </p>
+                                    </div>
+                                    <div className={"course-details-facts"}>
+                                      <span>
+                                        <p></p>
+                                        <ul>
+                                          <li className={"course-fact"}>
+                                            <span className={"course-fact-icon"}>
+                                              <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
+                                                <circle cx={"12"} cy={"12"} r={"9"}></circle>
+                                                <path d={"M12 7v5l3 2"}></path>
+                                              </svg>
+                                            </span>
+                                            <strong>
+                                              {"Durata unui curs:"}
+                                            </strong>
+                                            {" 2 ore"}
+                                          </li>
+                                          <li className={"course-fact"}>
+                                            <span className={"course-fact-icon"}>
+                                              <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
+                                                <rect x={"3"} y={"5"} width={"18"} height={"16"} rx={"3"}></rect>
+                                                <path d={"M7 3v4m10-4v4M3 11h18"}></path>
+                                              </svg>
+                                            </span>
+                                            <strong>
+                                              {"Durata unui modul:"}
+                                            </strong>
+                                            {" 5 ședințe"}
+                                          </li>
+                                          <li className={"course-fact"}>
+                                            <span className={"course-fact-icon"}>
+                                              <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
+                                                <circle cx={"9"} cy={"8"} r={"3"}></circle>
+                                                <path d={"M3 21v-3a6 6 0 0 1 12 0v3m1-16a3 3 0 0 1 0 6m3 10v-3a6 6 0 0 0-2-4"}></path>
+                                              </svg>
+                                            </span>
+                                            <strong>
+                                              {"Număr participanți:"}
+                                            </strong>
+                                            {" maxim 10 copii în grupă"}
+                                          </li>
+                                          <li className={"course-fact"}>
+                                            <span className={"course-fact-icon"}>
+                                              <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
+                                                <circle cx={"9"} cy={"8"} r={"3"}></circle>
+                                                <path d={"M3 21v-3a6 6 0 0 1 12 0v3m1-16a3 3 0 0 1 0 6m3 10v-3a6 6 0 0 0-2-4"}></path>
+                                              </svg>
+                                            </span>
+                                            <strong>
+                                              {"Vârsta:"}
+                                            </strong>
+                                            {" copii de 9 - 13 ani"}
+                                          </li>
+                                        </ul>
+                                        <p>
+                                          {"Orarul cursului și frecvența întâlnirilor se va stabili după înscriere."}
+                                        </p>
+                                        <p>
+                                          {"Grupele vor fi formate ținând cont de vârsta și disponibilitatea cursanților în timpul verii."}
+                                        </p>
+                                        <p>
+                                          {"Cursul cuprinde 2 module. La achiziționarea celui de-al doilea modul beneficiați de o reducere de 10%."}
+                                        </p>
+                                      </span>
+                                    </div>
+                                    <div className={"course-details-footer"}>
+                                      <a href={"/inscriere-cursuri-pentru-copii-si-adolescenti/#vara"} title={"Înscrie-te la acest curs"} className={"course-enroll-button"}>
+                                        <span>
+                                          {"Înscrie-te la acest curs"}
+                                        </span>
+                                      </a>
+                                    </div>
+                                  </CourseDetailsCard>
+</CourseComparison>
                                   <div>
                                     <div>
                                       <aside id={"block-2"} className={"course-schedule"}>
@@ -411,104 +513,7 @@ export default function Page() {
                             <div>
                               <div>
                                 <div>
-                                  <div className={"course-details-panel"}>
-                                    <div className={"course-details-header"}>
-                                      <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
 
-                                      </div>
-                                      <h2>
-                                        {"Japonia Cool - Introducere în limba și cultura japoneză"}
-                                      </h2>
-                                      <div className={"course-price"}>
-                                        <sup>
-                                          {"Lei"}
-                                        </sup>
-                                        <span>
-                                          {"450"}
-                                        </span>
-                                        <sup>
-                                          {"Modul"}
-                                        </sup>
-                                      </div>
-                                      <hr />
-                                      <p>
-                                        <big>
-                                          {"CURS DE VARĂ PENTRU COPII ȘI ADOLESCENȚI"}
-                                        </big>
-                                      </p>
-                                    </div>
-                                    <div className={"course-details-facts"}>
-                                      <span>
-                                        <p></p>
-                                        <ul>
-                                          <li className={"course-fact"}>
-                                            <span className={"course-fact-icon"}>
-                                              <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
-                                                <circle cx={"12"} cy={"12"} r={"9"}></circle>
-                                                <path d={"M12 7v5l3 2"}></path>
-                                              </svg>
-                                            </span>
-                                            <strong>
-                                              {"Durata unui curs:"}
-                                            </strong>
-                                            {" 2 ore"}
-                                          </li>
-                                          <li className={"course-fact"}>
-                                            <span className={"course-fact-icon"}>
-                                              <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
-                                                <rect x={"3"} y={"5"} width={"18"} height={"16"} rx={"3"}></rect>
-                                                <path d={"M7 3v4m10-4v4M3 11h18"}></path>
-                                              </svg>
-                                            </span>
-                                            <strong>
-                                              {"Durata unui modul:"}
-                                            </strong>
-                                            {" 5 ședințe"}
-                                          </li>
-                                          <li className={"course-fact"}>
-                                            <span className={"course-fact-icon"}>
-                                              <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
-                                                <circle cx={"9"} cy={"8"} r={"3"}></circle>
-                                                <path d={"M3 21v-3a6 6 0 0 1 12 0v3m1-16a3 3 0 0 1 0 6m3 10v-3a6 6 0 0 0-2-4"}></path>
-                                              </svg>
-                                            </span>
-                                            <strong>
-                                              {"Număr participanți:"}
-                                            </strong>
-                                            {" maxim 10 copii în grupă"}
-                                          </li>
-                                          <li className={"course-fact"}>
-                                            <span className={"course-fact-icon"}>
-                                              <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
-                                                <circle cx={"9"} cy={"8"} r={"3"}></circle>
-                                                <path d={"M3 21v-3a6 6 0 0 1 12 0v3m1-16a3 3 0 0 1 0 6m3 10v-3a6 6 0 0 0-2-4"}></path>
-                                              </svg>
-                                            </span>
-                                            <strong>
-                                              {"Vârsta:"}
-                                            </strong>
-                                            {" copii de 9 - 13 ani"}
-                                          </li>
-                                        </ul>
-                                        <p>
-                                          {"Orarul cursului și frecvența întâlnirilor se va stabili după înscriere."}
-                                        </p>
-                                        <p>
-                                          {"Grupele vor fi formate ținând cont de vârsta și disponibilitatea cursanților în timpul verii."}
-                                        </p>
-                                        <p>
-                                          {"Cursul cuprinde 2 module. La achiziționarea celui de-al doilea modul beneficiați de o reducere de 10%."}
-                                        </p>
-                                      </span>
-                                    </div>
-                                    <div className={"course-details-footer"}>
-                                      <a href={"/inscriere-cursuri-pentru-copii-si-adolescenti/#vara"} title={"Înscrie-te la acest curs"} className={"course-enroll-button"}>
-                                        <span>
-                                          {"Înscrie-te la acest curs"}
-                                        </span>
-                                      </a>
-                                    </div>
-                                  </div>
                                 </div>
                               </div>
                             </div>

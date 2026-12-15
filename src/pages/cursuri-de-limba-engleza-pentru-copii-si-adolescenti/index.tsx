@@ -173,11 +173,11 @@ export default function Page() {
           </p>
           <a className={"course-overview-card"} href={"/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/"}>
             <div className={"course-overview-photo"}>
-              <img decoding={"async"} alt={""} title={"head-for-ket-pet"} src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/head-for-ket-pet.jpg"} loading={"lazy"} />
+              <img decoding={"async"} alt={""} title={"Head For Key/Preliminary"} src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/head-for-ket-pet.jpg"} loading={"lazy"} />
             </div>
             <div className={"course-overview-body"}>
               <h3>
-                {"KET/PET"}
+                {"Head For Key/Preliminary"}
               </h3>
               <p>
                 {"Cursuri de limba engleză"}

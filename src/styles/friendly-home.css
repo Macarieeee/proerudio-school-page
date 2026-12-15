@@ -1,4 +1,4 @@
-/* This visual system is deliberately scoped to the alternative homepage. */
+/* Shared visual system for the homepage and interior pages. */
 .friendly-home {
   --friendly-blue: #2058c8;
   --friendly-navy: #183664;

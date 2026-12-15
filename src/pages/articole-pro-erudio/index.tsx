@@ -1,3 +1,4 @@
+import '@/styles/friendly-site.css';
 import { ArticleCard, type Article } from "@/components/ArticleCard";
 import MobilePageIntro from '@/components/MobilePageIntro';
 import ExpandableCardGrid from '@/components/ExpandableCardGrid';
@@ -77,7 +78,7 @@ const editorialArticles: Article[] = [
 const articles = editorialArticles;
 
 const Articles = () => (
-  <div className="min-h-screen bg-background">
+  <div className="friendly-home friendly-course friendly-site min-h-screen">
     <Header />
     <main className="pt-[var(--site-header-height,88px)]">
       <section className="desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background">

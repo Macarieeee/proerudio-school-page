@@ -205,7 +205,7 @@ export default function Page() {
                                         {"YLE – 19 februarie"}
                                       </li>
                                       <li>
-                                        {"KET/PET/FCE/CAE – 26 februarie"}
+                                        {"Key/Preliminary/FCE/CAE – 26 februarie"}
                                       </li>
                                     </ul>
                                   </li>

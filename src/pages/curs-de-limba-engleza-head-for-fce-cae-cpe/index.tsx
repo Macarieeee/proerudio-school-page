@@ -1,3 +1,6 @@
+import ImportantNotice from '@/components/ImportantNotice';
+import OptionalExamNotice from '@/components/OptionalExamNotice';
+import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/curs-de-limba-engleza-head-for-fce-cae-cpe.jpg';
 import ContentPageLayout from '@/components/ContentPageLayout';
@@ -168,7 +171,8 @@ export default function Page() {
         <h2>
           {"Detalii organizatorice"}
         </h2>
-        <div className={"course-details-panel"}>
+        <OptionalExamNotice />
+        <CourseDetailsCard>
           <div className={"course-details-header"}>
             <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image1 + "\")"}}>
               <img src={image1 + ""} alt={""} />
@@ -251,10 +255,11 @@ export default function Page() {
               {"Înscrie-te la acest curs"}
             </a>
           </div>
-        </div>
-        <h2>
+        </CourseDetailsCard>
+        <ImportantNotice>
+          <p><strong>
           {"Taxe și modalități de plată"}
-        </h2>
+        </strong></p>
         <p>
           {"Taxa poate fi achitată "}
           <strong>
@@ -294,6 +299,7 @@ export default function Page() {
             {"."}
           </li>
         </ul>
+        </ImportantNotice>
       </div>
       <section className={"not-prose mt-14 border-t pt-10"}>
         <div className={"mb-6"}>
@@ -308,7 +314,7 @@ export default function Page() {
           <a className={"related-content-card"} href={"/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/"}>
             <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/")}")`}}>
               <h3>
-                <strong>{"Head for Key/Preliminary"}</strong>{" — pregătire pentru examenele Cambridge English"}
+                <strong>{"Head For Key/Preliminary"}</strong>{" — pregătire pentru examenele Cambridge English"}
               </h3>
             </div>
             <div className={"related-content-body"}>

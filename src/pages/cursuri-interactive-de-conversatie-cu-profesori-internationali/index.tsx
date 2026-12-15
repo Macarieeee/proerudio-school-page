@@ -1,3 +1,4 @@
+import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/cursuri-interactive-de-conversatie-cu-profesori-internationali.jpg';
 import ContentPageLayout from '@/components/ContentPageLayout';
@@ -208,7 +209,7 @@ export default function Page() {
         <h4>
           {"Înscrie-te astăzi și lasă magia limbii să ne unească pe toți!"}
         </h4>
-        <div className={"course-details-panel"}>
+        <CourseDetailsCard>
           <div className={"course-details-header"}>
             <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image2 + "\")"}}>
               <img src={image2 + ""} alt={""} />
@@ -297,7 +298,7 @@ export default function Page() {
               {"Inscrie-te la acest curs"}
             </a>
           </div>
-        </div>
+        </CourseDetailsCard>
         <div data-href={"https://www.facebook.com/proerudio"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"false"}></div>
         <h3>
           {"Alte cursuri pentru copii:"}

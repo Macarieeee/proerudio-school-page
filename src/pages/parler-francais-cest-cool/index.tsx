@@ -1,3 +1,5 @@
+import ImportantNotice from '@/components/ImportantNotice';
+import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/course-banner-3.jpg';
 import ContentPageLayout from '@/components/ContentPageLayout';
@@ -200,7 +202,7 @@ export default function Page() {
                             <div>
                               <div>
                                 <div>
-                                  <div className={"course-details-panel"}>
+                                  <CourseDetailsCard>
                                     <div className={"course-details-header"}>
                                       <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
 
@@ -292,12 +294,13 @@ export default function Page() {
                                         </span>
                                       </a>
                                     </div>
-                                  </div>
+                                  </CourseDetailsCard>
                                   <div>
                                     <div>
-                                      <p>
+                                      <ImportantNotice>
+                                        <p><strong>
                                         {"Modalități de plată"}
-                                      </p>
+                                      </strong></p>
                                       <p>
                                         {"Taxa se poate achita prin virament bancar sau la casierie (etaj 2, sediul Pro Erudio Coșbuc), alegând una dintre variantele de mai jos:"}
                                       </p>
@@ -312,6 +315,7 @@ export default function Page() {
                                           {"Lunar, la începutul fiecărei luni: suma se calculează înmulțind numărul maxim de ședințe din luna respectivă cu tariful unei ședințe."}
                                         </li>
                                       </ul>
+                                      </ImportantNotice>
                                       <h4>
                                         {"Primul pas spre conversații în franceză începe aici"}
                                       </h4>

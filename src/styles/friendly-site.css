@@ -1,0 +1,27 @@
+@import './friendly-home.css';
+@import './friendly-course.css';
+
+/* Shared interior presentation, including standalone article pages. */
+.friendly-site { --card-foreground: 215 61% 24%; --secondary: 159 69% 29%; --ring: 220 72% 45%; }
+.friendly-site .detail-page-body { background: var(--friendly-cream); }
+.friendly-site .page-hero { color: white; }
+.friendly-site .page-hero h1 { overflow-wrap: anywhere; text-wrap: balance; }
+.friendly-site :is(.article-card, .team-card, .course-registration-form) { border: 2px solid #bed0f3; border-radius: 24px; background: white; box-shadow: 0 6px 0 #d9e5fa; }
+.friendly-site .team-card:nth-child(even) { border-color: #b8d7c3; box-shadow: 0 6px 0 #d2e8d7; }
+.friendly-site :is(.registration-welcome, .registration-footer) { background: var(--friendly-sky); }
+.friendly-site .registration-input { border-radius: 14px; }
+.friendly-site .registration-footer button { border-radius: 100px; box-shadow: 0 4px 0 #163c8a; }
+.friendly-site .related-content-badge { background: var(--friendly-mint); color: var(--friendly-green); }
+.friendly-site .related-content-action { color: var(--friendly-blue); }
+.friendly-site :is(a, button, input, select, textarea):focus-visible { outline: 3px solid var(--friendly-blue); outline-offset: 4px; }
+.friendly-site .page-content a:not([class]) { text-underline-offset: 3px; }
+.friendly-site .page-content :is(th, td) { padding: 14px 18px; }
+.friendly-site .page-content th { background: var(--friendly-mint); color: var(--friendly-navy); }
+.friendly-site .not-found-content { display: grid; place-content: center; justify-items: center; min-height: 60vh; padding: 64px 24px; text-align: center; }
+.friendly-site .not-found-content h1 { color: var(--friendly-blue); font-size: clamp(4rem, 15vw, 8rem); font-weight: 800; }
+.friendly-site .not-found-content p { margin-block: 16px 28px; font-size: 1.25rem; }
+@media (max-width: 767px) {
+  .friendly-site .page-hero h1 { font-size: clamp(1.8rem, 7vw, 2.4rem); }
+  .friendly-site .page-hero .container { padding-block: 30px 38px; }
+  .friendly-site .page-hero .container > a { margin-bottom: 20px; }
+}

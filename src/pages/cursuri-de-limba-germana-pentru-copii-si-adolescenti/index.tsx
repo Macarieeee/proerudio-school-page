@@ -1,3 +1,5 @@
+import ImportantNotice from '@/components/ImportantNotice';
+import GermanCourseOptions from '@/components/GermanCourseOptions';
 import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/course-banner-1.jpg';
 import ContentPageLayout from '@/components/ContentPageLayout';
@@ -56,279 +58,7 @@ export default function Page() {
           <p>
             {"Un motiv în plus pentru învățarea limbii germane în contextul educațional românesc este faptul că, începând din anul scolar 2029-2030, competențele lingvistice la examenul de Bacalaureat se susțin la două limbi străine, iar învățarea limbii germane este destul de lent, probabil din cauza expunerii reduse la această limbă în contexte informale."}
           </p>
-          <p>
-            {"Cursurile de limbă germană sunt structurate pe trei grupe de vârstă."}
-          </p>
-          <p>
-            {"Descoperim germana prin joc și explorare."}
-          </p>
-          <p>
-            {"Poveștile, cântecele, audiția și repetiția îi ajută pe cei mici să se familiarizeze cu sunetele și cuvintele limbii germane. Pornim de la lucruri cunoscute și îndrăgite — jucării, animale, familie și activități cotidiene — și încurajăm exprimarea prin joc și mișcare."}
-          </p>
-          <div className={"course-details-panel"}>
-            <div className={"course-details-header"}>
-              <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
-                <img decoding={"async"} alt={"Cursuri de limba germană Wieso nicht?"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-limba-germana-pentru-copii-si-adolescenti-brut.jpg"} />
-              </div>
-              <h2>
-                {"Wieso nicht? 1 | 5 - 7 ani (nivel Pre-A1)"}
-              </h2>
-              <div className={"course-price"}>
-                <sup>
-                  {"Lei"}
-                </sup>
-                <span>
-                  {"65"}
-                </span>
-                <sup>
-                  {"ședință"}
-                </sup>
-              </div>
-              <hr />
-              <p>
-                <big>
-                  {"CURS DE LIMBA GERMANĂ"}
-                </big>
-              </p>
-            </div>
-            <div className={"course-details-facts"}>
-              <ul>
-                <li className={"course-fact"}>
-                  <span className={"course-fact-icon"}>
-                    <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
-                      <circle cx={"12"} cy={"12"} r={"9"}></circle>
-                      <path d={"M12 7v5l3 2"}></path>
-                    </svg>
-                  </span>
-                  <strong>
-                    {"Durată:"}
-                  </strong>
-                  {" 60 de minute — 55 de minute de curs și 5 minute de pauză"}
-                </li>
-                <li className={"course-fact"}>
-                  <span className={"course-fact-icon"}>
-                    <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
-                      <rect x={"3"} y={"5"} width={"18"} height={"16"} rx={"3"}></rect>
-                      <path d={"M7 3v4m10-4v4M3 11h18"}></path>
-                    </svg>
-                  </span>
-                  <strong>
-                    {"Frecvență:"}
-                  </strong>
-                  {" două ședințe pe săptămână"}
-                </li>
-                <li className={"course-fact"}>
-                  <span className={"course-fact-icon"}>
-                    <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
-                      <circle cx={"9"} cy={"8"} r={"3"}></circle>
-                      <path d={"M3 21v-3a6 6 0 0 1 12 0v3m1-16a3 3 0 0 1 0 6m3 10v-3a6 6 0 0 0-2-4"}></path>
-                    </svg>
-                  </span>
-                  <strong>
-                    {"Număr de participanți:"}
-                  </strong>
-                  {" maximum 9 în grupă"}
-                </li>
-                <li className={"course-fact"}>
-                  <span className={"course-fact-icon"}>
-                    <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
-                      <circle cx={"9"} cy={"8"} r={"3"}></circle>
-                      <path d={"M3 21v-3a6 6 0 0 1 12 0v3m1-16a3 3 0 0 1 0 6m3 10v-3a6 6 0 0 0-2-4"}></path>
-                    </svg>
-                  </span>
-                  <strong>
-                    {"Vârstă recomandată:"}
-                  </strong>
-                  {" 5 - 7 ani"}
-                </li>
-              </ul>
-            </div>
-            <div className={"course-details-footer"}>
-              <a className={"course-enroll-button"} href={"/inscriere-cursuri-pro-erudio/"}>
-                {"Înscrie-te la acest curs"}
-              </a>
-            </div>
-          </div>
-          <p>
-            {"Construim bazele comunicării, pas cu pas."}
-          </p>
-          <p>
-            {"Antrenăm toate cele patru abilități: ascultarea, vorbirea, citirea și scrierea. Prin jocuri, dialoguri și exerciții interactive, copiii își îmbogățesc vocabularul și exersează folosirea limbii germane în situații familiare."}
-          </p>
-          <div className={"course-details-panel"}>
-            <div className={"course-details-header"}>
-              <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
-
-              </div>
-              <h2>
-                {"Wieso nicht? 2 | 8 - 11 ani (nivel A1-A2)"}
-              </h2>
-              <div className={"course-price"}>
-                <sup>
-                  {"Lei"}
-                </sup>
-                <span>
-                  {"85"}
-                </span>
-                <sup>
-                  {"ședință"}
-                </sup>
-              </div>
-              <hr />
-              <p>
-                <big>
-                  {"CURS DE LIMBA GERMANĂ"}
-                </big>
-              </p>
-            </div>
-            <div className={"course-details-facts"}>
-              <ul>
-                <li className={"course-fact"}>
-                  <span className={"course-fact-icon"}>
-                    <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
-                      <circle cx={"12"} cy={"12"} r={"9"}></circle>
-                      <path d={"M12 7v5l3 2"}></path>
-                    </svg>
-                  </span>
-                  <strong>
-                    {"Durată:"}
-                  </strong>
-                  {" 90 de minute — 85 de minute de curs și 5 minute de pauză"}
-                </li>
-                <li className={"course-fact"}>
-                  <span className={"course-fact-icon"}>
-                    <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
-                      <rect x={"3"} y={"5"} width={"18"} height={"16"} rx={"3"}></rect>
-                      <path d={"M7 3v4m10-4v4M3 11h18"}></path>
-                    </svg>
-                  </span>
-                  <strong>
-                    {"Frecvență:"}
-                  </strong>
-                  {" două ședințe pe săptămână"}
-                </li>
-                <li className={"course-fact"}>
-                  <span className={"course-fact-icon"}>
-                    <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
-                      <circle cx={"9"} cy={"8"} r={"3"}></circle>
-                      <path d={"M3 21v-3a6 6 0 0 1 12 0v3m1-16a3 3 0 0 1 0 6m3 10v-3a6 6 0 0 0-2-4"}></path>
-                    </svg>
-                  </span>
-                  <strong>
-                    {"Număr de participanți:"}
-                  </strong>
-                  {" maximum 9 în grupă"}
-                </li>
-                <li className={"course-fact"}>
-                  <span className={"course-fact-icon"}>
-                    <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
-                      <circle cx={"9"} cy={"8"} r={"3"}></circle>
-                      <path d={"M3 21v-3a6 6 0 0 1 12 0v3m1-16a3 3 0 0 1 0 6m3 10v-3a6 6 0 0 0-2-4"}></path>
-                    </svg>
-                  </span>
-                  <strong>
-                    {"Vârstă recomandată:"}
-                  </strong>
-                  {" 8 - 11 ani"}
-                </li>
-              </ul>
-            </div>
-            <div className={"course-details-footer"}>
-              <a className={"course-enroll-button"} href={"/inscriere-cursuri-pro-erudio/"}>
-                {"Înscrie-te la acest curs"}
-              </a>
-            </div>
-          </div>
-          <p>
-            {"Învățăm să comunicăm cu mai multă încredere."}
-          </p>
-          <p>
-            {"Adaptăm temele și activitățile la interesele adolescenților, îmbinând exprimarea orală și scrisă cu înțelegerea textelor și a mesajelor audiate. Încurajăm participarea, formularea propriilor idei și utilizarea practică a noțiunilor învățate."}
-          </p>
-          <div className={"course-details-panel"}>
-            <div className={"course-details-header"}>
-              <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
-
-              </div>
-              <h2>
-                {"Wieso nicht? 3 | 12 - 17 ani (nivel A1-B1)"}
-              </h2>
-              <div className={"course-price"}>
-                <sup>
-                  {"Lei"}
-                </sup>
-                <span>
-                  {"130"}
-                </span>
-                <sup>
-                  {"ședință"}
-                </sup>
-              </div>
-              <hr />
-              <p>
-                <big>
-                  {"CURS DE LIMBA GERMANĂ"}
-                </big>
-              </p>
-            </div>
-            <div className={"course-details-facts"}>
-              <ul>
-                <li className={"course-fact"}>
-                  <span className={"course-fact-icon"}>
-                    <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
-                      <circle cx={"12"} cy={"12"} r={"9"}></circle>
-                      <path d={"M12 7v5l3 2"}></path>
-                    </svg>
-                  </span>
-                  <strong>
-                    {"Durată:"}
-                  </strong>
-                  {" 120 de minute"}
-                </li>
-                <li className={"course-fact"}>
-                  <span className={"course-fact-icon"}>
-                    <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
-                      <rect x={"3"} y={"5"} width={"18"} height={"16"} rx={"3"}></rect>
-                      <path d={"M7 3v4m10-4v4M3 11h18"}></path>
-                    </svg>
-                  </span>
-                  <strong>
-                    {"Frecvență:"}
-                  </strong>
-                  {" o ședință pe săptămână"}
-                </li>
-                <li className={"course-fact"}>
-                  <span className={"course-fact-icon"}>
-                    <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
-                      <circle cx={"9"} cy={"8"} r={"3"}></circle>
-                      <path d={"M3 21v-3a6 6 0 0 1 12 0v3m1-16a3 3 0 0 1 0 6m3 10v-3a6 6 0 0 0-2-4"}></path>
-                    </svg>
-                  </span>
-                  <strong>
-                    {"Număr de participanți:"}
-                  </strong>
-                  {" maximum 9 în grupă"}
-                </li>
-                <li className={"course-fact"}>
-                  <span className={"course-fact-icon"}>
-                    <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
-                      <circle cx={"9"} cy={"8"} r={"3"}></circle>
-                      <path d={"M3 21v-3a6 6 0 0 1 12 0v3m1-16a3 3 0 0 1 0 6m3 10v-3a6 6 0 0 0-2-4"}></path>
-                    </svg>
-                  </span>
-                  <strong>
-                    {"Vârstă recomandată:"}
-                  </strong>
-                  {" 12 - 17 ani"}
-                </li>
-              </ul>
-            </div>
-            <div className={"course-details-footer"}>
-              <a className={"course-enroll-button"} href={"/inscriere-cursuri-pro-erudio/"}>
-                {"Înscrie-te la acest curs"}
-              </a>
-            </div>
-          </div>
+          <GermanCourseOptions />
           <h2>
             {"Cursuri de limba germană – obiective"}
           </h2>
@@ -361,9 +91,10 @@ export default function Page() {
           <p>
             {"Activitățile de grup le oferă totodată copiilor ocazia să exerseze cooperarea, atenția și respectarea regulilor."}
           </p>
-          <h2>
+          <ImportantNotice>
+            <p><strong>
             {"Abonament și modalități de plată"}
-          </h2>
+          </strong></p>
           <ul>
             <li>
               {"Abonamentul lunar se calculează înmulțind numărul maxim de ședințe din luna respectivă cu tariful unei ședințe."}
@@ -375,6 +106,7 @@ export default function Page() {
               {"Materialele folosite în timpul cursului sunt incluse în tarif, cu excepția manualelor, care se achită separate sau se achiziționează în regim propriu, la înscriere."}
             </li>
           </ul>
+          </ImportantNotice>
           <h2>
             {"O limbă nouă. Un început plin de posibilități."}
           </h2>

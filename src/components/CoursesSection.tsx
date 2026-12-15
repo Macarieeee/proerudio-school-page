@@ -24,7 +24,7 @@ const CoursesSection = ({ englishlandHref }: { englishlandHref?: string }) => {
     },
     {
       icon: TrendingUp,
-      title: "Head for KET/PET",
+      title: "Head For Key/Preliminary",
       level: "12 - 14 ani",
       description:
         "Pregătirea pentru examene oferă un scop concret învățării și crește motivația copiilor prin obiective clare, exerciții aplicate și feedback constant.",

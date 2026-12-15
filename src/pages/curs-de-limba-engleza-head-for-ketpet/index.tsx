@@ -1,3 +1,6 @@
+import ImportantNotice from '@/components/ImportantNotice';
+import OptionalExamNotice from '@/components/OptionalExamNotice';
+import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/curs-de-limba-engleza-head-for-ketpet.jpg';
 import ContentPageLayout from '@/components/ContentPageLayout';
@@ -24,7 +27,7 @@ export default function Page() {
             {"Cursuri pentru copii de 12 - 19 ani"}
           </p>
           <h1 className={"mb-6 text-4xl font-bold leading-tight md:text-6xl"}>
-            <strong>{"Head for Key/Preliminary"}</strong>{" — pregătire pentru examenele Cambridge English"}
+            <strong>{"Head For Key/Preliminary"}</strong>{" — pregătire pentru examenele Cambridge English"}
           </h1>
           <p className={"max-w-3xl text-lg leading-relaxed text-background/90 md:text-xl"}>
             {"Cursuri pentru copii și adolescenți de 12 - 18 ani, disponibile la sediu și online"}
@@ -34,10 +37,10 @@ export default function Page() {
     </section>
   }>
     <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 text-card-foreground shadow-sm md:p-10"}>
-      <section className={"mobile-page-intro"} aria-label={"Head for Key/Preliminary — pregătire pentru examenele Cambridge English"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2021/10/Curs-de-limba-engleza-HEAD-FOR-KET-PET-ProErudio1-1.webp"} alt={"Head for Key/Preliminary — pregătire pentru examenele Cambridge English"} decoding={"async"} />
+      <section className={"mobile-page-intro"} aria-label={"Head For Key/Preliminary — pregătire pentru examenele Cambridge English"}>
+        <img src={"https://www.proerudio.ro/wp-content/uploads/2021/10/Curs-de-limba-engleza-HEAD-FOR-KET-PET-ProErudio1-1.webp"} alt={"Head For Key/Preliminary — pregătire pentru examenele Cambridge English"} decoding={"async"} />
         <h1>
-          <strong>{"Head for Key/Preliminary"}</strong>{" — pregătire pentru examenele Cambridge English"}
+          <strong>{"Head For Key/Preliminary"}</strong>{" — pregătire pentru examenele Cambridge English"}
         </h1>
         <p>
           {"Cursuri pentru copii și adolescenți de 12 - 18 ani, disponibile la sediu și online"}
@@ -48,7 +51,7 @@ export default function Page() {
           {"Ai crescut, ai acumulat cunoștințe și te gândești la primul tău examen Cambridge English? Te ajutăm să faci următorul pas cu încredere."}
         </p>
         <p>
-          {"Cursul "}<strong>{"Head for Key/Preliminary"}</strong>{" îmbină dezvoltarea competențelor de limba engleză cu pregătirea pentru "}
+          {"Cursul "}<strong>{"Head For Key/Preliminary"}</strong>{" îmbină dezvoltarea competențelor de limba engleză cu pregătirea pentru "}
           <strong>
             {"A2 Key for Schools (KET)"}
           </strong>
@@ -169,7 +172,7 @@ export default function Page() {
           </strong>
         </p>
         <h2>
-          {"Momente de la cursurile "}<strong>{"Head for KET/PET"}</strong>
+          {"Momente de la cursurile "}<strong>{"Head For Key/Preliminary"}</strong>
         </h2>
         <div className={"photo-gallery"} style={{"display": "grid", "gridTemplateColumns": "repeat(3,minmax(0,1fr))", "gap": "12px"}}>
           <a href={"https://www.proerudio.ro/wp-content/uploads/2021/10/36739503115_d6b623ba4b_c.jpg"} aria-label={"Mărește imaginea"}>
@@ -198,13 +201,14 @@ export default function Page() {
           {"Detalii organizatorice:"}
         </h4>
         <p></p>
-        <div className={"course-details-panel"}>
+        <OptionalExamNotice />
+        <CourseDetailsCard>
           <div className={"course-details-header"}>
             <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image1 + "\")"}}>
               <img src={image1 + ""} alt={""} />
             </div>
             <h2>
-              <strong>{"HEAD FOR KET/PET"}</strong>
+              <strong>{"Head For Key/Preliminary"}</strong>
             </h2>
             <div className={"course-price"}>
               <sup>
@@ -286,13 +290,9 @@ export default function Page() {
               {"Înscrie-te la acest curs"}
             </a>
           </div>
-        </div>
+        </CourseDetailsCard>
         <p></p>
-        <h3>
-          <strong>
-            {"Important!"}
-          </strong>
-        </h3>
+        <ImportantNotice>
         <p>
           {"Taxa cursurilor se poate achita în cont sau la casierie sediu Coșbuc:"}
         </p>
@@ -310,6 +310,7 @@ export default function Page() {
             {"Lunar până pe data de 5 a fiecarei luni prin înmulțirea numărului maxim de cursuri din lună cu prețul pe curs."}
           </li>
         </ul>
+</ImportantNotice>
       </div>
       <section className={"not-prose mt-14 border-t pt-10"}>
         <div className={"mb-6"}>
