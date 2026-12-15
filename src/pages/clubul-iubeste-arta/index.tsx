@@ -674,6 +674,27 @@ export default function Page() {
                                   </span>
                                 </div>
                               </a>
+          <a href={"/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/creioane-si-culori/"} className={"related-content-card"}>
+                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/creioane-si-culori/")}")`}}>
+                                  <h3>
+                                    {"Creioane și culori"}
+                                  </h3>
+                                </div>
+                                <div className={"related-content-body"}>
+                                  <span className={"related-content-badge"}>
+                                    {"Cursuri Pro Erudio"}
+                                  </span>
+                                  <p>
+                                    {"Desen și explorarea culorilor pentru copii de 5–7 și 8–10 ani."}
+                                  </p>
+                                  <span className={"related-content-action"}>
+                                    {"Vezi cursul"}
+                                    <span aria-hidden={"true"}>
+                                      {"→"}
+                                    </span>
+                                  </span>
+                                </div>
+                              </a>
                             </div>
                           </div>
                         </div>

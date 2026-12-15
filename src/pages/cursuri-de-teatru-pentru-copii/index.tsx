@@ -265,7 +265,7 @@ export default function Page() {
                                               </svg>
                                             </span>
                                             <strong>
-                                              {"Durata unei ședințe de curs: "}
+                                              {"Durata unui curs: "}
                                             </strong>
                                             {"60 de minute"}
                                           </li>
@@ -375,7 +375,7 @@ export default function Page() {
                                               </svg>
                                             </span>
                                             <strong>
-                                              {"Durata unei ședințe de curs: "}
+                                              {"Durata unui curs: "}
                                             </strong>
                                             {"90 de minute"}
                                           </li>
@@ -485,7 +485,7 @@ export default function Page() {
                                               </svg>
                                             </span>
                                             <strong>
-                                              {"Durata unei ședințe de curs: "}
+                                              {"Durata unui curs: "}
                                             </strong>
                                             {"90 de minute"}
                                           </li>

@@ -162,27 +162,6 @@ export default function Page() {
                 </div>
               </div>
             </section>
-            <section>
-              <div>
-                <div>
-                  <div>
-                    <div>
-                      <div>
-                        <img alt={"mmihai"} srcSet={"https://secure.gravatar.com/avatar/1ce26686d940dfe0e631585e257b82297d8bdc1dff4075289fc087e1d981dc09?s=128&d=mm&r=g 2x"} decoding={"async"} src={"https://secure.gravatar.com/avatar/1ce26686d940dfe0e631585e257b82297d8bdc1dff4075289fc087e1d981dc09?s=64&d=mm&r=g"} />
-                      </div>
-                      <div>
-                        <h5>
-                          <a href={"/author/mmihai/"}>
-                            {"mmihai"}
-                          </a>
-                        </h5>
-                        <div></div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
           </div>
         </article>
       </div>

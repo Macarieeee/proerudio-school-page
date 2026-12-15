@@ -25,8 +25,13 @@ export default function Page() {
           {"Pro Erudio · School of English"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          <strong>{"English through Songs"}</strong>{" Copii 9 - 12 ani"}
+          <strong>English through Songs</strong>
         </h1>
+        <p className="mt-6 max-w-3xl text-lg leading-relaxed text-background/90 md:text-xl">
+          Curs de vară de limba engleză prin cântece pentru copii de 9–12 ani.
+          <br />
+          Disponibil la sediu și online.
+        </p>
       </div>
     </section>
   }>
@@ -34,8 +39,13 @@ export default function Page() {
       <section className={"mobile-page-intro"} aria-label={"English through Songs Copii 9 - 12 ani"}>
         <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-vara-de-limba-engleza-English-through-Songs.jpg"} alt={"English through Songs Copii 9 - 12 ani"} decoding={"async"} />
         <h1>
-          <strong>{"English through Songs"}</strong>{" Copii 9 - 12 ani"}
+          <strong>English through Songs</strong>
         </h1>
+        <p>
+          Curs de vară de limba engleză prin cântece pentru copii de 9–12 ani.
+          <br />
+          Disponibil la sediu și online.
+        </p>
       </section>
       <div>
         <div itemProp={"mainContentOfPage"}>

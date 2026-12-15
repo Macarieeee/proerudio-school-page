@@ -1,6 +1,7 @@
 import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/modul-optional-de-pregatire-pentru-examenele-cambridge-english.jpg';
 import ContentPageLayout from '@/components/ContentPageLayout';
+import '@/styles/exam-module-prices.css';
 
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body py-16 md:py-20" hero={
@@ -107,38 +108,32 @@ export default function Page() {
             {"Cursurile se vor desfășura sâmbăta în următoarele perioade:"}
           </span>
         </h1>
-        <h4>
-          {"Modul 1"}
-        </h4>
-        <ul>
-          <li>
-            {"14, 21, 28 martie și 18 aprilie"}
-          </li>
-        </ul>
-        <h4>
-          {"Modul 2"}
-        </h4>
-        <ul>
-          <li>
-            {"25 aprilie, 9, 16, 23 mai"}
-          </li>
-        </ul>
+        <dl className="exam-module-schedule">
+          <div className="exam-module-schedule-card">
+            <dt>Modul 1 <span>Martie – Aprilie</span></dt>
+            <dd><span>14 martie</span><span>21 martie</span><span>28 martie</span><span>18 aprilie</span></dd>
+          </div>
+          <div className="exam-module-schedule-card">
+            <dt>Modul 2 <span>Aprilie – Mai</span></dt>
+            <dd><span>25 aprilie</span><span>9 mai</span><span>16 mai</span><span>23 mai</span></dd>
+          </div>
+        </dl>
         <p>
           <span>
             {"Înscrierile "}
-            {"pentru modulele de pregătire în vederea susținerii examenelor Cambridge English se fac direct"}
+            {"pentru modulele de pregătire în vederea susținerii examenelor Cambridge English se fac direct "}
             <span>
               <strong>
                 {"la secretariat"}
               </strong>
             </span>
-            {"(Adelina) sau "}
+            {" (Adelina) sau "}
             <span>
               <strong>
-                {"prin sms"}
+                {"prin SMS sau pe WhatsApp"}
               </strong>
             </span>
-            {"(0771 753 323)."}
+            {" (0771 753 323)."}
           </span>
         </p>
         <p>
@@ -160,55 +155,38 @@ export default function Page() {
         </h4>
         <p></p>
         <p>
-          {"Plata modulului se face imediat după confirmarea grupelor și a orarului. Suportul de curs nu este inclus în preț. Prețul setului de teste variază între"}
+          {"Plata modulului se face imediat după confirmarea grupelor și a orarului. Suportul de curs nu este inclus în preț. Prețul setului de teste variază între "}
           <strong>
             {"50 și 100 de lei"}
           </strong>
           {", în funcție de nivelul examenului."}
         </p>
-        <p>
-          <strong>
-            {"Preț* modul YLE:"}
-            {"280"}
-            {"lei/4 cursuri,"}
-          </strong>
-          {"fiecare curs cu durata de 90 de minute"}
-          <br />
-          <strong>
-            {"Preț* modul Key/Preliminary/:"}
-            {"400"}
-            {"lei/ 4 cursuri,"}
-          </strong>
-          {"fiecare curs cu durata de 2 ore"}
-          <br />
-          <strong>
-            {"Preț* modul First:"}
-            {"480"}
-            {"lei/4 cursuri,"}
-          </strong>
-          {"fiecare curs cu durata de 2 ore si 15 min"}
-          <br />
-          <strong>
-            {"Pret* modul Advanced/Proficiency/IELTS:"}
-            {"500"}
-            {"lei/ 4 cursuri,"}
-          </strong>
-          {"fiecare cu durata de 2 ore si 15 min"}
-        </p>
+        <dl className="exam-module-prices" aria-label="Tarife module de pregătire">
+          {[
+            { name: 'YLE', price: 280, duration: '90 de minute' },
+            { name: 'Key / Preliminary', price: 400, duration: '2 ore' },
+            { name: 'First', price: 480, duration: '2 ore și 15 minute' },
+            { name: 'Advanced / Proficiency / IELTS', price: 500, duration: '2 ore și 15 minute' },
+          ].map(module => (
+            <div className="exam-module-price-row" key={module.name}>
+              <dt>{module.name}</dt>
+              <dd className="exam-module-price"><strong>{module.price} lei*</strong><span> / modul · 4 cursuri</span></dd>
+              <dd className="exam-module-duration"><span>Durata unui curs</span>{module.duration}</dd>
+            </div>
+          ))}
+        </dl>
         <p>
           {"*Prețurile de mai sus sunt valabile doar pentru cursanții Pro Erudio."}
         </p>
         <p>
-          {"\\nÎn limita locurilor disponibile, pot participa la module și copii care nu participă la cursurile noastre de limbă engleză. Prețul unui modul pentru copiii din exterior sunt cu 50 lei mai mare decât cel standard, pentru cursanții noștri, adică "}
-          {"330 lei"}
-          {"(YLE),"}
-          {"450 lei"}
-          {"(Key/Preliminary),"}
-          {"530 lei"}
-          {"(First) și "}
-          {"550"}
-          {"lei (CAE/CPE/IELTS)."}
+          {"În limita locurilor disponibile, la module se pot înscrie și copii care nu urmează cursurile de limba engleză Pro Erudio. Pentru aceștia, tariful fiecărui modul este cu 50 de lei mai mare decât cel pentru cursanții noștri:"}
         </p>
+        <ul>
+          <li><strong>YLE:</strong> 330 lei / modul.</li>
+          <li><strong>Key / Preliminary:</strong> 450 lei / modul.</li>
+          <li><strong>First:</strong> 530 lei / modul.</li>
+          <li><strong>Advanced / Proficiency / IELTS:</strong> 550 lei / modul.</li>
+        </ul>
       </div>
       <section className={"not-prose mt-14 border-t pt-10"}>
         <div className={"mb-6"}>
@@ -253,6 +231,27 @@ export default function Page() {
               </span>
               <p>
                 {"Conversație autentică, fluență și încredere alături de traineri internaționali."}
+              </p>
+              <span className={"related-content-action"}>
+                {"Vezi cursul"}
+                <span aria-hidden={"true"}>
+                  {"→"}
+                </span>
+              </span>
+            </div>
+          </a>
+          <a className={"related-content-card"} href={"/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-fce-cae-cpe/"}>
+            <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-fce-cae-cpe/")}")`}}>
+              <h3>
+                <strong>{"Head for FCE/CAE/CPE"}</strong>{" — engleză pentru noi perspective"}
+              </h3>
+            </div>
+            <div className={"related-content-body"}>
+              <span className={"related-content-badge"}>
+                {"14 - 19 ani"}
+              </span>
+              <p>
+                {"Cursuri pentru adolescenți (14 - 19 ani), disponibile la sediu și online"}
               </p>
               <span className={"related-content-action"}>
                 {"Vezi cursul"}

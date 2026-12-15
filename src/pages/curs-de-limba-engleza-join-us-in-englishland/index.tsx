@@ -25,10 +25,12 @@ export default function Page({ friendly = true }: { friendly?: boolean }) {
             {"Cursuri pentru copii de 4 - 11 ani"}
           </p>
           <h1 className={"mb-6 text-4xl font-bold leading-tight md:text-6xl"}>
-            <strong>{"Join Us in Englishland"}</strong>{" — primii pași în limba engleză"}
+            <strong>{"Join Us in Englishland"}</strong>
           </h1>
           <p className={"max-w-3xl text-lg leading-relaxed text-background/90 md:text-xl"}>
-            {"Cursuri pentru copii de 4 - 7 ani, disponibile la sediu (ocazional online, la solicitarea părinților)"}
+            {"Cursuri de limba engleză pentru copii de 4 - 7 ani."}
+            <br />
+            {"Disponibile la sediu (ocazional online, la solicitarea părinților)."}
           </p>
         </div>
       </div>
@@ -38,10 +40,12 @@ export default function Page({ friendly = true }: { friendly?: boolean }) {
       <section className={"mobile-page-intro"} aria-label={"Join Us in Englishland — primii pași în limba engleză"}>
         <img src={"https://www.proerudio.ro/wp-content/uploads/2021/10/join-us-in-englishland-1.jpg.webp"} alt={"Join Us in Englishland — primii pași în limba engleză"} decoding={"async"} />
         <h1>
-          <strong>{"Join Us in Englishland"}</strong>{" — primii pași în limba engleză"}
+          <strong>{"Join Us in Englishland"}</strong>
         </h1>
         <p>
-          {"Cursuri pentru copii de 4 - 7 ani, disponibile la sediu (ocazional online, la solicitarea părinților)"}
+          {"Cursuri de limba engleză pentru copii de 4 - 7 ani."}
+          <br />
+          {"Disponibile la sediu (ocazional online, la solicitarea părinților)."}
         </p>
       </section>
       <div>
@@ -273,7 +277,7 @@ export default function Page({ friendly = true }: { friendly?: boolean }) {
           </div>
         </CourseDetailsCard>
         <p></p>
-        <ImportantNotice>
+        <ImportantNotice title="Modalități de plată">
         <p>
           {"Taxa cursurilor se poate achita în cont sau la casierie sediu Coșbuc:"}
         </p>
@@ -308,7 +312,7 @@ export default function Page({ friendly = true }: { friendly?: boolean }) {
             {"Continuă pregătirea"}
           </p>
           <h2 className={"!m-0 !border-0 !p-0 !text-xl font-bold !text-foreground md:!text-2xl"}>
-            {"Alte cursuri pentru copii de 4 - 11 ani"}
+            {"Alte cursuri pentru copii și adolescenți"}
           </h2>
         </div>
         <div id={":r0:"} className={"related-content-grid"}>
@@ -320,7 +324,7 @@ export default function Page({ friendly = true }: { friendly?: boolean }) {
             </div>
             <div className={"related-content-body"}>
               <span className={"related-content-badge"}>
-                {"4 - 11 ani"}
+                {"8 - 11 ani"}
               </span>
               <p>
                 {"Cursuri pentru copii de 8 - 11 ani, disponibile la sediu și ocazional/permanent online"}
@@ -331,6 +335,26 @@ export default function Page({ friendly = true }: { friendly?: boolean }) {
                   {"→"}
                 </span>
               </span>
+            </div>
+          </a>
+          <a className="related-content-card" href="/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/">
+            <div className="related-content-media" style={{ backgroundImage: `url("${getPageImage('/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/')}")` }}>
+              <h3>Curs de limba engleză – <strong>HEAD FOR KEY/PRELIMINARY</strong></h3>
+            </div>
+            <div className="related-content-body">
+              <span className="related-content-badge">12 - 14 ani</span>
+              <p>Pregătire pentru examenele Cambridge English A2 Key și B1 Preliminary, la sediu și online.</p>
+              <span className="related-content-action">Vezi cursul <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <a className="related-content-card" href="/alte-cursuri-pentru-copii/cursuri-de-limba-germana-pentru-copii-si-adolescenti/">
+            <div className="related-content-media" style={{ backgroundImage: `url("${getPageImage('/alte-cursuri-pentru-copii/cursuri-de-limba-germana-pentru-copii-si-adolescenti/')}")` }}>
+              <h3>Curs de limba germană – <strong>WIESO NICHT?</strong></h3>
+            </div>
+            <div className="related-content-body">
+              <span className="related-content-badge">5 - 17 ani</span>
+              <p>Cursuri de limba germană pentru copii și adolescenți, niveluri Pre-A1–B1, la sediu și online.</p>
+              <span className="related-content-action">Vezi cursul <span aria-hidden="true">→</span></span>
             </div>
           </a>
         </div>

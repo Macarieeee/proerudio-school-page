@@ -22,8 +22,11 @@ export default function Page() {
           {"Pro Erudio · School of English"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          {"Summer Fun with My Favourite Teacher"}
+          <strong>Summer Fun with My Favourite Teacher</strong>
         </h1>
+        <p className="mt-6 max-w-3xl text-lg leading-relaxed text-background/90 md:text-xl">
+          Curs de vară de limba engleză pentru copii de 5–12 ani.
+        </p>
       </div>
     </section>
   }>
@@ -31,8 +34,11 @@ export default function Page() {
       <section className={"mobile-page-intro"} aria-label={"Summer Fun with My Favourite Teacher"}>
         <img src={"https://www.proerudio.ro/wp-content/uploads/2025/05/Summer-Fun-with-My-Favourite-Teacher-B.jpg"} alt={"Summer Fun with My Favourite Teacher"} decoding={"async"} />
         <h1>
-          {"Summer Fun with My Favourite Teacher"}
+          <strong>Summer Fun with My Favourite Teacher</strong>
         </h1>
+        <p>
+          Curs de vară de limba engleză pentru copii de 5–12 ani.
+        </p>
       </section>
       <div>
         <div itemProp={"mainContentOfPage"}>

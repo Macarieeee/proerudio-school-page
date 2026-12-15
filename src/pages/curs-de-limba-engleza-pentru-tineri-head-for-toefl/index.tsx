@@ -24,13 +24,15 @@ export default function Page() {
             {" Înapoi la pagina principală"}
           </a>
           <p className={"mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-background/75"}>
-            {"Cursuri pentru copii de 12 - 19 ani"}
+            {"Cursuri pentru adolescenți de 16 - 19 ani"}
           </p>
           <h1 className={"mb-6 text-4xl font-bold leading-tight md:text-6xl"}>
-            <strong>{"Head for TOEFL"}</strong>{" — engleză pentru parcursul tău academic"}
+            <strong>{"Head for TOEFL"}</strong>
           </h1>
           <p className={"max-w-3xl text-lg leading-relaxed text-background/90 md:text-xl"}>
-            {"Cursuri pentru tineri de 17 ani și peste, disponibile la sediu și online"}
+            {"Engleză pentru parcursul tău academic."}
+            <br />
+            {"Disponibil la sediu și online."}
           </p>
         </div>
       </div>
@@ -40,10 +42,12 @@ export default function Page() {
       <section className={"mobile-page-intro"} aria-label={"Head for TOEFL — engleză pentru parcursul tău academic"}>
         <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Curs-de-limba-engleza-TOEFL-iBT.jpg"} alt={"Head for TOEFL — engleză pentru parcursul tău academic"} decoding={"async"} />
         <h1>
-          <strong>{"Head for TOEFL"}</strong>{" — engleză pentru parcursul tău academic"}
+          <strong>{"Head for TOEFL"}</strong>
         </h1>
         <p>
-          {"Cursuri pentru tineri de 17 ani și peste, disponibile la sediu și online"}
+          {"Engleză pentru parcursul tău academic."}
+          <br />
+          {"Disponibil la sediu și online."}
         </p>
       </section>
       <div>
@@ -449,7 +453,7 @@ export default function Page() {
           </div>
         </CourseDetailsCard>
         <p></p>
-        <ImportantNotice>
+        <ImportantNotice title="Modalități de plată">
         <p>
           {"Taxa cursurilor se poate achita în cont sau la casierie sediu Coșbuc:"}
         </p>

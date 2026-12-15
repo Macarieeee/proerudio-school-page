@@ -6,7 +6,7 @@ const WhyChooseSection = () => {
       icon: GraduationCap,
       title: "Pregătire Cambridge",
       description:
-        "Din 2011 pregătim cursanți pentru examenele Cambridge English, iar din 2024 suntem GOLD Preparation Center, o recunoaștere a rezultatelor excelente obținute de candidații noștri.",
+        "Din 2011 pregătim cursanți pentru examenele Cambridge English, iar din 2024 suntem GOLD Preparation Centre, o recunoaștere a rezultatelor excelente obținute de candidații noștri.",
     },
     {
       icon: Trophy,

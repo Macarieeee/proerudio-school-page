@@ -26,9 +26,13 @@ export default function Page() {
           {"PRO ERUDIO · Cursuri de vară"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          {"Cursuri de limba franceză"}
-          <span className="block">{"(10 - 13 ani)"}</span>
+          <strong>Apprendre en s’amusant</strong>
         </h1>
+        <p className="mt-6 max-w-3xl text-lg leading-relaxed text-background/90 md:text-xl">
+          Curs de vară de limba franceză pentru copii de 10–13 ani.
+          <br />
+          Disponibil la sediu și online.
+        </p>
       </div>
     </section>
   }>
@@ -36,9 +40,13 @@ export default function Page() {
       <section className={"mobile-page-intro"} aria-label={"Apprendre en s\\’amusant"}>
         <img src={heroImage} style={{ objectPosition: '50% 60%' }} alt={"Apprendre en s\\’amusant"} decoding={"async"} />
         <h1>
-          {"Cursuri de limba franceză"}
-          <span className="block">{"(10 - 13 ani)"}</span>
+          <strong>Apprendre en s’amusant</strong>
         </h1>
+        <p>
+          Curs de vară de limba franceză pentru copii de 10–13 ani.
+          <br />
+          Disponibil la sediu și online.
+        </p>
       </section>
       <div>
         <div className="course-language-label"><span aria-hidden="true" />Franceză<span className="course-language-season">Cursuri de vară</span></div>

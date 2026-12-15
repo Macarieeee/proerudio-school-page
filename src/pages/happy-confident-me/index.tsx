@@ -25,8 +25,11 @@ export default function Page() {
           {"Pro Erudio · School of English"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          {"Happy Confident Me"}
+          <strong>Happy Confident Me</strong>
         </h1>
+        <p className="mt-6 max-w-3xl text-lg leading-relaxed text-background/90 md:text-xl">
+          Curs de vară de dezvoltare personală prin limba engleză pentru copii de 10–13 ani.
+        </p>
       </div>
     </section>
   }>
@@ -34,8 +37,11 @@ export default function Page() {
       <section className={"mobile-page-intro"} aria-label={"Happy Confident Me"}>
         <img src={"https://www.proerudio.ro/wp-content/uploads/2023/05/happy-confident-me.jpg"} alt={"Happy Confident Me"} decoding={"async"} />
         <h1>
-          {"Happy Confident Me"}
+          <strong>Happy Confident Me</strong>
         </h1>
+        <p>
+          Curs de vară de dezvoltare personală prin limba engleză pentru copii de 10–13 ani.
+        </p>
       </section>
       <div>
         <div itemProp={"mainContentOfPage"}>

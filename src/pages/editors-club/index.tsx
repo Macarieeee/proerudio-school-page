@@ -26,8 +26,11 @@ export default function Page() {
           {"Pro Erudio · School of English"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          {"Editors’ Club"}
+          <strong>Editors’ Club</strong>
         </h1>
+        <p className="mt-6 max-w-3xl text-lg leading-relaxed text-background/90 md:text-xl">
+          Curs de vară de editare foto-video în limba engleză pentru copii de 10–13 ani.
+        </p>
       </div>
     </section>
   }>
@@ -35,8 +38,11 @@ export default function Page() {
       <section className={"mobile-page-intro"} aria-label={"Editors’ Club"}>
         <img src={heroImage} alt={"Editors’ Club"} decoding={"async"} />
         <h1>
-          {"Editors’ Club"}
+          <strong>Editors’ Club</strong>
         </h1>
+        <p>
+          Curs de vară de editare foto-video în limba engleză pentru copii de 10–13 ani.
+        </p>
       </section>
       <div>
         <div itemProp={"mainContentOfPage"}>
@@ -234,7 +240,7 @@ export default function Page() {
                                           {"100"}
                                         </span>
                                         <sup>
-                                          {"Ședință"}
+                                          {"curs"}
                                         </sup>
                                       </div>
                                       <hr />
@@ -256,7 +262,7 @@ export default function Page() {
                                               </svg>
                                             </span>
                                             <strong>
-                                              {"Durata ședință de lucru:"}
+                                              {"Durata unui curs:"}
                                             </strong>
                                             <br />
                                             {"\n2,5 Ore"}
@@ -353,7 +359,7 @@ export default function Page() {
                                               </svg>
                                             </span>
                                             <strong>
-                                              {"Durata ședință de lucru:"}
+                                              {"Durata unui curs:"}
                                             </strong>
                                             <br />
                                             {"\n2,5 Ore"}

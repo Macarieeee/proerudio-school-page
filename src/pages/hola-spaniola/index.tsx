@@ -26,8 +26,13 @@ export default function Page() {
           {"Pro Erudio · School of English"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          <strong>{"Hola Spaniola!"}</strong>
+          <strong>Hola Spaniola!</strong>
         </h1>
+        <p className="mt-6 max-w-3xl text-lg leading-relaxed text-background/90 md:text-xl">
+          Curs de vară de limba spaniolă pentru copii de 9–14 ani.
+          <br />
+          Disponibil la sediu și online.
+        </p>
       </div>
     </section>
   }>
@@ -35,8 +40,13 @@ export default function Page() {
       <section className={"mobile-page-intro"} aria-label={"Hola Spaniola!"}>
         <img src={heroImage} style={{ objectPosition: '50% 45%' }} alt={"Hola Spaniola!"} decoding={"async"} />
         <h1>
-          <strong>{"Hola Spaniola!"}</strong>
+          <strong>Hola Spaniola!</strong>
         </h1>
+        <p>
+          Curs de vară de limba spaniolă pentru copii de 9–14 ani.
+          <br />
+          Disponibil la sediu și online.
+        </p>
       </section>
       <div>
         <div className="course-language-label"><span aria-hidden="true" />Spaniolă<span className="course-language-season">Cursuri de vară</span></div>

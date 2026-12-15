@@ -25,8 +25,11 @@ export default function Page() {
           {"Pro Erudio · School of English"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          <strong>{"A World Of Words"}</strong>
+          <strong>A World Of Words</strong>
         </h1>
+        <p className="mt-6 max-w-3xl text-lg leading-relaxed text-background/90 md:text-xl">
+          Curs de vară de limba engleză pentru copii de 6–8 ani.
+        </p>
       </div>
     </section>
   }>
@@ -34,8 +37,11 @@ export default function Page() {
       <section className={"mobile-page-intro"} aria-label={"A World Of Words"}>
         <img src={"https://www.proerudio.ro/wp-content/uploads/2026/05/A-World-of-Words-6-8-ani.png"} alt={"A World Of Words"} decoding={"async"} />
         <h1>
-          <strong>{"A World Of Words"}</strong>
+          <strong>A World Of Words</strong>
         </h1>
+        <p>
+          Curs de vară de limba engleză pentru copii de 6–8 ani.
+        </p>
       </section>
       <div>
         <div itemProp={"mainContentOfPage"}>

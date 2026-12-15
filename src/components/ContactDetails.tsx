@@ -51,12 +51,12 @@ export default function ContactDetails({ showIntro = true }: { showIntro?: boole
     <section className="contact-quick" aria-label="Contact rapid, valabil pentru ambele sedii">
       <div className="contact-phone-list">
       <div className="contact-quick-card">
-        <div className="contact-inline-heading"><span className="contact-icon"><Phone aria-hidden="true" /></span><h3>Secretariat</h3></div>
+        <div className="contact-inline-heading"><span className="contact-icon"><Phone aria-hidden="true" /></span><h3>Secretariat 1 (înscrieri, absențe și plăți)</h3></div>
         <a href="tel:+40771753323">0771 753 323</a>
-        <p>Disponibil doar în timpul programului pentru informații referitoare la plăți și absențe.</p>
+        <p>Disponibil doar în timpul programului pentru informații referitoare la orar, înscrieri, absențe, recuperări și plăți.</p>
       </div>
       <div className="contact-quick-card">
-        <div className="contact-inline-heading"><span className="contact-icon"><Phone aria-hidden="true" /></span><h3>Informații despre evoluția cursanților</h3></div>
+        <div className="contact-inline-heading"><span className="contact-icon"><Phone aria-hidden="true" /></span><h3>Secretariat 2 (teste plasare și informații despre evoluția cursanților)</h3></div>
         <a href="tel:+40724527838">0724 527 838</a>
         <p>Disponibil și în afara orelor de program pentru situații de urgență.</p>
       </div>
@@ -82,8 +82,8 @@ export default function ContactDetails({ showIntro = true }: { showIntro?: boole
         </div>
         <div className="contact-parent-item">
           <h3>Anunță absența copilului</h3>
-          <p>Doriți să anunțați absența copilului la curs? Trimiteți un SMS la numărul <a href="sms:+40771753323">0771 753 323</a> și vi se va răspunde <strong>în maximum 24 de ore, de luni până vineri</strong>.</p>
-          <a className="contact-text-action" href="sms:+40771753323"><MessageSquare aria-hidden="true" /> Trimite un SMS <ArrowUpRight aria-hidden="true" /></a>
+          <p>Doriți să anunțați absența copilului la curs? Trimiteți un mesaj pe WhatsApp la numărul <a href="https://wa.me/40771753323" target="_blank" rel="noopener noreferrer">0771 753 323</a> și vi se va răspunde <strong>în maximum 24 de ore, de luni până vineri</strong>.</p>
+          <a className="contact-text-action" href="https://wa.me/40771753323" target="_blank" rel="noopener noreferrer"><MessageSquare aria-hidden="true" /> Trimite un mesaj pe WhatsApp <ArrowUpRight aria-hidden="true" /></a>
         </div>
       </section>
     </div>

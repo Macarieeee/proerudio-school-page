@@ -26,8 +26,13 @@ export default function Page() {
           {"Pro Erudio · School of English"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          {"Cursuri de limba germană pentru copii și adolescenți"}
+          <strong>Wieso nicht?</strong>
         </h1>
+        <p className="mt-6 max-w-3xl text-lg leading-relaxed text-background/90 md:text-xl">
+          Curs de limba germană pentru copii și adolescenți.
+          <br />
+          Disponibil la sediu și online.
+        </p>
       </div>
     </section>
   }>
@@ -35,51 +40,53 @@ export default function Page() {
       <section className={"mobile-page-intro"} aria-label={"Cursuri de limba germană pentru copii și adolescenți"}>
         <img src={heroImage} style={{ objectPosition: '50% 38%' }} alt={"Cursuri de limba germană pentru copii și adolescenți"} decoding={"async"} />
         <h1>
-          {"Cursuri de limba germană pentru copii și adolescenți"}
+          <strong>Wieso nicht?</strong>
         </h1>
+        <p>
+          Curs de limba germană pentru copii și adolescenți.
+          <br />
+          Disponibil la sediu și online.
+        </p>
       </section>
       <div>
         <div itemProp={"mainContentOfPage"}>
-          <h2>
-            {"Cursuri de limba germană Wieso nicht?"}
-          </h2>
-          <p>
-            {"Disponibil la sediu și online!"}
-          </p>
           <h3>
-            {"Cursuri pentru copii de 5 - 17 ani (niveluri de la Pre-A1 la B1)"}
+            {"Cursuri de limba germană pentru copii (niveluri de la Pre-A1 la B1)"}
           </h3>
           <p>
             {"Învățarea unei limbi străine de la o vârstă fragedă reprezintă un avantaj nu doar întrucât copilul mic are o deschidere deosebită către a învăța, lucru care nu se va repetă în niciun alt moment al vieții lui la aceleași cote, dar îi și oferă perspective noi de înțelegere a celor din jur, de socializare într-un mediu educațional plăcut și sigur. Prin joc și verbalizarea jocului, copilul își dezvoltă imaginația și cunoștințele despre lumea înconjurătoare, învață să se exprime, să își concentreze atenția, să respecte reguli și să își educe răbdarea."}
           </p>
           <p>
-            {"Cursul de limba germană Wieso nicht? vine ca o provocare atât pentru copii, cât și pentru părinții care cred că limba germană este o limba inabordabil de grea. Prin învățare interactivă, cu jocuri și materiale didactice adaptate vârstei (de exemplu marionete, cântece cu mișcare, povești în imagini, cartonașe tematice, suport audio și video etc), limba germană devine o descoperire plină de bucurie, încă de la vârste mici. Fiecare întâlnire le trezește copiilor curiozitatea, îi încurajează să se exprime și le oferă noi motive să aștepte cu nerăbdare următorul curs."}
+            {"Cursul de limba germană "}<strong>Wieso nicht?</strong>{" vine ca o provocare atât pentru copii, cât și pentru părinții care cred că limba germană este o limba inabordabil de grea. Prin învățare interactivă, cu jocuri și materiale didactice adaptate vârstei (de exemplu marionete, cântece cu mișcare, povești în imagini, cartonașe tematice, suport audio și video etc), limba germană devine o descoperire plină de bucurie, încă de la vârste mici. Fiecare întâlnire le trezește copiilor curiozitatea, îi încurajează să se exprime și le oferă noi motive să aștepte cu nerăbdare următorul curs."}
           </p>
           <p>
             {"Un motiv în plus pentru învățarea limbii germane în contextul educațional românesc este faptul că, începând din anul scolar 2029-2030, competențele lingvistice la examenul de Bacalaureat se susțin la două limbi străine, iar învățarea limbii germane este destul de lent, probabil din cauza expunerii reduse la această limbă în contexte informale."}
           </p>
           <GermanCourseOptions />
-          <h2>
-            {"Cursuri de limba germană – obiective"}
-          </h2>
-          <p>
-            {"Ne propunem să îi ajutăm pe cursanți:"}
-          </p>
+          <h3>
+            {"Prin cursurile noastre, urmărim ca fiecare cursant:"}
+          </h3>
           <ul>
             <li>
-              {"să își formeze un vocabular de bază sau variat (în funcție de vârstă și anii de studiu) și să îl folosească în contexte variate;"}
+              {"să dobândească și să își îmbogățească progresiv vocabularul, în funcție de vârstă și nivelul de studiu, utilizându-l în diverse contexte de comunicare;"}
             </li>
             <li>
-              {"să înțeleagă mesaje audiate în limba germană;"}
+              {"să își dezvolte capacitatea de a înțelege mesaje orale în limba germană;"}
             </li>
             <li>
-              {"să capete încredere în exprimarea orală;"}
+              {"să capete încredere în exprimarea orală și să comunice cu naturalețe în situații cotidiene;"}
             </li>
             <li>
-              {"să își dezvolte treptat abilitățile de citire și scriere, în funcție de vârstă;"}
+              {"să își însușească treptat structurile gramaticale și să le utilizeze corect în comunicare;"}
             </li>
             <li>
-              {"să asocieze învățarea cu participarea activă, curiozitatea și bucuria de a descoperi."}
+              {"să își dezvolte abilitățile de citire, înțelegere a textelor și exprimare în scris, în funcție de vârstă și nivelul de cunoaștere a limbii;"}
+            </li>
+            <li>
+              {"să descopere elemente de cultură și civilizație ale țărilor vorbitoare de limba germană;"}
+            </li>
+            <li>
+              {"să asocieze învățarea limbii germane cu participarea activă, curiozitatea și bucuria de a descoperi lucruri noi."}
             </li>
           </ul>
           <h2>
@@ -91,13 +98,10 @@ export default function Page() {
           <p>
             {"Activitățile de grup le oferă totodată copiilor ocazia să exerseze cooperarea, atenția și respectarea regulilor."}
           </p>
-          <ImportantNotice>
-            <p><strong>
-            {"Abonament și modalități de plată"}
-          </strong></p>
+          <ImportantNotice title="Abonament și modalități de plată">
           <ul>
             <li>
-              {"Abonamentul lunar se calculează înmulțind numărul maxim de ședințe din luna respectivă cu tariful unei ședințe."}
+              {"Abonamentul lunar se calculează înmulțind numărul maxim de ședințe din luna respectivă cu tariful unui curs."}
             </li>
             <li>
               {"Plata se efectuează în prima săptămână lucrătoare a lunii în curs, la secretariatul școlii (etajul 2, sediul Pro Erudio Coșbuc) sau prin virament bancar."}
@@ -111,7 +115,7 @@ export default function Page() {
             {"O limbă nouă. Un început plin de posibilități."}
           </h2>
           <p>
-            {"La Wieso nicht?, îi încurajăm pe copii și adolescenți să întrebe, să încerce și să învețe din fiecare experiență."}
+            {"La "}<strong>Wieso nicht?</strong>{", îi încurajăm pe copii și adolescenți să întrebe, să încerce și să învețe din fiecare experiență."}
           </p>
           <p>
             {"Alege grupa potrivită și fă primul pas spre descoperirea limbii germane."}

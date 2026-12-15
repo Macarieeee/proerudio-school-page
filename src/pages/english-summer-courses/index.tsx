@@ -26,8 +26,13 @@ export default function Page() {
           {"Pro Erudio · School of English"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          {"English Summer Courses"}
+          <strong>English Summer Courses</strong>
         </h1>
+        <p className="mt-6 max-w-3xl text-lg leading-relaxed text-background/90 md:text-xl">
+          Cursuri de vară de limba engleză pentru copii de 5–13 ani.
+          <br />
+          Disponibil la sediu și online.
+        </p>
       </div>
     </section>
   }>
@@ -35,8 +40,13 @@ export default function Page() {
       <section className={"mobile-page-intro"} aria-label={"English Summer Courses"}>
         <img src={"https://www.proerudio.ro/wp-content/uploads/2018/04/English-Summer-Courses.jpg"} alt={"English Summer Courses"} decoding={"async"} />
         <h1>
-          {"English Summer Courses"}
+          <strong>English Summer Courses</strong>
         </h1>
+        <p>
+          Cursuri de vară de limba engleză pentru copii de 5–13 ani.
+          <br />
+          Disponibil la sediu și online.
+        </p>
       </section>
       <div>
         <div itemProp={"mainContentOfPage"}>

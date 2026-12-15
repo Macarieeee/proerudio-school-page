@@ -24,13 +24,15 @@ export default function Page() {
             {" Înapoi la pagina principală"}
           </a>
           <p className={"mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-background/75"}>
-            {"Cursuri pentru copii de 12 - 19 ani"}
+            {"Cursuri pentru copii și adolescenți de 14 - 19 ani"}
           </p>
           <h1 className={"mb-6 text-4xl font-bold leading-tight md:text-6xl"}>
-            <strong>{"Head for FCE/CAE/CPE"}</strong>{" — engleză pentru noi perspective"}
+            <strong>{"Head for FCE/CAE/CPE"}</strong>
           </h1>
           <p className={"max-w-3xl text-lg leading-relaxed text-background/90 md:text-xl"}>
-            {"Cursuri pentru adolescenți (14 - 19 ani), disponibile la sediu și online"}
+            {"Pregătire pentru examenele Cambridge English."}
+            <br />
+            {"Disponibil la sediu și online."}
           </p>
         </div>
       </div>
@@ -40,10 +42,12 @@ export default function Page() {
       <section className={"mobile-page-intro"} aria-label={"Head for FCE/CAE/CPE — engleză pentru noi perspective"}>
         <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Curs-de-limba-engleza-HEAD-FOR-FCE-CAE-CPE.jpg"} alt={"Head for FCE/CAE/CPE — engleză pentru noi perspective"} decoding={"async"} />
         <h1>
-          <strong>{"Head for FCE/CAE/CPE"}</strong>{" — engleză pentru noi perspective"}
+          <strong>{"Head for FCE/CAE/CPE"}</strong>
         </h1>
         <p>
-          {"Cursuri pentru adolescenți (14 - 19 ani), disponibile la sediu și online"}
+          {"Pregătire pentru examenele Cambridge English."}
+          <br />
+          {"Disponibil la sediu și online."}
         </p>
       </section>
       <div>
@@ -188,7 +192,7 @@ export default function Page() {
                 {"130"}
               </span>
               <sup>
-                {"ședință"}
+                {"curs"}
               </sup>
             </div>
             <hr />
@@ -208,7 +212,7 @@ export default function Page() {
                   </svg>
                 </span>
                 <strong>
-                  {"Durata unei ședințe:"}
+                  {"Durata unui curs:"}
                 </strong>
                 {" 120 de minute"}
               </li>
@@ -256,10 +260,7 @@ export default function Page() {
             </a>
           </div>
         </CourseDetailsCard>
-        <ImportantNotice>
-          <p><strong>
-          {"Taxe și modalități de plată"}
-        </strong></p>
+        <ImportantNotice title="Taxe și modalități de plată">
         <p>
           {"Taxa poate fi achitată "}
           <strong>
@@ -294,7 +295,7 @@ export default function Page() {
             </strong>
             {" suma se calculează înmulțind numărul maxim de ședințe din luna respectivă cu tariful de "}
             <strong>
-              {"130 lei/ședință"}
+              {"130 lei/ curs"}
             </strong>
             {"."}
           </li>

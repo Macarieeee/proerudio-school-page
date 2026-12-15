@@ -25,8 +25,11 @@ export default function Page() {
           {"Pro Erudio · School of English"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          <strong>{"Be DRAMAtic!"}</strong>{" – Copii 9 - 12 ani"}
+          <strong>Be DRAMAtic!</strong>
         </h1>
+        <p className="mt-6 max-w-3xl text-lg leading-relaxed text-background/90 md:text-xl">
+          Curs de vară de limba engleză prin teatru pentru copii de 9–12 ani.
+        </p>
       </div>
     </section>
   }>
@@ -34,8 +37,11 @@ export default function Page() {
       <section className={"mobile-page-intro"} aria-label={"Be DRAMAtic! – Copii 9 - 12 ani"}>
         <img src={heroImage} style={{ objectPosition: 'center 15%' }} alt={"Be DRAMAtic! – Copii 9 - 12 ani"} decoding={"async"} />
         <h1>
-          <strong>{"Be DRAMAtic!"}</strong>{" – Copii 9 - 12 ani"}
+          <strong>Be DRAMAtic!</strong>
         </h1>
+        <p>
+          Curs de vară de limba engleză prin teatru pentru copii de 9–12 ani.
+        </p>
       </section>
       <div>
         <div itemProp={"mainContentOfPage"}>

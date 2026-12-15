@@ -25,8 +25,13 @@ export default function Page() {
           {"Pro Erudio · School of English"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          <strong>{"Animal Kingdom"}</strong>
+          <strong>Animal Kingdom</strong>
         </h1>
+        <p className="mt-6 max-w-3xl text-lg leading-relaxed text-background/90 md:text-xl">
+          Curs de vară de limba engleză pentru copii de 8–11 ani.
+          <br />
+          Disponibil la sediu și online.
+        </p>
       </div>
     </section>
   }>
@@ -34,8 +39,13 @@ export default function Page() {
       <section className={"mobile-page-intro"} aria-label={"Animal Kingdom"}>
         <img src={"https://www.proerudio.ro/wp-content/uploads/2020/05/Animal-Kingdom.jpg"} alt={"Animal Kingdom"} decoding={"async"} />
         <h1>
-          <strong>{"Animal Kingdom"}</strong>
+          <strong>Animal Kingdom</strong>
         </h1>
+        <p>
+          Curs de vară de limba engleză pentru copii de 8–11 ani.
+          <br />
+          Disponibil la sediu și online.
+        </p>
       </section>
       <div>
         <div itemProp={"mainContentOfPage"}>

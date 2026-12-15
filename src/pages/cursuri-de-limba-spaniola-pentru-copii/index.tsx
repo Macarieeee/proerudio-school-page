@@ -359,7 +359,7 @@ export default function Page() {
                                 <div>
                                   <div>
                                     <div>
-                                      <ImportantNotice>
+                                      <ImportantNotice title="Modalități de plată">
                                       <ul>
                                         <li>
                                           {"Abonamentul lunar se calculează prin înmulțirea numărului maxim de cursuri din lună cu prețul pe curs."}

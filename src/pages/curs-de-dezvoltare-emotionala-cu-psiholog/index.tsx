@@ -25,8 +25,11 @@ export default function Page() {
           {"Pro Erudio · School of English"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          {"Curs de dezvoltare emoțională cu psiholog"}
+          <strong>Emoțiile contează</strong>
         </h1>
+        <p className="mt-6 max-w-3xl text-lg leading-relaxed text-background/90 md:text-xl">
+          Curs de dezvoltare emoțională cu psiholog pentru copii de la 10 ani.
+        </p>
       </div>
     </section>
   }>
@@ -34,8 +37,11 @@ export default function Page() {
       <section className={"mobile-page-intro"} aria-label={"Curs de dezvoltare emoțională cu psiholog"}>
         <img src={"https://www.proerudio.ro/wp-content/uploads/2016/09/Curs-de-dezvoltare-emotionala-cu-psiholog.jpg"} alt={"Curs de dezvoltare emoțională cu psiholog"} decoding={"async"} />
         <h1>
-          {"Curs de dezvoltare emoțională cu psiholog"}
+          <strong>Emoțiile contează</strong>
         </h1>
+        <p>
+          Curs de dezvoltare emoțională cu psiholog pentru copii de la 10 ani.
+        </p>
       </section>
       <div>
         <div itemProp={"mainContentOfPage"}>

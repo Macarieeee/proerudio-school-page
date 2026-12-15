@@ -26,8 +26,17 @@ export default function Page() {
           {"Pro Erudio · School of English"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          {"Haide să învățăm limba japoneză!"}
+          <strong>
+            <em>Nihongo wo benkyō shimashō!</em>
+            <br />
+            <span lang="ja">日本語を勉強しましょう！</span>
+          </strong>
         </h1>
+        <p className="mt-6 max-w-3xl text-lg leading-relaxed text-background/90 md:text-xl">
+          Curs de limba japoneză pentru copii și adolescenți.
+          <br />
+          Disponibil la sediul Pro Erudio Coșbuc.
+        </p>
       </div>
     </section>
   }>
@@ -35,8 +44,17 @@ export default function Page() {
       <section className={"mobile-page-intro"} aria-label={"Haide să învățăm limba japoneză!"}>
         <img src={heroImage} style={{ objectPosition: '50% 40%' }} alt={"Haide să învățăm limba japoneză!"} decoding={"async"} />
         <h1>
-          {"Haide să învățăm limba japoneză!"}
+          <strong>
+            <em>Nihongo wo benkyō shimashō!</em>
+            <br />
+            <span lang="ja">日本語を勉強しましょう！</span>
+          </strong>
         </h1>
+        <p>
+          Curs de limba japoneză pentru copii și adolescenți.
+          <br />
+          Disponibil la sediul Pro Erudio Coșbuc.
+        </p>
       </section>
       <div>
         <div itemProp={"mainContentOfPage"}>
@@ -71,30 +89,6 @@ export default function Page() {
                                   {"Haide să învățăm limba japoneză!"}
                                 </span>
                               </h2>
-                              <h3>
-                                {"日本語を勉強しましょう！"}
-                              </h3>
-                              <p>
-                                <em>
-                                  {"Nihongo wo benkyō shimashō!"}
-                                </em>
-                              </p>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <h4>
-                                {"Curs de limba japoneză pentru copii"}
-                              </h4>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <h5>
-                                <span>
-                                  {"Nivel începător"}
-                                </span>
-                              </h5>
                             </div>
                           </div>
                           <div>
@@ -442,9 +436,9 @@ export default function Page() {
                                               </svg>
                                             </span>
                                             <strong>
-                                              {"Frecvența:"}
+                                              {"Orar:"}
                                             </strong>
-                                            {" un curs/săptămână"}
+                                            {" Luni, 8:00–10:00"}
                                           </li>
 
                                           <li className={"course-fact"}>
@@ -513,38 +507,12 @@ export default function Page() {
                                 </strong>
                               </h3>
                               <p>
-                                {"Înscrierile se fac pentru întregul an școlar, pentru toate cursurile desfășurate în perioada:"}
-                              </p>
-                              <p>
+                                {"Înscrierile se fac pentru întregul an școlar, pentru toate cursurile desfășurate în perioada: "}
                                 <strong>
                                   {"14 septembrie 2026 – 20 iulie 2027"}
                                 </strong>
                               </p>
-                              <h3>
-                                <strong>
-                                  {"Orarul cursurilor"}
-                                </strong>
-                              </h3>
-                              <ul>
-                                <li>
-                                  <strong>
-                                    {"Dimineața:"}
-                                  </strong>
-                                  {" grupa copiilor cu vârste între 11 și 14 ani."}
-                                </li>
-                                <li>
-                                  <strong>
-                                    {"După-amiaza:"}
-                                  </strong>
-                                  {" grupa copiilor cu vârste între 9 și 11 ani."}
-                                </li>
-                              </ul>
-                              <ImportantNotice>
-                                <p>
-                                <strong>
-                                  {"Modalitatea de plată"}
-                                </strong>
-                              </p>
+                              <ImportantNotice title="Modalitatea de plată">
                               <p>
                                 {"Plata cursului se face lunar, prin transfer bancar sau la casieria sediului Coșbuc."}
                               </p>

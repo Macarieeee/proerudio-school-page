@@ -1,6 +1,7 @@
 import { ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import { getPageImage } from "@/lib/page-images";
+import '@/styles/article-card.css';
 
 export type Article = {
   title: string;
@@ -17,13 +18,13 @@ export const ArticleCard = ({ article }: { article: Article }) => (
     ) : (
       <a href={article.href} target="_blank" rel="noopener noreferrer" aria-label={`Citește articolul: ${article.title}`} className="absolute inset-0 z-10 rounded-2xl focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-primary focus-visible:ring-offset-2" />
     )}
-    <div className="relative h-52 overflow-hidden">
+    <div className="article-card-media relative overflow-hidden">
       <img src={getPageImage(article.href)} alt="" loading="lazy" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" />
       <span className="absolute left-4 top-4 rounded-full bg-primary px-3 py-1 text-xs font-semibold text-primary-foreground shadow-sm">{article.category}</span>
     </div>
-    <div className="flex flex-1 flex-col p-6">
-      <h2 className="mb-3 text-xl font-bold leading-snug text-card-foreground transition-colors group-hover:text-primary">{article.title}</h2>
-      <p className="mb-6 flex-1 leading-relaxed text-muted-foreground">{article.excerpt}</p>
+    <div className="article-card-body flex flex-1 flex-col">
+      <h2 className="article-card-title font-bold text-card-foreground transition-colors group-hover:text-primary">{article.title}</h2>
+      <p className="article-card-excerpt flex-1 text-muted-foreground">{article.excerpt}</p>
       <span className="inline-flex items-center text-sm font-semibold text-primary">Citește articolul <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" /></span>
     </div>
   </article>

@@ -26,17 +26,27 @@ export default function Page() {
           {"Pro Erudio · School of English"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          {"Parler français, c\\’est cool!"}
+          <strong>Parler français, c’est cool!</strong>
         </h1>
+        <p className="mt-6 max-w-3xl text-lg leading-relaxed text-background/90 md:text-xl">
+          Curs de limba franceză pentru copii și adolescenți.
+          <br />
+          Disponibil la sediu și online.
+        </p>
       </div>
     </section>
   }>
     <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
-      <section className={"mobile-page-intro"} aria-label={"Parler français, c\\’est cool!"}>
-        <img src={heroImage} style={{ objectPosition: '50% 30%' }} alt={"Parler français, c\\’est cool!"} decoding={"async"} />
+      <section className={"mobile-page-intro"} aria-label={"Parler français, c’est cool!"}>
+        <img src={heroImage} style={{ objectPosition: '50% 30%' }} alt={"Parler français, c’est cool!"} decoding={"async"} />
         <h1>
-          {"Parler français, c\\’est cool!"}
+          <strong>Parler français, c’est cool!</strong>
         </h1>
+        <p>
+          Curs de limba franceză pentru copii și adolescenți.
+          <br />
+          Disponibil la sediu și online.
+        </p>
       </section>
       <div>
         <div itemProp={"mainContentOfPage"}>
@@ -58,11 +68,6 @@ export default function Page() {
                           </div>
                           <div>
                             <div>
-                              <h2>
-                                <span>
-                                  {"Cursuri de limba franceză Parler français, c’est cool!"}
-                                </span>
-                              </h2>
                               <p>
                                 {"Descoperă limba franceza. Comunică cu încredere. Explorează o cultură fascinantă."}
                               </p>
@@ -218,7 +223,7 @@ export default function Page() {
                                           {"130"}
                                         </span>
                                         <sup>
-                                          {"ședință"}
+                                          {"curs"}
                                         </sup>
                                       </div>
                                       <hr />
@@ -240,7 +245,7 @@ export default function Page() {
                                               </svg>
                                             </span>
                                             <strong>
-                                              {"Durata unei ședințe: "}
+                                              {"Durata unui curs: "}
                                             </strong>
                                             {"120 de minute"}
                                           </li>
@@ -297,10 +302,7 @@ export default function Page() {
                                   </CourseDetailsCard>
                                   <div>
                                     <div>
-                                      <ImportantNotice>
-                                        <p><strong>
-                                        {"Modalități de plată"}
-                                      </strong></p>
+                                      <ImportantNotice title="Modalități de plată">
                                       <p>
                                         {"Taxa se poate achita prin virament bancar sau la casierie (etaj 2, sediul Pro Erudio Coșbuc), alegând una dintre variantele de mai jos:"}
                                       </p>
@@ -312,7 +314,7 @@ export default function Page() {
                                           {"În cinci tranșe egale: 864 lei / tranșă, cu o reducere de 5%. Tranșele se achită în septembrie, noiembrie, ianuarie, martie și mai."}
                                         </li>
                                         <li>
-                                          {"Lunar, la începutul fiecărei luni: suma se calculează înmulțind numărul maxim de ședințe din luna respectivă cu tariful unei ședințe."}
+                                          {"Lunar, la începutul fiecărei luni: suma se calculează înmulțind numărul maxim de ședințe din luna respectivă cu tariful unui curs."}
                                         </li>
                                       </ul>
                                       </ImportantNotice>

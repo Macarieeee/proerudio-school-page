@@ -73,13 +73,13 @@ export default function GermanCourseOptions() {
         <div className="german-option-body">
           <p className="german-option-tagline">{option.tagline}</p>
           <dl className="german-option-facts">
-            <div><dt><Clock aria-hidden="true" /> Durata unei ședințe</dt><dd>{option.duration}{option.lesson && <small>{option.lesson}</small>}</dd></div>
+            <div><dt><Clock aria-hidden="true" /> Durata unui curs</dt><dd>{option.duration}{option.lesson && <small>{option.lesson}</small>}</dd></div>
             <div><dt><CalendarDays aria-hidden="true" /> Frecvență</dt><dd>{option.frequency}</dd></div>
           </dl>
           <details className="german-option-description"><summary>Cum învățăm</summary><p>{option.description}</p></details>
         </div>
         <div className="german-option-footer">
-          <p>Tarif: <strong>{option.price} Lei</strong> / ședință</p>
+          <p>Tarif: <strong>{option.price} Lei</strong> / curs</p>
           <Link to="/inscriere-cursuri-pro-erudio/" aria-label={`Înscrie-te la Wieso nicht? ${index + 1}, ${option.age}`}>Înscrie-te <ArrowRight aria-hidden="true" /></Link>
         </div>
       </section>)}

@@ -158,8 +158,6 @@ export default function Page() {
           <li>
             {"Seasons"}
           </li>
-        </ul>
-        <ul>
           <li>
             {"My favourite food"}
           </li>
@@ -191,8 +189,6 @@ export default function Page() {
           <li>
             {"Economisiți sau cheltuiți bani?"}
           </li>
-        </ul>
-        <ul>
           <li>
             {"Cât de importante sunt promisiunile?"}
           </li>
@@ -222,7 +218,7 @@ export default function Page() {
                 {"Lei"}
               </sup>
               <span>
-                {"200"}
+                {"250"}
               </span>
               <sup>
                 {"Modul"}
@@ -288,10 +284,15 @@ export default function Page() {
                 </strong>
               </li>
             </ul>
-            {"\nNotă! Cursul se desfășoară vineri după-amiază sau sâmbătă dimineața. Plasarea în grupe se face în funcție de vârstă și nivel.\n\n*Prețul afișat este valabil doar pentru copiii înscriși la cursurile Pro Erudio. Pentru copiii din exterior prețul unui modul este de 250 lei.\n"}
-            <ul>
+            <p>
+              {"Cursul se desfășoară vineri după-amiază sau sâmbătă dimineața. Plasarea în grupe se face în funcție de vârstă și nivel."}
+            </p>
+            <p>
+              {"*Prețul afișat este valabil doar pentru copiii înscriși la cursurile Pro Erudio. Pentru copiii din exterior prețul unui modul este de 300 lei."}
+            </p>
+            <p>
               {"Atelierele vor fi susținute de colega noastră Dilan Yalcin, profesor de origine turcă, pe care o parte dintre elevii noștri au cunoscut-o în taberele English Explorers Camps."}
-            </ul>
+            </p>
           </div>
           <div className={"course-details-footer"}>
             <a href={"/inscriere-cursuri-pro-erudio/"} className={"course-enroll-button"}>
@@ -300,9 +301,6 @@ export default function Page() {
           </div>
         </CourseDetailsCard>
         <div data-href={"https://www.facebook.com/proerudio"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"false"}></div>
-        <h3>
-          {"Alte cursuri pentru copii:"}
-        </h3>
       </div>
       <section className={"not-prose mt-14 border-t pt-10"}>
         <div className={"mb-6"}>
@@ -354,6 +352,16 @@ export default function Page() {
                   {"→"}
                 </span>
               </span>
+            </div>
+          </a>
+          <a className="related-content-card" href="/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/">
+            <div className="related-content-media" style={{ backgroundImage: `url("${getPageImage('/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/')}")` }}>
+              <h3>Curs de limba engleză – <strong>HEAD FOR KEY/PRELIMINARY</strong></h3>
+            </div>
+            <div className="related-content-body">
+              <span className="related-content-badge">12 - 14 ani</span>
+              <p>Pregătire pentru examenele Cambridge English A2 Key și B1 Preliminary, la sediu și online.</p>
+              <span className="related-content-action">Vezi cursul <span aria-hidden="true">→</span></span>
             </div>
           </a>
         </div>

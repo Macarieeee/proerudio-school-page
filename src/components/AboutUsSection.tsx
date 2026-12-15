@@ -23,7 +23,7 @@ const AboutUsSection = () => {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div>
             <h2 className="text-3xl lg:text-5xl font-bold text-foreground mb-6 leading-tight">
-              GOLD PREPARATION CENTER din 2025
+              GOLD PREPARATION CENTRE din 2025
             </h2>
             <p className="text-muted-foreground mb-6 leading-relaxed text-lg">
               Suntem Centru de Pregătire GOLD pentru examenele Cambridge cu ajutorul partenerilor noștri de la

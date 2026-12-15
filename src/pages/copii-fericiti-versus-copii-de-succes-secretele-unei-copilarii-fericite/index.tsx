@@ -84,22 +84,6 @@ export default function Page() {
                         <div>
                           <div>
                             <div>
-                              <div>
-                                <h2>
-                                  <span>
-                                    {"Copii "}
-                                    <span>
-                                      {"fericiți"}
-                                    </span>
-                                    {" versus copii "}
-                                    <span>
-                                      {"de succes"}
-                                    </span>
-                                    <br />
-                                    {"\n– secretele unei copilării fericite –"}
-                                  </span>
-                                </h2>
-                              </div>
                             </div>
                             <div>
                               <div>
@@ -212,10 +196,8 @@ export default function Page() {
                                     </div>
                                     <div>
                                       <div>
-                                        <h5>
-                                          {"Copiii au nevoie să învețe să alterneze perioadele de veghe cu cele de somn,"}
-                                        </h5>
                                         <p>
+                                          {"Copiii au nevoie să învețe să alterneze perioadele de veghe cu cele de somn, "}
                                           {"cele de activitate intensă cu cele de relaxare. Ei nu știu să facă acest lucru fără sprijinul nostru, iar noi, părinții, uneori fiindcă suntem noi înșine foarte ocupați, alteori din dorința de a avea copii cu rezultate foarte bune la școală și de a reuși în viață, punem presiune și scurtăm foarte mult timpul alocat relaxării și somnului. Este o greșeală frecventă"}
                                           {" pe care o putem corecta cu foarte multă ușurință, pasul cel mai important este să recunoaștem această problemă. Gândiți-vă la cât de obosiți sunteți dumneavoastră uneori după o zi încărcată."}
                                         </p>
@@ -289,7 +271,8 @@ export default function Page() {
                                         <p>
                                           {"Plâng când sunt triști. Bat din picioare și chiar aleargă în cerc atunci când sunt forțați să facă ceva ce nu le convine. Dacă acest lucru se întâmplă"}
                                           {" în public, spiritele iau foc."}
-                                          <br />
+                                        </p>
+                                        <p>
                                           <span>
                                             <strong>
                                               {"Vă sună cunoscut? Ce e de făcut?"}
@@ -550,27 +533,6 @@ export default function Page() {
                             </div>
                           </div>
                         </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
-            <section>
-              <div>
-                <div>
-                  <div>
-                    <div>
-                      <div>
-                        <img alt={"Pro Erudio"} srcSet={"https://secure.gravatar.com/avatar/9b35691c384795cb883b27c982457593d70acdaa9b1f728709135182675afa22?s=128&d=mm&r=g 2x"} decoding={"async"} src={"https://secure.gravatar.com/avatar/9b35691c384795cb883b27c982457593d70acdaa9b1f728709135182675afa22?s=64&d=mm&r=g"} />
-                      </div>
-                      <div>
-                        <h5>
-                          <a href={"/author/proerudio/"}>
-                            {"Pro Erudio"}
-                          </a>
-                        </h5>
-                        <div></div>
                       </div>
                     </div>
                   </div>

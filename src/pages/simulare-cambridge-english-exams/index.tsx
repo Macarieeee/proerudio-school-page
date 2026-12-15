@@ -278,7 +278,7 @@ export default function Page() {
 </section>
 
 <section className="event-section">
-<ImportantNotice>
+<ImportantNotice title="Recomandări pentru înscriere">
 <p>
                                 <span>
                                   {"Dacă nu cunoașteti nivelul la care ar trebui să se înscrie fiul/fiica dumneavoastră, vă rugăm să cereți părerea profesorului de la curs."}

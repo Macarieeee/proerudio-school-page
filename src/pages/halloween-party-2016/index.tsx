@@ -389,27 +389,6 @@ export default function Page() {
                 </div>
               </div>
             </section>
-            <section>
-              <div>
-                <div>
-                  <div>
-                    <div>
-                      <div>
-                        <img alt={"Pro Erudio"} srcSet={"https://secure.gravatar.com/avatar/9b35691c384795cb883b27c982457593d70acdaa9b1f728709135182675afa22?s=128&d=mm&r=g 2x"} decoding={"async"} src={"https://secure.gravatar.com/avatar/9b35691c384795cb883b27c982457593d70acdaa9b1f728709135182675afa22?s=64&d=mm&r=g"} />
-                      </div>
-                      <div>
-                        <h5>
-                          <a href={"/author/proerudio/"}>
-                            {"Pro Erudio"}
-                          </a>
-                        </h5>
-                        <div></div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
           </div>
         </article>
       </div>

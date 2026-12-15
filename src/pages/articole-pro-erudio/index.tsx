@@ -87,15 +87,14 @@ const Articles = () => (
         <div className="container relative mx-auto max-w-6xl px-4 py-20 md:py-24">
           <Link to="/" className="mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"><ArrowLeft className="h-4 w-4" />Pagina principală</Link>
           <p className="mb-4 flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.2em] text-background/75"><BookOpen className="h-4 w-4" />Pro Erudio · School of English</p>
-          <h1 className="max-w-5xl text-4xl font-bold leading-tight md:text-6xl">Toate articolele</h1>
+          <h1 className="max-w-5xl text-4xl font-bold leading-tight md:text-6xl">Articole Pro Erudio</h1>
+          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-background/90">Informații utile despre educație, limbi străine, parenting și tabere.</p>
         </div>
       </section>
 
-      <MobilePageIntro slug="articole-pro-erudio" title="Toate articolele" />
+      <MobilePageIntro slug="articole-pro-erudio" title="Articole Pro Erudio" />
       <section className="detail-page-body py-16 md:py-24">
         <div className="container mx-auto px-4">
-          <p className="mb-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">Informații utile despre educație, limbi străine, parenting și tabere.</p>
-          <div className="mb-10 flex items-center gap-3 text-muted-foreground"><BookOpen className="h-5 w-5 text-primary" /><span>{articles.length} articole și resurse</span></div>
           <ExpandableCardGrid className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
             {articles.map((article) => <ArticleCard key={article.title} article={article} />)}
           </ExpandableCardGrid>

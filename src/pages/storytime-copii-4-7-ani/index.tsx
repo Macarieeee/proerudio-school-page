@@ -53,7 +53,7 @@ const activities = [
 
 const details = [
   { icon: Users, label: "Varsta", value: "4-7 ani" },
-  { icon: Clock, label: "Sedinta", value: "90 minute" },
+  { icon: Clock, label: "Durata unui curs", value: "90 minute" },
   { icon: CalendarDays, label: "Modul", value: "Luni-vineri, 1 saptamana" },
   { icon: MapPin, label: "Format", value: "La sediu si online" },
 ];
@@ -63,7 +63,7 @@ const Storytime = () => {
     <div className="friendly-home friendly-course friendly-site min-h-screen">
       <Header />
       <main className="pt-[var(--site-header-height,88px)]">
-        <section className="desktop-page-hero relative flex min-h-[620px] items-center overflow-hidden">
+        <section className="desktop-page-hero page-hero relative flex min-h-[620px] items-center overflow-hidden">
           <div
             className="absolute inset-0 bg-cover bg-center"
             style={{ backgroundImage: `url(${heroImage})` }}
@@ -74,14 +74,15 @@ const Storytime = () => {
           <div className="container relative z-10 mx-auto px-4 py-20">
             <div className="max-w-3xl">
               <p className="mb-4 text-sm font-semibold uppercase tracking-wider text-background/80">
-                Curs intensiv de vara pentru copii
+                Curs intensiv de vară pentru copii
               </p>
               <h1 className="mb-6 text-4xl font-bold leading-tight text-background lg:text-6xl">
-                Storytime!
+                <strong>Storytime!</strong>
               </h1>
-              <p className="mb-8 max-w-2xl text-xl leading-relaxed text-background/90">
-                Engleza prin povesti pentru copii de 4 - 7 ani, cu jocuri, cantece, activitati creative si aventuri
-                care ii ajuta pe cei mici sa invete natural.
+              <p className="mt-6 mb-8 max-w-3xl text-lg leading-relaxed text-background/90 md:text-xl">
+                Curs de vară de limba engleză prin povești pentru copii de 4–7 ani.
+                <br />
+                Disponibil la sediu și online.
               </p>
               <div className="flex flex-wrap gap-4">
                 <Button asChild size="lg" className="bg-primary px-8 hover:bg-primary/90">
@@ -102,7 +103,7 @@ const Storytime = () => {
           </div>
         </section>
 
-      <MobilePageIntro hideImage slug="storytime-copii-4-7-ani" title="Storytime!" summary="Engleza prin povești pentru copii de 4–7 ani, cu jocuri, cântece, activități creative și aventuri care îi ajută pe cei mici să învețe natural." />
+      <MobilePageIntro hideImage slug="storytime-copii-4-7-ani" title="Storytime!" summary="Curs de vară de limba engleză prin povești pentru copii de 4–7 ani. Disponibil la sediu și online." />
       <DetailLayout>
         <section id="detalii" className="detail-page-body bg-background py-16">
           <div className="container mx-auto px-4">

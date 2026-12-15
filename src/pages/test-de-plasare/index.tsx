@@ -1,5 +1,7 @@
 import heroImage from '@/assets/test-de-plasare.jpg';
 import ContentPageLayout from '@/components/ContentPageLayout';
+import { ArrowUpRight } from 'lucide-react';
+import '@/styles/placement-test.css';
 
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
@@ -63,8 +65,9 @@ export default function Page() {
                                 <p>
                                   {"Pentru a completa formularul, accesează pagina originală."}
                                 </p>
-                                <a href={"https://tabere.proerudio.ro/test-de-plasare"} target={"_blank"} rel={"noopener noreferrer"}>
-                                  {"Începe testul de plasare"}
+                                <a className="placement-test-button" href={"https://tabere.proerudio.ro/test-de-plasare"} target={"_blank"} rel={"noopener noreferrer"}>
+                                  <span>Începe testul de plasare</span>
+                                  <ArrowUpRight aria-hidden="true" />
                                 </a>
                               </div>
                               <p></p>

@@ -23,10 +23,12 @@ export default function Page() {
             {"Cursuri pentru copii de 4 - 11 ani"}
           </p>
           <h1 className={"mb-6 text-4xl font-bold leading-tight md:text-6xl"}>
-            {"Curs de limba engleză – "}<strong>{"JOIN US FOR ENGLISH"}</strong>
+            <strong>{"JOIN US FOR ENGLISH"}</strong>
           </h1>
           <p className={"max-w-3xl text-lg leading-relaxed text-background/90 md:text-xl"}>
-            {"Cursuri pentru copii de 8 - 11 ani, disponibile la sediu și ocazional/permanent online"}
+            {"Cursuri de limba engleză pentru copii de 8 - 11 ani."}
+            <br />
+            {"Disponibile la sediu și ocazional/permanent online."}
           </p>
         </div>
       </div>
@@ -36,10 +38,12 @@ export default function Page() {
       <section className={"mobile-page-intro"} aria-label={"Curs de limba engleză – JOIN US FOR ENGLISH"}>
         <img src={"https://www.proerudio.ro/wp-content/uploads/2021/10/join-us-in-english.webp"} alt={"Curs de limba engleză – JOIN US FOR ENGLISH"} decoding={"async"} />
         <h1>
-          {"Curs de limba engleză – "}<strong>{"JOIN US FOR ENGLISH"}</strong>
+          <strong>{"JOIN US FOR ENGLISH"}</strong>
         </h1>
         <p>
-          {"Cursuri pentru copii de 8 - 11 ani, disponibile la sediu și ocazional/permanent online"}
+          {"Cursuri de limba engleză pentru copii de 8 - 11 ani."}
+          <br />
+          {"Disponibile la sediu și ocazional/permanent online."}
         </p>
       </section>
       <div>
@@ -294,7 +298,7 @@ export default function Page() {
           </div>
         </CourseDetailsCard>
         <p></p>
-        <ImportantNotice>
+        <ImportantNotice title="Modalități de plată">
         <p>
           {"Taxa cursurilor se poate achita în cont sau la casierie sediu Coșbuc:"}
         </p>
@@ -320,7 +324,7 @@ export default function Page() {
             {"Continuă pregătirea"}
           </p>
           <h2 className={"!m-0 !border-0 !p-0 !text-xl font-bold !text-foreground md:!text-2xl"}>
-            {"Alte cursuri pentru copii de 4 - 11 ani"}
+            {"Alte cursuri pentru copii și adolescenți"}
           </h2>
         </div>
         <div id={":r0:"} className={"related-content-grid"}>
@@ -332,7 +336,7 @@ export default function Page() {
             </div>
             <div className={"related-content-body"}>
               <span className={"related-content-badge"}>
-                {"4 - 11 ani"}
+                {"4 - 7 ani"}
               </span>
               <p>
                 {"Cursuri pentru copii de 4 - 7 ani, disponibile la sediu (ocazional online, la solicitarea părinților)"}
@@ -343,6 +347,26 @@ export default function Page() {
                   {"→"}
                 </span>
               </span>
+            </div>
+          </a>
+          <a className="related-content-card" href="/cursuri-de-limba-japoneza-pentru-copii/">
+            <div className="related-content-media" style={{ backgroundImage: `url("${getPageImage('/cursuri-de-limba-japoneza-pentru-copii/')}")` }}>
+              <h3>Curs de limba japoneză pentru copii</h3>
+            </div>
+            <div className="related-content-body">
+              <span className="related-content-badge">9 - 14 ani</span>
+              <p>Descoperă limba și cultura japoneză prin activități adaptate vârstei, în grupe pentru copii.</p>
+              <span className="related-content-action">Vezi cursul <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <a className="related-content-card" href="/descopera-magia-dansului/">
+            <div className="related-content-media" style={{ backgroundImage: `url("${getPageImage('/descopera-magia-dansului/')}")` }}>
+              <h3>Descoperă <strong>Magia Dansului!</strong></h3>
+            </div>
+            <div className="related-content-body">
+              <span className="related-content-badge">4 - 12 ani</span>
+              <p>Mișcare și coregrafii distractive, adaptate vârstei, cu accent pe colaborare și bucuria dansului.</p>
+              <span className="related-content-action">Vezi cursul <span aria-hidden="true">→</span></span>
             </div>
           </a>
         </div>

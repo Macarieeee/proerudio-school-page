@@ -47,7 +47,7 @@ const BlogSection = () => {
     <section className="py-20 bg-background">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
-          <p className="text-primary text-sm font-semibold tracking-wider mb-4 uppercase">
+          <p className="text-primary text-sm font-semibold tracking-wider mx-auto mb-4 uppercase">
             Ultimele articole publicate
           </p>
           <h2 className="text-3xl lg:text-5xl font-bold text-foreground mb-4">

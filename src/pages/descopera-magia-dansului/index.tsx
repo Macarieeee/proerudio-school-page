@@ -25,8 +25,13 @@ export default function Page() {
           {"Pro Erudio · School of English"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          {"Descoperă Magia Dansului!"}
+          <strong>Descoperă Magia Dansului!</strong>
         </h1>
+        <p className="mt-6 max-w-3xl text-lg leading-relaxed text-background/90 md:text-xl">
+          Curs de dans pentru copii de 4–12 ani.
+          <br />
+          Disponibil la Sediul Pro Erudio Orizont.
+        </p>
       </div>
     </section>
   }>
@@ -34,8 +39,13 @@ export default function Page() {
       <section className={"mobile-page-intro"} aria-label={"Descoperă Magia Dansului!"}>
         <img src={heroImage} style={{ objectPosition: '50% 35%' }} alt={"Descoperă Magia Dansului!"} decoding={"async"} />
         <h1>
-          {"Descoperă Magia Dansului!"}
+          <strong>Descoperă Magia Dansului!</strong>
         </h1>
+        <p>
+          Curs de dans pentru copii de 4–12 ani.
+          <br />
+          Disponibil la Sediul Pro Erudio Orizont.
+        </p>
       </section>
       <div>
         <div itemProp={"mainContentOfPage"}>
@@ -63,31 +73,6 @@ export default function Page() {
                     <div>
                       <div>
                         <div>
-                          <div>
-                            <div>
-                              <h2>
-                                <span>
-                                  {"🎉 Descoperă Magia Dansului! 🎉"}
-                                </span>
-                              </h2>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <h4>
-                                {"Curs de dans"}
-                              </h4>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <h5>
-                                <span>
-                                  {"Pentru copii între 4 și 12 ani"}
-                                </span>
-                              </h5>
-                            </div>
-                          </div>
                           <div>
                             <div>
                               <p>
@@ -282,7 +267,7 @@ export default function Page() {
                                               {"Frecvența: "}
                                             </strong>
                                             <br />
-                                            {"\ndouă cursuri / săptamână"}
+                                            {"Luni și miercuri, 18:30–19:30"}
                                           </li>
 
                                           <li className={"course-fact"}>
@@ -296,7 +281,9 @@ export default function Page() {
                                               {"📍Locație "}
                                             </strong>
                                             <br />
-                                            {"\nSediul Pro Erudio – Orizont (Str. Locotentent Aviator Gheorghe Caranda nr 9-11, sector 6 (Zona Răzoare, Drumul Sării)"}
+                                            <a href={'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('Pro Erudio Strada Locotenent Aviator Gheorghe Caranda 9-11 București')} target="_blank" rel="noopener noreferrer">
+                                              Sediul Pro Erudio – Orizont, Str. Locotenent Aviator Gheorghe Caranda nr. 9–11, sector 6 (zona Răzoare, Drumul Sării)
+                                            </a>
                                           </li>
                                           <li className={"course-fact"}>
                                             <span className={"course-fact-icon"}>
@@ -359,12 +346,6 @@ export default function Page() {
                           </div>
                           <div>
                             <div>
-                              <p>
-                                <strong>
-                                  {"Programul cursurilor se stabilește după înscriere"}
-                                </strong>
-                                {", în funcție de solicitări. Plata abonamentului se face după primul curs, care este de probă."}
-                              </p>
                               <p>
                                 {"💥 "}
                                 <strong>

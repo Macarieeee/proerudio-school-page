@@ -171,6 +171,16 @@ export default function Page() {
               </span>
             </div>
           </a>
+          <a className="related-content-card" href="/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/">
+            <div className="related-content-media" style={{ backgroundImage: `url("${getPageImage('/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/')}")` }}>
+              <h3>Curs de limba engleză – <strong>HEAD FOR KEY/PRELIMINARY</strong></h3>
+            </div>
+            <div className="related-content-body">
+              <span className="related-content-badge">12 - 14 ani</span>
+              <p>Pregătire pentru examenele Cambridge English A2 Key și B1 Preliminary, la sediu și online.</p>
+              <span className="related-content-action">Vezi cursul <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
         </div>
       </section>
     </article>

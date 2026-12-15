@@ -224,17 +224,7 @@ export default function Page() {
                                     </ul>
                                   </div>
 
-<section className="event-section">
-<img alt={"Pro Erudio"} srcSet={"https://secure.gravatar.com/avatar/9b35691c384795cb883b27c982457593d70acdaa9b1f728709135182675afa22?s=128&d=mm&r=g 2x"} decoding={"async"} src={"https://secure.gravatar.com/avatar/9b35691c384795cb883b27c982457593d70acdaa9b1f728709135182675afa22?s=64&d=mm&r=g"} />
-</section>
 
-<section className="event-section">
-<h5>
-                          <a href={"/author/proerudio/"}>
-                            {"Pro Erudio"}
-                          </a>
-                        </h5>
-</section>
 </article>
     <section className={"mt-14 border-t pt-10"}>
       <h2 className={"mb-6 text-2xl font-bold"}>

@@ -1,7 +1,7 @@
 const StatsSection = () => {
   const stats = [
     { number: "2011", label: "Centru de pregătire Cambridge" },
-    { number: "2024", label: "GOLD Preparation Center" },
+    { number: "2024", label: "GOLD Preparation Centre" },
     { number: "10", label: "Cursanți maximum în grupă" },
     { number: "4-19", label: "Ani, cursuri pentru copii și adolescenți" },
   ];
