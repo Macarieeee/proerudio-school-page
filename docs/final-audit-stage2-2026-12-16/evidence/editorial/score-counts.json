@@ -1,0 +1,1044 @@
+{
+  "method": "Known confirmed defects from the preserved before corpus; page coverage counts active routes and archived modules. Block counts count each original block once, exact normalized matches in active blocks and original block indices in archive. Cross-JSX-boundary defects not matching a block are excluded from this block denominator failure count, but remain in the page-level review. This is a finite review ledger, not a universal language quality estimate.",
+  "activeBad": 165,
+  "archiveBad": 40,
+  "totalBlocks": 10277,
+  "badBlocks": 1171,
+  "blocks": [
+    {
+      "path": "/",
+      "total": 101,
+      "affected": 1
+    },
+    {
+      "path": "/cine-suntem/ioana-marin/",
+      "total": 19,
+      "affected": 4
+    },
+    {
+      "path": "/adelina-gheorghe/",
+      "total": 9,
+      "affected": 6
+    },
+    {
+      "path": "/maria-mirabela-chirculete/",
+      "total": 27,
+      "affected": 3
+    },
+    {
+      "path": "/da-valoare-diplomelor-tale/",
+      "total": 16,
+      "affected": 0
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-for-english/",
+      "total": 48,
+      "affected": 2
+    },
+    {
+      "path": "/modul-optional-de-pregatire-pentru-examenele-cambridge-english/",
+      "total": 50,
+      "affected": 4
+    },
+    {
+      "path": "/parler-francais-cest-cool/",
+      "total": 56,
+      "affected": 5
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-8-11-ani/",
+      "total": 80,
+      "affected": 4
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-through-songs-copii-9-12-ani/",
+      "total": 76,
+      "affected": 5
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-over-a-glass-of-lemonade-copii-13-18-ani/",
+      "total": 86,
+      "affected": 5
+    },
+    {
+      "path": "/cursuri-de-vara/alte-cursuri-de-vara/hola-spaniola/",
+      "total": 74,
+      "affected": 2
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/calatorie-in-pasi-de-dans/",
+      "total": 99,
+      "affected": 2
+    },
+    {
+      "path": "/evenimente/bring-a-friend-week/",
+      "total": 20,
+      "affected": 3
+    },
+    {
+      "path": "/contact/",
+      "total": 30,
+      "affected": 1
+    },
+    {
+      "path": "/copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite/",
+      "total": 48,
+      "affected": 12
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-limba-spaniola-pentru-copii/",
+      "total": 57,
+      "affected": 13
+    },
+    {
+      "path": "/playday-la-pro-erudio/",
+      "total": 34,
+      "affected": 7
+    },
+    {
+      "path": "/cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1/",
+      "total": 43,
+      "affected": 11
+    },
+    {
+      "path": "/petreceri-halloween-2017/",
+      "total": 38,
+      "affected": 7
+    },
+    {
+      "path": "/structura-anului-scolar-2024-2025/",
+      "total": 52,
+      "affected": 5
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/proiectul-arta/",
+      "total": 23,
+      "affected": 1
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/puppet-theatre-copii-4-6-ani/",
+      "total": 88,
+      "affected": 5
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/dig-into-reading/",
+      "total": 91,
+      "affected": 3
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/",
+      "total": 13,
+      "affected": 3
+    },
+    {
+      "path": "/cine-suntem/adelinda-selaru/",
+      "total": 28,
+      "affected": 6
+    },
+    {
+      "path": "/cine-suntem/ana-maria-barbu/",
+      "total": 26,
+      "affected": 8
+    },
+    {
+      "path": "/cine-suntem/titica-iasmina/",
+      "total": 16,
+      "affected": 2
+    },
+    {
+      "path": "/structura-anului-scolar-2021-2022/",
+      "total": 50,
+      "affected": 6
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligentei-emotionale-la-copii/",
+      "total": 51,
+      "affected": 3
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog-3/",
+      "total": 87,
+      "affected": 5
+    },
+    {
+      "path": "/cine-suntem/anamaria-mihai/",
+      "total": 24,
+      "affected": 4
+    },
+    {
+      "path": "/structura-anului-scolar-2015-2016/",
+      "total": 40,
+      "affected": 8
+    },
+    {
+      "path": "/termeni-si-conditii-de-utilizare/",
+      "total": 76,
+      "affected": 12
+    },
+    {
+      "path": "/echipa-pro-erudio/",
+      "total": 55,
+      "affected": 3
+    },
+    {
+      "path": "/cine-suntem/paula-vasii/",
+      "total": 27,
+      "affected": 1
+    },
+    {
+      "path": "/alexandra-florina-matei/",
+      "total": 34,
+      "affected": 8
+    },
+    {
+      "path": "/test-de-plasare/",
+      "total": 9,
+      "affected": 2
+    },
+    {
+      "path": "/file-de-poveste/",
+      "total": 66,
+      "affected": 8
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/",
+      "total": 39,
+      "affected": 6
+    },
+    {
+      "path": "/cambridge-mock-tests/",
+      "total": 31,
+      "affected": 4
+    },
+    {
+      "path": "/descopera-magia-dansului/",
+      "total": 91,
+      "affected": 3
+    },
+    {
+      "path": "/animal-kingdom/",
+      "total": 80,
+      "affected": 3
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/be-dramatic-copii-9-12-ani/",
+      "total": 80,
+      "affected": 2
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/cinematics-copii-13-18-ani/",
+      "total": 88,
+      "affected": 5
+    },
+    {
+      "path": "/cursuri-de-vara/alte-cursuri-de-vara/japonia-cool/",
+      "total": 110,
+      "affected": 5
+    },
+    {
+      "path": "/evenimente/",
+      "total": 14,
+      "affected": 1
+    },
+    {
+      "path": "/evenimente/atelierul-lui-mos-craciun/",
+      "total": 25,
+      "affected": 3
+    },
+    {
+      "path": "/cine-suntem/",
+      "total": 24,
+      "affected": 1
+    },
+    {
+      "path": "/structura-anului-scolar-2026-2027/",
+      "total": 54,
+      "affected": 6
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-teatru-pentru-copii/",
+      "total": 73,
+      "affected": 7
+    },
+    {
+      "path": "/storytime-13-24-iulie/",
+      "total": 31,
+      "affected": 6
+    },
+    {
+      "path": "/puppet-theatre-13-24-iulie/",
+      "total": 29,
+      "affected": 3
+    },
+    {
+      "path": "/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/",
+      "total": 26,
+      "affected": 2
+    },
+    {
+      "path": "/structura-anului-scolar-2023-2024/",
+      "total": 53,
+      "affected": 14
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/proiectul-arta/clubul-iubeste-arta/",
+      "total": 59,
+      "affected": 11
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-1-copii-8-11-ani/",
+      "total": 71,
+      "affected": 3
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/head-for-exams-copii-13-18-ani/",
+      "total": 55,
+      "affected": 7
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/",
+      "total": 16,
+      "affected": 4
+    },
+    {
+      "path": "/cine-suntem/ioana-zabava/",
+      "total": 22,
+      "affected": 5
+    },
+    {
+      "path": "/cine-suntem/aura-taranu/",
+      "total": 20,
+      "affected": 7
+    },
+    {
+      "path": "/cine-suntem/hunter-wilson/",
+      "total": 21,
+      "affected": 9
+    },
+    {
+      "path": "/structura-anului-scolar-2020-2021/",
+      "total": 51,
+      "affected": 7
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/its-funny-and-you-know-it/",
+      "total": 86,
+      "affected": 4
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog-2/",
+      "total": 101,
+      "affected": 10
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/",
+      "total": 11,
+      "affected": 3
+    },
+    {
+      "path": "/cum-sa-i-cultiv-copilului-meu-dragul-de-lectura/",
+      "total": 32,
+      "affected": 8
+    },
+    {
+      "path": "/cine-suntem/elena-marin/",
+      "total": 34,
+      "affected": 5
+    },
+    {
+      "path": "/cristina-raluca-oprea/",
+      "total": 20,
+      "affected": 9
+    },
+    {
+      "path": "/andra-vasile/",
+      "total": 25,
+      "affected": 3
+    },
+    {
+      "path": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+      "total": 19,
+      "affected": 1
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-si-adolescenti/",
+      "total": 53,
+      "affected": 2
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ielts/",
+      "total": 63,
+      "affected": 3
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/",
+      "total": 25,
+      "affected": 5
+    },
+    {
+      "path": "/cursuri-de-vara/",
+      "total": 46,
+      "affected": 0
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words/",
+      "total": 90,
+      "affected": 4
+    },
+    {
+      "path": "/cursuri-de-vara/editors-club/",
+      "total": 83,
+      "affected": 3
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-9-13-ani/",
+      "total": 80,
+      "affected": 2
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-de-dezvoltare-emotionala-cu-psiholog/",
+      "total": 124,
+      "affected": 16
+    },
+    {
+      "path": "/atelier-de-dansuri-populare/",
+      "total": 36,
+      "affected": 2
+    },
+    {
+      "path": "/mos-nicolae-vine-cu-surprize-la-pro-erudio/",
+      "total": 32,
+      "affected": 6
+    },
+    {
+      "path": "/8-motive-sa-mi-trimit-copilul-tabara/",
+      "total": 38,
+      "affected": 1
+    },
+    {
+      "path": "/cursuri-de-weekend-in-limba-engleza/curs-de-limba-engleza-act-out/",
+      "total": 21,
+      "affected": 5
+    },
+    {
+      "path": "/parinti-informati-copii-motivati-galerie-foto/",
+      "total": 25,
+      "affected": 2
+    },
+    {
+      "path": "/distractie-la-caldurica/",
+      "total": 25,
+      "affected": 4
+    },
+    {
+      "path": "/christmas-is-coming/",
+      "total": 34,
+      "affected": 5
+    },
+    {
+      "path": "/copilul-asculta-doar-daca-tipi-mit-sau-realitate/",
+      "total": 57,
+      "affected": 6
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/proiectul-arta/pictaaam/",
+      "total": 40,
+      "affected": 6
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/o-lume-de-poveste/",
+      "total": 76,
+      "affected": 6
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-romana-si-engleza/the-earth-is-alive-copii-6-10-ani/",
+      "total": 92,
+      "affected": 6
+    },
+    {
+      "path": "/love-gaming-learn-english/",
+      "total": 85,
+      "affected": 3
+    },
+    {
+      "path": "/tomorrows-leaders/",
+      "total": 92,
+      "affected": 5
+    },
+    {
+      "path": "/cine-suntem/adelina-chirieci/",
+      "total": 26,
+      "affected": 4
+    },
+    {
+      "path": "/cine-suntem/luis-fernandez/",
+      "total": 16,
+      "affected": 1
+    },
+    {
+      "path": "/cine-suntem/miguel-angel-villaescusa/",
+      "total": 44,
+      "affected": 4
+    },
+    {
+      "path": "/cine-suntem/georgeta-nedelcu/",
+      "total": 16,
+      "affected": 11
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/planeta-animalelor/",
+      "total": 49,
+      "affected": 0
+    },
+    {
+      "path": "/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta/",
+      "total": 54,
+      "affected": 8
+    },
+    {
+      "path": "/structura-anului-scolar-2017-2018/",
+      "total": 53,
+      "affected": 6
+    },
+    {
+      "path": "/regulament-de-ordine-interioara/",
+      "total": 68,
+      "affected": 10
+    },
+    {
+      "path": "/cine-suntem/roxana-popescu/",
+      "total": 51,
+      "affected": 6
+    },
+    {
+      "path": "/simona-luncasu/",
+      "total": 29,
+      "affected": 1
+    },
+    {
+      "path": "/cine-suntem/sorina-dumitru/",
+      "total": 22,
+      "affected": 2
+    },
+    {
+      "path": "/inscriere-cursuri-pro-erudio/",
+      "total": 36,
+      "affected": 8
+    },
+    {
+      "path": "/articole-pro-erudio/",
+      "total": 24,
+      "affected": 0
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-fce-cae-cpe/",
+      "total": 37,
+      "affected": 1
+    },
+    {
+      "path": "/cursuri-de-weekend-in-limba-engleza/cursuri-interactive-de-conversatie-cu-profesori-internationali/",
+      "total": 63,
+      "affected": 8
+    },
+    {
+      "path": "/cursuri-de-limba-japoneza-pentru-copii/",
+      "total": 118,
+      "affected": 2
+    },
+    {
+      "path": "/english-summer-courses/",
+      "total": 95,
+      "affected": 5
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words-2/",
+      "total": 90,
+      "affected": 5
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-5-8-ani/",
+      "total": 84,
+      "affected": 2
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/happy-confident-me/",
+      "total": 87,
+      "affected": 7
+    },
+    {
+      "path": "/atelier-de-dansuri-de-craciun/",
+      "total": 25,
+      "affected": 1
+    },
+    {
+      "path": "/evenimente/simulare-cambridge-english-exams/",
+      "total": 68,
+      "affected": 5
+    },
+    {
+      "path": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+      "total": 57,
+      "affected": 7
+    },
+    {
+      "path": "/cursuri-de-weekend-in-limba-engleza/curs-de-limba-engleza-style-up/",
+      "total": 29,
+      "affected": 9
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-sah-pentru-copii/",
+      "total": 73,
+      "affected": 10
+    },
+    {
+      "path": "/jurnalul-unui-pusti/",
+      "total": 28,
+      "affected": 6
+    },
+    {
+      "path": "/storytime-6-8-ani-galerie-foto/",
+      "total": 26,
+      "affected": 4
+    },
+    {
+      "path": "/conversatie-cu-profesor-nativ-englez-cadoul-meu-de-mos-nicolae/",
+      "total": 22,
+      "affected": 1
+    },
+    {
+      "path": "/ateliere-de-dezvoltare-emotionala-pentru-copii-2/",
+      "total": 28,
+      "affected": 8
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/planeta-animalelor/",
+      "total": 58,
+      "affected": 2
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-2-copii-8-11-ani/",
+      "total": 77,
+      "affected": 4
+    },
+    {
+      "path": "/summer-school-perfect-fit/",
+      "total": 84,
+      "affected": 2
+    },
+    {
+      "path": "/be-your-own-kind-of-beautiful/",
+      "total": 81,
+      "affected": 3
+    },
+    {
+      "path": "/cine-suntem/monica-arsenie/",
+      "total": 13,
+      "affected": 4
+    },
+    {
+      "path": "/cine-suntem/ionela-alina-croitoru/",
+      "total": 16,
+      "affected": 3
+    },
+    {
+      "path": "/cine-suntem/catalina-irimia/",
+      "total": 10,
+      "affected": 2
+    },
+    {
+      "path": "/structura-anului-scolar-2018-2019/",
+      "total": 53,
+      "affected": 7
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/successful-writers-copii-9-12-ani/",
+      "total": 83,
+      "affected": 5
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog/",
+      "total": 98,
+      "affected": 9
+    },
+    {
+      "path": "/de-ce-limba-engleza/",
+      "total": 30,
+      "affected": 9
+    },
+    {
+      "path": "/declaratie-de-consimtamant/",
+      "total": 6,
+      "affected": 0
+    },
+    {
+      "path": "/speranta-atasiei-2/",
+      "total": 31,
+      "affected": 8
+    },
+    {
+      "path": "/corina-gugulus/",
+      "total": 23,
+      "affected": 3
+    },
+    {
+      "path": "/dilan-yalcin/",
+      "total": 28,
+      "affected": 9
+    },
+    {
+      "path": "/fa-o-fapta-buna/",
+      "total": 18,
+      "affected": 0
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+      "total": 50,
+      "affected": 3
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-pentru-tineri-head-for-toefl/",
+      "total": 65,
+      "affected": 2
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-limba-germana-pentru-copii-si-adolescenti/",
+      "total": 67,
+      "affected": 10
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-4-7-ani/",
+      "total": 30,
+      "affected": 1
+    },
+    {
+      "path": "/summer-fun-with-my-favourite-teacher/",
+      "total": 12,
+      "affected": 2
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-summer-boost/",
+      "total": 101,
+      "affected": 18
+    },
+    {
+      "path": "/apprendre-en-samusant/",
+      "total": 88,
+      "affected": 17
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/",
+      "total": 80,
+      "affected": 19
+    },
+    {
+      "path": "/evenimente/halloween-party/",
+      "total": 45,
+      "affected": 0
+    },
+    {
+      "path": "/evenimente/playday-pro-erudio/",
+      "total": 39,
+      "affected": 5
+    },
+    {
+      "path": "/expresii-din-limbi-straine-folosite-in-viata-de-zi-cu-zi/",
+      "total": 38,
+      "affected": 15
+    },
+    {
+      "path": "/cursuri-de-weekend-in-limba-engleza/curs-in-limba-engleza-speak-up/",
+      "total": 21,
+      "affected": 6
+    },
+    {
+      "path": "/storytime-5-6-ani-galerie-foto/",
+      "total": 27,
+      "affected": 7
+    },
+    {
+      "path": "/halloween-party-2015/",
+      "total": 30,
+      "affected": 8
+    },
+    {
+      "path": "/halloween-party-2016/",
+      "total": 33,
+      "affected": 10
+    },
+    {
+      "path": "/structura-anului-scolar/",
+      "total": 53,
+      "affected": 6
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/proiectul-arta/cutiuta-magica/",
+      "total": 39,
+      "affected": 4
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/creioane-si-culori/",
+      "total": 59,
+      "affected": 10
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/british-games-cursuri-intensive-de-vara/",
+      "total": 92,
+      "affected": 24
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/",
+      "total": 62,
+      "affected": 18
+    },
+    {
+      "path": "/ziua-certificatelor-cambridge/",
+      "total": 38,
+      "affected": 14
+    },
+    {
+      "path": "/cine-suntem/alexandru-lica/",
+      "total": 20,
+      "affected": 3
+    },
+    {
+      "path": "/cine-suntem/loreta-neculai/",
+      "total": 40,
+      "affected": 8
+    },
+    {
+      "path": "/jocul-modul-perfect-de-a-pune-bazele-unei-educatii-solide/",
+      "total": 40,
+      "affected": 18
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/",
+      "total": 11,
+      "affected": 4
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/creioane-si-culori/",
+      "total": 58,
+      "affected": 11
+    },
+    {
+      "path": "/cursuri-de-pregatire-pentru-examene/",
+      "total": 11,
+      "affected": 3
+    },
+    {
+      "path": "/structura-anului-scolar-2016-2017/",
+      "total": 49,
+      "affected": 6
+    },
+    {
+      "path": "/niveluri-limba-engleza-a1-a2-b1-b2-c1-c2/",
+      "total": 124,
+      "affected": 7
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-1/index.tsx",
+      "total": 34,
+      "affected": 15
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-2/index.tsx",
+      "total": 35,
+      "affected": 3
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-3/index.tsx",
+      "total": 35,
+      "affected": 4
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-4/index.tsx",
+      "total": 33,
+      "affected": 3
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-5/index.tsx",
+      "total": 30,
+      "affected": 1
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-6/index.tsx",
+      "total": 32,
+      "affected": 2
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-7/index.tsx",
+      "total": 31,
+      "affected": 2
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-1/index.tsx",
+      "total": 34,
+      "affected": 4
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-2/index.tsx",
+      "total": 39,
+      "affected": 5
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-3/index.tsx",
+      "total": 40,
+      "affected": 4
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-4/index.tsx",
+      "total": 40,
+      "affected": 4
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-5/index.tsx",
+      "total": 40,
+      "affected": 5
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-6/index.tsx",
+      "total": 40,
+      "affected": 6
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-7/index.tsx",
+      "total": 38,
+      "affected": 4
+    },
+    {
+      "file": "migration/camp-archive/jurnal-de-tabara-british-camps-2015-seria-1/index.tsx",
+      "total": 24,
+      "affected": 12
+    },
+    {
+      "file": "migration/camp-archive/jurnal-de-tabara-british-camps-2015-seria-2/index.tsx",
+      "total": 24,
+      "affected": 8
+    },
+    {
+      "file": "migration/camp-archive/jurnal-de-tabara-british-camps-2016/index.tsx",
+      "total": 24,
+      "affected": 1
+    },
+    {
+      "file": "migration/camp-archive/jurnal-de-tabara-english-adventure-camp-2015-ziua-1/index.tsx",
+      "total": 43,
+      "affected": 13
+    },
+    {
+      "file": "migration/camp-archive/jurnal-de-tabara-english-adventure-camp-2015-ziua-2/index.tsx",
+      "total": 55,
+      "affected": 10
+    },
+    {
+      "file": "migration/camp-archive/jurnal-de-tabara-english-adventure-camp-2015-ziua-3/index.tsx",
+      "total": 46,
+      "affected": 4
+    },
+    {
+      "file": "migration/camp-archive/jurnal-de-tabara-english-adventure-camp-2015-ziua-4/index.tsx",
+      "total": 48,
+      "affected": 5
+    },
+    {
+      "file": "migration/camp-archive/jurnal-de-tabara-english-adventure-camp-2015-ziua-5/index.tsx",
+      "total": 47,
+      "affected": 8
+    },
+    {
+      "file": "migration/camp-archive/jurnal-de-tabara-english-adventure-camp-2015-ziua-6/index.tsx",
+      "total": 44,
+      "affected": 3
+    },
+    {
+      "file": "migration/camp-archive/jurnal-de-tabara-english-adventure-camp-2015-ziua-7/index.tsx",
+      "total": 45,
+      "affected": 6
+    },
+    {
+      "file": "migration/camp-archive/jurnal-de-tabara-english-explorers-camp-2021/index.tsx",
+      "total": 45,
+      "affected": 12
+    },
+    {
+      "file": "migration/camp-archive/scoala-de-vara-de-limba-engleza-la-dublin/index.tsx",
+      "total": 62,
+      "affected": 7
+    },
+    {
+      "file": "migration/camp-archive/tabara-de-limba-engleza-british-camps-seria-2-ziua-1/index.tsx",
+      "total": 49,
+      "affected": 14
+    },
+    {
+      "file": "migration/camp-archive/tabara-de-limba-engleza-british-camps-seria-2-ziua-2/index.tsx",
+      "total": 51,
+      "affected": 9
+    },
+    {
+      "file": "migration/camp-archive/tabara-de-limba-engleza-british-camps-seria-2-ziua-3/index.tsx",
+      "total": 52,
+      "affected": 5
+    },
+    {
+      "file": "migration/camp-archive/tabara-de-limba-engleza-british-camps-seria-2-ziua-4/index.tsx",
+      "total": 51,
+      "affected": 3
+    },
+    {
+      "file": "migration/camp-archive/tabara-de-limba-engleza-british-camps-seria-2-ziua-5/index.tsx",
+      "total": 49,
+      "affected": 3
+    },
+    {
+      "file": "migration/camp-archive/tabara-de-limba-engleza-british-camps-seria-2-ziua-6/index.tsx",
+      "total": 51,
+      "affected": 3
+    },
+    {
+      "file": "migration/camp-archive/tabara-de-limba-engleza-british-camps-seria-2-ziua-7/index.tsx",
+      "total": 49,
+      "affected": 4
+    },
+    {
+      "file": "migration/camp-archive/tabara-de-limba-engleza-si-aventura-in-romania-moinesti/index.tsx",
+      "total": 62,
+      "affected": 7
+    },
+    {
+      "file": "migration/camp-archive/tabara-de-limba-engleza-si-aventura-in-romania-moinesti-2026/index.tsx",
+      "total": 62,
+      "affected": 7
+    },
+    {
+      "file": "migration/camp-archive/tabara-de-limba-engleza-si-aventura-in-romania-poiana-marului-2025/index.tsx",
+      "total": 62,
+      "affected": 7
+    },
+    {
+      "file": "migration/camp-archive/tabara-de-limba-engleza-si-aventura-in-romania-poiana-marului-2026/index.tsx",
+      "total": 62,
+      "affected": 7
+    },
+    {
+      "file": "migration/camp-archive/tabara-in-anglia-2018/index.tsx",
+      "total": 408,
+      "affected": 10
+    },
+    {
+      "file": "migration/camp-archive/tabara-in-marea-britanie-grosvenor-hall-activity-centre/index.tsx",
+      "total": 62,
+      "affected": 8
+    },
+    {
+      "file": "migration/inactive-pages/8-motive-sa-mi-trimit-copilul-in-tabara/index.tsx",
+      "total": 75,
+      "affected": 13
+    },
+    {
+      "file": "migration/inactive-pages/join-us-in-englishland-2/index.tsx",
+      "total": 0,
+      "affected": 0
+    }
+  ]
+}

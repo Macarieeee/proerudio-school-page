@@ -1,3 +1,7 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import ConsentEmbed from '@/components/ConsentEmbed';
+import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
+import { BookOpen as ContentBookOpenIcon, Camera as ContentCameraIcon } from 'lucide-react';
 import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 
@@ -5,7 +9,7 @@ import ContentPageLayout from '@/components/ContentPageLayout';
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/storytime.jpg"} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={"/media/064e1ec7d38da952673f.webp"} srcSet={`${import.meta.env.BASE_URL}media/adaa193dc4bbe8c1ab9b.webp 640w, ${import.meta.env.BASE_URL}media/064e1ec7d38da952673f.webp 1200w`} sizes="100vw" alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/articole-pro-erudio/"}>
@@ -23,7 +27,7 @@ export default function Page() {
           {"Resurse Pro Erudio"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          {"Curs de vara de limba engleza "}<strong>{"STORYTIME"}</strong>{" – (8 - 10 ani)"}
+          {"Curs de vară de limba engleză "}<strong>{"STORYTIME"}</strong>{" – (8 - 10 ani)"}
         </h1>
         <p className={"mt-6 flex items-center gap-2 text-sm text-background/80"}>
           <svg xmlns={"http://www.w3.org/2000/svg"} width={"24"} height={"24"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"} className={"lucide lucide-calendar-days h-4 w-4"}>
@@ -45,11 +49,12 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
-      <section className={"mobile-page-intro"} aria-label={"Curs de vara de limba engleza STORYTIME – (8 - 10 ani)"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/storytime.jpg"} alt={"Curs de vara de limba engleza STORYTIME – (8 - 10 ani)"} decoding={"async"} />
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
+<aside role="note" className="mb-6 rounded-xl border p-4">Arhivă: informațiile de mai jos descriu o ofertă anterioară și nu confirmă disponibilitatea actuală.</aside>
+      <section className={"mobile-page-intro"} aria-label={"Curs de vară de limba engleză STORYTIME – (8 - 10 ani)"}>
+        <img loading="lazy" src={"/media/064e1ec7d38da952673f.webp"} alt={"Curs de vară de limba engleză STORYTIME – (8 - 10 ani)"} decoding={"async"} />
         <h1>
-          {"Curs de vara de limba engleza "}<strong>{"STORYTIME"}</strong>{" – (8 - 10 ani)"}
+          {"Curs de vară de limba engleză "}<strong>{"STORYTIME"}</strong>{" – (8 - 10 ani)"}
         </h1>
       </section>
       <div>
@@ -66,7 +71,7 @@ export default function Page() {
                 <div>
                   <div>
                     <div>
-                      <img alt={""} decoding={"async"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/storytime.jpg 1200w, https://www.proerudio.ro/wp-content/uploads/2016/01/storytime-300x120.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2016/01/storytime-768x307.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2016/01/storytime-1024x410.jpg 1024w, https://www.proerudio.ro/wp-content/uploads/2016/01/storytime-260x104.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2016/01/storytime-50x20.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/storytime-150x60.jpg 150w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/storytime.jpg"} className={"original-intro-image"} />
+                      <img loading="lazy" alt={""} decoding={"async"} srcSet={"/media/064e1ec7d38da952673f.webp 1200w, /media/dfa3f37a49ad1fd868d9.webp 300w, /media/d07c19d70f1ca6c3ff22.webp 768w, /media/bb7ce99a232ca9fc7bd8.webp 1024w, /media/983548a9679e356fe6ed.webp 260w, /media/3fc0499c59041b846091.webp 50w, /media/e2b1d329bff7d16481cc.webp 150w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"/media/064e1ec7d38da952673f.webp"} className={"original-intro-image"} />
                     </div>
                   </div>
                 </div>
@@ -85,26 +90,26 @@ export default function Page() {
                           <div>
                             <div>
                               <div>
-                                <h2>
+                                <ContentHeading as="h2" icon={ContentBookOpenIcon}>
                                   <span>
                                     <strong>{"Storytime"}</strong>{" "}
                                     <span>
-                                      {"– seria 13-24 iulie (8 - 10 ani)"}
+                                      {"– seria 13–24 iulie (8 - 10 ani)"}
                                     </span>
                                   </span>
-                                </h2>
+                                </ContentHeading>
                               </div>
                             </div>
                             <div>
                               <div>
-                                <div data-href={"http://www.proerudio.ro/storytime-13-24-iulie/"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"true"}></div>
+                                <div data-href={"/storytime-13-24-iulie/"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"true"}></div>
                               </div>
                             </div>
                             <div>
                               <div>
-                                <p>
+                                <ArticleIntroduction title={"Curs de vară de limba engleză STORYTIME – (8 - 10 ani)"} label={"Lectură și povești"} icon={ContentBookOpenIcon}><p>
                                   {"Poveștile sunt o mare parte din viața noastră, fie că e vorba de ora de istorie, de o discuție cu un prieten, de un film sau chiar de o carte. Sunt de asemenea o unealtă extraordinară pentru a învăța o limbă străină."}
-                                </p>
+                                </p></ArticleIntroduction>
                                 <p>
                                   {"În timpul cursului "}<strong>{"Storytime"}</strong>{" am explorat multiple povești: “Gerry the Giant”, “The Three Little Pigs”, povestea sirenelor în viziunea lui Disney, povestea peștișorului Tino în “Nine Spelling Mistakes”,"}
                                   {" povestea lui Donald Duck și visul său de a deveni angajatul lunii și altele."}
@@ -125,7 +130,7 @@ export default function Page() {
                                   {"Am lucrat cu un vocabular divers pe care l-am fixat printr-o serie de jocuri și activități: de ortografie, de potrivire a sensului unui cuvânt cu definiția acestuia, jocuri cu cartonașe, dar și prin discuții deschise despre personajele și acțiunea poveștilor. Am ales povestea celor trei purceluși pentru a o transforma într-o mică piesă de teatru și ne-am distrat de minune punând-o în scenă."}
                                 </p>
                                 <p>
-                                  {"Dar asta nu e totul! Împreună am învățat și să spunem povești. Mai întâi am discutat despre poveștile noastre preferate, apoi, în altă ședință, am compus împreună povestea lui Leonard, caracatița, pentru ca mai apoi să ne imaginăm și să compunem replicile unor personaje dragi precum Micky Mouse și Goofy într-o poveste tip benzi desenate."}
+                                  {"Dar asta nu e totul! Împreună am învățat și să spunem povești. Mai întâi am discutat despre poveștile noastre preferate, apoi, în altă ședință, am compus împreună povestea lui Leonard, caracatița, pentru ca mai apoi să ne imaginăm și să compunem replicile unor personaje dragi precum Mickey Mouse și Goofy într-o poveste tip benzi desenate."}
                                 </p>
                               </div>
                             </div>
@@ -138,7 +143,7 @@ export default function Page() {
                             <div>
                               <div>
                                 <div>
-                                  <iframe loading={"lazy"} title={"Storytime – seria 13-24 iulie (8 - 10 ani)"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/7Cie2XtH6GE?feature=oembed"}></iframe>
+                                  <ConsentEmbed loading={"lazy"} title={"Storytime – seria 13–24 iulie (8 - 10 ani)"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/7Cie2XtH6GE?feature=oembed"}></ConsentEmbed>
                                 </div>
                               </div>
                             </div>
@@ -159,26 +164,24 @@ export default function Page() {
                             </div>
                             <div>
                               <div>
-                                <h2>
-                                  <strong>{"Storytime"}</strong>{" (seria 13-24 iulie) – Galerie foto completa"}
-                                </h2>
+                                <ContentHeading as="h2" icon={ContentCameraIcon}>
+                                  <strong>{"Storytime"}</strong>{" (seria 13–24 iulie) – Galerie foto completă"}
+                                </ContentHeading>
                                 <p></p>
-                                <p>
-                                  <a href={"https://www.proerudio.ro/storytime-13-24-iulie/"} data-original-form={"true"} target={"_blank"} rel={"noopener noreferrer"}>
-                                    {"Vezi galeria foto pe site-ul original"}
-                                  </a>
-                                </p>
+
+                                  <p className="text-sm text-muted-foreground">Oferta prezentată este arhivată. Pentru programele disponibile, consultă <a href="/contact/">secretariatul</a>.</p>
+
                                 <p></p>
                               </div>
                             </div>
                             <div>
                               <div>
                                 <p>
-                                  {"Am construit castele și le-am înfrumusețat cu flori după propria imaginație, am rezolvat puzzle-uri, am creat povești pe loc în sala cu papuși sau jocuri cu mingea de pluș în sala mare și în tot acest timp am fost cuminți, politicoși și prietenoși. Înainte de a pleca am participat cu toții la curățenie. Am strâns jocurile, am aranjat cărțile și apoi, în ultimele 10 minute, ne-am relaxat vizionând un film de animație de scurt metraj."}
+                                  {"Am construit castele și le-am înfrumusețat cu flori după propria imaginație, am rezolvat puzzle-uri, am creat povești pe loc în sala cu păpuși sau jocuri cu mingea de pluș în sala mare și în tot acest timp am fost cuminți, politicoși și prietenoși. Înainte de a pleca am participat cu toții la curățenie. Am strâns jocurile, am aranjat cărțile și apoi, în ultimele 10 minute, ne-am relaxat vizionând un film de animație de scurtmetraj."}
                                 </p>
                                 <p>
                                   <strong>
-                                    {"Asteptăm cu nerăbdare următoarea petrecere!"}
+                                    {"Așteptăm cu nerăbdare următoarea petrecere!"}
                                   </strong>
                                 </p>
                               </div>
@@ -207,7 +210,7 @@ export default function Page() {
                                 <div>
                                   <div className={"course-share"}>
                                     <span>
-                                      {"Share this..."}
+                                      {"Distribuie"}
                                     </span>
                                     <br />
                                     <ul className={"course-share-links"}>
@@ -282,8 +285,8 @@ export default function Page() {
                                               </g>
                                             </svg>
                                           </span>
-                                          <div title={"Linkedin"}>
-                                            {"Linkedin"}
+                                          <div title={"LinkedIn"}>
+                                            {"LinkedIn"}
                                           </div>
                                         </a>
                                       </li>
@@ -310,18 +313,17 @@ export default function Page() {
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
         <a className={"related-content-card"} href={"/storytime-6-8-ani-galerie-foto/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/storytime-6-8-ani-galerie-foto/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/storytime-6-8-ani-galerie-foto/")} />
             <h3>
-              {"Curs de vara de limba engleza "}<strong>{"STORYTIME"}</strong>{" (6 - 8 ani)"}
+              {"Curs de vară de limba engleză "}<strong>{"STORYTIME"}</strong>{" (6 - 8 ani)"}
             </h3>
           </div>
           <div className={"related-content-body"}>
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Curs de vară de limba engleză "}<strong>{"Storytime"}</strong>{" (6-8) ani Am citit, ascultat și vizionat povești în limba engleză, am interpretat"}
-            </p>
+            <p>{"Descoperă imagini cu copiii de 6–8 ani de la Storytime, unde au citit povești, au interpretat roluri și s-au jucat în engleză."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -331,7 +333,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/puppet-theatre-13-24-iulie/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/puppet-theatre-13-24-iulie/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/puppet-theatre-13-24-iulie/")} />
             <h3>
               {"Curs de vară de limba engleză "}<strong>{"PUPPET THEATRE"}</strong>{" (4 - 6 ani)"}
             </h3>
@@ -340,9 +343,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              <strong>{"PUPPET THEATRE"}</strong>{" – seria 13 – 24 iulie (4 - 6 ani) Vara este momentul cel mai potrivit să încercăm ceva nou."}
-            </p>
+            <p>{"Arhivă Puppet Theatre: copiii de 4–6 ani au exersat engleza prin jocuri, cântece și reprezentații cu marionete."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -352,7 +353,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/storytime-5-6-ani-galerie-foto/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/storytime-5-6-ani-galerie-foto/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/storytime-5-6-ani-galerie-foto/")} />
             <h3>
               <strong>{"Storytime"}</strong>{" (5 - 6 ani) – Galerie foto"}
             </h3>
@@ -361,9 +363,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Curs de vară de limba engleză – "}<strong>{"Storytime"}</strong>{" (5 - 6 ani) Am fost un grup plin de energie și"}
-            </p>
+            <p>{"Imagini de la cursul Storytime, unde copiii de 5–6 ani au ascultat povești și au învățat engleza prin joc."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -373,7 +373,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/halloween-party-2016/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/halloween-party-2016/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/halloween-party-2016/")} />
             <h3>
               {"Halloween Party 2016"}
             </h3>
@@ -382,9 +383,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"În atmosfera mai mohorâtă de inceput de toamna, o petrecere tematică de Halloween este alegerea perfectă pentru o dupa-amiaza de sambata. Sarbatoarea de Halloween"}
-            </p>
+            <p>{"Revino în atmosfera petrecerii tematice de Halloween din 2016 prin fotografii și impresii de la eveniment."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -394,7 +393,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/christmas-is-coming/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/christmas-is-coming/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/christmas-is-coming/")} />
             <h3>
               {"Christmas is coming…"}
             </h3>
@@ -403,9 +403,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Christmas is coming… Vine Crăciunul și ca în fiecare an, ne pregătim intens pentru sărbătoarea cea mai iubită de copii."}
-            </p>
+            <p>{"Arhivă de Crăciun cu pregătirile copiilor pentru sărbătoare, de la brad și decorațiuni la activitățile de grup."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -415,7 +413,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/playday-la-pro-erudio/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/playday-la-pro-erudio/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/playday-la-pro-erudio/")} />
             <h3>
               {"Playday la Pro Erudio"}
             </h3>
@@ -424,9 +423,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Playday – Prima sesiune Prima sesiune Playday a fost o petrecere în toată regula, după spusele copiilor participanți. Chiar dacă"}
-            </p>
+            <p>{"Retrăiește în fotografii prima sesiune Playday, cu activități, jocuri și momente de petrecere pentru copii."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>

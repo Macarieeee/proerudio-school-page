@@ -1,7 +1,9 @@
 import { ArrowDown, ArrowUpRight, BookOpen, Pencil, Sparkles, Sun } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { homeHero } from '@/data/home-hero';
-import heroImage from '@/assets/friendly-children-classroom.avif';
+import heroImage from '@/assets/optimized/friendly-children-classroom.webp';
+import heroSmall from '@/assets/optimized/friendly-children-classroom-320w.webp';
+import heroMedium from '@/assets/optimized/friendly-children-classroom-480w.webp';
 
 export default function FriendlyHero() {
   return <section className="friendly-hero" aria-labelledby="friendly-home-title">
@@ -20,7 +22,11 @@ export default function FriendlyHero() {
         </div>
       </div>
       <div className="friendly-hero-visual">
-        <div className="friendly-photo-frame"><img src={heroImage} alt="Copii învățând împreună la cursul de limba engleză" fetchPriority="high" /></div>
+        <div className="friendly-photo-frame">
+          <img data-preload-hero src={heroImage} srcSet={`${heroSmall} 320w, ${heroMedium} 480w, ${heroImage} 740w`}
+            sizes="(max-width: 640px) 65vw, (max-width: 960px) 470px, 48vw"
+            width={740} height={492} alt="Copii învățând împreună la cursul de limba engleză" {...{ fetchpriority: 'high' }} />
+        </div>
         <div className="friendly-sun" aria-hidden="true"><Sun /></div>
         <div className="friendly-book" aria-hidden="true"><BookOpen /></div>
         <svg className="friendly-photo-scribble" viewBox="0 0 160 110" fill="none" aria-hidden="true"><path d="M5 80c54 49 128-7 81-45-26-21-66 7-44 25 29 24 68-32 89-50m-28 2 31-6-4 30" stroke="currentColor" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" /></svg>

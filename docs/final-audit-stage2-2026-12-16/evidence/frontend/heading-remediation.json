@@ -1,0 +1,2505 @@
+{
+  "baseline": {
+    "tested390": 166,
+    "affectedRoutes": 106,
+    "headingJumps": 162
+  },
+  "implementation": {
+    "modifiedPageModules": 104,
+    "sourceChanges": 236,
+    "jsxParsePassed": 166,
+    "status": "Verificat în sursă, verificarea vizibilității și ierarhiei finale în browser se raportează separat.",
+    "shared": "ContentPresentation acceptă elementul p pentru label-uri descriptive. data-heading-style păstrează prezentarea de la nivelul anterior."
+  },
+  "messages": [
+    {
+      "folder": "home",
+      "jump": {
+        "from": {
+          "level": 1,
+          "text": "Cursuri de limba engleză pentru copii și adolescenți"
+        },
+        "to": {
+          "level": 3,
+          "text": "2011"
+        }
+      },
+      "existingSameContent": [],
+      "verifiedSource": "StatsSection afișează indicatorii ca listă de definiții, iar „2011” este dd."
+    },
+    {
+      "folder": "roxana-popescu",
+      "jump": {
+        "from": {
+          "level": 2,
+          "text": "Roxana Popescu"
+        },
+        "to": {
+          "level": 6,
+          "text": "PROFESOR DE LIMBA ENGLEZĂDIRECTOR OF STUDIES"
+        }
+      },
+      "existingSameContent": [],
+      "verifiedSource": "Funcțiile sunt în paragraful team-profile-role."
+    },
+    {
+      "folder": "inscriere-cursuri-pro-erudio",
+      "jump": {
+        "from": {
+          "level": 1,
+          "text": "Înscriere cursuri Pro Erudio"
+        },
+        "to": {
+          "level": 3,
+          "text": "Înscriere la cursuri"
+        }
+      },
+      "existingSameContent": [],
+      "verifiedSource": "CourseRegistrationForm folosește H2 pentru titlul formularului."
+    },
+    {
+      "folder": "curs-de-limba-engleza-join-us-in-englishland",
+      "jump": {
+        "from": {
+          "level": 2,
+          "text": "Materiale care aduc învățarea la viață"
+        },
+        "to": {
+          "level": 4,
+          "text": "Câteva imagini de la cursurile de limba engleză JOIN US IN ENGLISHLAND:"
+        }
+      },
+      "existingSameContent": [
+        {
+          "line": 243,
+          "level": 3
+        }
+      ],
+      "verifiedSource": "„Câteva imagini” are deja H3 și clasa compactă."
+    },
+    {
+      "folder": "cursuri-de-vara",
+      "jump": {
+        "from": {
+          "level": 2,
+          "text": "Cursuri de vară Pro Erudio"
+        },
+        "to": {
+          "level": 4,
+          "text": "MAKE THE MOST OF YOUR SUMMER"
+        }
+      },
+      "existingSameContent": [
+        {
+          "line": 99,
+          "level": 3
+        }
+      ],
+      "verifiedSource": "„MAKE THE MOST OF YOUR SUMMER” are H3 cu fontul vechi de 1.125rem."
+    },
+    {
+      "folder": "english-summer-courses",
+      "jump": {
+        "from": {
+          "level": 1,
+          "text": "English Summer Courses"
+        },
+        "to": {
+          "level": 3,
+          "text": "Disponibil la sediu și online!"
+        }
+      },
+      "existingSameContent": [
+        {
+          "line": 75,
+          "level": 2
+        }
+      ],
+      "verifiedSource": "Disponibilitatea este descrisă în textul hero, cu headingul secțiunii de comparație la nivelul H2."
+    },
+    {
+      "folder": "evenimente",
+      "jump": {
+        "from": {
+          "level": 1,
+          "text": "Evenimente"
+        },
+        "to": {
+          "level": 3,
+          "text": "Atelierul lui Moș Crăciun"
+        }
+      },
+      "existingSameContent": [],
+      "verifiedSource": "EventCards folosește H2 pentru grila principală și H3 pentru secțiunile de carduri asociate."
+    },
+    {
+      "folder": "cursuri-de-teatru-pentru-copii",
+      "jump": {
+        "from": {
+          "level": 2,
+          "text": "Cursuri de teatru pentru copii – obiective"
+        },
+        "to": {
+          "level": 5,
+          "text": ""
+        }
+      },
+      "existingSameContent": [],
+      "verifiedSource": "Titlurile goale au fost scoase anterior din modul."
+    },
+    {
+      "folder": "cursuri-de-teatru-pentru-copii",
+      "jump": {
+        "from": {
+          "level": 2,
+          "text": "Cursuri de teatru pentru copii – descrierea cursului:"
+        },
+        "to": {
+          "level": 4,
+          "text": ""
+        }
+      },
+      "existingSameContent": [],
+      "verifiedSource": "Titlurile goale au fost scoase anterior din modul."
+    },
+    {
+      "folder": "cursuri-de-sah-pentru-copii",
+      "jump": {
+        "from": {
+          "level": 2,
+          "text": "Cursuri de șah pentru copii"
+        },
+        "to": {
+          "level": 5,
+          "text": ""
+        }
+      },
+      "existingSameContent": [],
+      "verifiedSource": "Titlurile goale au fost scoase anterior din modul."
+    },
+    {
+      "folder": "cursuri-de-sah-pentru-copii",
+      "jump": {
+        "from": {
+          "level": 2,
+          "text": "Cursuri de șah pentru copii – Structura primului modul"
+        },
+        "to": {
+          "level": 5,
+          "text": ""
+        }
+      },
+      "existingSameContent": [],
+      "verifiedSource": "Titlurile goale au fost scoase anterior din modul."
+    },
+    {
+      "folder": "atelierele-lui-mos-craciun-9-si-10-decembrie-2017",
+      "jump": {
+        "from": {
+          "level": 2,
+          "text": "Atelierele lui Moș Crăciun (9 și 10 decembrie 2017)"
+        },
+        "to": {
+          "level": 4,
+          "text": "Mulțumim"
+        }
+      },
+      "existingSameContent": [
+        {
+          "line": 149,
+          "level": 3
+        }
+      ],
+      "verifiedSource": "„Mulțumim” are deja H3 și clasa compactă."
+    },
+    {
+      "folder": "alexandru-lica",
+      "jump": {
+        "from": {
+          "level": 2,
+          "text": "Alexandru Lică"
+        },
+        "to": {
+          "level": 6,
+          "text": "INSTRUCTOR JONGLERIE"
+        }
+      },
+      "existingSameContent": [],
+      "verifiedSource": "Funcția este deja un paragraf, iar poza este în figure."
+    },
+    {
+      "folder": "loreta-neculai",
+      "jump": {
+        "from": {
+          "level": 2,
+          "text": "Loreta Neculai"
+        },
+        "to": {
+          "level": 6,
+          "text": "PROFESOR TEATRU"
+        }
+      },
+      "existingSameContent": [],
+      "verifiedSource": "Funcția este deja un paragraf, iar poza este în figure."
+    },
+    {
+      "folder": "miguel-angel-villaescusa",
+      "jump": {
+        "from": {
+          "level": 2,
+          "text": "Echipa Pro Erudio"
+        },
+        "to": {
+          "level": 4,
+          "text": "Roxana Popescu"
+        }
+      },
+      "existingSameContent": [],
+      "verifiedSource": "Titlul eronat „Roxana Popescu” a fost deja eliminat din modul."
+    }
+  ],
+  "otherCandidates": [
+    {
+      "folder": "8-motive-sa-mi-trimit-copilul-tabara",
+      "line": 107,
+      "raw": "<h2 id={`camp-reason-${index}`}><span className=\"camp-reason-number\">{index + 1}.</span> {reason.title}</h2>",
+      "elements": [
+        "span"
+      ]
+    }
+  ],
+  "changed": [
+    {
+      "folder": "elena-marin",
+      "file": "src/pages/elena-marin/index.tsx",
+      "changes": [
+        {
+          "line": 56,
+          "text": "TRAINER LIMBA ENGLEZĂ",
+          "tagBefore": "h6",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        }
+      ]
+    },
+    {
+      "folder": "speranta-atasiei-2",
+      "file": "src/pages/speranta-atasiei-2/index.tsx",
+      "changes": [
+        {
+          "line": 56,
+          "text": "PROFESOR DE LIMBA ENGLEZĂ",
+          "tagBefore": "h6",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        }
+      ]
+    },
+    {
+      "folder": "ioana-marin",
+      "file": "src/pages/ioana-marin/index.tsx",
+      "changes": [
+        {
+          "line": 56,
+          "text": "TRAINER LIMBA ENGLEZĂ",
+          "tagBefore": "h6",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        }
+      ]
+    },
+    {
+      "folder": "paula-vasii",
+      "file": "src/pages/paula-vasii/index.tsx",
+      "changes": [
+        {
+          "line": 56,
+          "text": "PROFESOR DE LIMBA ENGLEZĂ/GERMANĂ",
+          "tagBefore": "h6",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        }
+      ]
+    },
+    {
+      "folder": "simona-luncasu",
+      "file": "src/pages/simona-luncasu/index.tsx",
+      "changes": [
+        {
+          "line": 56,
+          "text": "PROFESOR DE LIMBA ENGLEZĂ",
+          "tagBefore": "h6",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        }
+      ]
+    },
+    {
+      "folder": "cristina-raluca-oprea",
+      "file": "src/pages/cristina-raluca-oprea/index.tsx",
+      "changes": [
+        {
+          "line": 56,
+          "text": "TRAINER DE LIMBA GERMANĂ/ENGLEZĂ ANTRENOR DE DANS",
+          "tagBefore": "h6",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        }
+      ]
+    },
+    {
+      "folder": "corina-gugulus",
+      "file": "src/pages/corina-gugulus/index.tsx",
+      "changes": [
+        {
+          "line": 62,
+          "text": "PROFESOR DE LIMBA ENGLEZĂ",
+          "tagBefore": "h6",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        }
+      ]
+    },
+    {
+      "folder": "adelina-gheorghe",
+      "file": "src/pages/adelina-gheorghe/index.tsx",
+      "changes": [
+        {
+          "line": 56,
+          "text": "Asistent Manager",
+          "tagBefore": "h6",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        }
+      ]
+    },
+    {
+      "folder": "alexandra-florina-matei",
+      "file": "src/pages/alexandra-florina-matei/index.tsx",
+      "changes": [
+        {
+          "line": 56,
+          "text": "PROFESOR DE LIMBA ENGLEZĂ",
+          "tagBefore": "h6",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        }
+      ]
+    },
+    {
+      "folder": "sorina-dumitru",
+      "file": "src/pages/sorina-dumitru/index.tsx",
+      "changes": [
+        {
+          "line": 56,
+          "text": "PROFESOR DE LIMBA ENGLEZĂ/FRANCEZĂ/SPANIOLĂ",
+          "tagBefore": "h6",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        }
+      ]
+    },
+    {
+      "folder": "andra-vasile",
+      "file": "src/pages/andra-vasile/index.tsx",
+      "changes": [
+        {
+          "line": 56,
+          "text": "PROFESOR DE LIMBA ENGLEZĂ ȘI LIMBA GERMANĂ",
+          "tagBefore": "h6",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        }
+      ]
+    },
+    {
+      "folder": "dilan-yalcin",
+      "file": "src/pages/dilan-yalcin/index.tsx",
+      "changes": [
+        {
+          "line": 56,
+          "text": "PROFESOR DE LIMBA ENGLEZĂ",
+          "tagBefore": "h6",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "reason": "Numele orașului corectat, inclusiv granița JSX și marcajul de limbă din mijlocul cuvântului"
+        }
+      ]
+    },
+    {
+      "folder": "maria-mirabela-chirculete",
+      "file": "src/pages/maria-mirabela-chirculete/index.tsx",
+      "changes": [
+        {
+          "line": 56,
+          "text": "PROFESOR DE LIMBA ENGLEZĂ ȘI LIMBA JAPONEZĂ",
+          "tagBefore": "h6",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        }
+      ]
+    },
+    {
+      "folder": "da-valoare-diplomelor-tale",
+      "file": "src/pages/da-valoare-diplomelor-tale/index.tsx",
+      "changes": [
+        {
+          "line": 48,
+          "text": "Așa cum te-am obișnuit, vara îți răsplătim pasiunea pentru limba engleză și consecvența cu care înveți alături de noi.",
+          "tagBefore": "h3",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        }
+      ]
+    },
+    {
+      "folder": "articole-pro-erudio",
+      "file": "src/pages/articole-pro-erudio/index.tsx",
+      "changes": [
+        {
+          "reason": "Eliminat importul dublurii mobile"
+        },
+        {
+          "reason": "Hero-ul responsive rămâne singurul H1 vizibil pe mobil și desktop"
+        }
+      ]
+    },
+    {
+      "folder": "curs-de-limba-engleza-join-us-for-english",
+      "file": "src/pages/curs-de-limba-engleza-join-us-for-english/index.tsx",
+      "changes": [
+        {
+          "line": 212,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        }
+      ]
+    },
+    {
+      "folder": "curs-de-limba-engleza-head-for-ketpet",
+      "file": "src/pages/curs-de-limba-engleza-head-for-ketpet/index.tsx",
+      "changes": [
+        {
+          "line": 210,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        }
+      ]
+    },
+    {
+      "folder": "curs-de-limba-engleza-head-for-ielts",
+      "file": "src/pages/curs-de-limba-engleza-head-for-ielts/index.tsx",
+      "changes": [
+        {
+          "line": 319,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        }
+      ]
+    },
+    {
+      "folder": "curs-de-limba-engleza-pentru-tineri-head-for-toefl",
+      "file": "src/pages/curs-de-limba-engleza-pentru-tineri-head-for-toefl/index.tsx",
+      "changes": [
+        {
+          "line": 367,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        }
+      ]
+    },
+    {
+      "folder": "modul-optional-de-pregatire-pentru-examenele-cambridge-english",
+      "file": "src/pages/modul-optional-de-pregatire-pentru-examenele-cambridge-english/index.tsx",
+      "changes": [
+        {
+          "line": 49,
+          "text": "Modulele de pregătire pentru examene sunt special dedicate copiilor care vor susține examenele Cambridge English la sfârșitul anului școlar.",
+          "tagBefore": "h3",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 156,
+          "text": "Orarul cursurilor și profesorii care le vor susține se vor stabili în urma finalizării înscrierilor. Înscrierile pentru oricare dintre cele două variante se fac imediat după primirea Raportului de evaluare în urma susținerii simulării.",
+          "tagBefore": "h4",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 54,
+          "text": "Ce vom face la cursuri?",
+          "tagBefore": "h3",
+          "tagAfter": "h2",
+          "reason": "Secțiune sau subsecțiune asociată în structura paginii"
+        }
+      ]
+    },
+    {
+      "folder": "cursuri-interactive-de-conversatie-cu-profesori-internationali",
+      "file": "src/pages/cursuri-interactive-de-conversatie-cu-profesori-internationali/index.tsx",
+      "changes": [
+        {
+          "line": 49,
+          "text": "Pentru copii cu nivel minim elementar de limba engleză.",
+          "tagBefore": "h4",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        }
+      ]
+    },
+    {
+      "folder": "alte-cursuri-pentru-copii",
+      "file": "src/pages/alte-cursuri-pentru-copii/index.tsx",
+      "changes": [
+        {
+          "line": 98,
+          "text": "Ateliere de dezvoltare emoțională cu psiholog pentru copii",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        }
+      ]
+    },
+    {
+      "folder": "parler-francais-cest-cool",
+      "file": "src/pages/parler-francais-cest-cool/index.tsx",
+      "changes": [
+        {
+          "line": 90,
+          "text": "Pentru copii și adolescenți de 11 - 17 ani (nivel A1- B1)",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 124,
+          "text": "Trei niveluri, un parcurs adaptat fiecărui cursant.",
+          "tagBefore": "h4",
+          "tagAfter": "p",
+          "reason": "Propoziție sau mesaj descriptiv din corp"
+        },
+        {
+          "line": 145,
+          "text": "Ce învățăm la curs?",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Secțiune sau subsecțiune asociată în structura paginii"
+        },
+        {
+          "line": 172,
+          "text": "Franceza dincolo de manual",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Secțiune sau subsecțiune asociată în structura paginii"
+        },
+        {
+          "line": 312,
+          "text": "Primul pas spre conversații în franceză începe aici",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Secțiune sau subsecțiune asociată în structura paginii"
+        }
+      ]
+    },
+    {
+      "folder": "descopera-magia-dansului",
+      "file": "src/pages/descopera-magia-dansului/index.tsx",
+      "changes": [
+        {
+          "line": 321,
+          "text": "Program vară 2027:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        }
+      ]
+    },
+    {
+      "folder": "storytime-copii-8-11-ani",
+      "file": "src/pages/storytime-copii-8-11-ani/index.tsx",
+      "changes": [
+        {
+          "line": 325,
+          "text": "Program vară 2027:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 204,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Detaliile organizatorice sunt o subsecțiune directă și păstrează prezentarea"
+        }
+      ]
+    },
+    {
+      "folder": "animal-kingdom",
+      "file": "src/pages/animal-kingdom/index.tsx",
+      "changes": [
+        {
+          "line": 78,
+          "text": "Curs de vară de limba engleză",
+          "tagBefore": "h3",
+          "tagAfter": "h2",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 289,
+          "text": "Program vară 2027:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 165,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Detaliile organizatorice sunt o subsecțiune directă și păstrează prezentarea"
+        }
+      ]
+    },
+    {
+      "folder": "a-world-of-words",
+      "file": "src/pages/a-world-of-words/index.tsx",
+      "changes": [
+        {
+          "line": 76,
+          "text": "Curs de vară de limba engleză",
+          "tagBefore": "h4",
+          "tagAfter": "h2",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 339,
+          "text": "Program vară 2027:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 83,
+          "text": "Pentru copii de 6–8 ani",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Intervalul de vârstă este metadată descriptivă a cursului"
+        }
+      ]
+    },
+    {
+      "folder": "english-through-songs-copii-9-12-ani",
+      "file": "src/pages/english-through-songs-copii-9-12-ani/index.tsx",
+      "changes": [
+        {
+          "line": 111,
+          "text": "Engleză pentru copii de 9 - 12 ani (nivel elementar – mediu)",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 287,
+          "text": "Program vară 2027:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 127,
+          "text": "Iată doar câteva dintre obiectivele acestui curs de vară:",
+          "tagBefore": "h5",
+          "tagAfter": "h3",
+          "reason": "Secțiune sau subsecțiune asociată în structura paginii"
+        },
+        {
+          "line": 168,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Detaliile organizatorice sunt o subsecțiune directă și păstrează prezentarea"
+        }
+      ]
+    },
+    {
+      "folder": "be-dramatic-copii-9-12-ani",
+      "file": "src/pages/be-dramatic-copii-9-12-ani/index.tsx",
+      "changes": [
+        {
+          "line": 85,
+          "text": "Engleză pentru copii de 9 - 12 ani (nivel elementar – mediu)",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 282,
+          "text": "Program vară 2027:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 163,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Detaliile organizatorice sunt o subsecțiune directă și păstrează prezentarea"
+        }
+      ]
+    },
+    {
+      "folder": "a-world-of-words-2",
+      "file": "src/pages/a-world-of-words-2/index.tsx",
+      "changes": [
+        {
+          "line": 80,
+          "text": "Curs de vară de limba engleză",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 321,
+          "text": "Program vară 2027:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 87,
+          "text": "Pentru copii de 9 - 12 ani",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Intervalul de vârstă este metadată descriptivă a cursului"
+        }
+      ]
+    },
+    {
+      "folder": "editors-club",
+      "file": "src/pages/editors-club/index.tsx",
+      "changes": [
+        {
+          "line": 99,
+          "text": "Curs de vară – limba engleză",
+          "tagBefore": "h4",
+          "tagAfter": "h2",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 106,
+          "text": "Pentru copii de 10–13 ani",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Intervalul de vârstă este metadată descriptivă a cursului"
+        },
+        {
+          "line": 332,
+          "text": "Program vară 2027:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Titlul programului din oferta cursului"
+        }
+      ]
+    },
+    {
+      "folder": "english-summer-boost",
+      "file": "src/pages/english-summer-boost/index.tsx",
+      "changes": [
+        {
+          "line": 424,
+          "text": "Program vară 2027:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        }
+      ]
+    },
+    {
+      "folder": "english-over-a-glass-of-lemonade-copii-13-18-ani",
+      "file": "src/pages/english-over-a-glass-of-lemonade-copii-13-18-ani/index.tsx",
+      "changes": [
+        {
+          "line": 101,
+          "text": "Cursuri pentru copii de 13 - 18 ani",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 110,
+          "text": "Dintre temele abordate amintim:",
+          "tagBefore": "h5",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 339,
+          "text": "Program vară 2027:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 220,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Detaliile organizatorice sunt o subsecțiune directă și păstrează prezentarea"
+        }
+      ]
+    },
+    {
+      "folder": "cinematics-copii-13-18-ani",
+      "file": "src/pages/cinematics-copii-13-18-ani/index.tsx",
+      "changes": [
+        {
+          "line": 101,
+          "text": "Cursuri pentru copii de 13 - 18 ani",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 179,
+          "text": "Obiectivele cursului:",
+          "tagBefore": "h5",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 378,
+          "text": "Program vară 2027:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 259,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Detaliile organizatorice sunt o subsecțiune directă și păstrează prezentarea"
+        }
+      ]
+    },
+    {
+      "folder": "sprechen-sie-deutsch-copii-5-8-ani",
+      "file": "src/pages/sprechen-sie-deutsch-copii-5-8-ani/index.tsx",
+      "changes": [
+        {
+          "line": 86,
+          "text": "Cursuri pentru copii de 5 - 8 ani",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 101,
+          "text": "Exemple de teme abordate în timpul cursului:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 282,
+          "text": "Program vară 2027:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 163,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Detaliile organizatorice sunt o subsecțiune directă și păstrează prezentarea"
+        }
+      ]
+    },
+    {
+      "folder": "sprechen-sie-deutsch-copii-9-13-ani",
+      "file": "src/pages/sprechen-sie-deutsch-copii-9-13-ani/index.tsx",
+      "changes": [
+        {
+          "line": 87,
+          "text": "Cursuri pentru copii de 9–13 ani",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 286,
+          "text": "Program vară 2027:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 167,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Detaliile organizatorice sunt o subsecțiune directă și păstrează prezentarea"
+        }
+      ]
+    },
+    {
+      "folder": "apprendre-en-samusant",
+      "file": "src/pages/apprendre-en-samusant/index.tsx",
+      "changes": [
+        {
+          "line": 306,
+          "text": "Program vară 2027:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 193,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Detaliile organizatorice sunt o subsecțiune directă și păstrează prezentarea"
+        }
+      ]
+    },
+    {
+      "folder": "hola-spaniola",
+      "file": "src/pages/hola-spaniola/index.tsx",
+      "changes": [
+        {
+          "line": 103,
+          "text": "Cursuri pentru copii de 9 - 14 ani",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 140,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 238,
+          "text": "Program vară 2027:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "reason": "Etichetă clară, aceeași destinație a galeriei foto"
+        }
+      ]
+    },
+    {
+      "folder": "japonia-cool",
+      "file": "src/pages/japonia-cool/index.tsx",
+      "changes": [
+        {
+          "reason": "Paragraf cursiv, cu scrierea japoneză și propoziția despre tradiții păstrate"
+        },
+        {
+          "reason": "Rezumat distinct față de paragraful reparat"
+        },
+        {
+          "line": 285,
+          "text": "Program vară 2027:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Titlul programului din oferta cursului"
+        }
+      ]
+    },
+    {
+      "folder": "happy-confident-me",
+      "file": "src/pages/happy-confident-me/index.tsx",
+      "changes": [
+        {
+          "line": 76,
+          "text": "Curs de vară de dezvoltare personală prin limba engleză",
+          "tagBefore": "h4",
+          "tagAfter": "h2",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 341,
+          "text": "Program vară 2027:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 83,
+          "text": "Pentru copii de 10 - 13 ani",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Intervalul de vârstă este metadată descriptivă a cursului"
+        }
+      ]
+    },
+    {
+      "folder": "curs-de-dezvoltare-emotionala-cu-psiholog",
+      "file": "src/pages/curs-de-dezvoltare-emotionala-cu-psiholog/index.tsx",
+      "changes": [
+        {
+          "line": 182,
+          "text": "Activitatea 1 – Cine sunt eu? Cine ești tu?",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 326,
+          "text": "Activitatea 1 – Inițierea conversației și integrarea în grup",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        }
+      ]
+    },
+    {
+      "folder": "arts-and-crafts",
+      "file": "src/pages/arts-and-crafts/index.tsx",
+      "changes": [
+        {
+          "line": 99,
+          "text": "Curs de vară – limba engleză",
+          "tagBefore": "h4",
+          "tagAfter": "h2",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 303,
+          "text": "Program vară 2027:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 106,
+          "text": "Pentru copii de 7 - 10 ani",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Intervalul de vârstă este metadată descriptivă a cursului"
+        }
+      ]
+    },
+    {
+      "folder": "calatorie-in-pasi-de-dans",
+      "file": "src/pages/calatorie-in-pasi-de-dans/index.tsx",
+      "changes": [
+        {
+          "line": 339,
+          "text": "Program vară 2027:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        }
+      ]
+    },
+    {
+      "folder": "simulare-cambridge-english-exams",
+      "file": "src/pages/simulare-cambridge-english-exams/index.tsx",
+      "changes": [
+        {
+          "line": 202,
+          "text": "Mă înscriu la simulare în următoarele perioade:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 110,
+          "text": "Programul de desfășurare a simulării se va trimite în email joi înainte de data de examen, după terminarea perioadei de înscriere.",
+          "tagBefore": "h4",
+          "tagAfter": "p",
+          "reason": "Propoziție sau mesaj descriptiv din corp"
+        },
+        {
+          "text": "Sâmbătă, 7 februarie 2026,",
+          "tagBefore": "h3",
+          "tagAfter": "h2",
+          "reason": "Secțiunea imediată este la nivelul H2"
+        },
+        {
+          "text": "Sâmbătă, 7 martie 2026,",
+          "tagBefore": "h3",
+          "tagAfter": "h2",
+          "reason": "Secțiunea imediată este la nivelul H2"
+        }
+      ]
+    },
+    {
+      "folder": "playday-pro-erudio",
+      "file": "src/pages/playday-pro-erudio/index.tsx",
+      "changes": [
+        {
+          "line": 78,
+          "text": "“Playday – prima sesiune” 2015",
+          "tagBefore": "h5",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 148,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Detaliile organizatorice sunt o subsecțiune directă și păstrează prezentarea"
+        }
+      ]
+    },
+    {
+      "folder": "copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite",
+      "file": "src/pages/copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite/index.tsx",
+      "changes": [
+        {
+          "line": 147,
+          "text": "Iată aici câteva dintre cele mai importante nevoi ale copiilor:",
+          "tagBefore": "h4",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 169,
+          "text": "Știu ce gândiți! Este prea simplu să asigure fericirea!",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 234,
+          "text": "Joaca nestructurată a devenit o raritate în zilele noastre.",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 272,
+          "text": "Copiii țipă când sunt nervoși.",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 323,
+          "text": "La începutul vieții, copiii au foarte puțin control asupra propriei lor vieți.",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 359,
+          "text": "Copiii sunt intuitivi.",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 391,
+          "text": "Copiii greșesc mereu.",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "reason": "Spațiu explicit la granița JSX din „încât este”"
+        },
+        {
+          "line": 243,
+          "text": "Nimic mai greșit!",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Propoziție sau mesaj descriptiv din corp"
+        }
+      ]
+    },
+    {
+      "folder": "curs-de-limba-engleza-style-up",
+      "file": "src/pages/curs-de-limba-engleza-style-up/index.tsx",
+      "changes": [
+        {
+          "line": 77,
+          "text": "Cursuri de weekend pentru copii.",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 131,
+          "text": "De ce v-ați înscrie copiii la cursul de creație Style Up!?",
+          "tagBefore": "h5",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 274,
+          "text": "IMPORTANT:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 177,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Detaliile organizatorice sunt o subsecțiune directă și păstrează prezentarea"
+        }
+      ]
+    },
+    {
+      "folder": "curs-de-limba-engleza-act-out",
+      "file": "src/pages/curs-de-limba-engleza-act-out/index.tsx",
+      "changes": [
+        {
+          "line": 77,
+          "text": "Cursuri de weekend pentru copii.",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 107,
+          "text": "Varianta pentru 10–12 ani",
+          "tagBefore": "h5",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 82,
+          "text": "Varianta pentru 8–10 ani",
+          "tagBefore": "h5",
+          "tagAfter": "h3",
+          "reason": "Secțiune sau subsecțiune asociată în structura paginii"
+        },
+        {
+          "line": 133,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Detaliile organizatorice sunt o subsecțiune directă și păstrează prezentarea"
+        }
+      ]
+    },
+    {
+      "folder": "curs-in-limba-engleza-speak-up",
+      "file": "src/pages/curs-in-limba-engleza-speak-up/index.tsx",
+      "changes": [
+        {
+          "line": 77,
+          "text": "Cursuri de weekend pentru copii.",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 133,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        }
+      ]
+    },
+    {
+      "folder": "cursuri-de-limba-spaniola-pentru-copii",
+      "file": "src/pages/cursuri-de-limba-spaniola-pentru-copii/index.tsx",
+      "changes": [
+        {
+          "line": 79,
+          "text": "Cursuri de weekend pentru copii.",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 93,
+          "text": "În primul rând, sunt motivele legate de cifre:",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 84,
+          "text": "10 motive pentru copii de a învăța limba spaniolă",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Secțiune sau subsecțiune asociată în structura paginii"
+        },
+        {
+          "line": 109,
+          "text": "În al doilea rând copiii urmează cursuri de limba spaniolă pentru copii constientizândavantajele personale pe care le presupune învățarea limbii spaniole:",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Propoziție sau mesaj descriptiv din corp"
+        },
+        {
+          "line": 138,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Detaliile organizatorice sunt o subsecțiune directă și păstrează prezentarea"
+        }
+      ]
+    },
+    {
+      "folder": "cursuri-de-teatru-pentru-copii",
+      "file": "src/pages/cursuri-de-teatru-pentru-copii/index.tsx",
+      "changes": [
+        {
+          "line": 83,
+          "text": "Cursuri de dezvoltare personală prin teatru (copii de 4 - 9 ani)",
+          "tagBefore": "h5",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 486,
+          "text": "2) și altul “Teatru de improvizație” pentru copii de peste 10 ani.",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 199,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 545,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 148,
+          "text": "Vă propunem două variante de cursuri de teatru pentru copii:",
+          "tagBefore": "h5",
+          "tagAfter": "h3",
+          "reason": "Secțiune sau subsecțiune asociată în structura paginii"
+        }
+      ]
+    },
+    {
+      "folder": "cursuri-de-sah-pentru-copii",
+      "file": "src/pages/cursuri-de-sah-pentru-copii/index.tsx",
+      "changes": [
+        {
+          "line": 81,
+          "text": "Cursuri pentru copii de 5 - 9ani.",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        }
+      ]
+    },
+    {
+      "folder": "cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1",
+      "file": "src/pages/cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1/index.tsx",
+      "changes": [
+        {
+          "line": 112,
+          "text": "5, 4, 3, 2, 1 START! Începe incursiunea în lumea filmului.",
+          "tagBefore": "h4",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "reason": "Separator vizibil între Cinematics și sesiune"
+        },
+        {
+          "line": 263,
+          "text": "Așteptăm cu nerăbdare sesiunea următoare!",
+          "tagBefore": "h4",
+          "tagAfter": "p",
+          "reason": "Propoziție sau mesaj descriptiv din corp"
+        }
+      ]
+    },
+    {
+      "folder": "petreceri-halloween-2017",
+      "file": "src/pages/petreceri-halloween-2017/index.tsx",
+      "changes": [
+        {
+          "line": 111,
+          "text": "În Festivity Hall a avut loc petrecerea cu invitați copii între 4 și 7 ani în intervalul 17.00 – 18.20, iar în același interval copiii de 8 ani s-au distrat în Great Minds Room.",
+          "tagBefore": "h4",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 202,
+          "text": "Între 18.30 și 20.00 s-au mai desfășurat alte două petreceri: în Festivity Hall pentru copii între 8 și 10 ani, iar în Great Minds pentru copii de 11 și 12 ani.",
+          "tagBefore": "h4",
+          "tagAfter": "p",
+          "reason": "Propoziție sau mesaj descriptiv din corp"
+        }
+      ]
+    },
+    {
+      "folder": "structura-anului-scolar-2023-2024",
+      "file": "src/pages/structura-anului-scolar-2023-2024/index.tsx",
+      "changes": [
+        {
+          "line": 121,
+          "text": "Anul școlar 2023-2024 la Pro Erudio cuprinde 35 de săptămâni de cursuri distribuite în cinci module, după cum urmează:",
+          "tagBefore": "h4",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        }
+      ]
+    },
+    {
+      "folder": "pictaaam",
+      "file": "src/pages/pictaaam/index.tsx",
+      "changes": [
+        {
+          "line": 110,
+          "text": "În urma participării la curs, copiii:",
+          "tagBefore": "h4",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 153,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Detaliile organizatorice sunt o subsecțiune directă și păstrează prezentarea"
+        }
+      ]
+    },
+    {
+      "folder": "clubul-iubeste-arta",
+      "file": "src/pages/clubul-iubeste-arta/index.tsx",
+      "changes": [
+        {
+          "line": 445,
+          "text": "OFERTĂ: Dacă participați la 4 evenimente, al cincilea eveniment devine gratuit",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 317,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Detaliile organizatorice sunt o subsecțiune directă și păstrează prezentarea"
+        }
+      ]
+    },
+    {
+      "folder": "planeta-animalelor",
+      "file": "src/pages/planeta-animalelor/index.tsx",
+      "changes": [
+        {
+          "line": 67,
+          "text": "(pentru copii de 5-7 și 8 - 10 ani)",
+          "tagBefore": "h4",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 84,
+          "text": "Prezentare generală",
+          "tagBefore": "h3",
+          "tagAfter": "h2",
+          "reason": "Secțiune sau subsecțiune asociată în structura paginii"
+        },
+        {
+          "line": 321,
+          "text": "Cursurile sunt susținute de",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Secțiune sau subsecțiune asociată în structura paginii"
+        }
+      ]
+    },
+    {
+      "folder": "o-lume-de-poveste",
+      "file": "src/pages/o-lume-de-poveste/index.tsx",
+      "changes": [
+        {
+          "line": 122,
+          "text": "(pentru copii de 4–5 ani)",
+          "tagBefore": "h4",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 174,
+          "text": "(pentru copii de 6–8 ani)",
+          "tagBefore": "h4",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 632,
+          "text": "Cursurile sunt susținute de",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Secțiune sau subsecțiune asociată în structura paginii"
+        }
+      ]
+    },
+    {
+      "folder": "creioane-si-culori",
+      "file": "src/pages/creioane-si-culori/index.tsx",
+      "changes": [
+        {
+          "line": 76,
+          "text": "(pentru copii de 5-7 si 8 - 10 ani)",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 117,
+          "text": "Cursul este structurat în trei părți pentru o înțelegere mai bună a tehnicilor învățate și crearea unui set de abilități:",
+          "tagBefore": "h4",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 446,
+          "text": "Cursurile sunt susținute de",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Secțiune sau subsecțiune asociată în structura paginii"
+        }
+      ]
+    },
+    {
+      "folder": "puppet-theatre-copii-4-6-ani",
+      "file": "src/pages/puppet-theatre-copii-4-6-ani/index.tsx",
+      "changes": [
+        {
+          "line": 84,
+          "text": "Engleză pentru copii de 6 - 8 ani (nivel începător)",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 126,
+          "text": "CursPuppet Theatre 2015",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 178,
+          "text": "Astfel, la fiecare curs ne vom juca de-a altceva si vom invata mereu ceva nou.",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Propoziție sau mesaj descriptiv din corp"
+        },
+        {
+          "line": 205,
+          "text": "La sfârșitul cursului copiii vor putea:",
+          "tagBefore": "h5",
+          "tagAfter": "h3",
+          "reason": "Secțiune sau subsecțiune asociată în structura paginii"
+        },
+        {
+          "line": 304,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Detaliile organizatorice sunt o subsecțiune directă și păstrează prezentarea"
+        },
+        {
+          "line": 436,
+          "text": "Program vară 2027:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Titlul programului din oferta cursului"
+        }
+      ]
+    },
+    {
+      "folder": "deutsch-durch-geschichten-1-copii-8-11-ani",
+      "file": "src/pages/deutsch-durch-geschichten-1-copii-8-11-ani/index.tsx",
+      "changes": [
+        {
+          "line": 90,
+          "text": "Limba germană prin povești pentru copii de 6 - 9 ani (nivel începator)",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 114,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 224,
+          "text": "Program vară 2027:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        }
+      ]
+    },
+    {
+      "folder": "deutsch-durch-geschichten-2-copii-8-11-ani",
+      "file": "src/pages/deutsch-durch-geschichten-2-copii-8-11-ani/index.tsx",
+      "changes": [
+        {
+          "line": 77,
+          "text": "Limba germană prin povești pentru copii de 9 - 11 ani (nivel elementar)",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 100,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 231,
+          "text": "Program vară 2027:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Titlul programului din oferta cursului"
+        }
+      ]
+    },
+    {
+      "folder": "the-earth-is-alive-copii-6-10-ani",
+      "file": "src/pages/the-earth-is-alive-copii-6-10-ani/index.tsx",
+      "changes": [
+        {
+          "line": 79,
+          "text": "Cursuri bilingve (română-engleză) pentru copii de 9–12 ani",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 185,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Detaliile organizatorice sunt o subsecțiune directă și păstrează prezentarea"
+        },
+        {
+          "line": 315,
+          "text": "Program vară 2020:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Titlul programului din oferta cursului"
+        }
+      ]
+    },
+    {
+      "folder": "british-games-cursuri-intensive-de-vara",
+      "file": "src/pages/british-games-cursuri-intensive-de-vara/index.tsx",
+      "changes": [
+        {
+          "line": 91,
+          "text": "Limba engleză prin jocuri pentru copii de 9 - 11 ani ( nivel elementar)",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 113,
+          "text": "Iată și o serie de jocuri dintre cele pe care le vom « explora » în cadrul cursului:",
+          "tagBefore": "h4",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 193,
+          "text": "În urma acestui curs:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Secțiune sau subsecțiune asociată în structura paginii"
+        },
+        {
+          "line": 225,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Detaliile organizatorice sunt o subsecțiune directă și păstrează prezentarea"
+        },
+        {
+          "line": 355,
+          "text": "Program vară 2020:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Titlul programului din oferta cursului"
+        }
+      ]
+    },
+    {
+      "folder": "dig-into-reading",
+      "file": "src/pages/dig-into-reading/index.tsx",
+      "changes": [
+        {
+          "line": 91,
+          "text": "Cluburi de lectură în limba engleză – pentru copii de 9 - 13 ani (nivel mediu)",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 222,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Detaliile organizatorice sunt o subsecțiune directă și păstrează prezentarea"
+        },
+        {
+          "line": 353,
+          "text": "Program vară 2027:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Titlul programului din oferta cursului"
+        }
+      ]
+    },
+    {
+      "folder": "head-for-exams-copii-13-18-ani",
+      "file": "src/pages/head-for-exams-copii-13-18-ani/index.tsx",
+      "changes": [
+        {
+          "line": 78,
+          "text": "Cursuri pentru copii de 13 - 18 ani",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 94,
+          "text": "Câteva imagini de la cursurile de vară:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 120,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Detaliile organizatorice sunt o subsecțiune directă și păstrează prezentarea"
+        }
+      ]
+    },
+    {
+      "folder": "summer-school-perfect-fit",
+      "file": "src/pages/summer-school-perfect-fit/index.tsx",
+      "changes": [
+        {
+          "line": 77,
+          "text": "Engleză pentru copii de 6 - 11 ani",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 290,
+          "text": "Program vară 2021:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        }
+      ]
+    },
+    {
+      "folder": "love-gaming-learn-english",
+      "file": "src/pages/love-gaming-learn-english/index.tsx",
+      "changes": [
+        {
+          "line": 103,
+          "text": "Atunci acest curs este perfect pentru tine!",
+          "tagBefore": "h4",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 114,
+          "text": "Ce vei face?",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Secțiune sau subsecțiune asociată în structura paginii"
+        },
+        {
+          "line": 175,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Detaliile organizatorice sunt o subsecțiune directă și păstrează prezentarea"
+        },
+        {
+          "line": 311,
+          "text": "Program vară 2027:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Titlul programului din oferta cursului"
+        }
+      ]
+    },
+    {
+      "folder": "cursuri-de-vara-in-limba-germana",
+      "file": "src/pages/cursuri-de-vara-in-limba-germana/index.tsx",
+      "changes": [
+        {
+          "reason": "Spațiu după punct, cu întreruperea de linie păstrată"
+        }
+      ]
+    },
+    {
+      "folder": "be-your-own-kind-of-beautiful",
+      "file": "src/pages/be-your-own-kind-of-beautiful/index.tsx",
+      "changes": [
+        {
+          "line": 300,
+          "text": "Program vară 2027:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 187,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Detaliile organizatorice sunt o subsecțiune directă și păstrează prezentarea"
+        }
+      ]
+    },
+    {
+      "folder": "tomorrows-leaders",
+      "file": "src/pages/tomorrows-leaders/index.tsx",
+      "changes": [
+        {
+          "line": 65,
+          "text": "Curs intensiv de vară – limba engleză în context",
+          "tagBefore": "h3",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 74,
+          "text": "Cursul este disponibil la sediu și online!",
+          "tagBefore": "h3",
+          "tagAfter": "p",
+          "reason": "Propoziție sau mesaj descriptiv din corp"
+        },
+        {
+          "line": 87,
+          "text": "Before people can believe in a leader, leaders need to believe in themselves.",
+          "tagBefore": "h4",
+          "tagAfter": "p",
+          "reason": "Propoziție sau mesaj descriptiv din corp"
+        },
+        {
+          "line": 387,
+          "text": "Program vară 2027:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Titlul programului din oferta cursului"
+        }
+      ]
+    },
+    {
+      "folder": "adelinda-selaru",
+      "file": "src/pages/adelinda-selaru/index.tsx",
+      "changes": [
+        {
+          "line": 60,
+          "text": "PROFESOR LIMBA ENGLEZĂ",
+          "tagBefore": "h6",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        }
+      ]
+    },
+    {
+      "folder": "ioana-zabava",
+      "file": "src/pages/ioana-zabava/index.tsx",
+      "changes": [
+        {
+          "line": 60,
+          "text": "PROFESOR DE LIMBĂ GERMANĂ ȘI ENGLEZĂ",
+          "tagBefore": "h6",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        }
+      ]
+    },
+    {
+      "folder": "monica-arsenie",
+      "file": "src/pages/monica-arsenie/index.tsx",
+      "changes": [
+        {
+          "line": 61,
+          "text": "PROFESOR LIMBA ENGLEZĂ",
+          "tagBefore": "h6",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        }
+      ]
+    },
+    {
+      "folder": "adelina-chirieci",
+      "file": "src/pages/adelina-chirieci/index.tsx",
+      "changes": [
+        {
+          "line": 62,
+          "text": "PROFESOR DE LIMBA ENGLEZĂ",
+          "tagBefore": "h6",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        }
+      ]
+    },
+    {
+      "folder": "ana-maria-barbu",
+      "file": "src/pages/ana-maria-barbu/index.tsx",
+      "changes": [
+        {
+          "line": 60,
+          "text": "PROFESOR LIMBA ENGLEZĂ",
+          "tagBefore": "h6",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        }
+      ]
+    },
+    {
+      "folder": "aura-taranu",
+      "file": "src/pages/aura-taranu/index.tsx",
+      "changes": [
+        {
+          "line": 59,
+          "text": "PROFESOR LIMBA ENGLEZĂ",
+          "tagBefore": "h6",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        }
+      ]
+    },
+    {
+      "folder": "ionela-alina-croitoru",
+      "file": "src/pages/ionela-alina-croitoru/index.tsx",
+      "changes": [
+        {
+          "line": 60,
+          "text": "PROFESOR DE LIMBA ENGLEZĂ",
+          "tagBefore": "h6",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        }
+      ]
+    },
+    {
+      "folder": "luis-fernandez",
+      "file": "src/pages/luis-fernandez/index.tsx",
+      "changes": [
+        {
+          "line": 58,
+          "text": "PROFESOR LIMBA SPANIOLĂ",
+          "tagBefore": "h6",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        }
+      ]
+    },
+    {
+      "folder": "titica-iasmina",
+      "file": "src/pages/titica-iasmina/index.tsx",
+      "changes": [
+        {
+          "line": 61,
+          "text": "Profesor de limba engleză/franceză",
+          "tagBefore": "h6",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        }
+      ]
+    },
+    {
+      "folder": "hunter-wilson",
+      "file": "src/pages/hunter-wilson/index.tsx",
+      "changes": [
+        {
+          "line": 58,
+          "text": "TRAINER DE LIMBA ENGLEZĂ (vorbitor nativ)",
+          "tagBefore": "h6",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 63,
+          "text": "Formare profesională",
+          "tagBefore": "h3",
+          "tagAfter": "h2",
+          "reason": "Secțiune sau subsecțiune asociată în structura paginii"
+        }
+      ]
+    },
+    {
+      "folder": "catalina-irimia",
+      "file": "src/pages/catalina-irimia/index.tsx",
+      "changes": [
+        {
+          "line": 59,
+          "text": "PROFESOR DE LIMBA ENGLEZĂ",
+          "tagBefore": "h6",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        }
+      ]
+    },
+    {
+      "folder": "structura-anului-scolar-2021-2022",
+      "file": "src/pages/structura-anului-scolar-2021-2022/index.tsx",
+      "changes": [
+        {
+          "line": 135,
+          "text": "Anul școlar 2021-2022 la Pro Erudio cuprinde 33 de săptămâni de cursuri distribuite astfel:",
+          "tagBefore": "h4",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        }
+      ]
+    },
+    {
+      "folder": "structura-anului-scolar-2020-2021",
+      "file": "src/pages/structura-anului-scolar-2020-2021/index.tsx",
+      "changes": [
+        {
+          "line": 135,
+          "text": "Anul școlar 2020-2021 la Pro Erudio cuprinde 34 de săptămâni de cursuridistribuite astfel:",
+          "tagBefore": "h4",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        }
+      ]
+    },
+    {
+      "folder": "georgeta-nedelcu",
+      "file": "src/pages/georgeta-nedelcu/index.tsx",
+      "changes": [
+        {
+          "line": 58,
+          "text": "PROFESOR ACTORIE",
+          "tagBefore": "h6",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        }
+      ]
+    },
+    {
+      "folder": "curs-pentru-dezvoltarea-inteligentei-emotionale-la-copii",
+      "file": "src/pages/curs-pentru-dezvoltarea-inteligentei-emotionale-la-copii/index.tsx",
+      "changes": [
+        {
+          "line": 75,
+          "text": "Cursuri pentru copii de 4– 9 ani.",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 156,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        }
+      ]
+    },
+    {
+      "folder": "its-funny-and-you-know-it",
+      "file": "src/pages/its-funny-and-you-know-it/index.tsx",
+      "changes": [
+        {
+          "line": 96,
+          "text": "Limba engleză pentru copii haioși de 12 - 16 ani ( nivel cel puțin mediu)",
+          "tagBefore": "h5",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 124,
+          "text": "Teme abordate:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 320,
+          "text": "Program vară 2019:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 217,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Detaliile organizatorice sunt o subsecțiune directă și păstrează prezentarea"
+        }
+      ]
+    },
+    {
+      "folder": "successful-writers-copii-9-12-ani",
+      "file": "src/pages/successful-writers-copii-9-12-ani/index.tsx",
+      "changes": [
+        {
+          "line": 80,
+          "text": "Limba engleză prin redactări – pentru copii de 11 - 15 ani (nivel mediu și mediu superior)",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 121,
+          "text": "Câteva imagini de la cursurile de vară:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 249,
+          "text": "Program vară 2019:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 146,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Detaliile organizatorice sunt o subsecțiune directă și păstrează prezentarea"
+        }
+      ]
+    },
+    {
+      "folder": "planeta-animalelor-10618",
+      "file": "src/pages/planeta-animalelor-10618/index.tsx",
+      "changes": [
+        {
+          "line": 67,
+          "text": "(pentru copii de 5-7 și 8–10 ani)",
+          "tagBefore": "h4",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 245,
+          "text": "Cursurile sunt susținute de",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Secțiune sau subsecțiune asociată în structura paginii"
+        }
+      ]
+    },
+    {
+      "folder": "creioane-si-culori-10604",
+      "file": "src/pages/creioane-si-culori-10604/index.tsx",
+      "changes": [
+        {
+          "line": 76,
+          "text": "(pentru copii de 5-7 si 8 - 10 ani)",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 110,
+          "text": "Cursul este structurat în trei părți pentru o înțelegere mai bună a tehnicilor învățate și crearea unui set de abilități:",
+          "tagBefore": "h4",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 439,
+          "text": "Cursurile sunt susținute de",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Secțiune sau subsecțiune asociată în structura paginii"
+        }
+      ]
+    },
+    {
+      "folder": "curs-de-dezvoltare-personala-cu-psiholog-3",
+      "file": "src/pages/curs-de-dezvoltare-personala-cu-psiholog-3/index.tsx",
+      "changes": [
+        {
+          "line": 92,
+          "text": "Dezvoltarea inteligenței sociale la copii de 11 - 15 ani",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 105,
+          "text": "Tematică :",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 336,
+          "text": "Program vară 2018:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 219,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Detaliile organizatorice sunt o subsecțiune directă și păstrează prezentarea"
+        }
+      ]
+    },
+    {
+      "folder": "curs-de-dezvoltare-personala-cu-psiholog-2",
+      "file": "src/pages/curs-de-dezvoltare-personala-cu-psiholog-2/index.tsx",
+      "changes": [
+        {
+          "line": 92,
+          "text": "Dezvoltare emoțională pentru copii de 7 - 11 ani",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 107,
+          "text": "Structura cursului de dezvoltare a inteligenței emoționale:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 400,
+          "text": "Program vară 2018:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 285,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Detaliile organizatorice sunt o subsecțiune directă și păstrează prezentarea"
+        }
+      ]
+    },
+    {
+      "folder": "curs-de-dezvoltare-personala-cu-psiholog",
+      "file": "src/pages/curs-de-dezvoltare-personala-cu-psiholog/index.tsx",
+      "changes": [
+        {
+          "line": 91,
+          "text": "Dezvoltare emoțională pentru copii de 4 - 7 ani",
+          "tagBefore": "h5",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 100,
+          "text": "Ce ne propunem:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "line": 317,
+          "text": "Program vară 2018:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        },
+        {
+          "reason": "Spațiu între cuvintele titlului despărțit în două noduri JSX"
+        },
+        {
+          "line": 222,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Detaliile organizatorice sunt o subsecțiune directă și păstrează prezentarea"
+        }
+      ]
+    },
+    {
+      "folder": "10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta",
+      "file": "src/pages/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta/index.tsx",
+      "changes": [
+        {
+          "line": 101,
+          "text": "Ne străduim să învățăm o limbă străină dintr-o multitudine de motive:",
+          "tagBefore": "h4",
+          "tagAfter": "h2",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        }
+      ]
+    },
+    {
+      "folder": "anamaria-mihai",
+      "file": "src/pages/anamaria-mihai/index.tsx",
+      "changes": [
+        {
+          "line": 58,
+          "text": "PSIHOLOG",
+          "tagBefore": "h6",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        },
+        {
+          "line": 63,
+          "text": "Formare profesională",
+          "tagBefore": "h3",
+          "tagAfter": "h2",
+          "reason": "Secțiune sau subsecțiune asociată în structura paginii"
+        }
+      ]
+    },
+    {
+      "folder": "structura-anului-scolar-2015-2016",
+      "file": "src/pages/structura-anului-scolar-2015-2016/index.tsx",
+      "changes": [
+        {
+          "line": 105,
+          "text": "A)Învățământul de stat",
+          "tagBefore": "h4",
+          "tagAfter": "h2",
+          "reason": "Nivelul secțiunii urmează ierarhia verificată în browser"
+        }
+      ]
+    },
+    {
+      "folder": "cum-sa-i-cultiv-copilului-meu-dragul-de-lectura",
+      "file": "src/pages/cum-sa-i-cultiv-copilului-meu-dragul-de-lectura/index.tsx",
+      "changes": [
+        {
+          "line": 136,
+          "text": "Iată câteva idei pentru a vă ajuta propriii copii să iubească lectura:",
+          "tagBefore": "h4",
+          "tagAfter": "p",
+          "reason": "Text descriptiv sau calificativ de rol, fără funcție de titlu"
+        }
+      ]
+    },
+    {
+      "folder": "curs-de-limba-engleza-join-us-in-englishland",
+      "file": "src/pages/curs-de-limba-engleza-join-us-in-englishland/index.tsx",
+      "changes": [
+        {
+          "line": 266,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Detaliile organizatorice sunt o subsecțiune directă și păstrează prezentarea"
+        }
+      ]
+    },
+    {
+      "folder": "atelier-de-dansuri-de-craciun",
+      "file": "src/pages/atelier-de-dansuri-de-craciun/index.tsx",
+      "changes": [
+        {
+          "line": 70,
+          "text": "🕺 Ce facem la atelier?",
+          "tagBefore": "h3",
+          "tagAfter": "h2",
+          "reason": "Secțiune sau subsecțiune asociată în structura paginii"
+        }
+      ]
+    },
+    {
+      "folder": "bring-a-friend-week",
+      "file": "src/pages/bring-a-friend-week/index.tsx",
+      "changes": [
+        {
+          "line": 54,
+          "text": "Prietenii prietenilor noștri sunt și prietenii noștri",
+          "tagBefore": "h3",
+          "tagAfter": "h2",
+          "reason": "Secțiune sau subsecțiune asociată în structura paginii"
+        }
+      ]
+    },
+    {
+      "folder": "mos-nicolae-vine-cu-surprize-la-pro-erudio",
+      "file": "src/pages/mos-nicolae-vine-cu-surprize-la-pro-erudio/index.tsx",
+      "changes": [
+        {
+          "line": 95,
+          "text": "Condiții de participare la cursul gratuit de conversație:",
+          "tagBefore": "h3",
+          "tagAfter": "h2",
+          "reason": "Secțiune sau subsecțiune asociată în structura paginii"
+        },
+        {
+          "text": "CADOUL MEU DE MOȘ NICOLAE",
+          "tagBefore": "h4",
+          "tagAfter": "h2",
+          "reason": "Secțiunea imediată este la nivelul H2"
+        }
+      ]
+    },
+    {
+      "folder": "cutiuta-magica",
+      "file": "src/pages/cutiuta-magica/index.tsx",
+      "changes": [
+        {
+          "line": 149,
+          "text": "Detalii organizatorice:",
+          "tagBefore": "h4",
+          "tagAfter": "h3",
+          "reason": "Detaliile organizatorice sunt o subsecțiune directă și păstrează prezentarea"
+        }
+      ]
+    },
+    {
+      "folder": "cursuri-de-limba-germana-pentru-copii-si-adolescenti",
+      "file": "src/pages/cursuri-de-limba-germana-pentru-copii-si-adolescenti/index.tsx",
+      "changes": [
+        {
+          "text": "Cursuri de limba germană pentru copii (niveluri de la Pre A1 la B1)",
+          "tagBefore": "h3",
+          "tagAfter": "h2",
+          "reason": "Secțiunea imediată este la nivelul H2"
+        }
+      ]
+    }
+  ]
+}

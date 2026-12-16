@@ -1,0 +1,22 @@
+{
+    "captured":  "2026-12-16T14:14:00.7535974Z",
+    "runnerExit":  0,
+    "validRuns":  72,
+    "matchesAnyEdgeWithLighthouseProfile":  0,
+    "recordedBrowsers":  [
+                             {
+                                 "pid":  16208,
+                                 "recordedProfile":  "lighthouse.Aee3ai",
+                                 "running":  false,
+                                 "profileStillOnDisk":  false
+                             },
+                             {
+                                 "pid":  13976,
+                                 "recordedProfile":  "lighthouse.0qNFCR",
+                                 "running":  false,
+                                 "profileStillOnDisk":  false
+                             }
+                         ],
+    "remainingLighthouseDirsCreatedDuringCohort":  0,
+    "launcher":  "chrome-launcher uses synchronous taskkill /pid /T /F on Windows; runner awaits kill(). No processes were terminated during this check."
+}

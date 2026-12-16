@@ -1,0 +1,17 @@
+{
+  "method": "Results reported by the independent read-only security specialist; retained here by the coordinator because that role cannot write files. Dependency audit raw JSON was also collected by the coordinator.",
+  "phase": "Freeze 2",
+  "dependencies": {"status":"PASS","packages":456,"knownVulnerabilities":0,"raw":"dependency-audit-final.json"},
+  "deployable": {"textFiles":568,"html":317,"javascript":230,"css":16,"secretSignatureMatches":0,"wordpressMarkers":0,"externalCssUrls":0},
+  "routes": {"checked":166,"localAssetUrls":1730,"existingLocalAssetUrls":1730,"externalResourceHosts":0,"initialIframes":0,"javascriptHrefOrSrc":0},
+  "forms": {"count":2,"disabledBeforeHydration":2,"noscriptContact":2,"action":"/api/registration.php"},
+  "unchangedHashes": {
+    "package.json":"28faf8d9f47b5e5a566b5a9e00d37938dae3402088fcb320326b95f197509f3c",
+    "package-lock.json":"424545e179524312312c2503d66f497a5acc7dbf80210a3eeec40d294ed5bc1d",
+    "public/api/registration.php":"9bfcf1a5b2894d591523e6424e1895171296b6e6c186a07836f19b260031ba51",
+    "dist/.htaccess":"ad83ecdb2be8722e04d71a8af37b20409021ca3ddf9d83db065315eaf3c2e2ab"
+  },
+  "historicalClassification": {"matchingFiles":1031,"migrationSource":772,"historicalDistImageCheck":202,"campArchive":39,"inactivePages":1,"migrationOrVerificationScripts":5,"unimportedMigrationMap":1,"reportsAndInventories":11},
+  "criteria": {"C14.1":[1,1],"C14.2":[4,4],"C14.3":[3,3],"C14.4":[3,3],"C19.1":[1,1],"C19.2":[1,1],"C19.4":[1,1]},
+  "limits": ["No production Apache/HTTPS/header execution", "No real inbox delivery", "No operator legal approval", "Secret signatures are not proof that arbitrary secrets cannot exist", "Local configuration review is not a production penetration test"]
+}

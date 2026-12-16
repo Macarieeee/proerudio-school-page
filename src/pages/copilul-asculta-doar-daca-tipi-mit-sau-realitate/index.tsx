@@ -1,3 +1,6 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { ArticleIntroduction, ContentHeading } from '@/components/ContentPresentation';
+import { Sprout as ContentSproutIcon, Sparkles as ContentSparklesIcon, CalendarDays as ContentCalendarDaysIcon } from 'lucide-react';
 import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 
@@ -5,7 +8,7 @@ import ContentPageLayout from '@/components/ContentPageLayout';
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={"https://www.proerudio.ro/wp-content/uploads/2025/11/Picture1.jpg"} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={"/media/736d78a9179c9bb9c752.webp"} srcSet={`${import.meta.env.BASE_URL}media/c481f2279d9c4b0a893e.webp 640w, ${import.meta.env.BASE_URL}media/e1a23261f6e6111e788d.webp 1280w, ${import.meta.env.BASE_URL}media/736d78a9179c9bb9c752.webp 1940w`} sizes="100vw" alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/articole-pro-erudio/"}>
@@ -45,9 +48,9 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-purple">
       <section className={"mobile-page-intro"} aria-label={"Copilul ascultă doar dacă țipi. Mit sau realitate?"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2025/11/Picture1.jpg"} alt={"Copilul ascultă doar dacă țipi. Mit sau realitate?"} decoding={"async"} />
+        <img loading="lazy" src={"/media/736d78a9179c9bb9c752.webp"} alt={"Copilul ascultă doar dacă țipi. Mit sau realitate?"} decoding={"async"} />
         <h1>
           {"Copilul ascultă doar dacă țipi. Mit sau realitate?"}
         </h1>
@@ -66,7 +69,7 @@ export default function Page() {
                 <div>
                   <div>
                     <div>
-                      <img alt={""} decoding={"async"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2025/11/Picture1-1117x628.jpg 1117w, https://www.proerudio.ro/wp-content/uploads/2025/11/Picture1-300x169.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2025/11/Picture1-1024x576.jpg 1024w, https://www.proerudio.ro/wp-content/uploads/2025/11/Picture1-768x432.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2025/11/Picture1-1536x864.jpg 1536w, https://www.proerudio.ro/wp-content/uploads/2025/11/Picture1-133x75.jpg 133w, https://www.proerudio.ro/wp-content/uploads/2025/11/Picture1-480x270.jpg 480w, https://www.proerudio.ro/wp-content/uploads/2025/11/Picture1.jpg 1940w"} sizes={"(max-width:767px) 480px, (max-width:1117px) 100vw, 1117px"} src={"https://www.proerudio.ro/wp-content/uploads/2025/11/Picture1-1117x628.jpg"} className={"original-intro-image"} />
+                      <img loading="lazy" alt={""} decoding={"async"} srcSet={"/media/be823aba6a8d1cc47eda.webp 1117w, /media/21b9921f4617988a39b8.webp 300w, /media/b4c7b79414ee1079b563.webp 1024w, /media/14f25d450a313f342d52.webp 768w, /media/cdfd6b90df4e38ebee82.webp 1536w, /media/c394e0a6642e9483aae6.webp 133w, /media/480505b9af85ad578ac0.webp 480w, /media/736d78a9179c9bb9c752.webp 1940w"} sizes={"(max-width:767px) 480px, (max-width:1117px) 100vw, 1117px"} src={"/media/be823aba6a8d1cc47eda.webp"} className={"original-intro-image"} />
                     </div>
                   </div>
                 </div>
@@ -85,23 +88,19 @@ export default function Page() {
                           <div>
                             <div>
                               <div>
-                                <h2>
-                                  <strong>
-                                    {"Copilul ascultă doar dacă țipi. Mit sau realitate?"}
-                                  </strong>
-                                </h2>
+
                               </div>
                             </div>
                             <div>
                               <div>
-                                <p>
+                                <ArticleIntroduction title={"Copilul ascultă doar dacă țipi. Mit sau realitate?"} label={"Dezvoltare și încredere"} icon={ContentSproutIcon}><p>
                                   {"Ți se întâmplă adeseori să îi ceri copilului tău să facă ceva, cu amabilitate și calm. Dar el nu răspunde. Îi ceri din nou, puțin mai tare de data aceasta. Tot nimic. La a treia sau a patra încercare, vocea ta este ascuțită, corpul tău este încordat. Și, dintr-o dată, copilul reacționează. Sarcina este îndeplinită!"}
-                                </p>
+                                </p></ArticleIntroduction>
                               </div>
                             </div>
                             <div>
                               <div>
-                                <h3>
+                                <ContentHeading as="h3" icon={ContentSparklesIcon}>
                                   <span>
                                     {"Dar acum rămâi cu un regret des întâlnit: "}
                                     <strong>
@@ -109,7 +108,7 @@ export default function Page() {
                                     </strong>
                                     {"?"}
                                   </span>
-                                </h3>
+                                </ContentHeading>
                               </div>
                             </div>
                             <div>
@@ -159,7 +158,7 @@ export default function Page() {
                             <div>
                               <figure>
                                 <div>
-                                  <img decoding={"async"} alt={""} title={"Picture2"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2025/11/Picture2.jpg 603w, https://www.proerudio.ro/wp-content/uploads/2025/11/Picture2-300x176.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2025/11/Picture2-128x75.jpg 128w, https://www.proerudio.ro/wp-content/uploads/2025/11/Picture2-480x281.jpg 480w"} sizes={"(max-width:767px) 480px, 603px"} src={"https://www.proerudio.ro/wp-content/uploads/2025/11/Picture2.jpg"} />
+                                  <img loading="lazy" decoding={"async"} alt={""} title={"Picture2"} srcSet={"/media/0ac505d4a0681db8ed16.webp 603w, /media/4a1bc4e07ec89f7239e3.webp 300w, /media/85e938ce123527725435.webp 128w, /media/e18a58b8a4ed0ea13055.webp 480w"} sizes={"(max-width:767px) 480px, 603px"} src={"/media/0ac505d4a0681db8ed16.webp"} />
                                 </div>
                               </figure>
                             </div>
@@ -200,7 +199,7 @@ export default function Page() {
                                           {"Tot nu răspunde. Așa că ridici vocea:"}
                                         </p>
                                         <p>
-                                          {"„De câte ori să îți repet? Spală-te pe dinṭi”"}
+                                          {"„De câte ori să îți repet? Spală-te pe dinți”"}
                                         </p>
                                         <p>
                                           {"Abia atunci se mișcă."}
@@ -225,7 +224,7 @@ export default function Page() {
                             <div>
                               <figure>
                                 <div>
-                                  <img decoding={"async"} alt={""} title={"Picture3"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2025/11/Picture3.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2025/11/Picture3-150x150.jpg 150w, https://www.proerudio.ro/wp-content/uploads/2025/11/Picture3-75x75.jpg 75w"} sizes={"(max-width:767px) 300px, 300px"} src={"https://www.proerudio.ro/wp-content/uploads/2025/11/Picture3.jpg"} />
+                                  <img loading="lazy" decoding={"async"} alt={""} title={"Picture3"} srcSet={"/media/337be93e33aa401a120c.webp 300w, /media/d853c1e0ec70dbbb1f02.webp 150w, /media/346e3afcf5fcabc81d52.webp 75w"} sizes={"(max-width:767px) 300px, 300px"} src={"/media/337be93e33aa401a120c.webp"} />
                                 </div>
                               </figure>
                             </div>
@@ -244,7 +243,7 @@ export default function Page() {
                                             {"ă"}
                                           </strong>
                                           <strong>
-                                            {"î"}
+                                            {" î"}
                                           </strong>
                                           <strong>
                                             {"nt"}
@@ -267,9 +266,9 @@ export default function Page() {
                                           </strong>
                                           {"."}
                                         </p>
-                                        <p>
-                                          {"Iată ce poṭi face atunci când îți este greu să nu ṭipi:"}
-                                        </p>
+                                        <ContentHeading as="h3" icon={ContentCalendarDaysIcon}>
+                                          {"Iată ce poți face atunci când îți este greu să nu țipi:"}
+                                        </ContentHeading>
                                         <ul>
                                           <li>
                                             <strong>
@@ -281,13 +280,13 @@ export default function Page() {
                                             <strong>
                                               {"RESPIRĂ"}
                                             </strong>
-                                            {" controlat. Patru secunde inspirați. Patru secunde expirați. Repetați. (Acest lucru trimite un semnal de siguranță nervului pneumogastric, responsabil de pedala de frână internă a corpului.)"}
+                                            {" controlat. Inspiră timp de patru secunde. Expiră timp de patru secunde. Repetă. (Acest lucru trimite un semnal de siguranță nervului pneumogastric, responsabil de pedala de frână internă a corpului.)"}
                                           </li>
                                           <li>
                                             <strong>
                                               {"REVINO"}
                                             </strong>
-                                            {". Calm, dar ferm. Focusează-te mai întâi pe conectarea cu copilul. Apoi pe corecție. Încearcă ceva de genul: „Îți este greu să asculți. Te voi ajuta.”"}
+                                            {". Calm, dar ferm. Concentrează-te mai întâi pe conectarea cu copilul. Apoi pe corecție. Încearcă ceva de genul: „Îți este greu să asculți. Te voi ajuta.”"}
                                           </li>
                                         </ul>
                                       </div>
@@ -299,7 +298,7 @@ export default function Page() {
                             <div>
                               <figure>
                                 <div>
-                                  <img decoding={"async"} alt={""} title={"Picture4"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2025/11/Picture4.png 640w, https://www.proerudio.ro/wp-content/uploads/2025/11/Picture4-300x158.png 300w, https://www.proerudio.ro/wp-content/uploads/2025/11/Picture4-143x75.png 143w, https://www.proerudio.ro/wp-content/uploads/2025/11/Picture4-480x252.png 480w"} sizes={"(max-width:767px) 480px, 640px"} src={"https://www.proerudio.ro/wp-content/uploads/2025/11/Picture4.png"} />
+                                  <img loading="lazy" decoding={"async"} alt={""} title={"Picture4"} srcSet={"/media/7703dcb7c811e36bff41.webp 640w, /media/bd7848f5e3b267e91731.webp 300w, /media/053c7259dc7a4b06635c.webp 143w, /media/4590d633b395d6132ee8.webp 480w"} sizes={"(max-width:767px) 480px, 640px"} src={"/media/7703dcb7c811e36bff41.webp"} />
                                 </div>
                               </figure>
                             </div>
@@ -367,7 +366,7 @@ export default function Page() {
                                           </strong>
                                         </p>
                                         <p>
-                                          {"Consecvența, atunci când este exprimată cu calm și încredere, îl face pe copilul tău să se simtă în siguranță, nu presat. Așa că data viitoare când ești pe cale să spui ceva repetitiv, fă o pauză. Întrebă-te: „Chiar trebuie să spun asta din nou? Sau are nevoie de ajutor pentru înțelege? Sau poate face altceva și nu este atent.”"}
+                                          {"Consecvența, atunci când este exprimată cu calm și încredere, îl face pe copilul tău să se simtă în siguranță, nu presat. Așa că data viitoare când ești pe cale să spui ceva repetitiv, fă o pauză. Întreabă-te: „Chiar trebuie să spun asta din nou? Sau are nevoie de ajutor pentru a înțelege? Sau poate face altceva și nu este atent.”"}
                                         </p>
                                         <p>
                                           <strong>
@@ -384,7 +383,7 @@ export default function Page() {
                             <div>
                               <figure>
                                 <div>
-                                  <img decoding={"async"} alt={""} title={"Picture5"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2025/11/Picture5.jpg 606w, https://www.proerudio.ro/wp-content/uploads/2025/11/Picture5-300x169.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2025/11/Picture5-133x75.jpg 133w, https://www.proerudio.ro/wp-content/uploads/2025/11/Picture5-480x270.jpg 480w"} sizes={"(max-width:767px) 480px, 606px"} src={"https://www.proerudio.ro/wp-content/uploads/2025/11/Picture5.jpg"} />
+                                  <img loading="lazy" decoding={"async"} alt={""} title={"Picture5"} srcSet={"/media/4e7998d443e43ae108d7.webp 606w, /media/95e892561f8ef03ed031.webp 300w, /media/6bd408d6a25757f4a996.webp 133w, /media/602200339a5eb35e2c89.webp 480w"} sizes={"(max-width:767px) 480px, 606px"} src={"/media/4e7998d443e43ae108d7.webp"} />
                                 </div>
                               </figure>
                             </div>
@@ -409,7 +408,7 @@ export default function Page() {
                                             {"Apoi"}
                                           </strong>
                                           <strong>
-                                            {"î"}
+                                            {" î"}
                                           </strong>
                                           <strong>
                                             {"ndep"}
@@ -424,13 +423,13 @@ export default function Page() {
                                             {"ă"}
                                           </strong>
                                           <strong>
-                                            {"-te ca și cum ai convins că va duce la bun sfârșit ceea ce i-ai cerut."}
+                                            {"-te ca și cum ai fi convins că va duce la bun sfârșit ceea ce i-ai cerut."}
                                           </strong>
                                           {" Nu pentru că doar speri. Ci pentru că i-ai arătat, de-a lungul timpului, că vorbești serios."}
                                         </p>
                                         <p>
                                           {"Unde "}
-                                          {"greșesc majoritatea părinților nu este în faptul că le pasă prea puțin, ci în faptul că se străduiesc prea mult să fie auziți. Țipă din bucătărie, de pe hol, din sufragerie, sperând că vocea lor va avea autoritate. Dar, în realitate, cu cât ești mai departe (fizic sau emoțional), cu atât este mai puțin probabil pentru copilul tău să răspundă."}
+                                          {"greșesc majoritatea părinților nu este în faptul că le pasă prea puțin, ci în faptul că se străduiesc prea mult să fie auziți. Țipă din bucătărie, de pe hol, din sufragerie, sperând că vocea lor va avea autoritate. Dar, în realitate, cu cât ești mai departe (fizic sau emoțional), cu atât este mai puțin probabil ca fiul sau fiica ta să răspundă."}
                                         </p>
                                       </div>
                                     </div>
@@ -444,7 +443,7 @@ export default function Page() {
                                     <div>
                                       <div>
                                         <p>
-                                          {"Nu trebuie să ceri insistent să îṭi acorde atenție. "}
+                                          {"Nu trebuie să ceri insistent să îți acorde atenție. "}
                                           <strong>
                                             {"Trebuie doar să fii controlat: cu mai puține cuvinte, mai multă prezență și un sistem nervos mai puternic dec"}
                                           </strong>
@@ -454,7 +453,7 @@ export default function Page() {
                                           <strong>
                                             {"t orice voce ridicată. "}
                                           </strong>
-                                          {"Cu cât transmiteți un mesaj mai clar, cu atât mai puțin trebuie să țipați."}
+                                          {"Cu cât transmiți un mesaj mai clar, cu atât mai puțin simți nevoia să ridici vocea."}
                                         </p>
                                       </div>
                                     </div>
@@ -472,7 +471,7 @@ export default function Page() {
                             <div>
                               <figure>
                                 <div>
-                                  <img decoding={"async"} alt={""} title={"Picture6"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2025/11/Picture6.jpg 422w, https://www.proerudio.ro/wp-content/uploads/2025/11/Picture6-300x200.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2025/11/Picture6-113x75.jpg 113w"} sizes={"(max-width:767px) 422px, 422px"} src={"https://www.proerudio.ro/wp-content/uploads/2025/11/Picture6.jpg"} />
+                                  <img loading="lazy" decoding={"async"} alt={""} title={"Picture6"} srcSet={"/media/fea425158061636cb36e.webp 422w, /media/04dd9c6e0f4e75a49dd3.webp 300w, /media/22495847d12954683d8c.webp 113w"} sizes={"(max-width:767px) 422px, 422px"} src={"/media/fea425158061636cb36e.webp"} />
                                 </div>
                               </figure>
                             </div>
@@ -507,7 +506,7 @@ export default function Page() {
                                 <div>
                                   <div className={"course-share"}>
                                     <span>
-                                      {"Share this..."}
+                                      {"Distribuie"}
                                     </span>
                                     <br />
                                     <ul className={"course-share-links"}>
@@ -582,8 +581,8 @@ export default function Page() {
                                               </g>
                                             </svg>
                                           </span>
-                                          <div title={"Linkedin"}>
-                                            {"Linkedin"}
+                                          <div title={"LinkedIn"}>
+                                            {"LinkedIn"}
                                           </div>
                                         </a>
                                       </li>
@@ -610,7 +609,8 @@ export default function Page() {
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2026-2027/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2026-2027/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar-2026-2027/")} />
             <h3>
               {"Structura anului școlar 2026-2027"}
             </h3>
@@ -619,9 +619,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2026-2027 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro Erudio"}
-            </p>
+            <p>{"Consultă structura anului școlar 2026–2027 la Pro Erudio: module, vacanțe, zile libere, teste de progres și evenimente."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -630,8 +628,9 @@ export default function Page() {
             </span>
           </div>
         </a>
-        <a className={"related-content-card"} href={"/8-motive-sa-mi-trimit-copilul-in-tabara/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/8-motive-sa-mi-trimit-copilul-in-tabara/")}")`}}>
+        <a className={"related-content-card"} href={"/8-motive-sa-mi-trimit-copilul-tabara/"}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/8-motive-sa-mi-trimit-copilul-tabara/")} />
             <h3>
               {"8 motive să-mi trimit copilul în tabără"}
             </h3>
@@ -640,9 +639,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"O tabăra este un mod ideal de a experimenta activități noi (inclusiv exersarea limbii engleze cu trainer nativ),de a se distra și a-și face prieteni noi."}
-            </p>
+            <p>{"Descoperă cum activitățile de tabără le oferă copiilor ocazia să devină mai autonomi, să își facă prieteni și să încerce lucruri noi."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -652,7 +649,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar/")} />
             <h3>
               {"Structura anului școlar 2025-2026"}
             </h3>
@@ -661,9 +659,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2025-2026 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro Erudio"}
-            </p>
+            <p>{"Arhiva calendarului Pro Erudio pentru 2025–2026, cu module, vacanțe, zile libere și activități ale școlii."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -673,7 +669,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2024-2025/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2024-2025/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar-2024-2025/")} />
             <h3>
               {"Structura anului școlar 2024-2025"}
             </h3>
@@ -682,9 +679,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2024-2025 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro"}
-            </p>
+            <p>{"Consultă arhiva anului școlar 2024–2025 la Pro Erudio, cu perioadele de curs, vacanțele și activitățile planificate."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -694,7 +689,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2023-2024/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2023-2024/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar-2023-2024/")} />
             <h3>
               {"Structura anului școlar 2023-2024"}
             </h3>
@@ -703,9 +699,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2023-2024 și cele mai importante activități Structura anului școlar la Pro Erudio o urmează"}
-            </p>
+            <p>{"Arhivă pentru anul școlar 2023–2024 la Pro Erudio: perioade de curs, vacanțe, teste de progres și evenimente."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -715,7 +709,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2021-2022/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2021-2022/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar-2021-2022/")} />
             <h3>
               {"Structura anului școlar 2021-2022"}
             </h3>
@@ -724,9 +719,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar la Pro Erudio o urmează pe cea din învățământul de stat, așa cum este prezentată în Ordinul ministrului Educației și Cercetării"}
-            </p>
+            <p>{"Arhivă a calendarului Pro Erudio pentru 2021–2022, cu semestrele, vacanțele și activitățile din acel an școlar."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>

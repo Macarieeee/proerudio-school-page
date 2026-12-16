@@ -1,0 +1,2454 @@
+{
+  "method": "AUDIT_METHOD.md",
+  "initialComparable": null,
+  "categories": [
+    {
+      "id": "C01",
+      "name": "Design vizual și branding",
+      "weight": 0.05,
+      "initial": null,
+      "baseline": {
+        "local": 99.15254237288136,
+        "coverage": 100,
+        "conservative": 99.15254237288136,
+        "verified": 4,
+        "passed": 3.9661016949152543
+      },
+      "final": {
+        "local": 100,
+        "coverage": 100,
+        "conservative": 100,
+        "verified": 4,
+        "passed": 4
+      },
+      "comparisonStatus": "PASS",
+      "difference": 0.8474576271186436,
+      "criteria": [
+        {
+          "id": "C01.1",
+          "criterion": "Identitate/logo autentice în familiile inspectate",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 57,
+            "denominator": 57,
+            "evidence": [
+              "evidence/ui/baseline-visual-checklist.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 57,
+            "denominator": 57,
+            "evidence": [
+              "evidence/ui/after-visual-checklist.json",
+              "evidence/ui/freeze2-key-details.json"
+            ]
+          },
+          "confidence": "medie",
+          "limitations": "Montaje comparative pe rute reprezentative, capturi la 360 și 1440 px.",
+          "ledger": "evidence/ui/score-criteria.json"
+        },
+        {
+          "id": "C01.2",
+          "criterion": "Tipografie și ierarhie consecvente în fișele vizuale",
+          "baseline": {
+            "status": "FAIL",
+            "numerator": 58,
+            "denominator": 59,
+            "evidence": [
+              "evidence/ui/baseline-visual-checklist.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 59,
+            "denominator": 59,
+            "evidence": [
+              "evidence/ui/after-visual-checklist.json",
+              "evidence/ui/freeze2-key-details.json"
+            ]
+          },
+          "confidence": "medie",
+          "limitations": "Inspecție de tipografie și ierarhie în cadrele capturate.",
+          "ledger": "evidence/ui/score-criteria.json"
+        },
+        {
+          "id": "C01.3",
+          "criterion": "Imagini proporționate și lizibilitate text peste imagini",
+          "baseline": {
+            "status": "FAIL",
+            "numerator": 58,
+            "denominator": 59,
+            "evidence": [
+              "evidence/ui/baseline-visual-checklist.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 59,
+            "denominator": 59,
+            "evidence": [
+              "evidence/ui/after-visual-checklist.json",
+              "evidence/ui/freeze2-key-details.json"
+            ]
+          },
+          "confidence": "medie",
+          "limitations": "Lizibilitate în cadrele capturate. Contrastul culorilor asupra imaginilor se verifică vizual.",
+          "ledger": "evidence/ui/score-criteria.json"
+        },
+        {
+          "id": "C01.4",
+          "criterion": "Spațieri/aliniere fără defecte confirmate în eșantion",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 59,
+            "denominator": 59,
+            "evidence": [
+              "evidence/ui/baseline-visual-checklist.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 59,
+            "denominator": 59,
+            "evidence": [
+              "evidence/ui/after-visual-checklist.json",
+              "evidence/ui/freeze2-key-details.json"
+            ]
+          },
+          "confidence": "medie",
+          "limitations": "Spațiere și aliniere în starea statică a cadrelor capturate.",
+          "ledger": "evidence/ui/score-criteria.json"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "name": "UI/UX",
+      "weight": 0.05,
+      "initial": null,
+      "baseline": {
+        "local": 95,
+        "coverage": 100,
+        "conservative": 95,
+        "verified": 4,
+        "passed": 3.8
+      },
+      "final": {
+        "local": 100,
+        "coverage": 100,
+        "conservative": 100,
+        "verified": 4,
+        "passed": 4
+      },
+      "comparisonStatus": "PASS",
+      "difference": 5,
+      "criteria": [
+        {
+          "id": "C02.1",
+          "criterion": "Navigație desktop/mobil și înapoi/înainte",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 3,
+            "denominator": 3,
+            "evidence": [
+              "evidence/qa/baseline-chromium.json",
+              "evidence/qa/baseline-chromium.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 3,
+            "denominator": 3,
+            "evidence": [
+              "evidence/qa/final-regression-chromium.json",
+              "evidence/qa/freeze1-regression-chromium.json"
+            ]
+          },
+          "confidence": "ridicată",
+          "limitations": "Scenarii funcționale locale din suitele QA.",
+          "ledger": "evidence/ui/score-criteria.json"
+        },
+        {
+          "id": "C02.2",
+          "criterion": "CTA/context de curs și acces la contact",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 3,
+            "denominator": 3,
+            "evidence": [
+              "evidence/qa/baseline-chromium.json",
+              "evidence/qa/baseline-chromium.json",
+              "evidence/qa/baseline-stage2-flows.json",
+              "evidence/qa/baseline-stage2-flows.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 3,
+            "denominator": 3,
+            "evidence": [
+              "evidence/qa/final-regression-chromium.json",
+              "evidence/qa/freeze1-regression-chromium.json",
+              "evidence/qa/final-stage2-flows-chromium.json",
+              "evidence/qa/freeze1-stage2-flows-chromium.json"
+            ]
+          },
+          "confidence": "ridicată",
+          "limitations": "Scenarii funcționale locale din suitele QA.",
+          "ledger": "evidence/ui/score-criteria.json"
+        },
+        {
+          "id": "C02.3",
+          "criterion": "Stări de încărcare, eroare, retry și confirmare",
+          "baseline": {
+            "status": "FAIL",
+            "numerator": 4,
+            "denominator": 5,
+            "evidence": [
+              "evidence/qa/baseline-chromium.json",
+              "evidence/qa/baseline-chromium.json",
+              "evidence/qa/baseline-stage2-flows.json",
+              "evidence/qa/baseline-stage2-flows.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 5,
+            "denominator": 5,
+            "evidence": [
+              "evidence/qa/final-regression-chromium.json",
+              "evidence/qa/freeze1-regression-chromium.json",
+              "evidence/qa/final-stage2-flows-chromium.json",
+              "evidence/qa/freeze1-stage2-flows-chromium.json"
+            ]
+          },
+          "confidence": "ridicată",
+          "limitations": "Scenariile de confirmare și retry folosesc solicitări controlate în browser.",
+          "ledger": "evidence/ui/score-criteria.json"
+        },
+        {
+          "id": "C02.4",
+          "criterion": "Galerii/dialoguri și păstrarea contextului/focusului",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 3,
+            "denominator": 3,
+            "evidence": [
+              "evidence/qa/baseline-chromium.json",
+              "evidence/qa/baseline-chromium.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 3,
+            "denominator": 3,
+            "evidence": [
+              "evidence/qa/final-regression-chromium.json",
+              "evidence/qa/freeze1-regression-chromium.json"
+            ]
+          },
+          "confidence": "ridicată",
+          "limitations": "Scenarii funcționale locale din suitele QA.",
+          "ledger": "evidence/ui/score-criteria.json"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "name": "Responsive design",
+      "weight": 0.05,
+      "initial": null,
+      "baseline": {
+        "local": 75,
+        "coverage": 100,
+        "conservative": 75,
+        "verified": 4,
+        "passed": 3
+      },
+      "final": {
+        "local": 100,
+        "coverage": 100,
+        "conservative": 100,
+        "verified": 4,
+        "passed": 4
+      },
+      "comparisonStatus": "PASS",
+      "difference": 25,
+      "criteria": [
+        {
+          "id": "C03.1",
+          "criterion": "Fără overflow la matricea cerută",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 649,
+            "denominator": 649,
+            "evidence": [
+              "evidence/ui/baseline-browser-matrix.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 649,
+            "denominator": 649,
+            "evidence": [
+              "evidence/ui/after-browser-matrix.json",
+              "evidence/ui/freeze2-key-details.json"
+            ]
+          },
+          "confidence": "ridicată",
+          "limitations": "Scenarii funcționale locale din suitele QA.",
+          "ledger": "evidence/ui/score-criteria.json"
+        },
+        {
+          "id": "C03.2",
+          "criterion": "Fără suprapuneri sau texte tăiate în eșantion",
+          "baseline": {
+            "status": "FAIL",
+            "numerator": 0,
+            "denominator": 3,
+            "evidence": [
+              "evidence/ui/baseline-focus-sequence.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 3,
+            "denominator": 3,
+            "evidence": [
+              "evidence/ui/after-focus-deep.json",
+              "evidence/ui/freeze2-key-details.json"
+            ]
+          },
+          "confidence": "ridicată",
+          "limitations": "Eșantion comparabil la 360 × 720, banner de confidențialitate și navigare cu Tab. Dimensiunile suplimentare sunt documentate separat.",
+          "ledger": "evidence/ui/score-criteria.json"
+        },
+        {
+          "id": "C03.3",
+          "criterion": "Meniu, formulare și CTA utilizabile la toate lățimile",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 649,
+            "denominator": 649,
+            "evidence": [
+              "evidence/ui/baseline-browser-matrix.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 649,
+            "denominator": 649,
+            "evidence": [
+              "evidence/ui/after-browser-matrix.json",
+              "evidence/ui/freeze2-key-details.json"
+            ]
+          },
+          "confidence": "ridicată",
+          "limitations": "Matricea verifică pragul vizual al meniului la toate lățimile. Utilizarea funcțională a meniului, formularelor și CTA are acoperirea eșantioanelor QA.",
+          "ledger": "evidence/ui/score-criteria.json"
+        },
+        {
+          "id": "C03.4",
+          "criterion": "Imagini/carduri proporționate pe desktop și mobil",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 59,
+            "denominator": 59,
+            "evidence": [
+              "evidence/ui/baseline-visual-checklist.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 59,
+            "denominator": 59,
+            "evidence": [
+              "evidence/ui/after-visual-checklist.json",
+              "evidence/ui/freeze2-key-details.json"
+            ]
+          },
+          "confidence": "medie",
+          "limitations": "Proporțiile imaginilor și cardurilor efectiv disponibile în cadrele capturate.",
+          "ledger": "evidence/ui/score-criteria.json"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "name": "Accesibilitate",
+      "weight": 0.05,
+      "initial": null,
+      "baseline": {
+        "local": 57.798585646935564,
+        "coverage": 100,
+        "conservative": 57.798585646935564,
+        "verified": 4,
+        "passed": 2.3119434258774225
+      },
+      "final": {
+        "local": 100,
+        "coverage": 100,
+        "conservative": 100,
+        "verified": 4,
+        "passed": 4
+      },
+      "comparisonStatus": "PASS",
+      "difference": 42.201414353064436,
+      "criteria": [
+        {
+          "id": "C04.1",
+          "criterion": "Axe: proporția paginilor verificate fără încălcări",
+          "baseline": {
+            "status": "FAIL",
+            "numerator": 22,
+            "denominator": 23,
+            "evidence": [
+              "evidence/qa/baseline-width-360.json",
+              "evidence/qa/baseline-width-360.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 23,
+            "denominator": 23,
+            "evidence": [
+              "evidence/qa/final-responsive.json",
+              "evidence/qa/freeze1-responsive.json"
+            ]
+          },
+          "confidence": "ridicată",
+          "limitations": "Aceleași 23 de familii la 360 px, raportare axe scoped.",
+          "ledger": "evidence/ui/score-criteria.json"
+        },
+        {
+          "id": "C04.2",
+          "criterion": "Tastatură, focus și skip navigation",
+          "baseline": {
+            "status": "FAIL",
+            "numerator": 0,
+            "denominator": 3,
+            "evidence": [
+              "evidence/ui/baseline-focus-sequence.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 3,
+            "denominator": 3,
+            "evidence": [
+              "evidence/ui/after-focus-deep.json",
+              "evidence/qa/final-stage2-flows-chromium.json",
+              "evidence/qa/final-stage2-flows-firefox.json",
+              "evidence/qa/final-stage2-flows-webkit.json"
+            ]
+          },
+          "confidence": "ridicată",
+          "limitations": "Secvențe comparabile Chromium la 360 × 720; controalele multi-browser au dovezi QA separate.",
+          "ledger": "evidence/ui/score-criteria.json"
+        },
+        {
+          "id": "C04.3",
+          "criterion": "Nume accesibile, formulare/erori și dialoguri",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 5,
+            "denominator": 5,
+            "evidence": [
+              "evidence/qa/baseline-chromium.json",
+              "evidence/qa/baseline-chromium.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 5,
+            "denominator": 5,
+            "evidence": [
+              "evidence/qa/final-regression-chromium.json",
+              "evidence/qa/freeze1-regression-chromium.json"
+            ]
+          },
+          "confidence": "ridicată",
+          "limitations": "Scenarii funcționale locale din suitele QA.",
+          "ledger": "evidence/ui/score-criteria.json"
+        },
+        {
+          "id": "C04.4",
+          "criterion": "Structură semantică, headings, limbă și alternative media",
+          "baseline": {
+            "status": "FAIL",
+            "numerator": 59,
+            "denominator": 166,
+            "evidence": [
+              "evidence/ui/baseline-static-semantics.json",
+              "evidence/qa/baseline-heading-audit.json",
+              "evidence/qa/baseline-heading-audit.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 166,
+            "denominator": 166,
+            "evidence": [
+              "evidence/ui/freeze2-static-semantics.json",
+              "evidence/ui/after-static-semantics.json",
+              "evidence/qa/final-no-js.json",
+              "evidence/qa/freeze1-no-js.json"
+            ]
+          },
+          "confidence": "ridicată",
+          "limitations": "Uniunea rutelor cu defecte HTML statice sau ierarhie defectuoasă a titlurilor măsurată în browser. Textele alternative verificate ca prezență.",
+          "ledger": "evidence/ui/score-criteria.json"
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "name": "SEO tehnic",
+      "weight": 0.05,
+      "initial": null,
+      "baseline": {
+        "local": 75,
+        "coverage": 100,
+        "conservative": 75,
+        "verified": 4,
+        "passed": 3
+      },
+      "final": {
+        "local": 100,
+        "coverage": 100,
+        "conservative": 100,
+        "verified": 4,
+        "passed": 4
+      },
+      "comparisonStatus": "PASS",
+      "difference": 25,
+      "criteria": [
+        {
+          "id": "C05.1",
+          "criterion": "Canonical, indexabilitate, sitemap și robots corecte pe rute",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 166,
+            "denominator": 166,
+            "evidence": [
+              "evidence/frontend/static-baseline.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 166,
+            "denominator": 166,
+            "evidence": [
+              "evidence/frontend/static-final.json"
+            ]
+          },
+          "ledger": "evidence/frontend/score-criteria.json"
+        },
+        {
+          "id": "C05.2",
+          "criterion": "Unicitate și prezență pentru titluri și descrieri",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 166,
+            "denominator": 166,
+            "evidence": [
+              "evidence/frontend/static-baseline.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 166,
+            "denominator": 166,
+            "evidence": [
+              "evidence/frontend/static-final.json"
+            ]
+          },
+          "ledger": "evidence/frontend/score-criteria.json"
+        },
+        {
+          "id": "C05.3",
+          "criterion": "Linkuri interne, pagini orfane, aliasuri și documente 404/410 locale",
+          "baseline": {
+            "status": "FAIL",
+            "numerator": 0,
+            "denominator": 1,
+            "evidence": [
+              "evidence/frontend/static-baseline.json",
+              "SEO_BASELINE_DIRECT_410.json",
+              "evidence/qa/baseline-static.json"
+            ],
+            "limitations": "Condiție cumulativă. Graful și aliasurile au trecut. Documentul 410 direct a fost înlocuit cu 404 la hidratare."
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "evidence/frontend/static-final.json",
+              "evidence/qa/final-stage2-flows-chromium.json",
+              "evidence/qa/final-regression-chromium.json",
+              "evidence/qa/final-regression-firefox.json",
+              "evidence/qa/final-regression-webkit.json"
+            ],
+            "limitations": "Controale de crawl, template și navigare locale. Statusurile HTTP reale ale cPanel sunt în verificările mediului de găzduire."
+          },
+          "ledger": "evidence/frontend/score-criteria.json"
+        },
+        {
+          "id": "C05.4",
+          "criterion": "HTML fără JS și metadata/JSON-LD corecte după navigare",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 167,
+            "denominator": 167,
+            "evidence": [
+              "evidence/qa/baseline-no-js-instrumentation.json",
+              "SEO_BASELINE_SPA.json"
+            ],
+            "limitations": "166 documente cu text și limba ro fără JavaScript la 390 px, plus un scenariu SPA. Blocarea intenționată a scriptului nu intră în rezultatul conținutului fără JS."
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 167,
+            "denominator": 167,
+            "evidence": [
+              "evidence/qa/final-no-js.json",
+              "evidence/qa/final-stage2-flows-chromium.json"
+            ]
+          },
+          "ledger": "evidence/frontend/score-criteria.json"
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "name": "SEO on-page",
+      "weight": 0.05,
+      "initial": null,
+      "baseline": {
+        "local": 69.27710843373494,
+        "coverage": 100,
+        "conservative": 69.27710843373494,
+        "verified": 4,
+        "passed": 2.7710843373493974
+      },
+      "final": {
+        "local": 100,
+        "coverage": 100,
+        "conservative": 100,
+        "verified": 4,
+        "passed": 4
+      },
+      "comparisonStatus": "PASS",
+      "difference": 30.722891566265062,
+      "criteria": [
+        {
+          "id": "C06.1",
+          "criterion": "Titluri relevante, neîntrerupte și fără duplicate accidentale",
+          "baseline": {
+            "status": "FAIL",
+            "numerator": 164,
+            "denominator": 166,
+            "evidence": [
+              "evidence/frontend/static-baseline.json"
+            ],
+            "limitations": "Verificare mecanică a textului titlului, a marcajelor de trunchiere și a unicității. Două titluri conțineau backslash literal înaintea apostrofului."
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 166,
+            "denominator": 166,
+            "evidence": [
+              "evidence/frontend/static-final.json"
+            ]
+          },
+          "ledger": "evidence/frontend/score-criteria.json"
+        },
+        {
+          "id": "C06.2",
+          "criterion": "Descrieri editoriale complete fără marcaje de trunchiere",
+          "baseline": {
+            "status": "FAIL",
+            "numerator": 70,
+            "denominator": 166,
+            "evidence": [
+              "evidence/frontend/static-baseline.json",
+              "SEO_EDITORIAL_METADATA_BEFORE_AFTER.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 166,
+            "denominator": 166,
+            "evidence": [
+              "evidence/frontend/static-final.json"
+            ]
+          },
+          "ledger": "evidence/frontend/score-criteria.json"
+        },
+        {
+          "id": "C06.3",
+          "criterion": "Headinguri semantice relevante pe conținut vizibil",
+          "baseline": {
+            "status": "FAIL",
+            "numerator": 60,
+            "denominator": 166,
+            "evidence": [
+              "evidence/qa/baseline-no-js-instrumentation.json",
+              "evidence/qa/baseline-heading-audit.json"
+            ],
+            "limitations": "Aceleași 166 rute la 390 px, fără JavaScript. Un singur H1 vizibil și niciun salt în nivelurile vizibile."
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 166,
+            "denominator": 166,
+            "evidence": [
+              "evidence/qa/final-no-js.json"
+            ],
+            "limitations": "Comparația folosește rutele la lățimea comună de 390 px. Măsurarea finală cuprinde și lățimea de 1440 px, pentru un total de 332 combinații."
+          },
+          "ledger": "evidence/frontend/score-criteria.json"
+        },
+        {
+          "id": "C06.4",
+          "criterion": "Alt și linking contextual verificate",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 13,
+            "denominator": 13,
+            "evidence": [
+              "evidence/frontend/static-baseline.json"
+            ],
+            "limitations": "13 familii. Prezența atributului alt și existența cel puțin a unui link contextual intern cu text din conținut. Adecvarea semantică a fiecărui alt necesită inspecție vizuală."
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 13,
+            "denominator": 13,
+            "evidence": [
+              "evidence/frontend/static-final.json"
+            ]
+          },
+          "ledger": "evidence/frontend/score-criteria.json"
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "name": "Calitatea conținutului",
+      "weight": 0.05,
+      "initial": null,
+      "baseline": {
+        "local": 34.892951946069715,
+        "coverage": 100,
+        "conservative": 34.892951946069715,
+        "verified": 4,
+        "passed": 1.3957180778427887
+      },
+      "final": {
+        "local": 100,
+        "coverage": 100,
+        "conservative": 100,
+        "verified": 4,
+        "passed": 4
+      },
+      "comparisonStatus": "PASS",
+      "difference": 65.10704805393028,
+      "criteria": [
+        {
+          "id": "C07.1",
+          "criterion": "Pagini revizuite fără erori certe rămase",
+          "baseline": {
+            "status": "FAIL",
+            "numerator": 2,
+            "denominator": 207,
+            "evidence": [
+              "FINAL_EDITORIAL_REPORT.md",
+              "evidence/editorial/score-counts.json",
+              "evidence/editorial/confirmed-residuals.json",
+              "evidence/editorial/archive-applied.json",
+              "evidence/editorial/archive-final-applied.json",
+              "evidence/editorial/archive-final-verification.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 207,
+            "denominator": 207,
+            "evidence": [
+              "FINAL_EDITORIAL_REPORT.md",
+              "evidence/editorial/score-counts.json",
+              "evidence/editorial/confirmed-residuals.json",
+              "evidence/editorial/archive-applied.json",
+              "evidence/editorial/archive-final-applied.json",
+              "evidence/editorial/archive-final-verification.json"
+            ]
+          },
+          "limitations": "166 rute active și 41 module arhivate; aliasul fără text este verificat ca alias. Notele privesc lista de defecte confirmate, nu perfecțiunea literară.",
+          "confidence": "medie: lectură integrală documentată și verificări exacte suplimentare",
+          "ledger": "evidence/root-score-criteria.json"
+        },
+        {
+          "id": "C07.2",
+          "criterion": "Gramatică, diacritice și punctuație în corpusul revizuit",
+          "baseline": {
+            "status": "FAIL",
+            "numerator": 9106,
+            "denominator": 10277,
+            "evidence": [
+              "FINAL_EDITORIAL_REPORT.md",
+              "evidence/editorial/score-counts.json",
+              "evidence/editorial/confirmed-residuals.json",
+              "evidence/editorial/archive-applied.json",
+              "evidence/editorial/archive-final-applied.json",
+              "evidence/editorial/archive-final-verification.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 10277,
+            "denominator": 10277,
+            "evidence": [
+              "FINAL_EDITORIAL_REPORT.md",
+              "evidence/editorial/score-counts.json",
+              "evidence/editorial/confirmed-residuals.json",
+              "evidence/editorial/archive-applied.json",
+              "evidence/editorial/archive-final-applied.json",
+              "evidence/editorial/archive-final-verification.json"
+            ]
+          },
+          "limitations": "Fracția folosește registrul inițial fix: 1.171 blocuri cu defecte din 10.277. Textele comune rămân ponderate per pagină; nu sunt greșeli unice. Revizia suplimentară S2-020 are un ledger separat, deoarece pornește dintr-un snapshot intermediar fără mapare 1:1 la blocurile inițiale; corecțiile ei nu modifică retroactiv numitorul.",
+          "confidence": "medie: evaluare editorială umană asistată de potriviri exacte",
+          "ledger": "evidence/root-score-criteria.json"
+        },
+        {
+          "id": "C07.3",
+          "criterion": "Terminologie, nomenclatură și texte UI consecvente",
+          "baseline": {
+            "status": "FAIL",
+            "numerator": 0,
+            "denominator": 3,
+            "evidence": [
+              "evidence/editorial/frontend-review.json",
+              "evidence/editorial/performance-review.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 3,
+            "denominator": 3,
+            "evidence": [
+              "FINAL_EDITORIAL_REPORT.md",
+              "evidence/editorial/score-counts.json",
+              "evidence/editorial/confirmed-residuals.json",
+              "evidence/editorial/archive-applied.json",
+              "evidence/editorial/archive-final-applied.json",
+              "evidence/editorial/archive-final-verification.json"
+            ]
+          },
+          "limitations": "Trei controale explicite: Pre A1/Starters, LinkedIn, descrieri de carduri complete; nu o măsurare universală a stilului.",
+          "confidence": "medie",
+          "ledger": "evidence/root-score-criteria.json"
+        },
+        {
+          "id": "C07.4",
+          "criterion": "Fapte păstrate și incertitudini inventariate",
+          "baseline": {
+            "status": "FAIL",
+            "numerator": 2,
+            "denominator": 4,
+            "evidence": [
+              "evidence/editorial/factual-corrections.json",
+              "evidence/editorial/editorial-confirmations.json",
+              "evidence/baseline/snapshot.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 4,
+            "denominator": 4,
+            "evidence": [
+              "evidence/preservation-verification.json",
+              "evidence/editorial/factual-corrections.json",
+              "CLIENT_CONFIRMATIONS.md"
+            ]
+          },
+          "limitations": "Patru controale: catalog comercial păstrat; inventarierea incertitudinilor; două fapte verificabile NATO/David Copperfield. Confirmările comerciale/juridice rămân BLOCKED în categoriile lor.",
+          "confidence": "medie",
+          "ledger": "evidence/root-score-criteria.json"
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "name": "Performanță mobile",
+      "weight": 0.05,
+      "initial": null,
+      "baseline": {
+        "local": 69.44444444444444,
+        "coverage": 100,
+        "conservative": 69.44444444444444,
+        "verified": 4,
+        "passed": 2.7777777777777777
+      },
+      "final": {
+        "local": 88.88888888888889,
+        "coverage": 100,
+        "conservative": 88.88888888888889,
+        "verified": 4,
+        "passed": 3.5555555555555554
+      },
+      "comparisonStatus": "FAIL",
+      "difference": null,
+      "criteria": [
+        {
+          "id": "C08.1",
+          "criterion": "Performance ≥90 pe mobil",
+          "baseline": {
+            "status": "FAIL",
+            "numerator": 6,
+            "denominator": 9,
+            "evidence": [
+              "evidence/performance/baseline/medians.json",
+              "evidence/performance/baseline/runs.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 9,
+            "denominator": 9,
+            "evidence": [
+              "evidence/performance/final/medians.json",
+              "evidence/performance/final/runs.json"
+            ]
+          },
+          "confidence": "redusă pentru viteza intrinsecă",
+          "limitations": "Nouă rute principale, mediana a trei navigări la rece pe rută și profil Lighthouse. Date de laborator. Delta înainte/după este N/A deoarece încărcarea gazdei nu a îndeplinit pragul de comparabilitate.",
+          "ledger": "evidence/performance/score-criteria.json"
+        },
+        {
+          "id": "C08.2",
+          "criterion": "LCP ≤2,5 s pe mobil",
+          "baseline": {
+            "status": "FAIL",
+            "numerator": 1,
+            "denominator": 9,
+            "evidence": [
+              "evidence/performance/baseline/medians.json",
+              "evidence/performance/baseline/runs.json"
+            ]
+          },
+          "final": {
+            "status": "FAIL",
+            "numerator": 6,
+            "denominator": 9,
+            "evidence": [
+              "evidence/performance/final/medians.json",
+              "evidence/performance/final/runs.json"
+            ]
+          },
+          "confidence": "redusă pentru viteza intrinsecă",
+          "limitations": "Nouă rute principale, mediana a trei navigări la rece pe rută și profil Lighthouse. Date de laborator. Delta înainte/după este N/A deoarece încărcarea gazdei nu a îndeplinit pragul de comparabilitate.",
+          "ledger": "evidence/performance/score-criteria.json"
+        },
+        {
+          "id": "C08.3",
+          "criterion": "CLS ≤0,1 pe mobil",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 9,
+            "denominator": 9,
+            "evidence": [
+              "evidence/performance/baseline/medians.json",
+              "evidence/performance/baseline/runs.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 9,
+            "denominator": 9,
+            "evidence": [
+              "evidence/performance/final/medians.json",
+              "evidence/performance/final/runs.json"
+            ]
+          },
+          "confidence": "redusă pentru viteza intrinsecă",
+          "limitations": "Nouă rute principale, mediana a trei navigări la rece pe rută și profil Lighthouse. Date de laborator. Delta înainte/după este N/A deoarece încărcarea gazdei nu a îndeplinit pragul de comparabilitate.",
+          "ledger": "evidence/performance/score-criteria.json"
+        },
+        {
+          "id": "C08.4",
+          "criterion": "TBT ≤200 ms pe mobil",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 9,
+            "denominator": 9,
+            "evidence": [
+              "evidence/performance/baseline/medians.json",
+              "evidence/performance/baseline/runs.json"
+            ]
+          },
+          "final": {
+            "status": "FAIL",
+            "numerator": 8,
+            "denominator": 9,
+            "evidence": [
+              "evidence/performance/final/medians.json",
+              "evidence/performance/final/runs.json"
+            ]
+          },
+          "confidence": "redusă pentru viteza intrinsecă",
+          "limitations": "Nouă rute principale, mediana a trei navigări la rece pe rută și profil Lighthouse. Date de laborator. Delta înainte/după este N/A deoarece încărcarea gazdei nu a îndeplinit pragul de comparabilitate.",
+          "ledger": "evidence/performance/score-criteria.json"
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "name": "Performanță desktop",
+      "weight": 0.05,
+      "initial": null,
+      "baseline": {
+        "local": 97.22222222222221,
+        "coverage": 100,
+        "conservative": 97.22222222222221,
+        "verified": 4,
+        "passed": 3.888888888888889
+      },
+      "final": {
+        "local": 100,
+        "coverage": 100,
+        "conservative": 100,
+        "verified": 4,
+        "passed": 4
+      },
+      "comparisonStatus": "FAIL",
+      "difference": null,
+      "criteria": [
+        {
+          "id": "C09.1",
+          "criterion": "Performance ≥95 pe desktop",
+          "baseline": {
+            "status": "FAIL",
+            "numerator": 8,
+            "denominator": 9,
+            "evidence": [
+              "evidence/performance/baseline/medians.json",
+              "evidence/performance/baseline/runs.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 9,
+            "denominator": 9,
+            "evidence": [
+              "evidence/performance/final/medians.json",
+              "evidence/performance/final/runs.json"
+            ]
+          },
+          "confidence": "redusă pentru viteza intrinsecă",
+          "limitations": "Nouă rute principale, mediana a trei navigări la rece pe rută și profil Lighthouse. Date de laborator. Delta înainte/după este N/A deoarece încărcarea gazdei nu a îndeplinit pragul de comparabilitate.",
+          "ledger": "evidence/performance/score-criteria.json"
+        },
+        {
+          "id": "C09.2",
+          "criterion": "LCP ≤2,5 s pe desktop",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 9,
+            "denominator": 9,
+            "evidence": [
+              "evidence/performance/baseline/medians.json",
+              "evidence/performance/baseline/runs.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 9,
+            "denominator": 9,
+            "evidence": [
+              "evidence/performance/final/medians.json",
+              "evidence/performance/final/runs.json"
+            ]
+          },
+          "confidence": "redusă pentru viteza intrinsecă",
+          "limitations": "Nouă rute principale, mediana a trei navigări la rece pe rută și profil Lighthouse. Date de laborator. Delta înainte/după este N/A deoarece încărcarea gazdei nu a îndeplinit pragul de comparabilitate.",
+          "ledger": "evidence/performance/score-criteria.json"
+        },
+        {
+          "id": "C09.3",
+          "criterion": "CLS ≤0,1 pe desktop",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 9,
+            "denominator": 9,
+            "evidence": [
+              "evidence/performance/baseline/medians.json",
+              "evidence/performance/baseline/runs.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 9,
+            "denominator": 9,
+            "evidence": [
+              "evidence/performance/final/medians.json",
+              "evidence/performance/final/runs.json"
+            ]
+          },
+          "confidence": "redusă pentru viteza intrinsecă",
+          "limitations": "Nouă rute principale, mediana a trei navigări la rece pe rută și profil Lighthouse. Date de laborator. Delta înainte/după este N/A deoarece încărcarea gazdei nu a îndeplinit pragul de comparabilitate.",
+          "ledger": "evidence/performance/score-criteria.json"
+        },
+        {
+          "id": "C09.4",
+          "criterion": "TBT ≤200 ms pe desktop",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 9,
+            "denominator": 9,
+            "evidence": [
+              "evidence/performance/baseline/medians.json",
+              "evidence/performance/baseline/runs.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 9,
+            "denominator": 9,
+            "evidence": [
+              "evidence/performance/final/medians.json",
+              "evidence/performance/final/runs.json"
+            ]
+          },
+          "confidence": "redusă pentru viteza intrinsecă",
+          "limitations": "Nouă rute principale, mediana a trei navigări la rece pe rută și profil Lighthouse. Date de laborator. Delta înainte/după este N/A deoarece încărcarea gazdei nu a îndeplinit pragul de comparabilitate.",
+          "ledger": "evidence/performance/score-criteria.json"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "name": "Core Web Vitals",
+      "weight": 0.05,
+      "initial": null,
+      "baseline": {
+        "local": 77.77777777777779,
+        "coverage": 50,
+        "conservative": 38.88888888888889,
+        "verified": 2,
+        "passed": 1.5555555555555556
+      },
+      "final": {
+        "local": 91.66666666666667,
+        "coverage": 50,
+        "conservative": 45.833333333333336,
+        "verified": 2,
+        "passed": 1.8333333333333335
+      },
+      "comparisonStatus": "FAIL",
+      "difference": null,
+      "criteria": [
+        {
+          "id": "C10.1",
+          "criterion": "LCP de laborator ≤2,5 s",
+          "baseline": {
+            "status": "FAIL",
+            "numerator": 10,
+            "denominator": 18,
+            "evidence": [
+              "evidence/performance/baseline/medians.json",
+              "evidence/performance/baseline/runs.json"
+            ]
+          },
+          "final": {
+            "status": "FAIL",
+            "numerator": 15,
+            "denominator": 18,
+            "evidence": [
+              "evidence/performance/final/medians.json",
+              "evidence/performance/final/runs.json"
+            ]
+          },
+          "confidence": "redusă pentru viteza intrinsecă",
+          "limitations": "Proxy de laborator pentru 18 combinații rută–dispozitiv, trei navigări pentru fiecare combinație. Delta înainte/după este N/A deoarece încărcarea gazdei nu a îndeplinit pragul de comparabilitate.",
+          "ledger": "evidence/performance/score-criteria.json"
+        },
+        {
+          "id": "C10.2",
+          "criterion": "CLS de laborator ≤0,1",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 18,
+            "denominator": 18,
+            "evidence": [
+              "evidence/performance/baseline/medians.json",
+              "evidence/performance/baseline/runs.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 18,
+            "denominator": 18,
+            "evidence": [
+              "evidence/performance/final/medians.json",
+              "evidence/performance/final/runs.json"
+            ]
+          },
+          "confidence": "redusă pentru viteza intrinsecă",
+          "limitations": "Proxy de laborator pentru 18 combinații rută–dispozitiv, trei navigări pentru fiecare combinație. Delta înainte/după este N/A deoarece încărcarea gazdei nu a îndeplinit pragul de comparabilitate.",
+          "ledger": "evidence/performance/score-criteria.json"
+        },
+        {
+          "id": "C10.3",
+          "criterion": "INP field cu trafic suficient",
+          "baseline": {
+            "status": "BLOCKED",
+            "evidence": [
+              "FINAL_PERFORMANCE_REPORT.md"
+            ]
+          },
+          "final": {
+            "status": "BLOCKED",
+            "evidence": [
+              "FINAL_PERFORMANCE_REPORT.md"
+            ]
+          },
+          "confidence": "N/A",
+          "limitations": "Sursa locală nu furnizează trafic real pentru acest build.",
+          "ledger": "evidence/performance/score-criteria.json"
+        },
+        {
+          "id": "C10.4",
+          "criterion": "LCP și CLS field cu populație și interval documentate",
+          "baseline": {
+            "status": "BLOCKED",
+            "evidence": [
+              "FINAL_PERFORMANCE_REPORT.md"
+            ]
+          },
+          "final": {
+            "status": "BLOCKED",
+            "evidence": [
+              "FINAL_PERFORMANCE_REPORT.md"
+            ]
+          },
+          "confidence": "N/A",
+          "limitations": "Sursa locală nu furnizează trafic real pentru acest build.",
+          "ledger": "evidence/performance/score-criteria.json"
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "name": "Calitatea codului frontend",
+      "weight": 0.05,
+      "initial": null,
+      "baseline": {
+        "local": 75,
+        "coverage": 100,
+        "conservative": 75,
+        "verified": 4,
+        "passed": 3
+      },
+      "final": {
+        "local": 100,
+        "coverage": 100,
+        "conservative": 100,
+        "verified": 4,
+        "passed": 4
+      },
+      "comparisonStatus": "PASS",
+      "difference": 25,
+      "criteria": [
+        {
+          "id": "C11.1",
+          "criterion": "TypeScript strict fără erori",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "evidence/baseline/typecheck.log"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "evidence/typecheck-freeze2.log"
+            ]
+          },
+          "ledger": "evidence/frontend/score-criteria.json"
+        },
+        {
+          "id": "C11.2",
+          "criterion": "ESLint fără erori sau avertismente nejustificate",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "evidence/baseline/lint.log"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "evidence/lint-freeze2.log"
+            ]
+          },
+          "ledger": "evidence/frontend/score-criteria.json"
+        },
+        {
+          "id": "C11.3",
+          "criterion": "Lipsa erorilor JavaScript și de hidratare în matrice",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 214,
+            "denominator": 214,
+            "evidence": [
+              "evidence/qa/baseline-chromium.json",
+              "evidence/qa/baseline-firefox.json",
+              "evidence/qa/baseline-webkit.json",
+              "FINAL_QA_REGRESSION_REPORT.md"
+            ],
+            "limitations": "Subset comparabil din matricea de referință. 166 rute la 390 px în Chromium și 24 combinații rută/lățime în fiecare dintre Firefox și WebKit. Matricea inițială trece în total 334 verificări de rută."
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 214,
+            "denominator": 214,
+            "evidence": [
+              "evidence/qa/final-runtime.json",
+              "evidence/qa/final-regression-chromium.json",
+              "evidence/qa/final-regression-firefox.json",
+              "evidence/qa/final-regression-webkit.json"
+            ],
+            "limitations": "Matricea finală include 166 rute în Chromium și 48 combinații de rută și lățime în Firefox și WebKit."
+          },
+          "ledger": "evidence/frontend/score-criteria.json"
+        },
+        {
+          "id": "C11.4",
+          "criterion": "Defecte certe de stare/date/componente rezolvate și retestate",
+          "baseline": {
+            "status": "FAIL",
+            "numerator": 0,
+            "denominator": 3,
+            "evidence": [
+              "evidence/qa/baseline-stage2-flows.json"
+            ],
+            "limitations": "Ordinea primului Tab, focusul din formular sub banner și 410 deschis direct."
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 3,
+            "denominator": 3,
+            "evidence": [
+              "evidence/qa/final-stage2-flows-chromium.json",
+              "evidence/qa/final-stage2-flows-firefox.json",
+              "evidence/qa/final-stage2-flows-webkit.json"
+            ],
+            "limitations": "Comparația păstrează cele trei fluxuri de defect din Chromium. Celelalte motoare sunt consemnate în anexă."
+          },
+          "ledger": "evidence/frontend/score-criteria.json"
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "name": "Arhitectura aplicației",
+      "weight": 0.05,
+      "initial": null,
+      "baseline": {
+        "local": 100,
+        "coverage": 100,
+        "conservative": 100,
+        "verified": 4,
+        "passed": 4
+      },
+      "final": {
+        "local": 100,
+        "coverage": 100,
+        "conservative": 100,
+        "verified": 4,
+        "passed": 4
+      },
+      "comparisonStatus": "PASS",
+      "difference": 0,
+      "criteria": [
+        {
+          "id": "C12.1",
+          "criterion": "SSG și hidratare reutilizează HTML corect",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 214,
+            "denominator": 214,
+            "evidence": [
+              "FINAL_QA_REGRESSION_REPORT.md",
+              "evidence/qa/baseline-chromium.json",
+              "evidence/qa/baseline-firefox.json",
+              "evidence/qa/baseline-webkit.json"
+            ],
+            "limitations": "Subset comparabil din matricea de referință. 166 rute la 390 px în Chromium și 24 combinații rută/lățime în fiecare dintre Firefox și WebKit. Matricea inițială trece în total 334 verificări de rută."
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 214,
+            "denominator": 214,
+            "evidence": [
+              "evidence/qa/final-runtime.json",
+              "evidence/qa/final-regression-chromium.json",
+              "evidence/qa/final-regression-firefox.json",
+              "evidence/qa/final-regression-webkit.json"
+            ],
+            "limitations": "Identitatea nodului main este verificată după montarea React. Testul final verifică și păstrarea metadatelor SSG."
+          },
+          "ledger": "evidence/frontend/score-criteria.json"
+        },
+        {
+          "id": "C12.2",
+          "criterion": "Rutare, code splitting și recuperare lazy funcționale",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "SEO_BASELINE_SPA.json",
+              "FINAL_QA_REGRESSION_REPORT.md"
+            ],
+            "limitations": "Control cumulativ. Ruta este încărcată, chunk-ul dinamic este blocat controlat, apare starea de eroare și există acțiune de recuperare."
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "evidence/qa/final-runtime.json",
+              "evidence/qa/final-regression-chromium.json",
+              "evidence/qa/final-regression-firefox.json",
+              "evidence/qa/final-regression-webkit.json",
+              "evidence/qa/final-stage2-flows-chromium.json"
+            ],
+            "limitations": "Rute directe și scenariul de eșec al chunk-ului din suita funcțională moștenită."
+          },
+          "ledger": "evidence/frontend/score-criteria.json"
+        },
+        {
+          "id": "C12.3",
+          "criterion": "Date explicite și contracte între frontend și backend",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "evidence/backend/browser-baseline-complete.tap",
+              "evidence/backend/baseline-php.tap"
+            ],
+            "limitations": "Cazurile de submit browser și API real PHP cu SQLite local confirmă contractul."
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "evidence/backend/final-php.tap",
+              "evidence/backend/browser-freeze2.tap"
+            ],
+            "limitations": "Contractul browser–PHP–SQLite este testat local."
+          },
+          "ledger": "evidence/frontend/score-criteria.json"
+        },
+        {
+          "id": "C12.4",
+          "criterion": "Build reproductibil fără sisteme externe necesare",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "evidence/baseline/build.log"
+            ],
+            "limitations": "Build local din catalogul, resursele și modulele din proiect, cu dependențele de dezvoltare instalate."
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "evidence/build-freeze2.log",
+              "evidence/frontend/static-final.json"
+            ],
+            "limitations": "Build local din resursele și modulele proiectului, cu dependențele de dezvoltare instalate."
+          },
+          "ledger": "evidence/frontend/score-criteria.json"
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "name": "Calitatea backendului",
+      "weight": 0.05,
+      "initial": null,
+      "baseline": {
+        "local": 87.5,
+        "coverage": 100,
+        "conservative": 87.5,
+        "verified": 4,
+        "passed": 3.5
+      },
+      "final": {
+        "local": 100,
+        "coverage": 100,
+        "conservative": 100,
+        "verified": 4,
+        "passed": 4
+      },
+      "comparisonStatus": "PASS",
+      "difference": 12.5,
+      "criteria": [
+        {
+          "id": "C13.1",
+          "criterion": "Validare și contract API",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "backend/baseline-php.tap"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "backend/final-php.tap"
+            ]
+          },
+          "ledger": "evidence/backend/score-criteria.json"
+        },
+        {
+          "id": "C13.2",
+          "criterion": "Persistență privată, concurență și replay",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "backend/baseline-php.tap"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "backend/final-php.tap"
+            ]
+          },
+          "ledger": "evidence/backend/score-criteria.json"
+        },
+        {
+          "id": "C13.3",
+          "criterion": "Predare simulată cu retry și cron realist cu retenție",
+          "baseline": {
+            "status": "FAIL",
+            "numerator": 1,
+            "denominator": 2,
+            "evidence": [
+              "backend/baseline-php.tap",
+              "backend/cron-baseline.tap"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 2,
+            "denominator": 2,
+            "evidence": [
+              "backend/final-php.tap",
+              "backend/cron-final.tap"
+            ]
+          },
+          "ledger": "evidence/backend/score-criteria.json"
+        },
+        {
+          "id": "C13.4",
+          "criterion": "Erori JSON și indisponibilitate fără confirmare falsă",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 4,
+            "denominator": 4,
+            "evidence": [
+              "backend/availability-baseline-complete.tap"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 4,
+            "denominator": 4,
+            "evidence": [
+              "backend/availability-final.tap"
+            ]
+          },
+          "ledger": "evidence/backend/score-criteria.json"
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "name": "Securitate",
+      "weight": 0.05,
+      "initial": null,
+      "baseline": {
+        "local": 100,
+        "coverage": 100,
+        "conservative": 100,
+        "verified": 4,
+        "passed": 4
+      },
+      "final": {
+        "local": 100,
+        "coverage": 100,
+        "conservative": 100,
+        "verified": 4,
+        "passed": 4
+      },
+      "comparisonStatus": "PASS",
+      "difference": 0,
+      "criteria": [
+        {
+          "id": "C14.1",
+          "criterion": "Dependențe fără alerte confirmate rămase",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "FINAL_SECURITY_REPORT.md",
+              "evidence/security-independent-audit.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "FINAL_SECURITY_REPORT.md",
+              "evidence/security-independent-audit.json"
+            ]
+          },
+          "limitations": "Audit local read-only, nu certificare de securitate. Antetele efectiv servite, hostingul și aprobările juridice nu sunt verificate prin acest criteriu.",
+          "confidence": "ridicată pentru verificările executate",
+          "ledger": "evidence/root-score-criteria.json"
+        },
+        {
+          "id": "C14.2",
+          "criterion": "API: injection, origine, limite și idempotency",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 4,
+            "denominator": 4,
+            "evidence": [
+              "FINAL_SECURITY_REPORT.md",
+              "evidence/security-independent-audit.json",
+              "evidence/backend/baseline-php.tap"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 4,
+            "denominator": 4,
+            "evidence": [
+              "FINAL_SECURITY_REPORT.md",
+              "evidence/security-independent-audit.json"
+            ]
+          },
+          "limitations": "Audit local read-only, nu certificare de securitate. Antetele efectiv servite, hostingul și aprobările juridice nu sunt verificate prin acest criteriu.",
+          "confidence": "ridicată pentru verificările executate",
+          "ledger": "evidence/root-score-criteria.json"
+        },
+        {
+          "id": "C14.3",
+          "criterion": "Secrete, directoare private și loguri",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 3,
+            "denominator": 3,
+            "evidence": [
+              "FINAL_SECURITY_REPORT.md",
+              "evidence/security-independent-audit.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 3,
+            "denominator": 3,
+            "evidence": [
+              "FINAL_SECURITY_REPORT.md",
+              "evidence/security-independent-audit.json"
+            ]
+          },
+          "limitations": "Audit local read-only, nu certificare de securitate. Antetele efectiv servite, hostingul și aprobările juridice nu sunt verificate prin acest criteriu.",
+          "confidence": "ridicată pentru verificările executate",
+          "ledger": "evidence/root-score-criteria.json"
+        },
+        {
+          "id": "C14.4",
+          "criterion": "Headers, redirecturi și consimțământ — control local",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 3,
+            "denominator": 3,
+            "evidence": [
+              "FINAL_SECURITY_REPORT.md",
+              "evidence/security-independent-audit.json",
+              "evidence/qa/baseline-static.json",
+              "evidence/qa/baseline-chromium.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 3,
+            "denominator": 3,
+            "evidence": [
+              "FINAL_SECURITY_REPORT.md",
+              "evidence/security-independent-audit.json"
+            ]
+          },
+          "limitations": "Audit local read-only, nu certificare de securitate. Antetele efectiv servite, hostingul și aprobările juridice nu sunt verificate prin acest criteriu.",
+          "confidence": "ridicată pentru verificările executate",
+          "ledger": "evidence/root-score-criteria.json"
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "name": "Formulare și conversii",
+      "weight": 0.05,
+      "initial": null,
+      "baseline": {
+        "local": 100,
+        "coverage": 100,
+        "conservative": 100,
+        "verified": 4,
+        "passed": 4
+      },
+      "final": {
+        "local": 100,
+        "coverage": 100,
+        "conservative": 100,
+        "verified": 4,
+        "passed": 4
+      },
+      "comparisonStatus": "PASS",
+      "difference": 0,
+      "criteria": [
+        {
+          "id": "C15.1",
+          "criterion": "Flux anual, eroare client, 422 real și 201 cu persistență",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "backend/browser-baseline-complete.tap"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "backend/browser-freeze2.tap"
+            ]
+          },
+          "ledger": "evidence/backend/score-criteria.json"
+        },
+        {
+          "id": "C15.2",
+          "criterion": "Flux vară, eroare client, 422 real și 201 cu persistență",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "backend/browser-baseline-complete.tap"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "backend/browser-freeze2.tap"
+            ]
+          },
+          "ledger": "evidence/backend/score-criteria.json"
+        },
+        {
+          "id": "C15.3",
+          "criterion": "Retry, dublă trimitere și erori pe ambele formulare; expirarea timerului",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 3,
+            "denominator": 3,
+            "evidence": [
+              "qa/baseline-chromium.json",
+              "qa/baseline-stage2-flows.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 3,
+            "denominator": 3,
+            "evidence": [
+              "qa/final-regression-chromium.json",
+              "qa/final-stage2-flows-chromium.json"
+            ]
+          },
+          "ledger": "evidence/backend/score-criteria.json"
+        },
+        {
+          "id": "C15.4",
+          "criterion": "Conversie locală unică pe fiecare formular și zero tracking înainte de acord",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 3,
+            "denominator": 3,
+            "evidence": [
+              "qa/baseline-chromium.json",
+              "scripts/qa-browser.cjs — registrationFlow (annual/summer) și consentFlow"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 3,
+            "denominator": 3,
+            "evidence": [
+              "qa/final-regression-chromium.json"
+            ]
+          },
+          "ledger": "evidence/backend/score-criteria.json"
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "name": "Confidențialitate și protecția datelor",
+      "weight": 0.05,
+      "initial": null,
+      "baseline": {
+        "local": 83.33333333333333,
+        "coverage": 75,
+        "conservative": 62.5,
+        "verified": 3,
+        "passed": 2.5
+      },
+      "final": {
+        "local": 100,
+        "coverage": 75,
+        "conservative": 75,
+        "verified": 3,
+        "passed": 3
+      },
+      "comparisonStatus": "PASS",
+      "difference": 16.66666666666667,
+      "criteria": [
+        {
+          "id": "C16.1",
+          "criterion": "Minimizarea și separarea marketingului în ambele formulare",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 2,
+            "denominator": 2,
+            "evidence": [
+              "backend/browser-baseline-complete.tap",
+              "src/components/CourseRegistrationForm.tsx: formular comun"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 2,
+            "denominator": 2,
+            "evidence": [
+              "src/components/CourseRegistrationForm.tsx",
+              "backend/registration/service.php",
+              "backend/final-php.tap"
+            ]
+          },
+          "ledger": "evidence/backend/score-criteria.json"
+        },
+        {
+          "id": "C16.2",
+          "criterion": "Refuz/retragere/cross-tab/stocare blocată",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 4,
+            "denominator": 4,
+            "evidence": [
+              "qa/baseline-chromium.json",
+              "backend/browser-baseline-complete.tap"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 4,
+            "denominator": 4,
+            "evidence": [
+              "qa/final-regression-chromium.json",
+              "backend/browser-freeze2.tap"
+            ]
+          },
+          "ledger": "evidence/backend/score-criteria.json"
+        },
+        {
+          "id": "C16.3",
+          "criterion": "Retenție și respingere stocare publică; payload eliminat după predare",
+          "baseline": {
+            "status": "FAIL",
+            "numerator": 1,
+            "denominator": 2,
+            "evidence": [
+              "backend/cron-baseline.tap",
+              "backend/baseline-php.tap"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 2,
+            "denominator": 2,
+            "evidence": [
+              "backend/cron-final.tap",
+              "backend/final-php.tap",
+              "backend/availability-final.tap"
+            ]
+          },
+          "ledger": "evidence/backend/score-criteria.json"
+        },
+        {
+          "id": "C16.4",
+          "criterion": "Aprobarea operatorului pentru documente, temei și retenție",
+          "baseline": {
+            "status": "BLOCKED",
+            "numerator": null,
+            "denominator": null,
+            "reason": "Așteaptă aprobarea documentelor și durata de retenție a operatorului.",
+            "limitations": "Așteaptă aprobarea documentelor și durata de retenție a operatorului."
+          },
+          "final": {
+            "status": "BLOCKED",
+            "numerator": null,
+            "denominator": null,
+            "reason": "Așteaptă aprobarea documentelor și durata de retenție a operatorului.",
+            "limitations": "Așteaptă aprobarea documentelor și durata de retenție a operatorului."
+          },
+          "ledger": "evidence/backend/score-criteria.json"
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "name": "Compatibilitate cPanel",
+      "weight": 0.05,
+      "initial": null,
+      "baseline": {
+        "local": 50,
+        "coverage": 50,
+        "conservative": 25,
+        "verified": 2,
+        "passed": 1
+      },
+      "final": {
+        "local": 100,
+        "coverage": 50,
+        "conservative": 50,
+        "verified": 2,
+        "passed": 2
+      },
+      "comparisonStatus": "PASS",
+      "difference": 50,
+      "criteria": [
+        {
+          "id": "C17.1",
+          "criterion": "Artefact SSG/PHP complet și cerințe documentate",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "backend/artifact-baseline.json",
+              "docs/DEPLOYMENT_GUIDE.md"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "backend/artifact-final.json",
+              "CPANEL_DEPLOYMENT_GUIDE.md"
+            ]
+          },
+          "ledger": "evidence/backend/score-criteria.json"
+        },
+        {
+          "id": "C17.2",
+          "criterion": "Apache echivalent, statusuri și headere servite de Apache",
+          "baseline": {
+            "status": "BLOCKED",
+            "numerator": null,
+            "denominator": null,
+            "reason": "Apache/Docker/distribuție WSL lipsesc din mediul disponibil.",
+            "limitations": "Apache/Docker/distribuție WSL lipsesc din mediul disponibil."
+          },
+          "final": {
+            "status": "BLOCKED",
+            "numerator": null,
+            "denominator": null,
+            "reason": "Apache/Docker/distribuție WSL lipsesc din mediul disponibil.",
+            "limitations": "Apache/Docker/distribuție WSL lipsesc din mediul disponibil."
+          },
+          "ledger": "evidence/backend/score-criteria.json"
+        },
+        {
+          "id": "C17.3",
+          "criterion": "PHP/SQLite și cron din directorul de lucru al contului",
+          "baseline": {
+            "status": "FAIL",
+            "numerator": 0,
+            "denominator": 1,
+            "evidence": [
+              "backend/cron-baseline.tap"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "backend/cron-final.tap"
+            ]
+          },
+          "ledger": "evidence/backend/score-criteria.json"
+        },
+        {
+          "id": "C17.4",
+          "criterion": "Hosting, HTTPS și livrarea în inbox",
+          "baseline": {
+            "status": "BLOCKED",
+            "numerator": null,
+            "denominator": null,
+            "reason": "Necesită acces autorizat la hosting și email configurat.",
+            "limitations": "Necesită acces autorizat la hosting și email configurat."
+          },
+          "final": {
+            "status": "BLOCKED",
+            "numerator": null,
+            "denominator": null,
+            "reason": "Necesită acces autorizat la hosting și email configurat.",
+            "limitations": "Necesită acces autorizat la hosting și email configurat."
+          },
+          "ledger": "evidence/backend/score-criteria.json"
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "name": "Mentenabilitate și scalabilitate",
+      "weight": 0.05,
+      "initial": null,
+      "baseline": {
+        "local": 100,
+        "coverage": 100,
+        "conservative": 100,
+        "verified": 4,
+        "passed": 4
+      },
+      "final": {
+        "local": 100,
+        "coverage": 100,
+        "conservative": 100,
+        "verified": 4,
+        "passed": 4
+      },
+      "comparisonStatus": "PASS",
+      "difference": 0,
+      "criteria": [
+        {
+          "id": "C18.1",
+          "criterion": "Build și teste reproductibile, cu documentație de instalare",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "baseline/build.log",
+              "README.md",
+              "docs/DEPLOYMENT_GUIDE.md"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "build-freeze2.log",
+              "lint-freeze2.log",
+              "typecheck-freeze2.log",
+              "CPANEL_DEPLOYMENT_GUIDE.md"
+            ]
+          },
+          "ledger": "evidence/backend/score-criteria.json"
+        },
+        {
+          "id": "C18.2",
+          "criterion": "Catalog și contracte explicite pentru formulare, fără parsarea paginilor în backend",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "backend/artifact-baseline.json",
+              "backend/baseline-php.tap"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "backend/artifact-final.json",
+              "backend/final-php.tap",
+              "backend/forms-freeze2.json"
+            ]
+          },
+          "ledger": "evidence/backend/score-criteria.json"
+        },
+        {
+          "id": "C18.3",
+          "criterion": "Backup consistent; rollback și restaurare păstrând cererea nouă",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "backend/rollback-baseline.tap"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "backend/rollback-final.tap"
+            ]
+          },
+          "ledger": "evidence/backend/score-criteria.json"
+        },
+        {
+          "id": "C18.4",
+          "criterion": "Limitele stocării, monitorizare și reconciliere operațională documentate",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "docs/FORMS_IMPLEMENTATION_REPORT.md",
+              "docs/DEPLOYMENT_GUIDE.md"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "CPANEL_DEPLOYMENT_GUIDE.md",
+              "ROLLBACK_GUIDE.md",
+              "FINAL_BACKEND_REPORT.md"
+            ]
+          },
+          "ledger": "evidence/backend/score-criteria.json"
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "name": "Independență față de WordPress",
+      "weight": 0.05,
+      "initial": null,
+      "baseline": {
+        "local": 100,
+        "coverage": 100,
+        "conservative": 100,
+        "verified": 4,
+        "passed": 4
+      },
+      "final": {
+        "local": 100,
+        "coverage": 100,
+        "conservative": 100,
+        "verified": 4,
+        "passed": 4
+      },
+      "comparisonStatus": "PASS",
+      "difference": 0,
+      "criteria": [
+        {
+          "id": "C19.1",
+          "criterion": "Zero dependențe WordPress runtime/API/formulare",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "FINAL_WORDPRESS_INDEPENDENCE_REPORT.md",
+              "evidence/security-independent-audit.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "FINAL_WORDPRESS_INDEPENDENCE_REPORT.md",
+              "evidence/security-independent-audit.json"
+            ]
+          },
+          "limitations": "Atribute decorative CF7 în baseline nu erau integrare funcțională.",
+          "confidence": "ridicată pentru verificările executate",
+          "ledger": "evidence/root-score-criteria.json"
+        },
+        {
+          "id": "C19.2",
+          "criterion": "Zero dependențe WordPress obligatorii la build/dezvoltare",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "evidence/baseline/build.log",
+              "FINAL_WORDPRESS_INDEPENDENCE_REPORT.md",
+              "evidence/security-independent-audit.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "evidence/build-freeze2.log",
+              "FINAL_WORDPRESS_INDEPENDENCE_REPORT.md",
+              "evidence/security-independent-audit.json"
+            ]
+          },
+          "limitations": "Instrumentele opționale de migrare și proveniența nu sunt necesare aplicației.",
+          "confidence": "ridicată pentru verificările executate",
+          "ledger": "evidence/root-score-criteria.json"
+        },
+        {
+          "id": "C19.3",
+          "criterion": "Toate rutele funcționează cu infrastructura WordPress blocată",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 166,
+            "denominator": 166,
+            "evidence": [
+              "evidence/qa/baseline-chromium.json",
+              "FINAL_QA_REGRESSION_REPORT.md"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 166,
+            "denominator": 166,
+            "evidence": [
+              "evidence/qa/final-runtime.json"
+            ]
+          },
+          "limitations": "Verificare locală în Chromium; nu test pe hosting.",
+          "confidence": "ridicată pentru verificările executate",
+          "ledger": "evidence/root-score-criteria.json"
+        },
+        {
+          "id": "C19.4",
+          "criterion": "Resurse locale și referințe istorice clasificate",
+          "baseline": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "FINAL_WORDPRESS_INDEPENDENCE_REPORT.md",
+              "evidence/security-independent-audit.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 1,
+            "denominator": 1,
+            "evidence": [
+              "FINAL_WORDPRESS_INDEPENDENCE_REPORT.md",
+              "evidence/security-independent-audit.json"
+            ]
+          },
+          "limitations": "1.730 URL-uri locale unice existente în artefactul final; referințele istorice sunt păstrate și clasificate.",
+          "confidence": "ridicată pentru verificările executate",
+          "ledger": "evidence/root-score-criteria.json"
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "name": "Pregătire pentru producție",
+      "weight": 0.05,
+      "initial": null,
+      "baseline": {
+        "local": 75,
+        "coverage": 25,
+        "conservative": 18.75,
+        "verified": 1,
+        "passed": 0.75
+      },
+      "final": {
+        "local": 100,
+        "coverage": 25,
+        "conservative": 25,
+        "verified": 1,
+        "passed": 1
+      },
+      "comparisonStatus": "PASS",
+      "difference": 25,
+      "criteria": [
+        {
+          "id": "C20.1",
+          "criterion": "Build și regresie locală finală trecute",
+          "baseline": {
+            "status": "FAIL",
+            "numerator": 3,
+            "denominator": 4,
+            "evidence": [
+              "evidence/baseline/build.log",
+              "evidence/baseline/lint.log",
+              "evidence/baseline/typecheck.log",
+              "evidence/qa/baseline-stage2-flows.json"
+            ]
+          },
+          "final": {
+            "status": "PASS",
+            "numerator": 4,
+            "denominator": 4,
+            "evidence": [
+              "evidence/build-freeze2.log",
+              "evidence/lint-freeze2.log",
+              "evidence/typecheck-freeze2.log",
+              "FINAL_QA_REGRESSION_REPORT.md"
+            ]
+          },
+          "limitations": "Patru porți: build, lint, tipuri, regresie. Suita extinsă a descoperit defecte reale în baseline, deși suita anterioară trecea.",
+          "confidence": "ridicată pentru verificările executate",
+          "ledger": "evidence/root-score-criteria.json"
+        },
+        {
+          "id": "C20.2",
+          "criterion": "Instalare, backup și rollback în mediu local echivalent",
+          "baseline": {
+            "status": "BLOCKED",
+            "numerator": 0,
+            "denominator": 0,
+            "evidence": [
+              "PRODUCTION_CHECKLIST.md"
+            ],
+            "limitations": "Rollback PHP/SQLite a trecut separat, dar un mediu Apache echivalent nu este disponibil."
+          },
+          "final": {
+            "status": "BLOCKED",
+            "numerator": 0,
+            "denominator": 0,
+            "evidence": [
+              "PRODUCTION_CHECKLIST.md"
+            ],
+            "limitations": "Rollback PHP/SQLite a trecut separat, dar un mediu Apache echivalent nu este disponibil."
+          },
+          "limitations": "Rollback PHP/SQLite a trecut separat, dar un mediu Apache echivalent nu este disponibil.",
+          "confidence": "fără concluzie de execuție pentru controalele blocate",
+          "ledger": "evidence/root-score-criteria.json"
+        },
+        {
+          "id": "C20.3",
+          "criterion": "Hosting, HTTPS, headers, cache și email real",
+          "baseline": {
+            "status": "BLOCKED",
+            "numerator": 0,
+            "denominator": 0,
+            "evidence": [
+              "PRODUCTION_CHECKLIST.md"
+            ],
+            "limitations": "Nicio modificare sau verificare pe hosting; emailul real este amânat."
+          },
+          "final": {
+            "status": "BLOCKED",
+            "numerator": 0,
+            "denominator": 0,
+            "evidence": [
+              "PRODUCTION_CHECKLIST.md"
+            ],
+            "limitations": "Nicio modificare sau verificare pe hosting; emailul real este amânat."
+          },
+          "limitations": "Nicio modificare sau verificare pe hosting; emailul real este amânat.",
+          "confidence": "fără concluzie de execuție pentru controalele blocate",
+          "ledger": "evidence/root-score-criteria.json"
+        },
+        {
+          "id": "C20.4",
+          "criterion": "Aprobări comerciale/juridice și tracking de producție",
+          "baseline": {
+            "status": "BLOCKED",
+            "numerator": 0,
+            "denominator": 0,
+            "evidence": [
+              "PRODUCTION_CHECKLIST.md"
+            ],
+            "limitations": "Necesită decizia operatorului. Trackingul rămâne dezactivat; nu este obligatoriu pentru funcționarea unui site fără analytics."
+          },
+          "final": {
+            "status": "BLOCKED",
+            "numerator": 0,
+            "denominator": 0,
+            "evidence": [
+              "PRODUCTION_CHECKLIST.md"
+            ],
+            "limitations": "Necesită decizia operatorului. Trackingul rămâne dezactivat; nu este obligatoriu pentru funcționarea unui site fără analytics."
+          },
+          "limitations": "Necesită decizia operatorului. Trackingul rămâne dezactivat; nu este obligatoriu pentru funcționarea unui site fără analytics.",
+          "confidence": "fără concluzie de execuție pentru controalele blocate",
+          "ledger": "evidence/root-score-criteria.json"
+        }
+      ]
+    }
+  ],
+  "overall": {
+    "baseline": {
+      "local": 82.24593021973207,
+      "coverage": 90,
+      "conservative": 74.02133719775887,
+      "verified": 72,
+      "passed": 59.21706975820709
+    },
+    "final": {
+      "local": 99.15123456790123,
+      "coverage": 90,
+      "conservative": 89.23611111111111,
+      "verified": 72,
+      "passed": 71.38888888888889
+    },
+    "difference": null,
+    "comparisonStatus": "FAIL",
+    "comparisonLimitation": "Încărcarea gazdei nu este comparabilă; scorurile de performanță și totalul sunt observații ale ferestrelor, nu dovadă a unei diferențe cauzale."
+  }
+}

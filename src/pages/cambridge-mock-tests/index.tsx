@@ -1,3 +1,6 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { ArticleIntroduction, ContentHeading } from '@/components/ContentPresentation';
+import { ClipboardCheck as ContentClipboardCheckIcon } from 'lucide-react';
 import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 import image0 from "@/assets/images.jpeg";
@@ -5,7 +8,7 @@ import image0 from "@/assets/images.jpeg";
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body py-16 md:py-20" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground"}>
-      <img src={image0 + ""} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={image0 + ""} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto px-4 py-20 md:py-24"}>
         <div className={"max-w-4xl text-background"}>
@@ -29,9 +32,9 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 text-card-foreground shadow-sm md:p-10"}>
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 text-card-foreground shadow-sm md:p-10 structured-content content-theme-blue">
       <section className={"mobile-page-intro"} aria-label={"Cambridge Mock Tests"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2026/04/ProErudio-English-Mock-Tests.png"} alt={"Cambridge Mock Tests"} decoding={"async"} />
+        <img loading="lazy" src={"/media/300e525a923d16f42579.webp"} alt={"Cambridge Mock Tests"} decoding={"async"} />
         <h1>
           {"Cambridge Mock Tests"}
         </h1>
@@ -40,20 +43,20 @@ export default function Page() {
         </p>
       </section>
       <div>
-        <p data-start={"300"} data-end={"456"}>
+        <ArticleIntroduction title={"Cambridge Mock Tests"} label={"Pregătire și evaluare"} icon={ContentClipboardCheckIcon}><p data-start={"300"} data-end={"456"}>
           {"Pregătirea pentru un examen Cambridge devine mult mai eficientă atunci când elevii pot exersa într-un format cât mai apropiat de experiența reală de examen."}
-        </p>
+        </p></ArticleIntroduction>
         <p data-start={"458"} data-end={"758"}>
           {"Această pagină reunește testele digitale create de Pro Erudio pentru elevii care se pregătesc pentru examenele Cambridge English. Testele sunt gândite pentru a-i ajuta să se familiarizeze cu structura examenului, tipurile de exerciții, gestionarea timpului și modul de lucru necesar în ziua testării."}
         </p>
         <p data-start={"760"} data-end={"908"}>
           {"Prin aceste simulări, elevii pot verifica mai clar ce stăpânesc deja, unde mai au nevoie de lucru și cum se pot organiza mai bine înainte de examen."}
         </p>
-        <h3>
+        <ContentHeading as="h3" icon={ContentClipboardCheckIcon}>
           <span>
             {"Alege nivelul pentru care vrei să lucrezi"}
           </span>
-        </h3>
+        </ContentHeading>
         <p data-start={"961"} data-end={"1232"}>
           {"Pentru fiecare nivel, testele sunt organizate pe componentele principale ale examenului: Reading, Use of English, Writing și Listening. Rezultatele pot fi folosite ca punct de plecare pentru feedback, corectare și pregătire suplimentară."}
         </p>
@@ -61,7 +64,7 @@ export default function Page() {
         <div className={"mock-tests-grid"}>
           <div className={"mock-test-card"}>
             <h3>
-              {"Preliminary / B1"}
+              {"B1 Preliminary (PET)"}
             </h3>
             <p>
               {"Parcurge testele pentru nivelul B1 Preliminary și familiarizează-te cu structura examenului Cambridge."}
@@ -74,7 +77,7 @@ export default function Page() {
           </div>
           <div className={"mock-test-card"}>
             <h3>
-              {"FCE / B2 First"}
+              {"B2 First (FCE)"}
             </h3>
             <p>
               {"Exersează testele pentru nivelul B2 First într-un format digital, clar și apropiat de experiența reală de examen."}
@@ -87,7 +90,7 @@ export default function Page() {
           </div>
           <div className={"mock-test-card"}>
             <h3>
-              {"C1 Advanced / CAE"}
+              {"C1 Advanced (CAE)"}
             </h3>
             <p>
               {"  Testează-ți nivelul C1 Advanced într-un format digital, organizat pe probele principale ale examenului Cambridge."}
@@ -99,19 +102,19 @@ export default function Page() {
             </p>
           </div>
         </div>
-        <h2 data-section-id={"ao2ilc"} data-start={"2392"} data-end={"2432"}>
+        <ContentHeading as="h2" icon={ContentClipboardCheckIcon} data-section-id={"ao2ilc"} data-start={"2392"} data-end={"2432"}>
           {"De ce sunt utile simulările digitale?"}
-        </h2>
+        </ContentHeading>
         <p data-start={"2434"} data-end={"2658"}>
-          {"Mock testele digitale îi ajută pe elevi să intre mai pregătiți și mai încrezători în examenul real. Pe lângă verificarea cunoștințelor, acestea îi obișnuiesc cu formatul testului, cu ritmul de lucru și cu presiunea timpului."}
+          {"Simulările digitale îi ajută pe elevi să intre mai pregătiți și mai încrezători în examenul real. Pe lângă verificarea cunoștințelor, acestea îi obișnuiesc cu formatul testului, cu ritmul de lucru și cu presiunea timpului."}
         </p>
         <p data-start={"2660"} data-end={"2932"}>
           {"Elevii pot înțelege mai ușor ce presupune fiecare probă, pot identifica zonele unde pierd puncte și pot primi feedback mai clar din partea profesorului. În acest fel, pregătirea nu se bazează doar pe exerciții izolate, ci pe o imagine mai completă asupra nivelului actual."}
         </p>
         <p data-start={"2660"} data-end={"2932"}></p>
-        <h2 data-section-id={"x91et2"} data-start={"2939"} data-end={"2976"}>
+        <ContentHeading as="h2" icon={ContentClipboardCheckIcon} data-section-id={"x91et2"} data-start={"2939"} data-end={"2976"}>
           {"Cum recomandăm folosirea testelor?"}
-        </h2>
+        </ContentHeading>
         <p data-start={"2978"} data-end={"3274"}>
           {"Pentru o experiență cât mai apropiată de examen, recomandăm ca testele să fie parcurse într-un mediu liniștit, fără întreruperi, cu atenție la timpul alocat fiecărei secțiuni. Elevii ar trebui să citească atent cerințele, să își gestioneze timpul și să verifice răspunsurile înainte de trimitere."}
         </p>
@@ -124,13 +127,14 @@ export default function Page() {
           <p className={"mb-2 text-xs font-semibold uppercase tracking-[0.16em] text-primary"}>
             {"Continuă pregătirea"}
           </p>
-          <h2 className={"!m-0 !border-0 !p-0 !text-xl font-bold !text-foreground md:!text-2xl"}>
+          <ContentHeading as="h2" icon={ContentClipboardCheckIcon} className={"!m-0 !border-0 !p-0 !text-xl font-bold !text-foreground md:!text-2xl"}>
             {"Alte cursuri de pregătire pentru examene"}
-          </h2>
+          </ContentHeading>
         </div>
         <div id={":r0:"} className={"related-content-grid"}>
           <a className={"related-content-card"} href={"/modul-optional-de-pregatire-pentru-examenele-cambridge-english/"}>
-            <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/modul-optional-de-pregatire-pentru-examenele-cambridge-english/")}")`}}>
+            <div className="related-content-media isolate">
+              <CardBackgroundPhoto src={getPageImage("/modul-optional-de-pregatire-pentru-examenele-cambridge-english/")} />
               <h3>
                 {"Modul opțional de pregătire pentru examenele Cambridge English"}
               </h3>
@@ -139,9 +143,7 @@ export default function Page() {
               <span className={"related-content-badge"}>
                 {"Cursuri Pro Erudio"}
               </span>
-              <p>
-                {"Consolidare și simulări înaintea examenelor Cambridge English."}
-              </p>
+              <p>{"Află ce presupune modulul opțional de pregătire pentru examenele Cambridge English și cum poți cere detalii despre înscriere."}</p>
               <span className={"related-content-action"}>
                 {"Vezi cursul"}
                 <span aria-hidden={"true"}>
@@ -151,7 +153,8 @@ export default function Page() {
             </div>
           </a>
           <a className={"related-content-card"} href={"/cursuri-de-weekend-in-limba-engleza/cursuri-interactive-de-conversatie-cu-profesori-internationali/"}>
-            <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-weekend-in-limba-engleza/cursuri-interactive-de-conversatie-cu-profesori-internationali/")}")`}}>
+            <div className="related-content-media isolate">
+              <CardBackgroundPhoto src={getPageImage("/cursuri-de-weekend-in-limba-engleza/cursuri-interactive-de-conversatie-cu-profesori-internationali/")} />
               <h3>
                 {"Cursuri interactive cu profesori internaționali"}
               </h3>
@@ -160,9 +163,7 @@ export default function Page() {
               <span className={"related-content-badge"}>
                 {"Cursuri Pro Erudio"}
               </span>
-              <p>
-                {"Conversație autentică, fluență și încredere alături de traineri internaționali."}
-              </p>
+              <p>{"Citește despre cursurile interactive cu profesori internaționali, în care cursanții exersează engleza prin conversație."}</p>
               <span className={"related-content-action"}>
                 {"Vezi cursul"}
                 <span aria-hidden={"true"}>
@@ -172,12 +173,13 @@ export default function Page() {
             </div>
           </a>
           <a className="related-content-card" href="/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/">
-            <div className="related-content-media" style={{ backgroundImage: `url("${getPageImage('/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/')}")` }}>
+            <div className="related-content-media isolate">
+              <CardBackgroundPhoto src={getPageImage('/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/')} />
               <h3>Curs de limba engleză – <strong>HEAD FOR KEY/PRELIMINARY</strong></h3>
             </div>
             <div className="related-content-body">
               <span className="related-content-badge">12 - 14 ani</span>
-              <p>Pregătire pentru examenele Cambridge English A2 Key și B1 Preliminary, la sediu și online.</p>
+              <p>{"Pregătire pentru A2 Key for Schools și B1 Preliminary for Schools. Află cum exersează cursanții competențele și formatul examenului."}</p>
               <span className="related-content-action">Vezi cursul <span aria-hidden="true">→</span></span>
             </div>
           </a>

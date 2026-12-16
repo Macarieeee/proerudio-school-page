@@ -1,10 +1,15 @@
-import teacherBanner from '@/assets/2.jpg';
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import teacherBanner640w from '@/assets/optimized/de65556dc03f9a-640w.webp';
+import teacherBanner1280w from '@/assets/optimized/de65556dc03f9a-1280w.webp';
+import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
+import { Languages as ContentLanguagesIcon, GraduationCap as ContentGraduationCapIcon, BriefcaseBusiness as ContentBriefcaseBusinessIcon, UsersRound as ContentUsersRoundIcon, BookOpen as ContentBookOpenIcon } from 'lucide-react';
+import teacherBanner from '@/assets/optimized/de65556dc03f9a-1920w.webp';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
+      <ResponsivePhoto variant="hero" srcSet={`${teacherBanner640w} 640w, ${teacherBanner1280w} 1280w, ${teacherBanner} 1920w`} sizes="100vw" src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -27,7 +32,7 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
       <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"Hunter Wilson"}>
         <h1>
           {"Hunter Wilson"}
@@ -47,28 +52,26 @@ export default function Page() {
                           <div>
                             <div>
                               <p>
-                                <img decoding={"async"} alt={"roxanapopescu"} src={"https://www.proerudio.ro/wp-content/uploads/2019/09/Hunter-Wilson.jpg"} />
+                                <img loading="lazy" decoding={"async"} alt={"roxanapopescu"} src={"/media/23cae14e055c55fbf35b.webp"} />
                               </p>
-                              <h2>
-                                {"Hunter Wilson"}
-                              </h2>
-                              <h6>
+
+                              <ContentHeading as="p" data-heading-style="h6" icon={ContentLanguagesIcon}>
                                 <span>
                                   {"TRAINER DE LIMBA ENGLEZĂ (vorbitor nativ)"}
                                 </span>
-                              </h6>
-                              <h3>
+                              </ContentHeading>
+                              <ContentHeading as="h2" data-heading-style="h3" icon={ContentGraduationCapIcon}>
                                 {"Formare profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   <span>
-                                    {"Absolvent al Facultatii de Lingvistică, Co-major REES (Russian and East European Studies, Studii ale limbilor Rusa si Est Europene), Universitatea din Kansas, Statele Unite ale Americii, 2009-2011"}
+                                    {"Absolvent al Facultății de Lingvistică, Co-major REES (Russian and East European Studies, Studii ale limbilor rusă și est-europene), Universitatea din Kansas, Statele Unite ale Americii, 2009-2011"}
                                   </span>
                                 </li>
                                 <li>
                                   <span>
-                                    {"Programul de schimburi de studii dintre Universitatea de Kansas și Universitatea Al. I. Cuza, Facultatea de Litere, Iasi, 2011-2012"}
+                                    {"Programul de schimburi de studii dintre Universitatea de Kansas și Universitatea Al. I. Cuza, Facultatea de Litere, Iași, 2011-2012"}
                                   </span>
                                 </li>
                                 <li>
@@ -78,23 +81,23 @@ export default function Page() {
                                 </li>
                                 <li>
                                   <span>
-                                    {"Absolvent al Anului Pregătitor in cadrul Universitatii Al.I.Cuza, Iasi cu nota 10 și cursul Traducere din româna în engleză cu nota 10, sub îndrumarea Prof. Macari"}
+                                    {"Absolvent al Anului Pregătitor în cadrul Universității Al. I. Cuza, Iași cu nota 10 și cursul Traducere din româna în engleză cu nota 10, sub îndrumarea Prof. Macari"}
                                   </span>
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentBriefcaseBusinessIcon}>
                                 {"Experiență"}
                                 {" profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   <span>
-                                    {"Instructor de limbă engleză in Cluj-Napoca, Romania la Centru Meditații Unirea, 2016 – 2018"}
+                                    {"Instructor de limbă engleză în Cluj-Napoca, România la Centru Meditații Unirea, 2016 – 2018"}
                                   </span>
                                 </li>
                                 <li>
                                   <span>
-                                    {"Instructor de limbă engleză la Scoala Germana,,Insam’’ si la Centrul Pedagogic Inovational „Ion Groza”, Chisinau, Republica Moldova, 2014 – 2016"}
+                                    {"Instructor de limbă engleză la Școala Germană „Insam” și la Centrul Pedagogic Inovațional „Ion Groza”, Chișinău, Republica Moldova, 2014 – 2016"}
                                   </span>
                                 </li>
                                 <li>
@@ -113,26 +116,26 @@ export default function Page() {
                                   </span>
                                 </li>
                               </ul>
-                              <p>
+                              <ArticleIntroduction title={"Hunter Wilson"} label={"Profesorii Pro Erudio"} icon={ContentUsersRoundIcon}><p>
                                 <span>
-                                  {"Hunter Wilson are experiență de 6 ani în predarea limbii engleze la toate grupele de vârstă, începând cu preșcolari, inclusiv pregătire pentru examenele Cambridge (YLE, KET, PET), engleză generală pentru adulti și engleză medicală."}
+                                  {"Hunter Wilson are experiență de 6 ani în predarea limbii engleze la toate grupele de vârstă, începând cu preșcolari, inclusiv pregătire pentru examenele Cambridge (YLE, KET, PET), engleză generală pentru adulți și engleză medicală."}
                                 </span>
-                              </p>
-                              <h3>
+                              </p></ArticleIntroduction>
+                              <ContentHeading as="h3" icon={ContentGraduationCapIcon}>
                                 {"Participare la cursuri de dezvoltare profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
-                                  {"Workshop TKT (Teaching Knowledge Test) organizat de British Council pentru predare de examen TKT in Iasi, Romania. 2013"}
+                                  {"Workshop TKT (Teaching Knowledge Test) organizat de British Council pentru predare de examen TKT în Iași, România. 2013"}
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentBookOpenIcon}>
                                 {"Alte activități"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   <span>
-                                    {"Traducerea din româna în engleza a cărții “O Inima de Broscuță” împreuna cu Angheluța Florina – Adenium Publishing, 2012"}
+                                    {"Traducerea din română în engleză a cărții “O Inima de Broscuță” împreună cu Angheluța Florina – Adenium Publishing, 2012"}
                                   </span>
                                 </li>
                                 <li>
@@ -148,7 +151,7 @@ export default function Page() {
                               </ul>
                               <p>
                                 <em>
-                                  {"“Am plecat din SUA pentru a studia într-o altă țară cu speranța de a iniția o experiență de învățare diferita de cea nativă.” Hunter Wilson"}
+                                  {"“Am plecat din SUA pentru a studia într-o altă țară cu speranța de a iniția o experiență de învățare diferită de cea nativă.” Hunter Wilson"}
                                 </em>
                               </p>
                             </div>

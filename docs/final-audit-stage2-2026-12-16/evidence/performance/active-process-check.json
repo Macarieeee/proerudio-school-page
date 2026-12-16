@@ -1,0 +1,169 @@
+{
+    "utc":  "2026-12-16T13:57:12.1267605Z",
+    "sampleSeconds":  1.1731626,
+    "allEdge":  16,
+    "lighthouseProfileProcesses":  [
+                                       {
+                                           "pid":  16208,
+                                           "parent":  13664,
+                                           "start":  "2026-12-16T13:54:39.9749750Z",
+                                           "type":  "browser",
+                                           "remoteDebug":  true,
+                                           "profileLabel":  "lighthouse.Aee3ai"
+                                       },
+                                       {
+                                           "pid":  13976,
+                                           "parent":  13664,
+                                           "start":  "2026-12-16T13:56:50.4898270Z",
+                                           "type":  "browser",
+                                           "remoteDebug":  true,
+                                           "profileLabel":  "lighthouse.0qNFCR"
+                                       },
+                                       {
+                                           "pid":  28464,
+                                           "parent":  13976,
+                                           "start":  "2026-12-16T13:56:50.6831570Z",
+                                           "type":  "crashpad-handler",
+                                           "remoteDebug":  false,
+                                           "profileLabel":  "lighthouse.0qNFCR"
+                                       },
+                                       {
+                                           "pid":  29368,
+                                           "parent":  13976,
+                                           "start":  "2026-12-16T13:56:51.6860520Z",
+                                           "type":  "gpu-process",
+                                           "remoteDebug":  false,
+                                           "profileLabel":  "lighthouse.0qNFCR"
+                                       },
+                                       {
+                                           "pid":  23004,
+                                           "parent":  13976,
+                                           "start":  "2026-12-16T13:56:51.6924880Z",
+                                           "type":  "utility",
+                                           "remoteDebug":  false,
+                                           "profileLabel":  "lighthouse.0qNFCR"
+                                       },
+                                       {
+                                           "pid":  12096,
+                                           "parent":  13976,
+                                           "start":  "2026-12-16T13:56:51.9230930Z",
+                                           "type":  "utility",
+                                           "remoteDebug":  false,
+                                           "profileLabel":  "lighthouse.0qNFCR"
+                                       },
+                                       {
+                                           "pid":  28360,
+                                           "parent":  13976,
+                                           "start":  "2026-12-16T13:56:52.3429390Z",
+                                           "type":  "renderer",
+                                           "remoteDebug":  true,
+                                           "profileLabel":  "lighthouse.0qNFCR"
+                                       },
+                                       {
+                                           "pid":  27228,
+                                           "parent":  13976,
+                                           "start":  "2026-12-16T13:56:52.3715730Z",
+                                           "type":  "renderer",
+                                           "remoteDebug":  true,
+                                           "profileLabel":  "lighthouse.0qNFCR"
+                                       },
+                                       {
+                                           "pid":  2320,
+                                           "parent":  13976,
+                                           "start":  "2026-12-16T13:56:55.6044830Z",
+                                           "type":  "utility",
+                                           "remoteDebug":  false,
+                                           "profileLabel":  "lighthouse.0qNFCR"
+                                       },
+                                       {
+                                           "pid":  22452,
+                                           "parent":  13976,
+                                           "start":  "2026-12-16T13:56:56.8597790Z",
+                                           "type":  "renderer",
+                                           "remoteDebug":  true,
+                                           "profileLabel":  "lighthouse.0qNFCR"
+                                       },
+                                       {
+                                           "pid":  26268,
+                                           "parent":  13976,
+                                           "start":  "2026-12-16T13:57:01.3568580Z",
+                                           "type":  "utility",
+                                           "remoteDebug":  false,
+                                           "profileLabel":  "lighthouse.0qNFCR"
+                                       }
+                                   ],
+    "top":  [
+                {
+                    "name":  "python",
+                    "pid":  22700,
+                    "parent":  7064,
+                    "hostCpuPercent":  26.19
+                },
+                {
+                    "name":  "chrome-headless-shell",
+                    "pid":  25808,
+                    "parent":  8000,
+                    "hostCpuPercent":  17.54
+                },
+                {
+                    "name":  "chrome-headless-shell",
+                    "pid":  10412,
+                    "parent":  8000,
+                    "hostCpuPercent":  15.32
+                },
+                {
+                    "name":  "chrome-headless-shell",
+                    "pid":  21112,
+                    "parent":  27344,
+                    "hostCpuPercent":  14.76
+                },
+                {
+                    "name":  "ffmpeg-win64",
+                    "pid":  17676,
+                    "parent":  22860,
+                    "hostCpuPercent":  12.65
+                },
+                {
+                    "name":  "msedge",
+                    "pid":  27228,
+                    "parent":  13976,
+                    "hostCpuPercent":  12.21
+                },
+                {
+                    "name":  "powershell",
+                    "pid":  20668,
+                    "parent":  10364,
+                    "hostCpuPercent":  5.55
+                },
+                {
+                    "name":  "node",
+                    "pid":  13664,
+                    "parent":  26976,
+                    "hostCpuPercent":  4.66
+                },
+                {
+                    "name":  "chrome-headless-shell",
+                    "pid":  13980,
+                    "parent":  27344,
+                    "hostCpuPercent":  3.88
+                },
+                {
+                    "name":  "python",
+                    "pid":  24652,
+                    "parent":  3572,
+                    "hostCpuPercent":  3.88
+                },
+                {
+                    "name":  "python",
+                    "pid":  12036,
+                    "parent":  13504,
+                    "hostCpuPercent":  3.22
+                },
+                {
+                    "name":  "powershell",
+                    "pid":  8252,
+                    "parent":  19612,
+                    "hostCpuPercent":  3.22
+                }
+            ]
+}

@@ -1,0 +1,16 @@
+﻿{
+    "php_version":  "8.4.28",
+    "apache_on_path":  false,
+    "alternative_paths":  [
+
+                          ],
+    "docker_on_path":  false,
+    "related_services":  [
+
+                         ],
+    "wsl_command":  true,
+    "wsl_registered_linux":  [
+
+                             ],
+    "os":  "Win32NT"
+}

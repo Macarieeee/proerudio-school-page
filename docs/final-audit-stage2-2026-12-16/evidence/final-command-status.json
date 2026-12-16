@@ -1,0 +1,11 @@
+{
+  "method": "Exit codes collected by the coordinating agent after the final application changes; this record preserves process completion separately from redirected log text.",
+  "phase": "Freeze 2",
+  "commands": [
+    {"check":"production build", "sessionId":43324, "exitCode":0, "status":"PASS", "log":"build-freeze2.log"},
+    {"check":"ESLint", "sessionId":76660, "exitCode":0, "status":"PASS", "log":"lint-freeze2.log"},
+    {"check":"strict TypeScript", "sessionId":62074, "exitCode":0, "status":"PASS", "log":"typecheck-freeze2.log"}
+  ],
+  "notRun": ["Fresh npm ci during stage 2", "Equivalent Apache hosting execution", "Production deployment", "Real inbox email delivery"],
+  "notes": "The existing installed dependency tree and unchanged lockfile were used. A successful build alone is not treated as complete functional verification."
+}

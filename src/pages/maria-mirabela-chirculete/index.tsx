@@ -1,11 +1,16 @@
-import teacherBanner from '@/assets/2.jpg';
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import teacherBanner640w from '@/assets/optimized/de65556dc03f9a-640w.webp';
+import teacherBanner1280w from '@/assets/optimized/de65556dc03f9a-1280w.webp';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { GraduationCap as ContentGraduationCapIcon, BriefcaseBusiness as ContentBriefcaseBusinessIcon, BookOpen as ContentBookOpenIcon } from 'lucide-react';
+import teacherBanner from '@/assets/optimized/de65556dc03f9a-1920w.webp';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
+      <ResponsivePhoto variant="hero" srcSet={`${teacherBanner640w} 640w, ${teacherBanner1280w} 1280w, ${teacherBanner} 1920w`} sizes="100vw" src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -15,7 +20,7 @@ export default function Page() {
           </svg>
           {"Pagina principală"}
         </a>
-        <p className={"mb-4 flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.2em] text-background/75"}>
+        {" "}<p className={"mb-4 flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.2em] text-background/75"}>
           <svg xmlns={"http://www.w3.org/2000/svg"} width={"24"} height={"24"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"} className={"lucide lucide-book-open h-4 w-4"}>
             <path d={"M12 7v14"}></path>
             <path d={"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"}></path>
@@ -28,7 +33,7 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
       <div>
         <div itemProp={"mainContentOfPage"}>
           <div data-id={"13112"}></div>
@@ -43,16 +48,16 @@ export default function Page() {
                           <div>
                             <div>
                               <section className={"team-profile-header"}>
-                                <img decoding={"async"} src={"https://www.proerudio.ro/wp-content/uploads/2026/09/maria-scaled.jpg"} alt={"Maria-Mirabela Chirculete"} title={"maria"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2026/09/maria-scaled.jpg 1962w, https://www.proerudio.ro/wp-content/uploads/2026/09/maria-230x300.jpg 230w, https://www.proerudio.ro/wp-content/uploads/2026/09/maria-785x1024.jpg 785w, https://www.proerudio.ro/wp-content/uploads/2026/09/maria-768x1002.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2026/09/maria-1177x1536.jpg 1177w, https://www.proerudio.ro/wp-content/uploads/2026/09/maria-1569x2048.jpg 1569w, https://www.proerudio.ro/wp-content/uploads/2026/09/maria-57x75.jpg 57w, https://www.proerudio.ro/wp-content/uploads/2026/09/maria-481x628.jpg 481w, https://www.proerudio.ro/wp-content/uploads/2026/09/maria-480x626.jpg 480w"} sizes={"180px"} />
+                                <img loading="lazy" decoding={"async"} src={"/media/e4413707060f70487a61.webp"} alt={"Maria-Mirabela Chirculete"} title={"maria"} srcSet={"/media/e4413707060f70487a61.webp 1962w, /media/ba7b9826c41020289579.webp 230w, /media/97e744d6e5b78a5e1601.webp 785w, /media/11b764a4fdd94e458ca4.webp 768w, /media/e2ba9c024d785bc1f2c8.webp 1177w, /media/cfa12a2fa903ccfff794.webp 1569w, /media/9ded9899fd3ae6cd9e60.webp 57w, /media/a6e1b8a63569c598af0f.webp 481w, /media/0b0077c1e09a3701efba.webp 480w"} sizes={"180px"} />
                                 <div>
                                   <h2>
                                     {"Maria-Mirabela Chirculete"}
                                   </h2>
-                                  <h6>
+                                  <p data-heading-style="h6">
                                     <span>
                                       {"PROFESOR DE LIMBA ENGLEZĂ ȘI LIMBA JAPONEZĂ"}
                                     </span>
-                                  </h6>
+                                  </p>
                                   <a href={"/echipa-pro-erudio/"}>
                                     {"← Înapoi la echipă"}
                                   </a>
@@ -77,12 +82,12 @@ export default function Page() {
                         <div>
                           <div>
                             <div>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentGraduationCapIcon}>
                                 {"Formare profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
-                                  {"Facultatea de Limbi și Literaturi Străine, Universitatea din București – Școală Doctorală de Limbi și Identități Culturale (Prezent)"}
+                                  {"Facultatea de Limbi și Literaturi Străine, Universitatea din București – Școala Doctorală de Limbi și Identități Culturale (Prezent)"}
                                 </li>
                                 <li>
                                   {"Facultatea de Limbi și Literaturi Străine, Universitatea din București – Master Studii Est-Asiatice (2022-2024)"}
@@ -104,12 +109,12 @@ export default function Page() {
                                   {"– nivel N2 (2024)"}
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentBriefcaseBusinessIcon}>
                                 {"Experiență profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
-                                  {"Profesor limba japoneză – workshop UniCO Intensiv (2024)"}
+                                  {"Profesor de limba japoneză – workshop UniCO Intensiv (2024)"}
                                 </li>
                                 <li>
                                   {"Practică Psihopedagogică – predare în limba engleză, Colegiul Național „Gheorghe Șincai” (2022; 2024)"}
@@ -124,9 +129,9 @@ export default function Page() {
                                   {"Traducere audiovizuală (filme de lung/scurt metraj) (2023)"}
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentGraduationCapIcon}>
                                 {"Participare la cursuri de dezvoltare profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   {"The 19th Annual Fischer International Conference for English Language Teachers, 4-5 septembrie 2026"}
@@ -168,9 +173,9 @@ export default function Page() {
                                   {"– Association of Japanese Language Teachers in Europe (AJE) (2023)"}
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentBookOpenIcon}>
                                 {"Alte activități"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   {"Voluntar – "}
@@ -183,7 +188,7 @@ export default function Page() {
                                   </em>
                                 </li>
                                 <li>
-                                  {"Voluntar – proiect extracurricular de realizare a materialor didactice pentru studenți și elevi (japoneză și engleză) – Universitatea din București (2020-2024)"}
+                                  {"Voluntar – proiect extracurricular de realizare a materialelor didactice pentru studenți și elevi (japoneză și engleză) – Universitatea din București (2020-2024)"}
                                 </li>
                                 <li>
                                   {"Asistent de ghid în Japonia (2023)."}

@@ -1,0 +1,551 @@
+[
+  {
+    "file": "src\\pages\\home\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\ioana-marin\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\adelina-gheorghe\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\maria-mirabela-chirculete\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\da-valoare-diplomelor-tale\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\curs-de-limba-engleza-join-us-for-english\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\modul-optional-de-pregatire-pentru-examenele-cambridge-english\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\parler-francais-cest-cool\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\storytime-copii-8-11-ani\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\english-through-songs-copii-9-12-ani\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\english-over-a-glass-of-lemonade-copii-13-18-ani\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\hola-spaniola\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\calatorie-in-pasi-de-dans\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\bring-a-friend-week\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\contact\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\cursuri-de-limba-spaniola-pentru-copii\\index.tsx",
+    "actions": [
+      {
+        "before": "că prima sau a doua limba",
+        "after": "ca primă sau a doua limbă",
+        "kind": "inline-boundary"
+      }
+    ]
+  },
+  {
+    "file": "src\\pages\\playday-la-pro-erudio\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\petreceri-halloween-2017\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\structura-anului-scolar-2024-2025\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\proiectul-arta\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\puppet-theatre-copii-4-6-ani\\index.tsx",
+    "actions": [
+      {
+        "before": "atențieișiemoției",
+        "after": "atenției și emoției",
+        "kind": "inline-boundary"
+      },
+      {
+        "before": "participalajocuri",
+        "after": "participa la jocuri",
+        "kind": "inline-boundary"
+      },
+      {
+        "before": "vizionasecvențe",
+        "after": "viziona secvențe",
+        "kind": "inline-boundary"
+      },
+      {
+        "before": "învățacântece",
+        "after": "învăța cântece",
+        "kind": "inline-boundary"
+      },
+      {
+        "before": "șiindividuale",
+        "after": "și individuale",
+        "kind": "inline-boundary"
+      },
+      {
+        "before": "deobservație",
+        "after": "de observație",
+        "kind": "inline-boundary"
+      }
+    ]
+  },
+  {
+    "file": "src\\pages\\dig-into-reading\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\cursuri-de-vara-in-limba-germana\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\adelinda-selaru\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\ana-maria-barbu\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\titica-iasmina\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\structura-anului-scolar-2021-2022\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\curs-pentru-dezvoltarea-inteligentei-emotionale-la-copii\\index.tsx",
+    "actions": [
+      {
+        "before": "spuneaDaniel",
+        "after": "spunea Daniel",
+        "kind": "inline-boundary"
+      },
+      {
+        "before": "social.Succesul",
+        "after": "social. Succesul",
+        "kind": "inline-boundary"
+      },
+      {
+        "kind": "obsolete-form-attribute"
+      },
+      {
+        "kind": "obsolete-form-attribute"
+      },
+      {
+        "kind": "obsolete-form-message"
+      }
+    ]
+  },
+  {
+    "file": "src\\pages\\curs-de-dezvoltare-personala-cu-psiholog-3\\index.tsx",
+    "actions": [
+      {
+        "kind": "obsolete-form-attribute"
+      },
+      {
+        "kind": "obsolete-form-attribute"
+      },
+      {
+        "kind": "obsolete-form-message"
+      }
+    ]
+  },
+  {
+    "file": "src\\pages\\anamaria-mihai\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\structura-anului-scolar-2015-2016\\index.tsx",
+    "actions": [
+      {
+        "kind": "empty-heading"
+      }
+    ]
+  },
+  {
+    "file": "src\\pages\\termeni-si-conditii-de-utilizare\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\speranta-atasiei-2\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\corina-gugulus\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\dilan-yalcin\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\fa-o-fapta-buna\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\curs-de-limba-engleza-join-us-in-englishland\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\curs-de-limba-engleza-pentru-tineri-head-for-toefl\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\cursuri-de-limba-germana-pentru-copii-si-adolescenti\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\storytime-copii-4-7-ani\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\summer-fun-with-my-favourite-teacher\\index.tsx",
+    "actions": [
+      {
+        "before": "programul de vară Summer Fun with My Favourite Teacher, ce se va desfășura",
+        "after": "programul de vară Summer Fun with My Favourite Teacher, care se va desfășura",
+        "kind": "inline-boundary"
+      },
+      {
+        "before": "Programul de Summer Fun va fi public în luna iunie.",
+        "after": "Programul Summer Fun va fi publicat în luna iunie.",
+        "kind": "inline-boundary"
+      }
+    ]
+  },
+  {
+    "file": "src\\pages\\english-summer-boost\\index.tsx",
+    "actions": [
+      {
+        "before": "Cursuri de vara de limba engleza Puppet Theatre In timp ce se joaca cu marioneta copilul devine un alt personaj si chiar un copil timid se poate exprima fara inhibitii cand vorbeste marioneta, nu el insusi. In plus, in lumea papusilor totul devine posibil,",
+        "after": "La cursul de vară de limba engleză Puppet Theatre, copilul intră în rolul unui personaj. Chiar și un copil timid se poate exprima fără inhibiții atunci când vorbește marioneta.",
+        "kind": "inline-boundary"
+      },
+      {
+        "before": "Storytime este mijlocul magic de transport cu ajutorul caruia putem sa ne deplasam in timp si spatiu si sa traim aventuri de neuitat. Limba engleza va fi doar mijlocul de comunicare pentru dezlegarea misterelor, iar noi vom invata prin joc la fiecare ora o alta poveste. (“The Princess and the Frog”; “Archie’s pet”; “What’s the matter, Tiger?”; “I’m very hungry!”; “Gerry the Giant”; “Puss in boots” etc).",
+        "after": "Storytime este un mijloc magic de a călători în timp și spațiu. La fiecare oră descoperim o altă poveste și folosim engleza pentru a dezlega mistere prin joc.",
+        "kind": "inline-boundary"
+      },
+      {
+        "before": "Cursuri de vară de limba engleza Head for Exams Cursuri pentru copii de 13 - 18 ani. Pregătire pentru examenele de limba engleză.",
+        "after": "Head for Exams este un curs de vară pentru copii și adolescenți de 13–18 ani care se pregătesc pentru examenele de limba engleză.",
+        "kind": "inline-boundary"
+      },
+      {
+        "before": "Cursuri de vară Summer School PERFECT FIT Engleză pentru copii de 6 - 11 ani În sfârșit, după o",
+        "after": "Summer School PERFECT FIT este un program de vară de engleză pentru copii de 6–11 ani.",
+        "kind": "inline-boundary"
+      }
+    ]
+  },
+  {
+    "file": "src\\pages\\apprendre-en-samusant\\index.tsx",
+    "actions": [
+      {
+        "kind": "empty-heading"
+      },
+      {
+        "before": "Cursuri de vara de limba engleza Puppet Theatre In timp ce se joaca cu marioneta copilul devine un alt personaj si chiar un copil timid se poate exprima fara inhibitii cand vorbeste marioneta, nu el insusi. In plus, in lumea papusilor totul devine posibil,",
+        "after": "La cursul de vară de limba engleză Puppet Theatre, copilul intră în rolul unui personaj. Chiar și un copil timid se poate exprima fără inhibiții atunci când vorbește marioneta.",
+        "kind": "inline-boundary"
+      },
+      {
+        "before": "Storytime este mijlocul magic de transport cu ajutorul caruia putem sa ne deplasam in timp si spatiu si sa traim aventuri de neuitat. Limba engleza va fi doar mijlocul de comunicare pentru dezlegarea misterelor, iar noi vom invata prin joc la fiecare ora o alta poveste. (“The Princess and the Frog”; “Archie’s pet”; “What’s the matter, Tiger?”; “I’m very hungry!”; “Gerry the Giant”; “Puss in boots” etc).",
+        "after": "Storytime este un mijloc magic de a călători în timp și spațiu. La fiecare oră descoperim o altă poveste și folosim engleza pentru a dezlega mistere prin joc.",
+        "kind": "inline-boundary"
+      },
+      {
+        "before": "Cursuri de vară de limba engleza Head for Exams Cursuri pentru copii de 13 - 18 ani. Pregătire pentru examenele de limba engleză.",
+        "after": "Head for Exams este un curs de vară pentru copii și adolescenți de 13–18 ani care se pregătesc pentru examenele de limba engleză.",
+        "kind": "inline-boundary"
+      },
+      {
+        "before": "Cursuri de vară Summer School PERFECT FIT Engleză pentru copii de 6 - 11 ani În sfârșit, după o",
+        "after": "Summer School PERFECT FIT este un program de vară de engleză pentru copii de 6–11 ani.",
+        "kind": "inline-boundary"
+      }
+    ]
+  },
+  {
+    "file": "src\\pages\\arts-and-crafts\\index.tsx",
+    "actions": [
+      {
+        "before": "Cursuri de vara de limba engleza Puppet Theatre In timp ce se joaca cu marioneta copilul devine un alt personaj si chiar un copil timid se poate exprima fara inhibitii cand vorbeste marioneta, nu el insusi. In plus, in lumea papusilor totul devine posibil,",
+        "after": "La cursul de vară de limba engleză Puppet Theatre, copilul intră în rolul unui personaj. Chiar și un copil timid se poate exprima fără inhibiții atunci când vorbește marioneta.",
+        "kind": "inline-boundary"
+      },
+      {
+        "before": "Storytime este mijlocul magic de transport cu ajutorul caruia putem sa ne deplasam in timp si spatiu si sa traim aventuri de neuitat. Limba engleza va fi doar mijlocul de comunicare pentru dezlegarea misterelor, iar noi vom invata prin joc la fiecare ora o alta poveste. (“The Princess and the Frog”; “Archie’s pet”; “What’s the matter, Tiger?”; “I’m very hungry!”; “Gerry the Giant”; “Puss in boots” etc).",
+        "after": "Storytime este un mijloc magic de a călători în timp și spațiu. La fiecare oră descoperim o altă poveste și folosim engleza pentru a dezlega mistere prin joc.",
+        "kind": "inline-boundary"
+      },
+      {
+        "before": "Cursuri de vară de limba engleza Head for Exams Cursuri pentru copii de 13 - 18 ani. Pregătire pentru examenele de limba engleză.",
+        "after": "Head for Exams este un curs de vară pentru copii și adolescenți de 13–18 ani care se pregătesc pentru examenele de limba engleză.",
+        "kind": "inline-boundary"
+      },
+      {
+        "before": "Cursuri de vară Summer School PERFECT FIT Engleză pentru copii de 6 - 11 ani În sfârșit, după o",
+        "after": "Summer School PERFECT FIT este un program de vară de engleză pentru copii de 6–11 ani.",
+        "kind": "inline-boundary"
+      }
+    ]
+  },
+  {
+    "file": "src\\pages\\halloween-party\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\playday-pro-erudio\\index.tsx",
+    "actions": [
+      {
+        "kind": "empty-heading"
+      },
+      {
+        "before": "Playday @ Pro Erudio ,",
+        "after": "Playday @ Pro Erudio,",
+        "kind": "inline-boundary"
+      }
+    ]
+  },
+  {
+    "file": "src\\pages\\expresii-din-limbi-straine-folosite-in-viata-de-zi-cu-zi\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\curs-in-limba-engleza-speak-up\\index.tsx",
+    "actions": [
+      {
+        "before": "Evaluarea va constă într-o proba filmată",
+        "after": "Evaluarea va consta într-o probă filmată",
+        "kind": "inline-boundary"
+      }
+    ]
+  },
+  {
+    "file": "src\\pages\\storytime-5-6-ani-galerie-foto\\index.tsx",
+    "actions": [
+      {
+        "before": "Storytime – seria 13-24 iulie (8 - 10 ani) Poveștile sunt o mare parte din viața noastră, fie că e vorba de",
+        "after": "Galerie foto de la Storytime, seria 13–24 iulie, pentru copii de 8–10 ani.",
+        "kind": "inline-boundary"
+      },
+      {
+        "before": "Curs de vară de limba engleză Storytime (6-8) ani Am citit, ascultat și vizionat povești în limba engleză, am interpretat",
+        "after": "La Storytime, copiii de 6–8 ani au citit, ascultat și vizionat povești în engleză.",
+        "kind": "inline-boundary"
+      }
+    ]
+  },
+  {
+    "file": "src\\pages\\halloween-party-2015\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\halloween-party-2016\\index.tsx",
+    "actions": [
+      {
+        "before": "Storytime – seria 13-24 iulie (8 - 10 ani) Poveștile sunt o mare parte din viața noastră, fie că e vorba de",
+        "after": "Galerie foto de la Storytime, seria 13–24 iulie, pentru copii de 8–10 ani.",
+        "kind": "inline-boundary"
+      },
+      {
+        "before": "Curs de vară de limba engleză Storytime (6-8) ani Am citit, ascultat și vizionat povești în limba engleză, am interpretat",
+        "after": "La Storytime, copiii de 6–8 ani au citit, ascultat și vizionat povești în engleză.",
+        "kind": "inline-boundary"
+      },
+      {
+        "before": "Curs de vară de limba engleză – Storytime (5 - 6 ani) Am fost un grup plin de energie și",
+        "after": "La Storytime, copiii de 5–6 ani au învățat engleza prin joc. Descoperă fotografiile de la curs.",
+        "kind": "inline-boundary"
+      }
+    ]
+  },
+  {
+    "file": "src\\pages\\structura-anului-scolar\\index.tsx",
+    "actions": [
+      {
+        "before": "esteBring a FriendWeek,adică",
+        "after": "este Bring a Friend Week, adică",
+        "kind": "inline-boundary"
+      }
+    ]
+  },
+  {
+    "file": "src\\pages\\cutiuta-magica\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\creioane-si-culori\\index.tsx",
+    "actions": [
+      {
+        "before": "imaginația.Vom",
+        "after": "imaginația. Vom",
+        "kind": "inline-boundary"
+      },
+      {
+        "before": "detalii,desenele",
+        "after": "detalii, desenele",
+        "kind": "inline-boundary"
+      },
+      {
+        "before": "abordat.Tot",
+        "after": "abordat. Tot",
+        "kind": "inline-boundary"
+      }
+    ]
+  },
+  {
+    "file": "src\\pages\\british-games-cursuri-intensive-de-vara\\index.tsx",
+    "actions": [
+      {
+        "before": "Cursuri de vara de limba engleza Puppet Theatre In timp ce se joaca cu marioneta copilul devine un alt personaj si chiar un copil timid se poate exprima fara inhibitii cand vorbeste marioneta, nu el insusi. In plus, in lumea papusilor totul devine posibil,",
+        "after": "La cursul de vară de limba engleză Puppet Theatre, copilul intră în rolul unui personaj. Chiar și un copil timid se poate exprima fără inhibiții atunci când vorbește marioneta.",
+        "kind": "inline-boundary"
+      },
+      {
+        "before": "Storytime este mijlocul magic de transport cu ajutorul caruia putem sa ne deplasam in timp si spatiu si sa traim aventuri de neuitat. Limba engleza va fi doar mijlocul de comunicare pentru dezlegarea misterelor, iar noi vom invata prin joc la fiecare ora o alta poveste. (“The Princess and the Frog”; “Archie’s pet”; “What’s the matter, Tiger?”; “I’m very hungry!”; “Gerry the Giant”; “Puss in boots” etc).",
+        "after": "Storytime este un mijloc magic de a călători în timp și spațiu. La fiecare oră descoperim o altă poveste și folosim engleza pentru a dezlega mistere prin joc.",
+        "kind": "inline-boundary"
+      },
+      {
+        "before": "Cursuri de vară de limba engleza Head for Exams Cursuri pentru copii de 13 - 18 ani. Pregătire pentru examenele de limba engleză.",
+        "after": "Head for Exams este un curs de vară pentru copii și adolescenți de 13–18 ani care se pregătesc pentru examenele de limba engleză.",
+        "kind": "inline-boundary"
+      },
+      {
+        "before": "Cursuri de vară Summer School PERFECT FIT Engleză pentru copii de 6 - 11 ani În sfârșit, după o",
+        "after": "Summer School PERFECT FIT este un program de vară de engleză pentru copii de 6–11 ani.",
+        "kind": "inline-boundary"
+      }
+    ]
+  },
+  {
+    "file": "src\\pages\\cursuri-de-vara-in-limba-engleza\\index.tsx",
+    "actions": [
+      {
+        "before": "rolurile.În timp ce",
+        "after": "rolurile. În timp ce",
+        "kind": "inline-boundary"
+      },
+      {
+        "before": "6 - 8ani",
+        "after": "6–8 ani",
+        "kind": "inline-boundary"
+      },
+      {
+        "before": "Storytime este mijlocul magic de transport cu ajutorul caruia putem sa ne deplasam in timp si spatiu si sa traim aventuri de neuitat. Limba engleza va fi doar mijlocul de comunicare pentru dezlegarea misterelor, iar noi vom invata prin joc la fiecare ora o alta poveste. (“The Princess and the Frog”; “Archie’s pet”; “What’s the matter, Tiger?”; “I’m very hungry!”; “Gerry the Giant”; “Puss in boots” etc).",
+        "after": "Storytime este un mijloc magic de a călători în timp și spațiu. La fiecare oră descoperim o altă poveste și folosim engleza pentru a dezlega mistere prin joc.",
+        "kind": "inline-boundary"
+      },
+      {
+        "before": "Cursuri de vară de limba engleza Head for Exams Cursuri pentru copii de 13 - 18 ani. Pregătire pentru examenele de limba engleză.",
+        "after": "Head for Exams este un curs de vară pentru copii și adolescenți de 13–18 ani care se pregătesc pentru examenele de limba engleză.",
+        "kind": "inline-boundary"
+      },
+      {
+        "before": "Cursuri de vară Summer School PERFECT FIT Engleză pentru copii de 6 - 11 ani În sfârșit, după o",
+        "after": "Summer School PERFECT FIT este un program de vară de engleză pentru copii de 6–11 ani.",
+        "kind": "inline-boundary"
+      }
+    ]
+  },
+  {
+    "file": "src\\pages\\ziua-certificatelor-cambridge\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\alexandru-lica\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\loreta-neculai\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\jocul-modul-perfect-de-a-pune-bazele-unei-educatii-solide\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\cursuri-de-limba-engleza-pentru-copii-de-12-19-ani\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\creioane-si-culori-10604\\index.tsx",
+    "actions": [
+      {
+        "before": "imaginația.Vom",
+        "after": "imaginația. Vom",
+        "kind": "inline-boundary"
+      },
+      {
+        "before": "detalii,desenele",
+        "after": "detalii, desenele",
+        "kind": "inline-boundary"
+      },
+      {
+        "before": "abordat.Tot",
+        "after": "abordat. Tot",
+        "kind": "inline-boundary"
+      }
+    ]
+  },
+  {
+    "file": "src\\pages\\cursuri-de-pregatire-pentru-examene\\index.tsx",
+    "actions": [
+      {
+        "before": "Testul TOEFL iBT® (Test of English as a Foreign Language – Internet Based Testing) se administrează prin intermediul Internetului și este o etapă importantă în călătoria ta către o universitate dintr-o țara în care se vorbește limba engleză.",
+        "after": "TOEFL iBT® evaluează competențele de limba engleză necesare în contexte academice.",
+        "kind": "inline-boundary"
+      }
+    ]
+  },
+  {
+    "file": "src\\pages\\structura-anului-scolar-2016-2017\\index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src\\pages\\niveluri-limba-engleza-a1-a2-b1-b2-c1-c2\\index.tsx",
+    "actions": []
+  }
+]

@@ -1,0 +1,36 @@
+﻿TAP version 13
+# Subtest: PHP returns JSON errors without confirming an unavailable submission
+    # Subtest: method and format return the advertised errors
+    ok 1 - method and format return the advertised errors
+      ---
+      duration_ms: 40.098
+      ...
+    # Subtest: missing retention returns 503 without creating a database
+    ok 2 - missing retention returns 503 without creating a database
+      ---
+      duration_ms: 219.6074
+      ...
+    # Subtest: missing directory returns a generic 503 without personal or filesystem data
+    ok 3 - missing directory returns a generic 503 without personal or filesystem data
+      ---
+      duration_ms: 137.8553
+      ...
+    # Subtest: HTTP uses its actual web root even if the CLI setting points elsewhere
+    ok 4 - HTTP uses its actual web root even if the CLI setting points elsewhere
+      ---
+      duration_ms: 141.4467
+      ...
+    1..4
+ok 1 - PHP returns JSON errors without confirming an unavailable submission
+  ---
+  duration_ms: 800.9968
+  ...
+1..1
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 958.4424

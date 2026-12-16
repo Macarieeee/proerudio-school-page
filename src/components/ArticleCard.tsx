@@ -1,6 +1,7 @@
 import { ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import { getPageImage } from "@/lib/page-images";
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
 import '@/styles/article-card.css';
 
 export type Article = {
@@ -19,7 +20,7 @@ export const ArticleCard = ({ article }: { article: Article }) => (
       <a href={article.href} target="_blank" rel="noopener noreferrer" aria-label={`Citește articolul: ${article.title}`} className="absolute inset-0 z-10 rounded-2xl focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-primary focus-visible:ring-offset-2" />
     )}
     <div className="article-card-media relative overflow-hidden">
-      <img src={getPageImage(article.href)} alt="" loading="lazy" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" />
+      <ResponsivePhoto variant="card" src={getPageImage(article.href)} alt="" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" />
       <span className="absolute left-4 top-4 rounded-full bg-primary px-3 py-1 text-xs font-semibold text-primary-foreground shadow-sm">{article.category}</span>
     </div>
     <div className="article-card-body flex flex-1 flex-col">

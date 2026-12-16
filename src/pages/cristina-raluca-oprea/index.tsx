@@ -1,11 +1,16 @@
-import teacherBanner from '@/assets/2.jpg';
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import teacherBanner640w from '@/assets/optimized/de65556dc03f9a-640w.webp';
+import teacherBanner1280w from '@/assets/optimized/de65556dc03f9a-1280w.webp';
+import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
+import { GraduationCap as ContentGraduationCapIcon, UsersRound as ContentUsersRoundIcon, BriefcaseBusiness as ContentBriefcaseBusinessIcon } from 'lucide-react';
+import teacherBanner from '@/assets/optimized/de65556dc03f9a-1920w.webp';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
+      <ResponsivePhoto variant="hero" srcSet={`${teacherBanner640w} 640w, ${teacherBanner1280w} 1280w, ${teacherBanner} 1920w`} sizes="100vw" src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -28,7 +33,7 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
       <div>
         <div itemProp={"mainContentOfPage"}>
           <div data-id={"13104"}></div>
@@ -43,12 +48,12 @@ export default function Page() {
                           <div>
                             <div>
                               <section className={"team-profile-header"}>
-                                <img decoding={"async"} alt={"Cristina Raluca Oprea"} title={"cristina-c"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2025/08/cristina-c.jpg 913w, https://www.proerudio.ro/wp-content/uploads/2025/08/cristina-c-247x300.jpg 247w, https://www.proerudio.ro/wp-content/uploads/2025/08/cristina-c-842x1024.jpg 842w, https://www.proerudio.ro/wp-content/uploads/2025/08/cristina-c-768x934.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2025/08/cristina-c-62x75.jpg 62w, https://www.proerudio.ro/wp-content/uploads/2025/08/cristina-c-517x628.jpg 517w, https://www.proerudio.ro/wp-content/uploads/2025/08/cristina-c-480x584.jpg 480w"} sizes={"180px"} src={"https://www.proerudio.ro/wp-content/uploads/2025/08/cristina-c.jpg"} />
+                                <img loading="lazy" decoding={"async"} alt={"Cristina Raluca Oprea"} srcSet={"/media/e03aab5d164e96beda62.webp 913w, /media/7d5cb83deb58fd1c22dc.webp 247w, /media/a398e146e87a98ccc6cd.webp 842w, /media/3d07a870b9567edc1777.webp 768w, /media/4cbb737b831845184025.webp 62w, /media/d9bc9dbc7bcd0bac9969.webp 517w, /media/e7504dc37f15bc03bf68.webp 480w"} sizes={"180px"} src={"/media/e03aab5d164e96beda62.webp"} />
                                 <div>
                                   <h2>
                                     {"Cristina Raluca Oprea"}
                                   </h2>
-                                  <h6>
+                                  <p data-heading-style="h6">
                                     <span>
                                       {" TRAINER DE LIMBA GERMANĂ/ENGLEZĂ"}
                                     </span>
@@ -56,7 +61,7 @@ export default function Page() {
                                     <span>
                                       {" ANTRENOR DE DANS"}
                                     </span>
-                                  </h6>
+                                  </p>
                                   <a href={"/echipa-pro-erudio/"}>
                                     {"← Înapoi la echipă"}
                                   </a>
@@ -81,40 +86,40 @@ export default function Page() {
                         <div>
                           <div>
                             <div>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentGraduationCapIcon}>
                                 {"Formare profesională"}
-                              </h3>
-                              <p>
+                              </ContentHeading>
+                              <ArticleIntroduction title={"Cristina Raluca Oprea"} label={"Profesorii Pro Erudio"} icon={ContentUsersRoundIcon}><p>
                                 {"Absolventă a Școlii Naționale de Antrenori București, Specializarea "}
                                 <strong>
                                   {"Dans Sportiv"}
                                 </strong>
-                              </p>
+                              </p></ArticleIntroduction>
                               <p>
-                                {"Licențiată în Economia Intreprinderii (program în limba germană), Academia de Studii Economice din București (SELS)"}
+                                {"Licențiată în Economia Întreprinderii (program în limba germană), Academia de Studii Economice din București (SELS)"}
                               </p>
                               <p>
                                 {"Absolventă a modulului psihopedagogic (nivel I), Academia de Studii Economice din București (DPPD)"}
                               </p>
                               <p>
-                                {"Atestat de Limba Germană, DSD II"}
+                                {"Atestat de limba germană, DSD II"}
                               </p>
                               <p>
-                                {"Atestat Profesional de Limbă Germană, recunoscut MedC"}
+                                {"Atestat profesional de limbă germană, recunoscut de MedC"}
                               </p>
                               <p>
-                                {"Absolventă a Colegiului National "}
+                                {"Absolventă a Colegiului Național "}
                                 <em>
                                   {"I. L. Caragiale"}
                                 </em>
-                                {", Bucuresti, profil real/matematică-informatică, Bilingv Germană"}
+                                {", București, profil real/matematică-informatică, bilingv germană"}
                               </p>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentBriefcaseBusinessIcon}>
                                 {"Experiență profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
-                                  {"Colaborare ca antrenor de dans (dans sportiv și social, latino și standard, dans modern și tradițional) pentru cursuri extracurriculare (opționale) la gradinițe și școli de stat din București prin Fundația "}
+                                  {"Colaborare ca antrenor de dans (dans sportiv și social, latino și standard, dans modern și tradițional) pentru cursuri extracurriculare (opționale) la grădinițe și școli de stat din București prin Fundația "}
                                   <em>
                                     {"Art Allegria"}
                                   </em>
@@ -127,9 +132,9 @@ export default function Page() {
                                   {"Profesor de limba germană și engleză pentru copii de nivel preșcolar și primar, cu experiență în sistemul de stat și privat."}
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentGraduationCapIcon}>
                                 {"Cursuri de dezvoltare profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   {"Conferința National Geographic Learning Day –"}
@@ -139,38 +144,38 @@ export default function Page() {
                                   <em>
                                     {"Cultivating SEL and Positivity in the Classroom – Empowering Educators for Students’ Success"}
                                   </em>
-                                  {", 25 noiembrie 2023, organizat de Unsican, Express Publishing si Active Learning"}
+                                  {", 25 noiembrie 2023, organizat de Unsican, Express Publishing și Active Learning"}
                                 </li>
                                 <li>
                                   <em>
                                     {"Cambridge Day"}
                                   </em>
-                                  {", 3 februarie 2024, eveniment organizat de Cambridge University Press and Assessment in colaborare cu Sitka"}
+                                  {", 3 februarie 2024, eveniment organizat de Cambridge University Press and Assessment în colaborare cu Sitka"}
                                 </li>
                                 <li>
                                   <em>
                                     {"A healthy mind in a healthy body – The importance of social emotional learning"}
                                   </em>
-                                  {", 23 mai 2024, organizat de Fischer Educational si National Geographic Learning"}
+                                  {", 23 mai 2024, organizat de Fischer Educational și National Geographic Learning"}
                                 </li>
                                 <li>
                                   {"Programul "}
                                   <em>
                                     {"All about Parenting"}
                                   </em>
-                                  {", sustinut de Urania Cremene, 2023"}
+                                  {", susținut de Urania Cremene, 2023"}
                                 </li>
                                 <li>
                                   {"Curs de "}
                                   <em>
-                                    {"American Smooth si American Rhythm"}
+                                    {"American Smooth și American Rhythm"}
                                   </em>
-                                  {", Fred Astaire Dance Studios Bucuresti, 2024"}
+                                  {", Fred Astaire Dance Studios București, 2024"}
                                 </li>
                                 <li>
                                   {"Curs de "}
                                   <em>
-                                    {"Tango Argentinian si Flamenco"}
+                                    {"Tango Argentinian și Flamenco"}
                                   </em>
                                   {", Dance Loft Victoriei, 2024"}
                                 </li>

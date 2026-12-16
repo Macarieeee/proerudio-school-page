@@ -1,3 +1,6 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { ArticleIntroduction, ContentHeading } from '@/components/ContentPresentation';
+import { BookOpen as ContentBookOpenIcon } from 'lucide-react';
 import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 
@@ -5,7 +8,7 @@ import ContentPageLayout from '@/components/ContentPageLayout';
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Cum-sa-i-cultiv-copilului-meu-dragul-de-lectura.jpg"} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={"/media/1b740a1545d7bb6c2767.webp"} srcSet={`${import.meta.env.BASE_URL}media/8aac2894637a898fe1ad.webp 640w, ${import.meta.env.BASE_URL}media/1b740a1545d7bb6c2767.webp 1200w`} sizes="100vw" alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/articole-pro-erudio/"}>
@@ -23,7 +26,7 @@ export default function Page() {
           {"Resurse Pro Erudio"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          {"Cum sa-i cultiv copilului meu dragul de lectura"}
+          {"Cum să-i cultiv copilului meu dragul de lectură"}
         </h1>
         <p className={"mt-6 flex items-center gap-2 text-sm text-background/80"}>
           <svg xmlns={"http://www.w3.org/2000/svg"} width={"24"} height={"24"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"} className={"lucide lucide-calendar-days h-4 w-4"}>
@@ -45,11 +48,11 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
       <section className={"mobile-page-intro"} aria-label={"Cum sa-i cultiv copilului meu dragul de lectura"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Cum-sa-i-cultiv-copilului-meu-dragul-de-lectura.jpg"} alt={"Cum sa-i cultiv copilului meu dragul de lectura"} decoding={"async"} />
+        <img loading="lazy" src={"/media/1b740a1545d7bb6c2767.webp"} alt={"Cum sa-i cultiv copilului meu dragul de lectura"} decoding={"async"} />
         <h1>
-          {"Cum sa-i cultiv copilului meu dragul de lectura"}
+          {"Cum să-i cultiv copilului meu dragul de lectură"}
         </h1>
       </section>
       <div>
@@ -66,7 +69,7 @@ export default function Page() {
                 <div>
                   <div>
                     <div>
-                      <img alt={""} decoding={"async"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/Cum-sa-i-cultiv-copilului-meu-dragul-de-lectura.jpg 1200w, https://www.proerudio.ro/wp-content/uploads/2016/01/Cum-sa-i-cultiv-copilului-meu-dragul-de-lectura-300x120.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2016/01/Cum-sa-i-cultiv-copilului-meu-dragul-de-lectura-768x307.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2016/01/Cum-sa-i-cultiv-copilului-meu-dragul-de-lectura-1024x410.jpg 1024w, https://www.proerudio.ro/wp-content/uploads/2016/01/Cum-sa-i-cultiv-copilului-meu-dragul-de-lectura-260x104.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2016/01/Cum-sa-i-cultiv-copilului-meu-dragul-de-lectura-50x20.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/Cum-sa-i-cultiv-copilului-meu-dragul-de-lectura-150x60.jpg 150w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Cum-sa-i-cultiv-copilului-meu-dragul-de-lectura.jpg"} className={"original-intro-image"} />
+                      <img loading="lazy" alt={""} decoding={"async"} srcSet={"/media/1b740a1545d7bb6c2767.webp 1200w, /media/cb1118b7d0dc25b5db23.webp 300w, /media/3a413cb882ecdcd39ecd.webp 768w, /media/5a29f6afc9f86b6eb35b.webp 1024w, /media/f686a22cef91687e400b.webp 260w, /media/8ae0a4041bf83ff9bace.webp 50w, /media/27009156ea10f3bcfea5.webp 150w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"/media/1b740a1545d7bb6c2767.webp"} className={"original-intro-image"} />
                     </div>
                   </div>
                 </div>
@@ -85,23 +88,19 @@ export default function Page() {
                           <div>
                             <div>
                               <div>
-                                <h2>
-                                  <span>
-                                    {"Cum să-i cultiv copilului meu dragul de lectură"}
-                                  </span>
-                                </h2>
+
                               </div>
                             </div>
                             <div>
                               <div>
-                                <div data-href={"http://www.proerudio.ro/cum-sa-i-cultiv-copilului-meu-dragul-de-lectura/"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"true"}></div>
+                                <div data-href={"/cum-sa-i-cultiv-copilului-meu-dragul-de-lectura/"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"true"}></div>
                               </div>
                             </div>
                             <div>
                               <div>
-                                <p>
+                                <ArticleIntroduction title={"Cum sa-i cultiv copilului meu dragul de lectura"} label={"Lectură și povești"} icon={ContentBookOpenIcon}><p>
                                   {"Școala s-a terminat, vara a sosit și ultimul lucru care ar trebui să te preocupe este ce citește copilul tău vara aceasta, corect?"}
-                                </p>
+                                </p></ArticleIntroduction>
                                 <p>
                                   <strong>
                                     {"Nimic mai greșit. "}
@@ -121,36 +120,36 @@ export default function Page() {
                               <div>
                                 <p>
                                   {"În timpul școlii cititul este obligatoriu, deci copilul este forțat să citească, de aceea lectura nu este poate cea mai plăcută activitate. Vara este momentul în care părinții pot interveni"}
-                                  {" pentru a sădi interesul copiilor pentru citit, dezvoltandu-le așa-numitul “citit de plăcere”."}
+                                  {" pentru a sădi interesul copiilor pentru citit, dezvoltându-le așa-numitul “citit de plăcere”."}
                                 </p>
                               </div>
                             </div>
                             <div>
                               <figure>
                                 <div>
-                                  <img decoding={"async"} alt={""} title={"reading"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/reading.jpg 1200w, https://www.proerudio.ro/wp-content/uploads/2016/01/reading-300x53.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2016/01/reading-768x136.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2016/01/reading-1024x181.jpg 1024w, https://www.proerudio.ro/wp-content/uploads/2016/01/reading-260x46.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2016/01/reading-50x9.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/reading-150x27.jpg 150w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/reading.jpg"} />
+                                  <img loading="lazy" decoding={"async"} alt={""} title={"reading"} srcSet={"/media/18c53fa7971813d6db7f.webp 1200w, /media/66db18fa0bed3b2ac493.webp 300w, /media/6d702835a4939d6fba27.webp 768w, /media/9c9d00e8f0ee62e1658a.webp 1024w, /media/48dd34bdea3c51aa3581.webp 260w, /media/2cf04f47d73e2459e3a1.webp 50w, /media/12de15272f84ea1cdab8.webp 150w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"/media/18c53fa7971813d6db7f.webp"} />
                                 </div>
                               </figure>
                             </div>
                             <div>
                               <div>
-                                <h4>
+                                <ContentHeading as="p" data-heading-style="h4" icon={ContentBookOpenIcon}>
                                   <strong>
                                     {"Iată câteva idei pentru a vă"}
                                     {" ajuta propriii copii să iubească lectura:"}
                                   </strong>
-                                </h4>
+                                </ContentHeading>
                                 <p>
                                   <span>
                                     {"1"}
                                   </span>
-                                  {"\nLăsați copiilor libertatea de a alege ce să citească. Nu interziceți revistele, benzile desenate sau alte lecturi “ușurele”, însă folosiți-le ca parghii pentru lecturi mai ample. Urmariți interesele copiilor dumneavoastra pentru a le putea sugera și alte lecturi de același tip. Internetul este în acest sens o resursă inepuizabilă de idei."}
+                                  {"\nLăsați copiilor libertatea de a alege ce să citească. Nu interziceți revistele, benzile desenate sau alte lecturi “ușurele”, însă folosiți-le ca pârghii pentru lecturi mai ample. Urmăriți interesele copiilor dumneavoastră pentru a le putea sugera și alte lecturi de același tip. Internetul este în acest sens o resursă inepuizabilă de idei."}
                                 </p>
                                 <p>
                                   <span>
                                     {"2"}
                                   </span>
-                                  {"\nDiscutați cu copilul dumneavoastra subiecte diferite și urmăriți-i reacțiile. Puteți citi simultan aceeași carte pentru a putea împărtăși impresii. Sugerați-i apoi să facă același lucru în cercul de prieteni."}
+                                  {"\nDiscutați cu copilul dumneavoastră subiecte diferite și urmăriți-i reacțiile. Puteți citi simultan aceeași carte pentru a putea împărtăși impresii. Sugerați-i apoi să facă același lucru în cercul de prieteni."}
                                 </p>
                                 <p>
                                   <span>
@@ -172,13 +171,13 @@ export default function Page() {
                                   <span>
                                     {"5"}
                                   </span>
-                                  {"\nEste foarte important să constientizati copilul că lectura este o activitate pe care o vom face toată viața. Modelul oferit de parinții care citesc este mai valoros decat orice îndemn. Arătați-i că este o activitate pe care o faceți cu plăcere."}
+                                  {"\nEste foarte important să-i arătați copilului că lectura este o activitate pe care o vom face toată viața. Modelul oferit de părinții care citesc este mai valoros decât orice îndemn. Arătați-i că este o activitate pe care o faceți cu plăcere."}
                                 </p>
                                 <p>
                                   <span>
                                     {"6"}
                                   </span>
-                                  {"\nFaceți o vizită la librărie sau la bibliotecă și permiteți copilului să își aleagă ce să citească. De asemenea, nu ezitați să formați o mică bibliotecă acasă. Copilul se simte foarte bine atunci poate reciti oricand cartea preferată, o poate recomanda sau chiar împrumuta prietenilor. Nu fortați copilul să citească o carte care nu-i face plăcere. Fiți flexibil și ascultați-i motivele. Faceți o altă propunere și argumentați-o, fiți un aliat în alegerile lui, altfel își va pierde interesul."}
+                                  {"\nFaceți o vizită la librărie sau la bibliotecă și permiteți copilului să își aleagă ce să citească. De asemenea, nu ezitați să formați o mică bibliotecă acasă. Copilul se simte foarte bine atunci când poate reciti oricând cartea preferată, o poate recomanda sau chiar împrumuta prietenilor. Nu forțați copilul să citească o carte care nu-i face plăcere. Fiți flexibili și ascultați-i motivele. Faceți o altă propunere și argumentați-o, fiți un aliat în alegerile lui, altfel își va pierde interesul."}
                                 </p>
                                 <p>
                                   <span>
@@ -188,7 +187,7 @@ export default function Page() {
                                   <a href={"/cursuri-de-limba-engleza-pentru-copii-si-adolescenti/"} target={"_blank"}>
                                     {"limba engleză"}
                                   </a>
-                                  {". Nu încercați să le explicați că este mai potrivit în limba romană, încurajați-i în pasiunea lor și recomandați-le cărți din ce în ce mai complexe. Activitatea cerebrală este mult mai intensă atunci cand informația se procesează într-o limbă străină, deci sunt dublu câștigați."}
+                                  {". Nu încercați să le explicați că este mai potrivit în limba română, încurajați-i în pasiunea lor și recomandați-le cărți din ce în ce mai complexe. Activitatea cerebrală este mult mai intensă atunci când informația se procesează într-o limbă străină, deci sunt dublu câștigați."}
                                 </p>
                               </div>
                             </div>
@@ -198,7 +197,7 @@ export default function Page() {
                               </div>
                               <p>
                                 {"Deci, da! Vacanța de vară este potrivită pentru limonade pe terasă, mers cu bicicleta și drumeții, dar și pentru lectură. Mențineți mintea copiilor activă în timpul verii și ajutați-i să și-o îmbogățească cu călătorii în istorie, pe meleaguri îndepărtate "}
-                                {"și în lumea fanteziei. Cultivați-le plăcerea de a citi în orice situații: la plajă, în timpul călătoriilor, într-un șezlong in curtea bunicilor, înainte de culcare etc. Cititul aduce copiilor numai beneficii!"}
+                                {"și în lumea fanteziei. Cultivați-le plăcerea de a citi în orice situații: la plajă, în timpul călătoriilor, într-un șezlong în curtea bunicilor, înainte de culcare etc. Cititul aduce copiilor numai beneficii!"}
                               </p>
                             </div>
                           </div>
@@ -225,7 +224,7 @@ export default function Page() {
                                 <div>
                                   <div className={"course-share"}>
                                     <span>
-                                      {"Share this..."}
+                                      {"Distribuie"}
                                     </span>
                                     <br />
                                     <ul className={"course-share-links"}>
@@ -300,8 +299,8 @@ export default function Page() {
                                               </g>
                                             </svg>
                                           </span>
-                                          <div title={"Linkedin"}>
-                                            {"Linkedin"}
+                                          <div title={"LinkedIn"}>
+                                            {"LinkedIn"}
                                           </div>
                                         </a>
                                       </li>
@@ -328,7 +327,8 @@ export default function Page() {
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2026-2027/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2026-2027/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar-2026-2027/")} />
             <h3>
               {"Structura anului școlar 2026-2027"}
             </h3>
@@ -337,9 +337,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2026-2027 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro Erudio"}
-            </p>
+            <p>{"Consultă structura anului școlar 2026–2027 la Pro Erudio: module, vacanțe, zile libere, teste de progres și evenimente."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -349,7 +347,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/copilul-asculta-doar-daca-tipi-mit-sau-realitate/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/copilul-asculta-doar-daca-tipi-mit-sau-realitate/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/copilul-asculta-doar-daca-tipi-mit-sau-realitate/")} />
             <h3>
               {"Copilul ascultă doar dacă țipi. Mit sau realitate?"}
             </h3>
@@ -358,9 +357,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"O tabăra este un mod ideal de a experimenta activități noi (inclusiv exersarea limbii engleze cu trainer nativ),de a se distra și a-și face prieteni noi."}
-            </p>
+            <p>{"Un articol despre momentele în care părinții ridică vocea și despre alternative pentru comunicarea cu copiii."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -369,8 +366,9 @@ export default function Page() {
             </span>
           </div>
         </a>
-        <a className={"related-content-card"} href={"/8-motive-sa-mi-trimit-copilul-in-tabara/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/8-motive-sa-mi-trimit-copilul-in-tabara/")}")`}}>
+        <a className={"related-content-card"} href={"/8-motive-sa-mi-trimit-copilul-tabara/"}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/8-motive-sa-mi-trimit-copilul-tabara/")} />
             <h3>
               {"8 motive să-mi trimit copilul în tabără"}
             </h3>
@@ -379,9 +377,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"O tabăra este un mod ideal de a experimenta activități noi (inclusiv exersarea limbii engleze cu trainer nativ),de a se distra și a-și face prieteni noi."}
-            </p>
+            <p>{"Descoperă cum activitățile de tabără le oferă copiilor ocazia să devină mai autonomi, să își facă prieteni și să încerce lucruri noi."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -391,7 +387,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar/")} />
             <h3>
               {"Structura anului școlar 2025-2026"}
             </h3>
@@ -400,9 +397,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2025-2026 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro Erudio"}
-            </p>
+            <p>{"Arhiva calendarului Pro Erudio pentru 2025–2026, cu module, vacanțe, zile libere și activități ale școlii."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -412,7 +407,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2024-2025/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2024-2025/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar-2024-2025/")} />
             <h3>
               {"Structura anului școlar 2024-2025"}
             </h3>
@@ -421,9 +417,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2024-2025 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro"}
-            </p>
+            <p>{"Consultă arhiva anului școlar 2024–2025 la Pro Erudio, cu perioadele de curs, vacanțele și activitățile planificate."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -433,7 +427,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2023-2024/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2023-2024/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar-2023-2024/")} />
             <h3>
               {"Structura anului școlar 2023-2024"}
             </h3>
@@ -442,9 +437,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2023-2024 și cele mai importante activități Structura anului școlar la Pro Erudio o urmează"}
-            </p>
+            <p>{"Arhivă pentru anul școlar 2023–2024 la Pro Erudio: perioade de curs, vacanțe, teste de progres și evenimente."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>

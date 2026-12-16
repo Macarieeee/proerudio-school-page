@@ -6,7 +6,7 @@ export default function ExpandableCardGrid({ children, className }: { children: 
   const id = useId();
   const cards = Children.toArray(children);
   return <>
-    <div id={id} className={className}>{expanded ? cards : cards.slice(0, 6)}</div>
+    <div id={id} className={className}>{cards.map((card, index) => <div key={index} hidden={!expanded && index >= 6}>{card}</div>)}</div>
     {!expanded && cards.length > 6 && <div className="card-grid-more"><Button type="button" variant="outline" aria-controls={id} aria-expanded={false} onClick={() => setExpanded(true)}>Vezi mai mult</Button></div>}
   </>;
 }

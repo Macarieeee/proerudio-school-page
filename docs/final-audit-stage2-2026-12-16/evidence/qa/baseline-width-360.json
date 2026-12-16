@@ -1,0 +1,720 @@
+{
+  "mode": "width-360",
+  "origin": "http://127.0.0.1:4173/",
+  "checked": 23,
+  "passed": 22,
+  "failed": 1,
+  "headingAudit": {
+    "status": "FAIL",
+    "count": 8
+  },
+  "artifact": {
+    "before": "33d1cacc6657f8973fb45503fa4d5c73871d159bdce96b676b277c1ae6ce52ac",
+    "after": "33d1cacc6657f8973fb45503fa4d5c73871d159bdce96b676b277c1ae6ce52ac",
+    "status": "PASS"
+  },
+  "results": [
+    {
+      "family": "home",
+      "route": "/",
+      "folder": "home",
+      "width": 360,
+      "javaScriptEnabled": true,
+      "status": "PASS",
+      "localRequests": 29,
+      "visibleH1": 1,
+      "documentWidth": 360,
+      "viewportWidth": 360,
+      "headingJumps": [
+        {
+          "from": {
+            "level": 1,
+            "text": "Cursuri de limba engleză pentru copii și adolescenți"
+          },
+          "to": {
+            "level": 3,
+            "text": "2011"
+          }
+        }
+      ],
+      "contentLength": 7265,
+      "lang": "ro",
+      "failedImages": [],
+      "axe": {
+        "passedRules": 26,
+        "incompleteRules": [
+          "aria-valid-attr-value",
+          "color-contrast"
+        ],
+        "violations": []
+      },
+      "attemptedExternal": [],
+      "findings": []
+    },
+    {
+      "family": "campArticle",
+      "route": "/8-motive-sa-mi-trimit-copilul-tabara/",
+      "folder": "8-motive-sa-mi-trimit-copilul-tabara",
+      "width": 360,
+      "javaScriptEnabled": true,
+      "status": "FAIL",
+      "localRequests": 24,
+      "visibleH1": 1,
+      "documentWidth": 360,
+      "viewportWidth": 360,
+      "headingJumps": [],
+      "contentLength": 4613,
+      "lang": "ro",
+      "failedImages": [],
+      "axe": {
+        "passedRules": 25,
+        "incompleteRules": [
+          "aria-valid-attr-value",
+          "color-contrast"
+        ],
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "nodes": [
+              [
+                ".opacity-80"
+              ],
+              [
+                ".bg-secondary"
+              ]
+            ]
+          }
+        ]
+      },
+      "attemptedExternal": [],
+      "findings": [
+        "axe color-contrast (2 nodes)"
+      ]
+    },
+    {
+      "family": "articleIndex",
+      "route": "/articole-pro-erudio/",
+      "folder": "articole-pro-erudio",
+      "width": 360,
+      "javaScriptEnabled": true,
+      "status": "PASS",
+      "localRequests": 22,
+      "visibleH1": 1,
+      "documentWidth": 360,
+      "viewportWidth": 360,
+      "headingJumps": [],
+      "contentLength": 1366,
+      "lang": "ro",
+      "failedImages": [],
+      "axe": {
+        "passedRules": 25,
+        "incompleteRules": [
+          "aria-valid-attr-value",
+          "color-contrast"
+        ],
+        "violations": []
+      },
+      "attemptedExternal": [],
+      "findings": []
+    },
+    {
+      "family": "historicalGallery",
+      "route": "/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/",
+      "folder": "atelierele-lui-mos-craciun-9-si-10-decembrie-2017",
+      "width": 360,
+      "javaScriptEnabled": true,
+      "status": "PASS",
+      "localRequests": 37,
+      "visibleH1": 1,
+      "documentWidth": 360,
+      "viewportWidth": 360,
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Atelierele lui Moș Crăciun (9 și 10 decembrie 2017)"
+          },
+          "to": {
+            "level": 4,
+            "text": "Mulțumim"
+          }
+        }
+      ],
+      "contentLength": 3519,
+      "lang": "ro",
+      "failedImages": [],
+      "axe": {
+        "passedRules": 25,
+        "incompleteRules": [
+          "aria-valid-attr-value",
+          "color-contrast"
+        ],
+        "violations": []
+      },
+      "attemptedExternal": [],
+      "findings": []
+    },
+    {
+      "family": "mockExam",
+      "route": "/cambridge-mock-tests/",
+      "folder": "cambridge-mock-tests",
+      "width": 360,
+      "javaScriptEnabled": true,
+      "status": "PASS",
+      "localRequests": 17,
+      "visibleH1": 1,
+      "documentWidth": 360,
+      "viewportWidth": 360,
+      "headingJumps": [],
+      "contentLength": 3278,
+      "lang": "ro",
+      "failedImages": [],
+      "axe": {
+        "passedRules": 25,
+        "incompleteRules": [
+          "aria-valid-attr-value",
+          "color-contrast"
+        ],
+        "violations": []
+      },
+      "attemptedExternal": [],
+      "findings": []
+    },
+    {
+      "family": "profile",
+      "route": "/cine-suntem/roxana-popescu/",
+      "folder": "roxana-popescu",
+      "width": 360,
+      "javaScriptEnabled": true,
+      "status": "PASS",
+      "localRequests": 18,
+      "visibleH1": 1,
+      "documentWidth": 360,
+      "viewportWidth": 360,
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Roxana Popescu"
+          },
+          "to": {
+            "level": 6,
+            "text": "PROFESOR DE LIMBA ENGLEZĂDIRECTOR OF STUDIES"
+          }
+        }
+      ],
+      "contentLength": 4949,
+      "lang": "ro",
+      "failedImages": [],
+      "axe": {
+        "passedRules": 25,
+        "incompleteRules": [
+          "aria-valid-attr-value",
+          "color-contrast"
+        ],
+        "violations": []
+      },
+      "attemptedExternal": [],
+      "findings": []
+    },
+    {
+      "family": "contact",
+      "route": "/contact/",
+      "folder": "contact",
+      "width": 360,
+      "javaScriptEnabled": true,
+      "status": "PASS",
+      "localRequests": 24,
+      "visibleH1": 1,
+      "documentWidth": 360,
+      "viewportWidth": 360,
+      "headingJumps": [],
+      "contentLength": 2452,
+      "lang": "ro",
+      "failedImages": [],
+      "axe": {
+        "passedRules": 28,
+        "incompleteRules": [
+          "aria-valid-attr-value",
+          "color-contrast"
+        ],
+        "violations": []
+      },
+      "attemptedExternal": [],
+      "findings": []
+    },
+    {
+      "family": "course",
+      "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+      "folder": "curs-de-limba-engleza-join-us-in-englishland",
+      "width": 360,
+      "javaScriptEnabled": true,
+      "status": "PASS",
+      "localRequests": 32,
+      "visibleH1": 1,
+      "documentWidth": 360,
+      "viewportWidth": 360,
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Materiale care aduc învățarea la viață"
+          },
+          "to": {
+            "level": 4,
+            "text": "Câteva imagini de la cursurile de limba engleză JOIN US IN ENGLISHLAND:"
+          }
+        }
+      ],
+      "contentLength": 4129,
+      "lang": "ro",
+      "failedImages": [],
+      "axe": {
+        "passedRules": 25,
+        "incompleteRules": [
+          "aria-valid-attr-value",
+          "color-contrast"
+        ],
+        "violations": []
+      },
+      "attemptedExternal": [],
+      "findings": []
+    },
+    {
+      "family": "directory",
+      "route": "/cursuri-de-limba-engleza-pentru-copii-si-adolescenti/",
+      "folder": "cursuri-de-limba-engleza-pentru-copii-si-adolescenti",
+      "width": 360,
+      "javaScriptEnabled": true,
+      "status": "PASS",
+      "localRequests": 19,
+      "visibleH1": 1,
+      "documentWidth": 360,
+      "viewportWidth": 360,
+      "headingJumps": [],
+      "contentLength": 6977,
+      "lang": "ro",
+      "failedImages": [],
+      "axe": {
+        "passedRules": 25,
+        "incompleteRules": [
+          "aria-valid-attr-value",
+          "color-contrast"
+        ],
+        "violations": []
+      },
+      "attemptedExternal": [],
+      "findings": []
+    },
+    {
+      "family": "summerDirectory",
+      "route": "/cursuri-de-vara/",
+      "folder": "cursuri-de-vara",
+      "width": 360,
+      "javaScriptEnabled": true,
+      "status": "PASS",
+      "localRequests": 17,
+      "visibleH1": 1,
+      "documentWidth": 360,
+      "viewportWidth": 360,
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Cursuri de vară Pro Erudio"
+          },
+          "to": {
+            "level": 4,
+            "text": "MAKE THE MOST OF YOUR SUMMER"
+          }
+        }
+      ],
+      "contentLength": 2247,
+      "lang": "ro",
+      "failedImages": [],
+      "axe": {
+        "passedRules": 25,
+        "incompleteRules": [
+          "aria-valid-attr-value",
+          "color-contrast"
+        ],
+        "violations": []
+      },
+      "attemptedExternal": [],
+      "findings": []
+    },
+    {
+      "family": "storytime",
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-4-7-ani/",
+      "folder": "storytime-copii-4-7-ani",
+      "width": 360,
+      "javaScriptEnabled": true,
+      "status": "PASS",
+      "localRequests": 25,
+      "visibleH1": 1,
+      "documentWidth": 360,
+      "viewportWidth": 360,
+      "headingJumps": [],
+      "contentLength": 2202,
+      "lang": "ro",
+      "failedImages": [],
+      "axe": {
+        "passedRules": 25,
+        "incompleteRules": [
+          "aria-valid-attr-value",
+          "color-contrast"
+        ],
+        "violations": []
+      },
+      "attemptedExternal": [],
+      "findings": []
+    },
+    {
+      "family": "legal",
+      "route": "/declaratie-de-consimtamant/",
+      "folder": "declaratie-de-consimtamant",
+      "width": 360,
+      "javaScriptEnabled": true,
+      "status": "PASS",
+      "localRequests": 17,
+      "visibleH1": 1,
+      "documentWidth": 360,
+      "viewportWidth": 360,
+      "headingJumps": [],
+      "contentLength": 1919,
+      "lang": "ro",
+      "failedImages": [],
+      "axe": {
+        "passedRules": 25,
+        "incompleteRules": [
+          "aria-valid-attr-value",
+          "color-contrast"
+        ],
+        "violations": []
+      },
+      "attemptedExternal": [],
+      "findings": []
+    },
+    {
+      "family": "team",
+      "route": "/echipa-pro-erudio/",
+      "folder": "echipa-pro-erudio",
+      "width": 360,
+      "javaScriptEnabled": true,
+      "status": "PASS",
+      "localRequests": 17,
+      "visibleH1": 1,
+      "documentWidth": 360,
+      "viewportWidth": 360,
+      "headingJumps": [],
+      "contentLength": 7438,
+      "lang": "ro",
+      "failedImages": [],
+      "axe": {
+        "passedRules": 26,
+        "incompleteRules": [
+          "aria-valid-attr-value",
+          "color-contrast"
+        ],
+        "violations": []
+      },
+      "attemptedExternal": [],
+      "findings": []
+    },
+    {
+      "family": "courseComparison",
+      "route": "/english-summer-courses/",
+      "folder": "english-summer-courses",
+      "width": 360,
+      "javaScriptEnabled": true,
+      "status": "PASS",
+      "localRequests": 29,
+      "visibleH1": 1,
+      "documentWidth": 360,
+      "viewportWidth": 360,
+      "headingJumps": [
+        {
+          "from": {
+            "level": 1,
+            "text": "English Summer Courses"
+          },
+          "to": {
+            "level": 3,
+            "text": "Disponibil la sediu și online!"
+          }
+        }
+      ],
+      "contentLength": 5150,
+      "lang": "ro",
+      "failedImages": [],
+      "axe": {
+        "passedRules": 29,
+        "incompleteRules": [
+          "aria-valid-attr-value",
+          "color-contrast"
+        ],
+        "violations": []
+      },
+      "attemptedExternal": [],
+      "findings": []
+    },
+    {
+      "family": "eventIndex",
+      "route": "/evenimente/",
+      "folder": "evenimente",
+      "width": 360,
+      "javaScriptEnabled": true,
+      "status": "PASS",
+      "localRequests": 21,
+      "visibleH1": 1,
+      "documentWidth": 360,
+      "viewportWidth": 360,
+      "headingJumps": [
+        {
+          "from": {
+            "level": 1,
+            "text": "Evenimente"
+          },
+          "to": {
+            "level": 3,
+            "text": "Atelierul lui Moș Crăciun"
+          }
+        }
+      ],
+      "contentLength": 1055,
+      "lang": "ro",
+      "failedImages": [],
+      "axe": {
+        "passedRules": 25,
+        "incompleteRules": [
+          "aria-valid-attr-value",
+          "color-contrast"
+        ],
+        "violations": []
+      },
+      "attemptedExternal": [],
+      "findings": []
+    },
+    {
+      "family": "exam",
+      "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+      "folder": "examen-cambridge-english-de-ce-sa-il-sustii",
+      "width": 360,
+      "javaScriptEnabled": true,
+      "status": "PASS",
+      "localRequests": 22,
+      "visibleH1": 1,
+      "documentWidth": 360,
+      "viewportWidth": 360,
+      "headingJumps": [],
+      "contentLength": 9214,
+      "lang": "ro",
+      "failedImages": [],
+      "axe": {
+        "passedRules": 28,
+        "incompleteRules": [
+          "aria-prohibited-attr",
+          "aria-valid-attr-value",
+          "color-contrast"
+        ],
+        "violations": []
+      },
+      "attemptedExternal": [],
+      "findings": []
+    },
+    {
+      "family": "galleryIndex",
+      "route": "/file-de-poveste/",
+      "folder": "galerii-foto",
+      "width": 360,
+      "javaScriptEnabled": true,
+      "status": "PASS",
+      "localRequests": 27,
+      "visibleH1": 1,
+      "documentWidth": 360,
+      "viewportWidth": 360,
+      "headingJumps": [],
+      "contentLength": 3537,
+      "lang": "ro",
+      "failedImages": [],
+      "axe": {
+        "passedRules": 25,
+        "incompleteRules": [
+          "aria-valid-attr-value",
+          "color-contrast"
+        ],
+        "violations": []
+      },
+      "attemptedExternal": [],
+      "findings": []
+    },
+    {
+      "family": "summerForm",
+      "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+      "folder": "inscriere-cursuri-pentru-copii-si-adolescenti",
+      "width": 360,
+      "javaScriptEnabled": true,
+      "status": "PASS",
+      "localRequests": 23,
+      "visibleH1": 1,
+      "documentWidth": 360,
+      "viewportWidth": 360,
+      "headingJumps": [],
+      "contentLength": 2361,
+      "lang": "ro",
+      "failedImages": [],
+      "axe": {
+        "passedRules": 29,
+        "incompleteRules": [
+          "aria-valid-attr-value",
+          "color-contrast"
+        ],
+        "violations": []
+      },
+      "attemptedExternal": [],
+      "findings": []
+    },
+    {
+      "family": "annualForm",
+      "route": "/inscriere-cursuri-pro-erudio/",
+      "folder": "inscriere-cursuri-pro-erudio",
+      "width": 360,
+      "javaScriptEnabled": true,
+      "status": "PASS",
+      "localRequests": 20,
+      "visibleH1": 1,
+      "documentWidth": 360,
+      "viewportWidth": 360,
+      "headingJumps": [
+        {
+          "from": {
+            "level": 1,
+            "text": "Înscriere cursuri Pro Erudio"
+          },
+          "to": {
+            "level": 3,
+            "text": "Înscriere la cursuri"
+          }
+        }
+      ],
+      "contentLength": 3205,
+      "lang": "ro",
+      "failedImages": [],
+      "axe": {
+        "passedRules": 29,
+        "incompleteRules": [
+          "aria-valid-attr-value",
+          "color-contrast"
+        ],
+        "violations": []
+      },
+      "attemptedExternal": [],
+      "findings": []
+    },
+    {
+      "family": "article",
+      "route": "/niveluri-limba-engleza-a1-a2-b1-b2-c1-c2/",
+      "folder": "niveluri-limba-engleza-a1-a2-b1-b2-c1-c2",
+      "width": 360,
+      "javaScriptEnabled": true,
+      "status": "PASS",
+      "localRequests": 17,
+      "visibleH1": 1,
+      "documentWidth": 360,
+      "viewportWidth": 360,
+      "headingJumps": [],
+      "contentLength": 9845,
+      "lang": "ro",
+      "failedImages": [],
+      "axe": {
+        "passedRules": 28,
+        "incompleteRules": [
+          "aria-valid-attr-value",
+          "color-contrast"
+        ],
+        "violations": []
+      },
+      "attemptedExternal": [],
+      "findings": []
+    },
+    {
+      "family": "scheduling",
+      "route": "/structura-anului-scolar-2026-2027/",
+      "folder": "structura-anului-scolar-2026-2027",
+      "width": 360,
+      "javaScriptEnabled": true,
+      "status": "PASS",
+      "localRequests": 22,
+      "visibleH1": 1,
+      "documentWidth": 360,
+      "viewportWidth": 360,
+      "headingJumps": [],
+      "contentLength": 5583,
+      "lang": "ro",
+      "failedImages": [],
+      "axe": {
+        "passedRules": 25,
+        "incompleteRules": [
+          "aria-valid-attr-value",
+          "color-contrast"
+        ],
+        "violations": []
+      },
+      "attemptedExternal": [],
+      "findings": []
+    },
+    {
+      "family": "placement",
+      "route": "/test-de-plasare/",
+      "folder": "test-de-plasare",
+      "width": 360,
+      "javaScriptEnabled": true,
+      "status": "PASS",
+      "localRequests": 18,
+      "visibleH1": 1,
+      "documentWidth": 360,
+      "viewportWidth": 360,
+      "headingJumps": [],
+      "contentLength": 1123,
+      "lang": "ro",
+      "failedImages": [],
+      "axe": {
+        "passedRules": 25,
+        "incompleteRules": [
+          "aria-valid-attr-value",
+          "color-contrast"
+        ],
+        "violations": []
+      },
+      "attemptedExternal": [],
+      "findings": []
+    },
+    {
+      "family": "event",
+      "route": "/ziua-certificatelor-cambridge/",
+      "folder": "ziua-certificatelor-cambridge",
+      "width": 360,
+      "javaScriptEnabled": true,
+      "status": "PASS",
+      "localRequests": 20,
+      "visibleH1": 1,
+      "documentWidth": 360,
+      "viewportWidth": 360,
+      "headingJumps": [],
+      "contentLength": 3395,
+      "lang": "ro",
+      "failedImages": [],
+      "axe": {
+        "passedRules": 25,
+        "incompleteRules": [
+          "aria-valid-attr-value",
+          "color-contrast"
+        ],
+        "violations": []
+      },
+      "attemptedExternal": [],
+      "findings": []
+    }
+  ]
+}

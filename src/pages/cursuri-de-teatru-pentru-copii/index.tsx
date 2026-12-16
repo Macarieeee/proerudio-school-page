@@ -1,5 +1,9 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import ConsentEmbed from '@/components/ConsentEmbed';
+import { getPageImage as getContentPageImage } from '@/lib/page-images';
+import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
+import { UsersRound as ContentUsersRoundIcon, Theater as ContentTheaterIcon, Info as ContentInfoIcon } from 'lucide-react';
 import CourseComparison from '@/components/CourseComparison';
-import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 import image0 from "@/assets/about-classroom.jpg";
@@ -7,7 +11,7 @@ import image0 from "@/assets/about-classroom.jpg";
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-dezvoltare-personala-copii-Cursuri-de-teatru-pentru-copii.jpg"} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={"/media/f4a1a42f2c134362d045.webp"} srcSet={`${import.meta.env.BASE_URL}media/e7af4ea2076ae879f8b1.webp 640w, ${import.meta.env.BASE_URL}media/f4a1a42f2c134362d045.webp 870w`} sizes="100vw" alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -30,9 +34,9 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
-      <section className={"mobile-page-intro"} aria-label={"Cursuri de teatru pentru copii – Cursuri actorie Pro Erudio"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-dezvoltare-personala-copii-Cursuri-de-teatru-pentru-copii.jpg"} alt={"Cursuri de teatru pentru copii – Cursuri actorie Pro Erudio"} decoding={"async"} />
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-purple">
+<aside role="note" className="mb-6 rounded-xl border p-4">Arhivă: informațiile de mai jos descriu o ofertă anterioară și nu confirmă disponibilitatea actuală.</aside>
+      <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"Cursuri de teatru pentru copii – Cursuri actorie Pro Erudio"}>
         <h1>
           {"Cursuri de teatru pentru copii – Cursuri actorie Pro Erudio"}
         </h1>
@@ -51,18 +55,18 @@ export default function Page() {
                           <div>
                             <figure className={"original-intro-image"}>
                               <div>
-                                <img decoding={"async"} alt={"Teatru pentru copii - Cursuri actorie Pro Erudio"} title={"Cursuri-de-dezvoltare-personala-copii-Cursuri-de-teatru-pentru-copii"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-dezvoltare-personala-copii-Cursuri-de-teatru-pentru-copii.jpg 870w, https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-dezvoltare-personala-copii-Cursuri-de-teatru-pentru-copii-300x157.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-dezvoltare-personala-copii-Cursuri-de-teatru-pentru-copii-768x401.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-dezvoltare-personala-copii-Cursuri-de-teatru-pentru-copii-260x136.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-dezvoltare-personala-copii-Cursuri-de-teatru-pentru-copii-50x26.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-dezvoltare-personala-copii-Cursuri-de-teatru-pentru-copii-144x75.jpg 144w"} sizes={"(max-width:767px) 480px, (max-width:870px) 100vw, 870px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-dezvoltare-personala-copii-Cursuri-de-teatru-pentru-copii.jpg"} />
+                                <img loading="lazy" decoding={"async"} alt={"Teatru pentru copii - Cursuri actorie Pro Erudio"} title={"Cursuri-de-dezvoltare-personala-copii-Cursuri-de-teatru-pentru-copii"} srcSet={"/media/f4a1a42f2c134362d045.webp 870w, /media/9fbeece0e0d14220fc87.webp 300w, /media/71af83275e5521039bc2.webp 768w, /media/ece05c4c529d2b85f7ed.webp 260w, /media/0f8875cfd88dcfdb926c.webp 50w, /media/df13a7738aa40f6c2bab.webp 144w"} sizes={"(max-width:767px) 480px, (max-width:870px) 100vw, 870px"} src={"/media/f4a1a42f2c134362d045.webp"} />
                               </div>
                             </figure>
                           </div>
                           <div>
                             <div>
-                              <h2>
+                              <ContentHeading as="h2" icon={ContentUsersRoundIcon}>
                                 <span>
                                   {"Cursuri de teatru"}
                                 </span>
                                 {" pentru copii – Cursuri Pro Erudio"}
-                              </h2>
+                              </ContentHeading>
                             </div>
                           </div>
                           <div>
@@ -76,22 +80,22 @@ export default function Page() {
                                 <div>
                                   <div>
                                     <div>
-                                      <h5>
+                                      <ContentHeading as="h3" data-heading-style="h5" icon={ContentTheaterIcon}>
                                         {"Cursuri de dezvoltare personală prin teatru (copii de 4 - 9 ani)"}
-                                      </h5>
+                                      </ContentHeading>
                                       <div data-wow-delay={"0ms"} data-wow-iteration={"1"}>
-                                        <h2>
+                                        <ContentHeading as="h2" icon={ContentUsersRoundIcon}>
                                           <span>
                                             {"Cursuri de teatru pentru copii – prezentare generală"}
                                           </span>
-                                        </h2>
+                                        </ContentHeading>
                                       </div>
                                       <div>
                                         <div>
-                                          <p>
+                                          <ArticleIntroduction title={"Cursuri de teatru pentru copii – Cursuri actorie Pro Erudio"} label={"Teatru și expresivitate"} icon={ContentTheaterIcon}><p>
                                             {"Jocurile teatrale și interpretarea unui rol, fie el într-o piesă clasică sau în teatrul de improvizație, sunt importante în educația noastră deoarece ne învață"}
                                             {" cum să găsim soluții la probleme, ne ajută să ne integrăm mai ușor într-un colectiv, să ne dezvoltăm gândirea critică, să devenim mai empatici, să depășim teama de a vorbi în public, într-un cuvânt: să ne bucurăm mai mult de viață."}
-                                          </p>
+                                          </p></ArticleIntroduction>
                                           <p>
                                             {"La cursul de teatru vom gusta puțin din toate. Exercițiile de respirație și dicție ne vor ajuta să fim mai siguri pe discursul nostru în public. Cele de teatru de improvizație ne vor învăța că fiecare dintre noi poate fi spontan și creativ și astfel ne vom descurca și în situațiile reale de viață"}
                                             {" cu mult mai mult curaj."}
@@ -113,15 +117,15 @@ export default function Page() {
                                 {"Pantomima ne va aduce în armonie cu corpul nostru. Jocurile teatrale ne vor aduce zâmbetul pe buze, ne vor învăța toleranța la frustrare, corectitudinea, cooperarea cu cel de lângă noi."}
                               </p>
                               <p>
-                                {"Astfel, la finalul cursurilor, sperăm să ne regasim mai atenți decât am început, cu poftă de viață"}
+                                {"Astfel, la finalul cursurilor, sperăm să ne regăsim mai atenți decât am început, cu poftă de viață"}
                                 {" și dornici să"}
                                 {" învățăm cât mai multe despre noi și de acum înainte."}
                               </p>
-                              <h2>
+                              <ContentHeading as="h2" icon={ContentUsersRoundIcon}>
                                 <span>
                                   {"Cursuri de teatru pentru copii – obiective"}
                                 </span>
-                              </h2>
+                              </ContentHeading>
                               <div>
                                 <div>
                                   <p>
@@ -130,26 +134,26 @@ export default function Page() {
                                     <br />
                                     {"\n– dezvoltarea abilităților de a vorbi în public, de a-și stăpâni emoțiile, de a-și cunoaște mai bine limitele, de a improviza etc;"}
                                     <br />
-                                    {"\n– dezvoltarea aptitudiniilor esențiale în viața de zi cu zi prin exersarea atenției, concentrării, imaginației, creativității, spontaneității, umorului și a altor aptitudini necesare comunicării și interacționarii cu oamenii și mediul înconjurător;"}
+                                    {"\n– dezvoltarea aptitudinilor esențiale în viața de zi cu zi prin exersarea atenției, concentrării, imaginației, creativității, spontaneității, umorului și a altor aptitudini necesare comunicării și interacționării cu oamenii și mediul înconjurător;"}
                                     <br />
                                     {"\n– exersarea dicției, ritmului vorbirii, atenției și respirației;"}
                                     <br />
                                     {"\n– dezvoltarea flexibilității și expresivității corporale;"}
                                   </p>
-                                  <h5></h5>
+
                                 </div>
                               </div>
                               <div>
                                 <div>
-                                  <h5>
+                                  <ContentHeading as="h3" data-heading-style="h5" icon={ContentUsersRoundIcon}>
                                     {"Vă propunem "}
                                     <strong>
                                       {"două variante de cursuri de teatru pentru copii"}
                                     </strong>
                                     {":"}
-                                  </h5>
+                                  </ContentHeading>
                                   <p>
-                                    {"1) unul structurat pe doua module: "}
+                                    {"1) unul structurat pe două module: "}
                                     <strong>
                                       {"Jocuri și improvizație"}
                                     </strong>
@@ -159,15 +163,15 @@ export default function Page() {
                                     </strong>
                                     {" pentru copii până la vârsta de 9 ani."}
                                   </p>
-                                  <h4></h4>
+
                                 </div>
                               </div>
                               <div data-wow-delay={"0ms"} data-wow-iteration={"1"}>
-                                <h2>
+                                <ContentHeading as="h2" icon={ContentUsersRoundIcon}>
                                   <span>
                                     {"Cursuri de teatru pentru copii – descrierea cursului:"}
                                   </span>
-                                </h2>
+                                </ContentHeading>
                               </div>
                               <div>
                                 <div>
@@ -175,15 +179,15 @@ export default function Page() {
                                     {"Primul modul își propune să familiarizeze copiii cu lumea teatrului. Ei vor învăța jocuri clasice de încălzire a oricărui actor profesionist, dar se vor bucura și de jocurile specifice vârstei lor, reinterpretate teatral. Își vor exersa atenția, memoria, dicția, expresivitatea corporală, spiritul de echipă, își vor consuma energia în mod creativ și constructiv. În cadrul celui de-al doilea vom încerca să punem în practică ceea ce am învățat în modulul anterior și să realizăm o reinterpretare teatrală a unei povești englezești."}
                                   </p>
                                   <p>
-                                    {"Click "}
+
                                     <a href={"https://www.facebook.com/media/set/?set=a.635379973230181.1073741864.114304442004406&type=3"} target={"_blank"} rel={"noopener noreferrer"}>
-                                      {"aici"}
+                                      {"Vezi galeria foto"}
                                     </a>
-                                    {" pentru Galeria foto."}
+                                    {"."}
                                   </p>
                                 </div>
                               </div>
-                              <h4></h4>
+
                             </div>
                           </div>
                           <div>
@@ -192,9 +196,9 @@ export default function Page() {
                                 <div>
                                   <div>
                                     <div>
-                                      <h4>
+                                      <ContentHeading as="h3" data-heading-style="h4" icon={ContentInfoIcon}>
                                         {"Detalii organizatorice:"}
-                                      </h4>
+                                      </ContentHeading>
                                     </div>
                                   </div>
                                   <div>
@@ -213,325 +217,161 @@ export default function Page() {
                             <div>
                               <div>
                                 <div>
-                                  <CourseComparison labels={["4-8 ani","6-9 ani","9-15 ani"]}>
-<CourseDetailsCard>
-                                    <div className={"course-details-header"}>
-                                      <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
-                                        <img decoding={"async"} alt={"Teatru pentru copii"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/teatru-brut.jpg"} />
-                                      </div>
-                                      <h2>
-                                        {"SĂ PĂȘIM PE SCENĂ!"}
-                                      </h2>
-                                      <div className={"course-price"}>
-                                        <sup>
-                                          {"Lei"}
-                                        </sup>
-                                        <span>
-                                          {"600"}
-                                        </span>
-                                        <sup>
-                                          {"Modul"}
-                                        </sup>
-                                      </div>
-                                      <hr />
-                                      <p>
-                                        <big>
-                                          {"CURSURI DE TEATRU PENTRU COPII"}
-                                        </big>
-                                      </p>
-                                    </div>
-                                    <div className={"course-details-facts"}>
+                                  <CourseComparison labels={["4-8 ani","6-9 ani","9-15 ani"]}
+  image={getContentPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-teatru-pentru-copii/")}
+  commonNotes={<>
                                       <span>
-                                        <p></p>
-                                        <ul>
-                                          <li className={"course-fact"}>
-                                            <span className={"course-fact-icon"}>
+
+
+                                        <p>
+                                          {"Cursul se ține în limba română."}
+                                          <br />
+                                          {"\nLa cursurile structurate pe module nu se aplică reduceri."}
+                                        </p>
+                                      </span>
+                                    </>}
+  offers={[
+    { name: "SĂ PĂȘIM PE SCENĂ!", category: "CURSURI DE TEATRU PENTRU COPII", price: {"amount":"600","currency":"Lei","unit":"modul"},
+      facts: [
+        { key: "durata modul", label: <>
+                                              {"Durată modul: "}
+                                            </>, value: <>{"10 ședințe"}</>, icon: <>
                                               <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
                                                 <rect x={"3"} y={"5"} width={"18"} height={"16"} rx={"3"}></rect>
                                                 <path d={"M7 3v4m10-4v4M3 11h18"}></path>
                                               </svg>
-                                            </span>
-                                            <strong>
-                                              {"Durată modul: "}
-                                            </strong>
-                                            {"10 ședințe"}
-                                          </li>
-
-                                          <li className={"course-fact"}>
-                                            <span className={"course-fact-icon"}>
-                                              <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
-                                                <circle cx={"12"} cy={"12"} r={"9"}></circle>
-                                                <path d={"M12 7v5l3 2"}></path>
-                                              </svg>
-                                            </span>
-                                            <strong>
+                                            </> },
+        { key: "durata unui curs", label: <>
                                               {"Durata unui curs: "}
-                                            </strong>
-                                            {"60 de minute"}
-                                          </li>
-
-                                          <li className={"course-fact"}>
-                                            <span className={"course-fact-icon"}>
+                                            </>, value: <>{"60 de minute"}</>, icon: <>
                                               <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
                                                 <circle cx={"12"} cy={"12"} r={"9"}></circle>
                                                 <path d={"M12 7v5l3 2"}></path>
                                               </svg>
-                                            </span>
-                                            <strong>
+                                            </> },
+        { key: "orar", label: <>
                                               {"Orar: "}
-                                            </strong>
-                                            {"luni/miercuri, după ora 17.00."}
-                                          </li>
-
-                                          <li className={"course-fact"}>
-                                            <span className={"course-fact-icon"}>
+                                            </>, value: <>{"luni/miercuri, după ora 17.00."}</>, icon: <>
                                               <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
-                                                <circle cx={"9"} cy={"8"} r={"3"}></circle>
-                                                <path d={"M3 21v-3a6 6 0 0 1 12 0v3m1-16a3 3 0 0 1 0 6m3 10v-3a6 6 0 0 0-2-4"}></path>
+                                                <circle cx={"12"} cy={"12"} r={"9"}></circle>
+                                                <path d={"M12 7v5l3 2"}></path>
                                               </svg>
-                                            </span>
-                                            <strong>
+                                            </> },
+        { key: "participanti / grupa", label: <>
                                               {"Participanți / grupă: "}
-                                            </strong>
-                                            {"6 – 10 copii"}
-                                          </li>
-
-                                          <li className={"course-fact"}>
-                                            <span className={"course-fact-icon"}>
+                                            </>, value: <>{"6 – 10 copii"}</>, icon: <>
                                               <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
                                                 <circle cx={"9"} cy={"8"} r={"3"}></circle>
                                                 <path d={"M3 21v-3a6 6 0 0 1 12 0v3m1-16a3 3 0 0 1 0 6m3 10v-3a6 6 0 0 0-2-4"}></path>
                                               </svg>
-                                            </span>
-                                            <strong>
+                                            </> },
+        { key: "varsta", label: <>
                                               {"Vârstă: "}
-                                            </strong>
-                                            {"4 - 8 ani"}
-                                          </li>
-                                        </ul>
-                                        <p>
-                                          {"Cursul se ține în limba română."}
-                                          <br />
-                                          {"\nLa cursurile structurate pe module nu se aplică reduceri."}
-                                        </p>
-                                      </span>
-                                    </div>
-                                    <div className={"course-details-footer"}>
+                                            </>, value: <>{"4 - 8 ani"}</>, icon: <>
+                                              <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
+                                                <circle cx={"9"} cy={"8"} r={"3"}></circle>
+                                                <path d={"M3 21v-3a6 6 0 0 1 12 0v3m1-16a3 3 0 0 1 0 6m3 10v-3a6 6 0 0 0-2-4"}></path>
+                                              </svg>
+                                            </> }
+      ], action: <>
                                       <a href={"/inscriere-cursuri-pentru-copii-si-adolescenti/"} title={"Inscrie-te la acest curs"} className={"course-enroll-button"}>
                                         <span>
                                           {"Inscrie-te la acest curs"}
                                         </span>
                                       </a>
-                                    </div>
-                                  </CourseDetailsCard>
-<CourseDetailsCard>
-                                    <div className={"course-details-header"}>
-                                      <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
-                                        <img decoding={"async"} alt={"Teatru pentru copii"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/teatru-brut.jpg"} />
-                                      </div>
-                                      <h2>
-                                        {"JOCURI ȘI IMPROVIZAȚIE"}
-                                      </h2>
-                                      <div className={"course-price"}>
-                                        <sup>
-                                          {"Lei"}
-                                        </sup>
-                                        <span>
-                                          {"640"}
-                                        </span>
-                                        <sup>
-                                          {"Modul"}
-                                        </sup>
-                                      </div>
-                                      <hr />
-                                      <p>
-                                        <big>
-                                          {"CURSURI DE TEATRU PENTRU COPII"}
-                                        </big>
-                                      </p>
-                                    </div>
-                                    <div className={"course-details-facts"}>
-                                      <span>
-                                        <p></p>
-                                        <ul>
-                                          <li className={"course-fact"}>
-                                            <span className={"course-fact-icon"}>
+                                    </> },
+    { name: "JOCURI ȘI IMPROVIZAȚIE", category: "CURSURI DE TEATRU PENTRU COPII", price: {"amount":"640","currency":"Lei","unit":"modul"},
+      facts: [
+        { key: "durata modul", label: <>
+                                              {"Durată modul: "}
+                                            </>, value: <>{"8 ședințe"}</>, icon: <>
                                               <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
                                                 <rect x={"3"} y={"5"} width={"18"} height={"16"} rx={"3"}></rect>
                                                 <path d={"M7 3v4m10-4v4M3 11h18"}></path>
                                               </svg>
-                                            </span>
-                                            <strong>
-                                              {"Durată modul: "}
-                                            </strong>
-                                            {"8 ședințe"}
-                                          </li>
-
-                                          <li className={"course-fact"}>
-                                            <span className={"course-fact-icon"}>
-                                              <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
-                                                <circle cx={"12"} cy={"12"} r={"9"}></circle>
-                                                <path d={"M12 7v5l3 2"}></path>
-                                              </svg>
-                                            </span>
-                                            <strong>
+                                            </> },
+        { key: "durata unui curs", label: <>
                                               {"Durata unui curs: "}
-                                            </strong>
-                                            {"90 de minute"}
-                                          </li>
-
-                                          <li className={"course-fact"}>
-                                            <span className={"course-fact-icon"}>
+                                            </>, value: <>{"90 de minute"}</>, icon: <>
                                               <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
                                                 <circle cx={"12"} cy={"12"} r={"9"}></circle>
                                                 <path d={"M12 7v5l3 2"}></path>
                                               </svg>
-                                            </span>
-                                            <strong>
+                                            </> },
+        { key: "orar", label: <>
                                               {"Orar: "}
-                                            </strong>
-                                            {"luni/miercuri, după ora 17.00."}
-                                          </li>
-
-                                          <li className={"course-fact"}>
-                                            <span className={"course-fact-icon"}>
-                                              <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
-                                                <circle cx={"9"} cy={"8"} r={"3"}></circle>
-                                                <path d={"M3 21v-3a6 6 0 0 1 12 0v3m1-16a3 3 0 0 1 0 6m3 10v-3a6 6 0 0 0-2-4"}></path>
-                                              </svg>
-                                            </span>
-                                            <strong>
-                                              {"Participanți / grupă: "}
-                                            </strong>
-                                            {"6 – 10 copii"}
-                                          </li>
-
-                                          <li className={"course-fact"}>
-                                            <span className={"course-fact-icon"}>
-                                              <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
-                                                <circle cx={"9"} cy={"8"} r={"3"}></circle>
-                                                <path d={"M3 21v-3a6 6 0 0 1 12 0v3m1-16a3 3 0 0 1 0 6m3 10v-3a6 6 0 0 0-2-4"}></path>
-                                              </svg>
-                                            </span>
-                                            <strong>
-                                              {"Vârstă: "}
-                                            </strong>
-                                            {"6 - 9 ani"}
-                                          </li>
-                                        </ul>
-                                        <p>
-                                          {"Cursul se ține în limba română."}
-                                          <br />
-                                          {"\nLa cursurile structurate pe module nu se aplică reduceri."}
-                                        </p>
-                                      </span>
-                                    </div>
-                                    <div className={"course-details-footer"}>
-                                      <a href={"/inscriere-cursuri-pentru-copii-si-adolescenti/"} title={"Inscrie-te la acest curs"} className={"course-enroll-button"}>
-                                        <span>
-                                          {"Inscrie-te la acest curs"}
-                                        </span>
-                                      </a>
-                                    </div>
-                                  </CourseDetailsCard>
-<CourseDetailsCard>
-                                    <div className={"course-details-header"}>
-                                      <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
-                                        <img decoding={"async"} alt={"Teatru pentru copii"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/teatru-brut.jpg"} />
-                                      </div>
-                                      <h2>
-                                        {"TEATRU DE IMPROVIZAȚIE"}
-                                      </h2>
-                                      <div className={"course-price"}>
-                                        <sup>
-                                          {"Lei"}
-                                        </sup>
-                                        <span>
-                                          {"600"}
-                                        </span>
-                                        <sup>
-                                          {"Modul"}
-                                        </sup>
-                                      </div>
-                                      <hr />
-                                      <p>
-                                        <big>
-                                          {"CURSURI DE TEATRU PENTRU COPII"}
-                                        </big>
-                                      </p>
-                                    </div>
-                                    <div className={"course-details-facts"}>
-                                      <span>
-                                        <p></p>
-                                        <ul>
-                                          <li className={"course-fact"}>
-                                            <span className={"course-fact-icon"}>
-                                              <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
-                                                <rect x={"3"} y={"5"} width={"18"} height={"16"} rx={"3"}></rect>
-                                                <path d={"M7 3v4m10-4v4M3 11h18"}></path>
-                                              </svg>
-                                            </span>
-                                            <strong>
-                                              {"Durată modul: "}
-                                            </strong>
-                                            {"8 ședințe"}
-                                          </li>
-
-                                          <li className={"course-fact"}>
-                                            <span className={"course-fact-icon"}>
+                                            </>, value: <>{"luni/miercuri, după ora 17.00."}</>, icon: <>
                                               <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
                                                 <circle cx={"12"} cy={"12"} r={"9"}></circle>
                                                 <path d={"M12 7v5l3 2"}></path>
                                               </svg>
-                                            </span>
-                                            <strong>
-                                              {"Durata unui curs: "}
-                                            </strong>
-                                            {"90 de minute"}
-                                          </li>
-
-                                          <li className={"course-fact"}>
-                                            <span className={"course-fact-icon"}>
-                                              <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
-                                                <circle cx={"9"} cy={"8"} r={"3"}></circle>
-                                                <path d={"M3 21v-3a6 6 0 0 1 12 0v3m1-16a3 3 0 0 1 0 6m3 10v-3a6 6 0 0 0-2-4"}></path>
-                                              </svg>
-                                            </span>
-                                            <strong>
+                                            </> },
+        { key: "participanti / grupa", label: <>
                                               {"Participanți / grupă: "}
-                                            </strong>
-                                            {"6 – 10 copii"}
-                                          </li>
-
-                                          <li className={"course-fact"}>
-                                            <span className={"course-fact-icon"}>
+                                            </>, value: <>{"6 – 10 copii"}</>, icon: <>
                                               <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
                                                 <circle cx={"9"} cy={"8"} r={"3"}></circle>
                                                 <path d={"M3 21v-3a6 6 0 0 1 12 0v3m1-16a3 3 0 0 1 0 6m3 10v-3a6 6 0 0 0-2-4"}></path>
                                               </svg>
-                                            </span>
-                                            <strong>
+                                            </> },
+        { key: "varsta", label: <>
                                               {"Vârstă: "}
-                                            </strong>
-                                            {"9 - 15 ani"}
-                                          </li>
-                                        </ul>
-                                        <p>
-                                          {"Cursul se ține în limba română."}
-                                          <br />
-                                          {"\nLa cursurile structurate pe module nu se aplică reduceri."}
-                                        </p>
-                                      </span>
-                                    </div>
-                                    <div className={"course-details-footer"}>
+                                            </>, value: <>{"6 - 9 ani"}</>, icon: <>
+                                              <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
+                                                <circle cx={"9"} cy={"8"} r={"3"}></circle>
+                                                <path d={"M3 21v-3a6 6 0 0 1 12 0v3m1-16a3 3 0 0 1 0 6m3 10v-3a6 6 0 0 0-2-4"}></path>
+                                              </svg>
+                                            </> }
+      ], action: <>
                                       <a href={"/inscriere-cursuri-pentru-copii-si-adolescenti/"} title={"Inscrie-te la acest curs"} className={"course-enroll-button"}>
                                         <span>
                                           {"Inscrie-te la acest curs"}
                                         </span>
                                       </a>
-                                    </div>
-                                  </CourseDetailsCard>
-</CourseComparison>
+                                    </> },
+    { name: "TEATRU DE IMPROVIZAȚIE", category: "CURSURI DE TEATRU PENTRU COPII", price: {"amount":"600","currency":"Lei","unit":"modul"},
+      facts: [
+        { key: "durata modul", label: <>
+                                              {"Durată modul: "}
+                                            </>, value: <>{"8 ședințe"}</>, icon: <>
+                                              <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
+                                                <rect x={"3"} y={"5"} width={"18"} height={"16"} rx={"3"}></rect>
+                                                <path d={"M7 3v4m10-4v4M3 11h18"}></path>
+                                              </svg>
+                                            </> },
+        { key: "durata unui curs", label: <>
+                                              {"Durata unui curs: "}
+                                            </>, value: <>{"90 de minute"}</>, icon: <>
+                                              <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
+                                                <circle cx={"12"} cy={"12"} r={"9"}></circle>
+                                                <path d={"M12 7v5l3 2"}></path>
+                                              </svg>
+                                            </> },
+        { key: "participanti / grupa", label: <>
+                                              {"Participanți / grupă: "}
+                                            </>, value: <>{"6 – 10 copii"}</>, icon: <>
+                                              <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
+                                                <circle cx={"9"} cy={"8"} r={"3"}></circle>
+                                                <path d={"M3 21v-3a6 6 0 0 1 12 0v3m1-16a3 3 0 0 1 0 6m3 10v-3a6 6 0 0 0-2-4"}></path>
+                                              </svg>
+                                            </> },
+        { key: "varsta", label: <>
+                                              {"Vârstă: "}
+                                            </>, value: <>{"9 - 15 ani"}</>, icon: <>
+                                              <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
+                                                <circle cx={"9"} cy={"8"} r={"3"}></circle>
+                                                <path d={"M3 21v-3a6 6 0 0 1 12 0v3m1-16a3 3 0 0 1 0 6m3 10v-3a6 6 0 0 0-2-4"}></path>
+                                              </svg>
+                                            </> }
+      ], action: <>
+                                      <a href={"/inscriere-cursuri-pentru-copii-si-adolescenti/"} title={"Inscrie-te la acest curs"} className={"course-enroll-button"}>
+                                        <span>
+                                          {"Inscrie-te la acest curs"}
+                                        </span>
+                                      </a>
+                                    </> }
+  ]}
+/>
                                   <div>
                                     <div>
                                       <p>
@@ -548,7 +388,7 @@ export default function Page() {
                                   <div>
                                     <figure>
                                       <a href={"/cine-suntem/georgeta-nedelcu/"} target={"_blank"}>
-                                        <img decoding={"async"} alt={"Georgeta-Nedelcu"} title={"Georgeta-Nedelcu"} src={"https://www.proerudio.ro/wp-content/uploads/2016/02/Georgeta-Nedelcu-250x150.jpg"} />
+                                        <img loading="lazy" decoding={"async"} alt={"Georgeta-Nedelcu"} title={"Georgeta-Nedelcu"} src={"/media/82b3e26c54c012925746.webp"} />
                                       </a>
                                     </figure>
                                   </div>
@@ -559,7 +399,7 @@ export default function Page() {
                                           <span>
                                             <span>
                                               <a href={"/cine-suntem/georgeta-nedelcu/"} target={"_blank"} rel={"noopener noreferrer"}>
-                                                {"citeste mai multe"}
+                                                {"Citește mai multe"}
                                               </a>
                                               {"…"}
                                             </span>
@@ -591,7 +431,7 @@ export default function Page() {
                                   <div>
                                     <figure>
                                       <a href={"/cine-suntem/loreta-neculai/"} target={"_blank"}>
-                                        <img decoding={"async"} alt={"Loreta Neculai"} title={"Loreta Neculai"} src={getPageImage("/cine-suntem/loreta-neculai/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/loretaneculai-250x150.jpg"} />
+                                        <img loading="lazy" decoding={"async"} alt={"Loreta Neculai"} title={"Loreta Neculai"} src={getPageImage("/cine-suntem/loreta-neculai/") || "/media/736f68c9df75a92184df.webp"} />
                                       </a>
                                     </figure>
                                   </div>
@@ -602,7 +442,7 @@ export default function Page() {
                                           <span>
                                             <span>
                                               <a href={"/cine-suntem/loreta-neculai/"} target={"_blank"} rel={"noopener noreferrer"}>
-                                                {"citeste mai multe"}
+                                                {"Citește mai multe"}
                                               </a>
                                               {"…"}
                                             </span>
@@ -643,21 +483,21 @@ export default function Page() {
                                           <div>
                                             <div>
                                               <div>
-                                                <h5>
+                                                <ContentHeading as="p" data-heading-style="h5" icon={ContentUsersRoundIcon}>
                                                   {"2) și altul "}
                                                   <strong>
                                                     {"“Teatru de improvizație”"}
                                                   </strong>
                                                   {" pentru copii de peste 10 ani."}
-                                                </h5>
+                                                </ContentHeading>
                                               </div>
                                             </div>
                                             <div data-wow-delay={"0ms"} data-wow-iteration={"1"}>
-                                              <h2>
+                                              <ContentHeading as="h2" icon={ContentUsersRoundIcon}>
                                                 <span>
                                                   {"Cursuri de teatru pentru copii – descrierea cursului:"}
                                                 </span>
-                                              </h2>
+                                              </ContentHeading>
                                             </div>
                                             <div>
                                               <div>
@@ -667,7 +507,7 @@ export default function Page() {
                                                 <p>
                                                   <strong>
                                                     {"Pentru cei care își doresc să"}
-                                                    {" știe mai multe despre improvizație, vă recomandam filmulețul lui Dave Morris, The way of improvisation"}
+                                                    {" știe mai multe despre improvizație, vă recomandăm filmulețul lui Dave Morris, The way of improvisation"}
                                                   </strong>
                                                 </p>
                                               </div>
@@ -675,7 +515,7 @@ export default function Page() {
                                             <div>
                                               <div>
                                                 <div>
-                                                  <iframe loading={"lazy"} frameBorder={"0"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/MUO-pWJ0riQ?feature=oembed"}></iframe>
+                                                  <ConsentEmbed loading={"lazy"} frameBorder={"0"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/MUO-pWJ0riQ?feature=oembed"}></ConsentEmbed>
                                                 </div>
                                               </div>
                                             </div>
@@ -685,8 +525,8 @@ export default function Page() {
                                       <div>
                                         <div>
                                           <p>
-                                            {"Dacă vreți să petreceți doua ore distractive, să vă faceți prieteni, să râdeți, să"}
-                                            {" deveniți mai dezinvolți, să vă descurcați în orice situație de viață, să nu vă mai temeți de eșec, atunci soluția este teatrul de improvizație! Ce vom face în cele doua ore petrecute împreună? În primul rând, ne vom juca de-a viața, inventând personaje, imitând altele deja cunoscute, vom crea împreună scene, povești și cântece, iar la finalul modulului, ca orice actor care se respectă, vom susține un binemeritat spectacol."}
+                                            {"Dacă vreți să petreceți două ore distractive, să vă faceți prieteni, să râdeți, să"}
+                                            {" deveniți mai dezinvolți, să vă descurcați în orice situație de viață, să nu vă mai temeți de eșec, atunci soluția este teatrul de improvizație! Ce vom face în cele două ore petrecute împreună? În primul rând, ne vom juca de-a viața, inventând personaje, imitând altele deja cunoscute, vom crea împreună scene, povești și cântece, iar la finalul modulului, ca orice actor care se respectă, vom susține un binemeritat spectacol."}
                                           </p>
                                         </div>
                                       </div>
@@ -702,9 +542,9 @@ export default function Page() {
                                 <div>
                                   <div>
                                     <div>
-                                      <h4>
+                                      <ContentHeading as="h3" data-heading-style="h4" icon={ContentInfoIcon}>
                                         {"Detalii organizatorice:"}
-                                      </h4>
+                                      </ContentHeading>
                                     </div>
                                   </div>
                                   <div>
@@ -728,20 +568,7 @@ export default function Page() {
                             <div>
                               <div>
                                 <div>
-                                  <div id={"wpcf7-f184-p286-o1"} lang={"en-US"} dir={"ltr"} data-wpcf7-id={"184"}>
-                                    <div>
-                                      <p role={"status"} aria-live={"polite"} aria-atomic={"true"}></p>
-                                      <ul></ul>
-                                    </div>
-                                    <div>
-                                      <p>
-                                        {"Pentru a completa formularul, accesează pagina originală."}
-                                      </p>
-                                      <a href={"https://www.proerudio.ro/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-teatru-pentru-copii/"} data-original-form={"true"} target={"_blank"} rel={"noopener noreferrer"}>
-                                        {"Deschide formularul"}
-                                      </a>
-                                    </div>
-                                  </div>
+                                  <p className="text-sm text-muted-foreground">Oferta prezentată este arhivată. Pentru programele disponibile, consultă <a href="/contact/">secretariatul</a>.</p>
                                 </div>
                               </div>
                             </div>
@@ -770,7 +597,7 @@ export default function Page() {
                                         <div>
                                           <div className={"course-share"}>
                                             <span>
-                                              {"Share this..."}
+                                              {"Distribuie"}
                                             </span>
                                             <br />
                                             <ul className={"course-share-links"}>
@@ -845,8 +672,8 @@ export default function Page() {
                                                       </g>
                                                     </svg>
                                                   </span>
-                                                  <div title={"Linkedin"}>
-                                                    {"Linkedin"}
+                                                  <div title={"LinkedIn"}>
+                                                    {"LinkedIn"}
                                                   </div>
                                                 </a>
                                               </li>
@@ -870,10 +697,10 @@ export default function Page() {
                         <div>
                           <div>
                             <div>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentUsersRoundIcon}>
                                 {"Alte cursuri"}
                                 {" pentru copii:"}
-                              </h3>
+                              </ContentHeading>
                             </div>
                           </div>
                           <div>
@@ -887,7 +714,8 @@ export default function Page() {
                           <div>
                             <div className={"related-content-grid"} id={"card-grid-0"}>
                               <a href={"/alte-cursuri-pentru-copii/cursuri-de-limba-germana-pentru-copii-si-adolescenti/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/cursuri-de-limba-germana-pentru-copii-si-adolescenti/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/alte-cursuri-pentru-copii/cursuri-de-limba-germana-pentru-copii-si-adolescenti/")} />
                                   <h3>
                                     {"Cursuri de limba germană pentru copii și adolescenți"}
                                   </h3>
@@ -896,9 +724,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"Cursuri de limba germană Wieso nicht? pentru copii și adolescenți de 5 - 17 ani, niveluri Pre-A1–B1, la sediu și online. Grupe de maximum 9 participanți."}
-                                  </p>
+                                  <p>{"Cunoaște cursurile de germană la Pro Erudio, unde poveștile, cântecele și exercițiile îi ajută pe copii să descopere limba."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -908,7 +734,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/alte-cursuri-pentru-copii/cursuri-de-limba-spaniola-pentru-copii/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/cursuri-de-limba-spaniola-pentru-copii/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/alte-cursuri-pentru-copii/cursuri-de-limba-spaniola-pentru-copii/")} />
                                   <h3>
                                     {"Cursuri de limba spaniolă pentru copii"}
                                   </h3>
@@ -917,9 +744,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"Cursuri de limba spaniolă pentru copii cu profesori nativi spanioli. Spaniola nu este numai limba telenovelelor, dar și a exprimarii pasiunii, limba iubirii"}
-                                  </p>
+                                  <p>{"Descoperă motive pentru a învăța spaniola și află cum sunt organizate cursurile pentru copii la Pro Erudio."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -929,7 +754,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-sah-pentru-copii/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-sah-pentru-copii/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-sah-pentru-copii/")} />
                                   <h3>
                                     {"Cursuri de șah pentru copii"}
                                   </h3>
@@ -938,9 +764,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"Cursuri de șah pentru copii. Practicand jocul de sah, copilul dezvolta notiuni de strategie, planificare, competitie, anticipare, amenintare, autocontrol."}
-                                  </p>
+                                  <p>{"Descoperă cursurile de șah și cum jocul îi ajută pe copii să exerseze strategia, anticiparea și autocontrolul."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -950,7 +774,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/creioane-si-culori/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/creioane-si-culori/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/creioane-si-culori/")} />
                                   <h3>
                                     {"Creioane și culori"}
                                   </h3>
@@ -959,9 +784,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"Creioane și culori (pentru copii de 5-7 si 8 - 10 ani) Prezentare generală Desenul este"}
-                                  </p>
+                                  <p>{"Descoperă cursul de desen și pictură în care copiii învață tehnici de lucru și își exprimă ideile și emoțiile prin imagini."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -971,7 +794,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/planeta-animalelor/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/planeta-animalelor/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/planeta-animalelor/")} />
                                   <h3>
                                     {"Planeta animalelor"}
                                   </h3>
@@ -980,9 +804,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"Planeta animalelor (pentru copii de 5-7 și 8 - 10 ani) Prezentare generală Lumea animalelor"}
-                                  </p>
+                                  <p>{"Copiii explorează lumea animalelor și își dezvoltă curiozitatea și abilitățile de colaborare prin activități de grup."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -992,7 +814,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/alte-cursuri-pentru-copii/proiectul-arta/clubul-iubeste-arta/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/clubul-iubeste-arta/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/clubul-iubeste-arta/")} />
                                   <h3>
                                     {"Clubul Iubeste ARTA"}
                                   </h3>
@@ -1001,9 +824,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"De ce arta? Arta are o multitudine de forme și toate ajută la dezvoltarea copiilor: dansul, muzica, teatrul și nu în ultimul rând, artele plastice."}
-                                  </p>
+                                  <p>{"Citește despre clubul în care copiii descoperă arta, experimentează tehnici de lucru și își prezintă proiectele proprii."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -1013,7 +834,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/alte-cursuri-pentru-copii/proiectul-arta/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/")} />
                                   <h3>
                                     {"Proiectul ARTA"}
                                   </h3>
@@ -1022,9 +844,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"Proiectul ARTA COLABORARE De această dată, nu arta în sine este cea care dezvoltă abilitățile"}
-                                  </p>
+                                  <p>{"Descoperă activitățile Proiectului ARTA, unde copiii lucrează cu materiale și tehnici creative și învață să colaboreze."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -1034,7 +854,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/alte-cursuri-pentru-copii/proiectul-arta/cutiuta-magica/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/cutiuta-magica/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/cutiuta-magica/")} />
                                   <h3>
                                     {"Cutiuța magică"}
                                   </h3>
@@ -1043,9 +864,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"Este un curs proiectat să încurajeze imaginația copiilor. Ce poți crea din hârtie, lipici, sfoară și câteva culori? O câmpie cu flori, desigur! Sau niște fluturași!"}
-                                  </p>
+                                  <p>{"Un curs în care copiii își folosesc imaginația și creează obiecte din hârtie, lipici, sfoară și alte materiale."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -1055,7 +874,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/alte-cursuri-pentru-copii/proiectul-arta/pictaaam/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/pictaaam/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/pictaaam/")} />
                                   <h3>
                                     {"Pictăăăm"}
                                   </h3>
@@ -1064,9 +884,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"Când ne gândim la pictură ne gândim la marii artiști ai trecutului și prezentului, la tablouri care se vând cu milioane de dolari, la picturi murale și mulți ani de exercițiu pentru a dobândi abilitățile și cunoștințele necesare pentru a stăpâni această formă de artă… sau nu?"}
-                                  </p>
+                                  <p>{"Află cum cursul Pictăăăm îi invită pe copii să exploreze pictura, să folosească materiale diferite și să își exprime ideile artistic."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -1076,7 +894,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/parler-francais-cest-cool/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/parler-francais-cest-cool/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/parler-francais-cest-cool/")} />
                                   <h3>
                                     {"Parler français, c\\’est cool!"}
                                   </h3>
@@ -1085,9 +904,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"Parler français, c’est cool! Cursuri pentru copii de peste 10 ani “Limba lui Molière”"}
-                                  </p>
+                                  <p>{"Descoperă cursul de franceză pentru copii, cu activități pentru comunicare și explorarea culturii francofone."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi detaliile"}
                                     <span aria-hidden={"true"}>

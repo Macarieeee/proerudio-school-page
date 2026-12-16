@@ -1,0 +1,23 @@
+﻿{
+  "result": "PASS",
+  "required": {
+    "index.html": true,
+    "404.html": true,
+    "410.html": true,
+    ".htaccess": true,
+    "robots.txt": true,
+    "sitemap.xml": true,
+    "api/registration.php": true
+  },
+  "privateCandidates": [],
+  "publicPhp": [
+    "api/registration.php"
+  ],
+  "adapterSame": true,
+  "catalogSize": 36,
+  "uniqueIds": 36,
+  "adapterSha256": "9bfcf1a5b2894d591523e6424e1895171296b6e6c186a07836f19b260031ba51",
+  "serviceSha256": "4f396318ef00b2f50f8e23f08b037551e40f3ee09a68d3a710ae5452a33742c6",
+  "workerSha256": "c1c2e0fdc4aed0321cdc3002122289957cdde89ba0fe02527956d006559fa5b0",
+  "catalogSha256": "e59551032ec9dffd3d1d8c14d6dff1fdfa82a90ad8892fec6287ffd9c393b2db"
+}

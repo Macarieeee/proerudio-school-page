@@ -1,0 +1,3416 @@
+{
+  "baseline": {
+    "fingerprint": "0d60e791fc5957f2d91b3001eee4322873eda7696d90dd1f088f82f5bff7f18c",
+    "resourceGroups": {
+      "initialJs": {
+        "name": "index-Cl4ACOmY.js",
+        "extension": ".js",
+        "bytes": 400893,
+        "gzip": 119744
+      },
+      "commonCss": {
+        "name": "index-Cn2WElPz.css",
+        "extension": ".css",
+        "bytes": 131570,
+        "gzip": 23301
+      },
+      "allJs": {
+        "count": 226,
+        "bytes": 4332927,
+        "gzip": 1189843
+      },
+      "allCss": {
+        "count": 16,
+        "bytes": 220689,
+        "gzip": 45929
+      },
+      "bundledRasterImages": {
+        "count": 116,
+        "bytes": 12684760,
+        "gzip": null
+      }
+    },
+    "routes": {
+      "total": 166,
+      "externalInitialResources": 0,
+      "withBackgroundDeclarations": 114,
+      "highPriorityHeroes": 1,
+      "responsiveImgElements": 282,
+      "htmlBytes": 7736377,
+      "htmlGzip": 1743612
+    },
+    "scores": {
+      "C08": {
+        "routes": 9,
+        "pass": {
+          "performance": 6,
+          "lcp": 1,
+          "cls": 9,
+          "tbt": 9
+        },
+        "weightedScore": 69.44444444444444
+      },
+      "C09": {
+        "routes": 9,
+        "pass": {
+          "performance": 8,
+          "lcp": 9,
+          "cls": 9,
+          "tbt": 9
+        },
+        "weightedScore": 97.22222222222223
+      },
+      "C10": {
+        "eligibleLabRoutes": 18,
+        "lcpLabPass": 10,
+        "clsLabPass": 18,
+        "fieldINP": null,
+        "fieldLCP": null,
+        "fieldCLS": null,
+        "implementation": 77.77777777777777,
+        "coverage": 50,
+        "conservative": 38.888888888888886
+      }
+    },
+    "rows": [
+      {
+        "page": "home",
+        "route": "/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 96,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2281.42855,
+          "cumulative-layout-shift": 0.04449093424318167,
+          "total-blocking-time": 99.07142500000032,
+          "first-contentful-paint": 1930.3571249999998,
+          "server-response-time": 4.183999999999999
+        },
+        "requests": 30,
+        "transfer": 237444
+      },
+      {
+        "page": "home",
+        "route": "/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 100,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 781.8970750000001,
+          "cumulative-layout-shift": 0.01490853382829197,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 486.3982,
+          "server-response-time": 3.1879999999999997
+        },
+        "requests": 32,
+        "transfer": 432565
+      },
+      {
+        "page": "contact",
+        "route": "/contact/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 93,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2825.1358999999998,
+          "cumulative-layout-shift": 0.04449093424318167,
+          "total-blocking-time": 33.42735000000016,
+          "first-contentful-paint": 2148.7179499999997,
+          "server-response-time": 1.867
+        },
+        "requests": 25,
+        "transfer": 228793
+      },
+      {
+        "page": "contact",
+        "route": "/contact/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 98,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1178.3715499999998,
+          "cumulative-layout-shift": 0.01425770977767153,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 504.87155,
+          "server-response-time": 2.17
+        },
+        "requests": 28,
+        "transfer": 1073679
+      },
+      {
+        "page": "annual",
+        "route": "/inscriere-cursuri-pro-erudio/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 91,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 3297.76395,
+          "cumulative-layout-shift": 0.04449093424318167,
+          "total-blocking-time": 16,
+          "first-contentful-paint": 1951.0602999999999,
+          "server-response-time": 2.322
+        },
+        "requests": 22,
+        "transfer": 449865
+      },
+      {
+        "page": "annual",
+        "route": "/inscriere-cursuri-pro-erudio/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 96,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1451.8024999999998,
+          "cumulative-layout-shift": 0.01425770977767153,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 433.70375,
+          "server-response-time": 2.577
+        },
+        "requests": 29,
+        "transfer": 1560232
+      },
+      {
+        "page": "summer",
+        "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 80,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 4813.833800000001,
+          "cumulative-layout-shift": 0.04449093424318167,
+          "total-blocking-time": 25,
+          "first-contentful-paint": 1996.7507,
+          "server-response-time": 1.867
+        },
+        "requests": 24,
+        "transfer": 1298714
+      },
+      {
+        "page": "summer",
+        "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 98,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1133.6946,
+          "cumulative-layout-shift": 0.01425770977767153,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 437.61825,
+          "server-response-time": 2.476
+        },
+        "requests": 24,
+        "transfer": 1470748
+      },
+      {
+        "page": "englishland",
+        "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 92,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 3121.0615500000004,
+          "cumulative-layout-shift": 0.04449093424318167,
+          "total-blocking-time": 26,
+          "first-contentful-paint": 1964.7036249999999,
+          "server-response-time": 2.6020000000000003
+        },
+        "requests": 33,
+        "transfer": 556415
+      },
+      {
+        "page": "englishland",
+        "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 94,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1597.0402999999997,
+          "cumulative-layout-shift": 0.01425770977767153,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 453.24575,
+          "server-response-time": 2.501
+        },
+        "requests": 42,
+        "transfer": 1684552
+      },
+      {
+        "page": "mock",
+        "route": "/cambridge-mock-tests/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 93,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2900.52125,
+          "cumulative-layout-shift": 0.04449093424318167,
+          "total-blocking-time": 11.5,
+          "first-contentful-paint": 2055.331875,
+          "server-response-time": 2.452
+        },
+        "requests": 18,
+        "transfer": 379523
+      },
+      {
+        "page": "mock",
+        "route": "/cambridge-mock-tests/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 100,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 723.827975,
+          "cumulative-layout-shift": 0.01425770977767153,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 454.877125,
+          "server-response-time": 2.412
+        },
+        "requests": 21,
+        "transfer": 1224409
+      },
+      {
+        "page": "gallery",
+        "route": "/file-de-poveste/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 80,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 5111.9025,
+          "cumulative-layout-shift": 0.04449093424318167,
+          "total-blocking-time": 18,
+          "first-contentful-paint": 1907.2557499999998,
+          "server-response-time": 2.531
+        },
+        "requests": 28,
+        "transfer": 1597672
+      },
+      {
+        "page": "gallery",
+        "route": "/file-de-poveste/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 99,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 951.0842500000001,
+          "cumulative-layout-shift": 0.01425770977767153,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 500.19415000000004,
+          "server-response-time": 2.552
+        },
+        "requests": 32,
+        "transfer": 1877397
+      },
+      {
+        "page": "article",
+        "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 83,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 4403.82525,
+          "cumulative-layout-shift": 0.04449093424318167,
+          "total-blocking-time": 28,
+          "first-contentful-paint": 1961.9301,
+          "server-response-time": 2.676
+        },
+        "requests": 23,
+        "transfer": 1390154
+      },
+      {
+        "page": "article",
+        "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 96,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1432.9928999999997,
+          "cumulative-layout-shift": 0.01425770977767153,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 475.01374999999996,
+          "server-response-time": 3.2150000000000003
+        },
+        "requests": 25,
+        "transfer": 1649849
+      },
+      {
+        "page": "summerDirectory",
+        "route": "/cursuri-de-vara/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 90,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 3389.124125,
+          "cumulative-layout-shift": 0.04449093424318167,
+          "total-blocking-time": 23.5,
+          "first-contentful-paint": 1959.8743749999999,
+          "server-response-time": 2.6229999999999998
+        },
+        "requests": 18,
+        "transfer": 507557
+      },
+      {
+        "page": "summerDirectory",
+        "route": "/cursuri-de-vara/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 99,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 909.59365,
+          "cumulative-layout-shift": 0.01425770977767153,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 430.37912500000004,
+          "server-response-time": 1.911
+        },
+        "requests": 26,
+        "transfer": 1986824
+      },
+      {
+        "page": "team",
+        "route": "/echipa-pro-erudio/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 96,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2474.662,
+          "cumulative-layout-shift": 0.04449093424318167,
+          "total-blocking-time": 25,
+          "first-contentful-paint": 1887.3971999999999,
+          "server-response-time": 3.121
+        },
+        "requests": 18,
+        "transfer": 258622
+      },
+      {
+        "page": "team",
+        "route": "/echipa-pro-erudio/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 100,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 800.0077749999999,
+          "cumulative-layout-shift": 0.01425770977767153,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 436.67185,
+          "server-response-time": 3.552
+        },
+        "requests": 24,
+        "transfer": 1318761
+      },
+      {
+        "page": "profile",
+        "route": "/cine-suntem/roxana-popescu/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 88,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 3763.4057000000003,
+          "cumulative-layout-shift": 0.04449093424318167,
+          "total-blocking-time": 31,
+          "first-contentful-paint": 1716.4057,
+          "server-response-time": 2.686
+        },
+        "requests": 19,
+        "transfer": 475257
+      },
+      {
+        "page": "profile",
+        "route": "/cine-suntem/roxana-popescu/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 94,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1673.5338,
+          "cumulative-layout-shift": 0.01425770977767153,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 444.3007,
+          "server-response-time": 2.638
+        },
+        "requests": 22,
+        "transfer": 1599051
+      },
+      {
+        "page": "calendar",
+        "route": "/structura-anului-scolar-2026-2027/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 74,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 5486.4431,
+          "cumulative-layout-shift": 0.13310702293637341,
+          "total-blocking-time": 35,
+          "first-contentful-paint": 1882.4431,
+          "server-response-time": 2.9899999999999998
+        },
+        "requests": 23,
+        "transfer": 1637475
+      },
+      {
+        "page": "calendar",
+        "route": "/structura-anului-scolar-2026-2027/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 91,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1712.2224,
+          "cumulative-layout-shift": 0.09158065212083988,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 435.278,
+          "server-response-time": 2.178
+        },
+        "requests": 25,
+        "transfer": 2306326
+      },
+      {
+        "page": "legal",
+        "route": "/regulament-de-ordine-interioara/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 98,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1858.3858,
+          "cumulative-layout-shift": 0.04449093424318167,
+          "total-blocking-time": 41,
+          "first-contentful-paint": 1858.3858,
+          "server-response-time": 2.698
+        },
+        "requests": 17,
+        "transfer": 199403
+      },
+      {
+        "page": "legal",
+        "route": "/regulament-de-ordine-interioara/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 100,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 707.9782500000001,
+          "cumulative-layout-shift": 0.01425770977767153,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 437.88695,
+          "server-response-time": 3.001
+        },
+        "requests": 20,
+        "transfer": 1044289
+      },
+      {
+        "page": "event",
+        "route": "/evenimente/atelierul-lui-mos-craciun/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 81,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 4727.070499999999,
+          "cumulative-layout-shift": 0.04449093424318167,
+          "total-blocking-time": 27,
+          "first-contentful-paint": 2052.2329,
+          "server-response-time": 2.059
+        },
+        "requests": 32,
+        "transfer": 1557064
+      },
+      {
+        "page": "event",
+        "route": "/evenimente/atelierul-lui-mos-craciun/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 99,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 976.8268000000002,
+          "cumulative-layout-shift": 0.01425770977767153,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 462.642975,
+          "server-response-time": 2.264
+        },
+        "requests": 33,
+        "transfer": 1648488
+      },
+      {
+        "page": "album",
+        "route": "/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 80,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 4814.2374,
+          "cumulative-layout-shift": 0.04449093424318167,
+          "total-blocking-time": 17.5,
+          "first-contentful-paint": 2115.8645,
+          "server-response-time": 2.466
+        },
+        "requests": 38,
+        "transfer": 1257368
+      },
+      {
+        "page": "album",
+        "route": "/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 93,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1749.1768000000002,
+          "cumulative-layout-shift": 0.01425770977767153,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 423.1768,
+          "server-response-time": 2.4610000000000003
+        },
+        "requests": 42,
+        "transfer": 2106065
+      },
+      {
+        "page": "editorialDirectory",
+        "route": "/articole-pro-erudio/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 83,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 4349.3775,
+          "cumulative-layout-shift": 0.04449093424318167,
+          "total-blocking-time": 18,
+          "first-contentful-paint": 1973.1887500000003,
+          "server-response-time": 2.339
+        },
+        "requests": 23,
+        "transfer": 962357
+      },
+      {
+        "page": "editorialDirectory",
+        "route": "/articole-pro-erudio/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 99,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 852.2840000000001,
+          "cumulative-layout-shift": 0.01425770977767153,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 442.87039999999996,
+          "server-response-time": 2.676
+        },
+        "requests": 22,
+        "transfer": 908385
+      },
+      {
+        "page": "organization",
+        "route": "/cine-suntem/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 86,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 4062.964,
+          "cumulative-layout-shift": 0.04449093424318167,
+          "total-blocking-time": 20.5,
+          "first-contentful-paint": 1877.8783999999998,
+          "server-response-time": 2.607
+        },
+        "requests": 26,
+        "transfer": 976403
+      },
+      {
+        "page": "organization",
+        "route": "/cine-suntem/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 92,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1874.1052999999997,
+          "cumulative-layout-shift": 0.01425770977767153,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 437.63162499999993,
+          "server-response-time": 2.448
+        },
+        "requests": 34,
+        "transfer": 2406830
+      },
+      {
+        "page": "summerCourse",
+        "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 80,
+          "accessibility": 94,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 5035.5568,
+          "cumulative-layout-shift": 0.04449093424318167,
+          "total-blocking-time": 10.5,
+          "first-contentful-paint": 1864.5568,
+          "server-response-time": 3.226
+        },
+        "requests": 27,
+        "transfer": 1123888
+      },
+      {
+        "page": "summerCourse",
+        "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 91,
+          "accessibility": 94,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1911.1232,
+          "cumulative-layout-shift": 0.01425770977767153,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 480.6848,
+          "server-response-time": 3.044
+        },
+        "requests": 30,
+        "transfer": 2248766
+      }
+    ]
+  },
+  "final": {
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "resourceGroups": {
+      "initialJs": {
+        "name": "index-CNvL7y-r.js",
+        "extension": ".js",
+        "bytes": 328972,
+        "gzip": 101088
+      },
+      "commonCss": {
+        "name": "index-CG_J9ucx.css",
+        "extension": ".css",
+        "bytes": 133231,
+        "gzip": 23584
+      },
+      "allJs": {
+        "count": 230,
+        "bytes": 4239169,
+        "gzip": 1152989
+      },
+      "allCss": {
+        "count": 16,
+        "bytes": 223099,
+        "gzip": 46376
+      },
+      "bundledRasterImages": {
+        "count": 117,
+        "bytes": 12733638,
+        "gzip": null
+      }
+    },
+    "routes": {
+      "total": 166,
+      "externalInitialResources": 0,
+      "withBackgroundDeclarations": 0,
+      "highPriorityHeroes": 162,
+      "responsiveImgElements": 2290,
+      "htmlBytes": 8420664,
+      "htmlGzip": 1788337
+    },
+    "scores": {
+      "C08": {
+        "routes": 9,
+        "pass": {
+          "performance": 9,
+          "lcp": 6,
+          "cls": 9,
+          "tbt": 8
+        },
+        "weightedScore": 88.88888888888889
+      },
+      "C09": {
+        "routes": 9,
+        "pass": {
+          "performance": 9,
+          "lcp": 9,
+          "cls": 9,
+          "tbt": 9
+        },
+        "weightedScore": 100
+      },
+      "C10": {
+        "eligibleLabRoutes": 18,
+        "lcpLabPass": 15,
+        "clsLabPass": 18,
+        "fieldINP": null,
+        "fieldLCP": null,
+        "fieldCLS": null,
+        "implementation": 91.66666666666667,
+        "coverage": 50,
+        "conservative": 45.833333333333336
+      }
+    },
+    "rows": [
+      {
+        "page": "home",
+        "route": "/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 94,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2289.1124000000004,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 130.31460000000015,
+          "first-contentful-paint": 1943.9270000000001,
+          "server-response-time": 8.696
+        },
+        "requests": 32,
+        "transfer": 219810
+      },
+      {
+        "page": "home",
+        "route": "/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 757.8298,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 515.8568,
+          "server-response-time": 4.873
+        },
+        "requests": 34,
+        "transfer": 414931
+      },
+      {
+        "page": "contact",
+        "route": "/contact/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 98,
+          "accessibility": 99,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1821.01665,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 82.9074499999997,
+          "first-contentful-paint": 1733.3702,
+          "server-response-time": 4.111
+        },
+        "requests": 28,
+        "transfer": 206132
+      },
+      {
+        "page": "contact",
+        "route": "/contact/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 100,
+          "accessibility": 99,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 637.7588999999998,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 485.0260249999999,
+          "server-response-time": 4.2330000000000005
+        },
+        "requests": 31,
+        "transfer": 251559
+      },
+      {
+        "page": "annual",
+        "route": "/inscriere-cursuri-pro-erudio/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 95,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2362.5874999999996,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 143.5,
+          "first-contentful-paint": 1765.1265000000003,
+          "server-response-time": 4.203
+        },
+        "requests": 25,
+        "transfer": 325150
+      },
+      {
+        "page": "annual",
+        "route": "/inscriere-cursuri-pro-erudio/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 100,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 753.0345000000002,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 462.02012500000006,
+          "server-response-time": 3.5759999999999996
+        },
+        "requests": 32,
+        "transfer": 443559
+      },
+      {
+        "page": "summer",
+        "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 94,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2902.2695000000003,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 70.5,
+          "first-contentful-paint": 1733.2156,
+          "server-response-time": 6.613999999999997
+        },
+        "requests": 27,
+        "transfer": 498963
+      },
+      {
+        "page": "summer",
+        "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 100,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 820.3359,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 485.58782499999995,
+          "server-response-time": 4.699
+        },
+        "requests": 27,
+        "transfer": 467355
+      },
+      {
+        "page": "englishland",
+        "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 93,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2195.4078,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 195.91242499999998,
+          "first-contentful-paint": 1879.6052,
+          "server-response-time": 14.076
+        },
+        "requests": 33,
+        "transfer": 295759
+      },
+      {
+        "page": "englishland",
+        "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 99,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 869.0386249999999,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 17.000000000000057,
+          "first-contentful-paint": 510.95619999999997,
+          "server-response-time": 6.0280000000000005
+        },
+        "requests": 42,
+        "transfer": 624437
+      },
+      {
+        "page": "mock",
+        "route": "/cambridge-mock-tests/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 96,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1985.63475,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 161,
+          "first-contentful-paint": 1817.7078,
+          "server-response-time": 86.359
+        },
+        "requests": 19,
+        "transfer": 220713
+      },
+      {
+        "page": "mock",
+        "route": "/cambridge-mock-tests/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 100,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 654.2805,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 471.0682999999999,
+          "server-response-time": 8.599
+        },
+        "requests": 24,
+        "transfer": 290622
+      },
+      {
+        "page": "gallery",
+        "route": "/file-de-poveste/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 93,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 3021.4099499999998,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 84,
+          "first-contentful-paint": 1760.3829999999998,
+          "server-response-time": 5.31
+        },
+        "requests": 31,
+        "transfer": 589188
+      },
+      {
+        "page": "gallery",
+        "route": "/file-de-poveste/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 100,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 753.1522500000001,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 452.71015,
+          "server-response-time": 4.775
+        },
+        "requests": 36,
+        "transfer": 490214
+      },
+      {
+        "page": "article",
+        "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 94,
+          "accessibility": 99,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1974.984,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 225,
+          "first-contentful-paint": 1749.656,
+          "server-response-time": 7.8759999999999994
+        },
+        "requests": 20,
+        "transfer": 212490
+      },
+      {
+        "page": "article",
+        "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 100,
+          "accessibility": 99,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 622.242,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 494.7452,
+          "server-response-time": 4.865
+        },
+        "requests": 23,
+        "transfer": 274487
+      },
+      {
+        "page": "summerDirectory",
+        "route": "/cursuri-de-vara/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 95,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2604.66975,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 74.5,
+          "first-contentful-paint": 1894.1358,
+          "server-response-time": 4.872
+        },
+        "requests": 21,
+        "transfer": 349979
+      },
+      {
+        "page": "summerDirectory",
+        "route": "/cursuri-de-vara/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 100,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 768.96925,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 458.08155,
+          "server-response-time": 4.168
+        },
+        "requests": 29,
+        "transfer": 481074
+      },
+      {
+        "page": "team",
+        "route": "/echipa-pro-erudio/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 96,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2262.94555,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 127,
+          "first-contentful-paint": 1921.9546249999999,
+          "server-response-time": 61.961999999999996
+        },
+        "requests": 21,
+        "transfer": 237061
+      },
+      {
+        "page": "team",
+        "route": "/echipa-pro-erudio/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 100,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 629.8197500000001,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 465.09184999999997,
+          "server-response-time": 4.8020000000000005
+        },
+        "requests": 27,
+        "transfer": 300807
+      },
+      {
+        "page": "profile",
+        "route": "/cine-suntem/roxana-popescu/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 93,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2874.9750000000004,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 102,
+          "first-contentful-paint": 1983.3849999999998,
+          "server-response-time": 55.903999999999996
+        },
+        "requests": 22,
+        "transfer": 287472
+      },
+      {
+        "page": "profile",
+        "route": "/cine-suntem/roxana-popescu/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 100,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 784.6704,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 20,
+          "first-contentful-paint": 497.50559999999996,
+          "server-response-time": 3.9010000000000002
+        },
+        "requests": 25,
+        "transfer": 488036
+      },
+      {
+        "page": "calendar",
+        "route": "/structura-anului-scolar-2026-2027/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 93,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 3013.6627500000004,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 60.5,
+          "first-contentful-paint": 1980.4976499999998,
+          "server-response-time": 54.229000000000006
+        },
+        "requests": 20,
+        "transfer": 395250
+      },
+      {
+        "page": "calendar",
+        "route": "/structura-anului-scolar-2026-2027/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 100,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 814.8346999999999,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 446.25205,
+          "server-response-time": 4.203
+        },
+        "requests": 23,
+        "transfer": 589088
+      },
+      {
+        "page": "legal",
+        "route": "/regulament-de-ordine-interioara/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 94,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1935.7258000000002,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 230.5,
+          "first-contentful-paint": 1785.7258000000002,
+          "server-response-time": 101.965
+        },
+        "requests": 19,
+        "transfer": 186632
+      },
+      {
+        "page": "legal",
+        "route": "/regulament-de-ordine-interioara/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 100,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 550.32475,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 1.5,
+          "first-contentful-paint": 467.9462500000001,
+          "server-response-time": 2.823
+        },
+        "requests": 22,
+        "transfer": 232059
+      },
+      {
+        "page": "event",
+        "route": "/evenimente/atelierul-lui-mos-craciun/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 93,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 3007.72575,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 106.5,
+          "first-contentful-paint": 1774.3806,
+          "server-response-time": 99.82300000000001
+        },
+        "requests": 35,
+        "transfer": 593413
+      },
+      {
+        "page": "event",
+        "route": "/evenimente/atelierul-lui-mos-craciun/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 100,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 801.0379,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 485.688775,
+          "server-response-time": 3.726
+        },
+        "requests": 36,
+        "transfer": 462794
+      },
+      {
+        "page": "album",
+        "route": "/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 93,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2974.536400000001,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 114.00000000000023,
+          "first-contentful-paint": 1894.5260000000003,
+          "server-response-time": 78.40400000000001
+        },
+        "requests": 36,
+        "transfer": 442992
+      },
+      {
+        "page": "album",
+        "route": "/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 99,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 853.5525,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 479.121,
+          "server-response-time": 6.334999999999999
+        },
+        "requests": 43,
+        "transfer": 638481
+      },
+      {
+        "page": "editorialDirectory",
+        "route": "/articole-pro-erudio/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 95,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2469.133875,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 134.5,
+          "first-contentful-paint": 1756.3071,
+          "server-response-time": 66.706
+        },
+        "requests": 24,
+        "transfer": 350255
+      },
+      {
+        "page": "editorialDirectory",
+        "route": "/articole-pro-erudio/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 100,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 675.713725,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 8,
+          "first-contentful-paint": 494.30915,
+          "server-response-time": 6.019
+        },
+        "requests": 24,
+        "transfer": 305326
+      },
+      {
+        "page": "organization",
+        "route": "/cine-suntem/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 90,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2482.8097500000003,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 290,
+          "first-contentful-paint": 1857.2478,
+          "server-response-time": 125.51599999999999
+        },
+        "requests": 29,
+        "transfer": 309799
+      },
+      {
+        "page": "organization",
+        "route": "/cine-suntem/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 100,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 733.38375,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 5,
+          "first-contentful-paint": 466.83025,
+          "server-response-time": 4.16
+        },
+        "requests": 37,
+        "transfer": 334184
+      },
+      {
+        "page": "summerCourse",
+        "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 93,
+          "accessibility": 94,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2492.4548,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 193.5,
+          "first-contentful-paint": 1807.3032000000003,
+          "server-response-time": 121.04199999999999
+        },
+        "requests": 25,
+        "transfer": 381131
+      },
+      {
+        "page": "summerCourse",
+        "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 99,
+          "accessibility": 94,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 861.3526000000002,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 514.933525,
+          "server-response-time": 4.138999999999999
+        },
+        "requests": 33,
+        "transfer": 633193
+      }
+    ]
+  },
+  "comparisons": [
+    {
+      "route": "/",
+      "device": "mobile",
+      "samples": 3,
+      "before": {
+        "page": "home",
+        "route": "/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 96,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2281.42855,
+          "cumulative-layout-shift": 0.04449093424318167,
+          "total-blocking-time": 99.07142500000032,
+          "first-contentful-paint": 1930.3571249999998,
+          "server-response-time": 4.183999999999999
+        },
+        "requests": 30,
+        "transfer": 237444
+      },
+      "after": {
+        "page": "home",
+        "route": "/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 94,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2289.1124000000004,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 130.31460000000015,
+          "first-contentful-paint": 1943.9270000000001,
+          "server-response-time": 8.696
+        },
+        "requests": 32,
+        "transfer": 219810
+      },
+      "failed": []
+    },
+    {
+      "route": "/",
+      "device": "desktop",
+      "samples": 3,
+      "before": {
+        "page": "home",
+        "route": "/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 100,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 781.8970750000001,
+          "cumulative-layout-shift": 0.01490853382829197,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 486.3982,
+          "server-response-time": 3.1879999999999997
+        },
+        "requests": 32,
+        "transfer": 432565
+      },
+      "after": {
+        "page": "home",
+        "route": "/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 757.8298,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 515.8568,
+          "server-response-time": 4.873
+        },
+        "requests": 34,
+        "transfer": 414931
+      },
+      "failed": []
+    },
+    {
+      "route": "/contact/",
+      "device": "mobile",
+      "samples": 3,
+      "before": {
+        "page": "contact",
+        "route": "/contact/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 93,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2825.1358999999998,
+          "cumulative-layout-shift": 0.04449093424318167,
+          "total-blocking-time": 33.42735000000016,
+          "first-contentful-paint": 2148.7179499999997,
+          "server-response-time": 1.867
+        },
+        "requests": 25,
+        "transfer": 228793
+      },
+      "after": {
+        "page": "contact",
+        "route": "/contact/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 98,
+          "accessibility": 99,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1821.01665,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 82.9074499999997,
+          "first-contentful-paint": 1733.3702,
+          "server-response-time": 4.111
+        },
+        "requests": 28,
+        "transfer": 206132
+      },
+      "failed": []
+    },
+    {
+      "route": "/contact/",
+      "device": "desktop",
+      "samples": 3,
+      "before": {
+        "page": "contact",
+        "route": "/contact/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 98,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1178.3715499999998,
+          "cumulative-layout-shift": 0.01425770977767153,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 504.87155,
+          "server-response-time": 2.17
+        },
+        "requests": 28,
+        "transfer": 1073679
+      },
+      "after": {
+        "page": "contact",
+        "route": "/contact/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 100,
+          "accessibility": 99,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 637.7588999999998,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 485.0260249999999,
+          "server-response-time": 4.2330000000000005
+        },
+        "requests": 31,
+        "transfer": 251559
+      },
+      "failed": []
+    },
+    {
+      "route": "/inscriere-cursuri-pro-erudio/",
+      "device": "mobile",
+      "samples": 3,
+      "before": {
+        "page": "annual",
+        "route": "/inscriere-cursuri-pro-erudio/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 91,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 3297.76395,
+          "cumulative-layout-shift": 0.04449093424318167,
+          "total-blocking-time": 16,
+          "first-contentful-paint": 1951.0602999999999,
+          "server-response-time": 2.322
+        },
+        "requests": 22,
+        "transfer": 449865
+      },
+      "after": {
+        "page": "annual",
+        "route": "/inscriere-cursuri-pro-erudio/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 95,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2362.5874999999996,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 143.5,
+          "first-contentful-paint": 1765.1265000000003,
+          "server-response-time": 4.203
+        },
+        "requests": 25,
+        "transfer": 325150
+      },
+      "failed": []
+    },
+    {
+      "route": "/inscriere-cursuri-pro-erudio/",
+      "device": "desktop",
+      "samples": 3,
+      "before": {
+        "page": "annual",
+        "route": "/inscriere-cursuri-pro-erudio/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 96,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1451.8024999999998,
+          "cumulative-layout-shift": 0.01425770977767153,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 433.70375,
+          "server-response-time": 2.577
+        },
+        "requests": 29,
+        "transfer": 1560232
+      },
+      "after": {
+        "page": "annual",
+        "route": "/inscriere-cursuri-pro-erudio/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 100,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 753.0345000000002,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 462.02012500000006,
+          "server-response-time": 3.5759999999999996
+        },
+        "requests": 32,
+        "transfer": 443559
+      },
+      "failed": []
+    },
+    {
+      "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+      "device": "mobile",
+      "samples": 3,
+      "before": {
+        "page": "summer",
+        "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 80,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 4813.833800000001,
+          "cumulative-layout-shift": 0.04449093424318167,
+          "total-blocking-time": 25,
+          "first-contentful-paint": 1996.7507,
+          "server-response-time": 1.867
+        },
+        "requests": 24,
+        "transfer": 1298714
+      },
+      "after": {
+        "page": "summer",
+        "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 94,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2902.2695000000003,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 70.5,
+          "first-contentful-paint": 1733.2156,
+          "server-response-time": 6.613999999999997
+        },
+        "requests": 27,
+        "transfer": 498963
+      },
+      "failed": [
+        "largest-contentful-paint"
+      ]
+    },
+    {
+      "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+      "device": "desktop",
+      "samples": 3,
+      "before": {
+        "page": "summer",
+        "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 98,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1133.6946,
+          "cumulative-layout-shift": 0.01425770977767153,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 437.61825,
+          "server-response-time": 2.476
+        },
+        "requests": 24,
+        "transfer": 1470748
+      },
+      "after": {
+        "page": "summer",
+        "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 100,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 820.3359,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 485.58782499999995,
+          "server-response-time": 4.699
+        },
+        "requests": 27,
+        "transfer": 467355
+      },
+      "failed": []
+    },
+    {
+      "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+      "device": "mobile",
+      "samples": 3,
+      "before": {
+        "page": "englishland",
+        "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 92,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 3121.0615500000004,
+          "cumulative-layout-shift": 0.04449093424318167,
+          "total-blocking-time": 26,
+          "first-contentful-paint": 1964.7036249999999,
+          "server-response-time": 2.6020000000000003
+        },
+        "requests": 33,
+        "transfer": 556415
+      },
+      "after": {
+        "page": "englishland",
+        "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 93,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2195.4078,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 195.91242499999998,
+          "first-contentful-paint": 1879.6052,
+          "server-response-time": 14.076
+        },
+        "requests": 33,
+        "transfer": 295759
+      },
+      "failed": []
+    },
+    {
+      "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+      "device": "desktop",
+      "samples": 3,
+      "before": {
+        "page": "englishland",
+        "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 94,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1597.0402999999997,
+          "cumulative-layout-shift": 0.01425770977767153,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 453.24575,
+          "server-response-time": 2.501
+        },
+        "requests": 42,
+        "transfer": 1684552
+      },
+      "after": {
+        "page": "englishland",
+        "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 99,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 869.0386249999999,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 17.000000000000057,
+          "first-contentful-paint": 510.95619999999997,
+          "server-response-time": 6.0280000000000005
+        },
+        "requests": 42,
+        "transfer": 624437
+      },
+      "failed": []
+    },
+    {
+      "route": "/cambridge-mock-tests/",
+      "device": "mobile",
+      "samples": 3,
+      "before": {
+        "page": "mock",
+        "route": "/cambridge-mock-tests/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 93,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2900.52125,
+          "cumulative-layout-shift": 0.04449093424318167,
+          "total-blocking-time": 11.5,
+          "first-contentful-paint": 2055.331875,
+          "server-response-time": 2.452
+        },
+        "requests": 18,
+        "transfer": 379523
+      },
+      "after": {
+        "page": "mock",
+        "route": "/cambridge-mock-tests/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 96,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1985.63475,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 161,
+          "first-contentful-paint": 1817.7078,
+          "server-response-time": 86.359
+        },
+        "requests": 19,
+        "transfer": 220713
+      },
+      "failed": []
+    },
+    {
+      "route": "/cambridge-mock-tests/",
+      "device": "desktop",
+      "samples": 3,
+      "before": {
+        "page": "mock",
+        "route": "/cambridge-mock-tests/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 100,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 723.827975,
+          "cumulative-layout-shift": 0.01425770977767153,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 454.877125,
+          "server-response-time": 2.412
+        },
+        "requests": 21,
+        "transfer": 1224409
+      },
+      "after": {
+        "page": "mock",
+        "route": "/cambridge-mock-tests/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 100,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 654.2805,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 471.0682999999999,
+          "server-response-time": 8.599
+        },
+        "requests": 24,
+        "transfer": 290622
+      },
+      "failed": []
+    },
+    {
+      "route": "/file-de-poveste/",
+      "device": "mobile",
+      "samples": 3,
+      "before": {
+        "page": "gallery",
+        "route": "/file-de-poveste/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 80,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 5111.9025,
+          "cumulative-layout-shift": 0.04449093424318167,
+          "total-blocking-time": 18,
+          "first-contentful-paint": 1907.2557499999998,
+          "server-response-time": 2.531
+        },
+        "requests": 28,
+        "transfer": 1597672
+      },
+      "after": {
+        "page": "gallery",
+        "route": "/file-de-poveste/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 93,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 3021.4099499999998,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 84,
+          "first-contentful-paint": 1760.3829999999998,
+          "server-response-time": 5.31
+        },
+        "requests": 31,
+        "transfer": 589188
+      },
+      "failed": [
+        "largest-contentful-paint"
+      ]
+    },
+    {
+      "route": "/file-de-poveste/",
+      "device": "desktop",
+      "samples": 3,
+      "before": {
+        "page": "gallery",
+        "route": "/file-de-poveste/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 99,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 951.0842500000001,
+          "cumulative-layout-shift": 0.01425770977767153,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 500.19415000000004,
+          "server-response-time": 2.552
+        },
+        "requests": 32,
+        "transfer": 1877397
+      },
+      "after": {
+        "page": "gallery",
+        "route": "/file-de-poveste/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 100,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 753.1522500000001,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 452.71015,
+          "server-response-time": 4.775
+        },
+        "requests": 36,
+        "transfer": 490214
+      },
+      "failed": []
+    },
+    {
+      "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+      "device": "mobile",
+      "samples": 3,
+      "before": {
+        "page": "article",
+        "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 83,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 4403.82525,
+          "cumulative-layout-shift": 0.04449093424318167,
+          "total-blocking-time": 28,
+          "first-contentful-paint": 1961.9301,
+          "server-response-time": 2.676
+        },
+        "requests": 23,
+        "transfer": 1390154
+      },
+      "after": {
+        "page": "article",
+        "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 94,
+          "accessibility": 99,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1974.984,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 225,
+          "first-contentful-paint": 1749.656,
+          "server-response-time": 7.8759999999999994
+        },
+        "requests": 20,
+        "transfer": 212490
+      },
+      "failed": [
+        "total-blocking-time"
+      ]
+    },
+    {
+      "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+      "device": "desktop",
+      "samples": 3,
+      "before": {
+        "page": "article",
+        "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 96,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1432.9928999999997,
+          "cumulative-layout-shift": 0.01425770977767153,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 475.01374999999996,
+          "server-response-time": 3.2150000000000003
+        },
+        "requests": 25,
+        "transfer": 1649849
+      },
+      "after": {
+        "page": "article",
+        "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 100,
+          "accessibility": 99,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 622.242,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 494.7452,
+          "server-response-time": 4.865
+        },
+        "requests": 23,
+        "transfer": 274487
+      },
+      "failed": []
+    },
+    {
+      "route": "/cursuri-de-vara/",
+      "device": "mobile",
+      "samples": 3,
+      "before": {
+        "page": "summerDirectory",
+        "route": "/cursuri-de-vara/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 90,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 3389.124125,
+          "cumulative-layout-shift": 0.04449093424318167,
+          "total-blocking-time": 23.5,
+          "first-contentful-paint": 1959.8743749999999,
+          "server-response-time": 2.6229999999999998
+        },
+        "requests": 18,
+        "transfer": 507557
+      },
+      "after": {
+        "page": "summerDirectory",
+        "route": "/cursuri-de-vara/",
+        "device": "mobile",
+        "samples": 3,
+        "scores": {
+          "performance": 95,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2604.66975,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 74.5,
+          "first-contentful-paint": 1894.1358,
+          "server-response-time": 4.872
+        },
+        "requests": 21,
+        "transfer": 349979
+      },
+      "failed": [
+        "largest-contentful-paint"
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/",
+      "device": "desktop",
+      "samples": 3,
+      "before": {
+        "page": "summerDirectory",
+        "route": "/cursuri-de-vara/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 99,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 909.59365,
+          "cumulative-layout-shift": 0.01425770977767153,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 430.37912500000004,
+          "server-response-time": 1.911
+        },
+        "requests": 26,
+        "transfer": 1986824
+      },
+      "after": {
+        "page": "summerDirectory",
+        "route": "/cursuri-de-vara/",
+        "device": "desktop",
+        "samples": 3,
+        "scores": {
+          "performance": 100,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 768.96925,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 458.08155,
+          "server-response-time": 4.168
+        },
+        "requests": 29,
+        "transfer": 481074
+      },
+      "failed": []
+    },
+    {
+      "route": "/echipa-pro-erudio/",
+      "device": "mobile",
+      "samples": 1,
+      "before": {
+        "page": "team",
+        "route": "/echipa-pro-erudio/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 96,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2474.662,
+          "cumulative-layout-shift": 0.04449093424318167,
+          "total-blocking-time": 25,
+          "first-contentful-paint": 1887.3971999999999,
+          "server-response-time": 3.121
+        },
+        "requests": 18,
+        "transfer": 258622
+      },
+      "after": {
+        "page": "team",
+        "route": "/echipa-pro-erudio/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 96,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2262.94555,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 127,
+          "first-contentful-paint": 1921.9546249999999,
+          "server-response-time": 61.961999999999996
+        },
+        "requests": 21,
+        "transfer": 237061
+      },
+      "failed": []
+    },
+    {
+      "route": "/echipa-pro-erudio/",
+      "device": "desktop",
+      "samples": 1,
+      "before": {
+        "page": "team",
+        "route": "/echipa-pro-erudio/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 100,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 800.0077749999999,
+          "cumulative-layout-shift": 0.01425770977767153,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 436.67185,
+          "server-response-time": 3.552
+        },
+        "requests": 24,
+        "transfer": 1318761
+      },
+      "after": {
+        "page": "team",
+        "route": "/echipa-pro-erudio/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 100,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 629.8197500000001,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 465.09184999999997,
+          "server-response-time": 4.8020000000000005
+        },
+        "requests": 27,
+        "transfer": 300807
+      },
+      "failed": []
+    },
+    {
+      "route": "/cine-suntem/roxana-popescu/",
+      "device": "mobile",
+      "samples": 1,
+      "before": {
+        "page": "profile",
+        "route": "/cine-suntem/roxana-popescu/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 88,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 3763.4057000000003,
+          "cumulative-layout-shift": 0.04449093424318167,
+          "total-blocking-time": 31,
+          "first-contentful-paint": 1716.4057,
+          "server-response-time": 2.686
+        },
+        "requests": 19,
+        "transfer": 475257
+      },
+      "after": {
+        "page": "profile",
+        "route": "/cine-suntem/roxana-popescu/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 93,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2874.9750000000004,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 102,
+          "first-contentful-paint": 1983.3849999999998,
+          "server-response-time": 55.903999999999996
+        },
+        "requests": 22,
+        "transfer": 287472
+      },
+      "failed": [
+        "largest-contentful-paint"
+      ]
+    },
+    {
+      "route": "/cine-suntem/roxana-popescu/",
+      "device": "desktop",
+      "samples": 1,
+      "before": {
+        "page": "profile",
+        "route": "/cine-suntem/roxana-popescu/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 94,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1673.5338,
+          "cumulative-layout-shift": 0.01425770977767153,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 444.3007,
+          "server-response-time": 2.638
+        },
+        "requests": 22,
+        "transfer": 1599051
+      },
+      "after": {
+        "page": "profile",
+        "route": "/cine-suntem/roxana-popescu/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 100,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 784.6704,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 20,
+          "first-contentful-paint": 497.50559999999996,
+          "server-response-time": 3.9010000000000002
+        },
+        "requests": 25,
+        "transfer": 488036
+      },
+      "failed": []
+    },
+    {
+      "route": "/structura-anului-scolar-2026-2027/",
+      "device": "mobile",
+      "samples": 1,
+      "before": {
+        "page": "calendar",
+        "route": "/structura-anului-scolar-2026-2027/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 74,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 5486.4431,
+          "cumulative-layout-shift": 0.13310702293637341,
+          "total-blocking-time": 35,
+          "first-contentful-paint": 1882.4431,
+          "server-response-time": 2.9899999999999998
+        },
+        "requests": 23,
+        "transfer": 1637475
+      },
+      "after": {
+        "page": "calendar",
+        "route": "/structura-anului-scolar-2026-2027/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 93,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 3013.6627500000004,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 60.5,
+          "first-contentful-paint": 1980.4976499999998,
+          "server-response-time": 54.229000000000006
+        },
+        "requests": 20,
+        "transfer": 395250
+      },
+      "failed": [
+        "largest-contentful-paint"
+      ]
+    },
+    {
+      "route": "/structura-anului-scolar-2026-2027/",
+      "device": "desktop",
+      "samples": 1,
+      "before": {
+        "page": "calendar",
+        "route": "/structura-anului-scolar-2026-2027/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 91,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1712.2224,
+          "cumulative-layout-shift": 0.09158065212083988,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 435.278,
+          "server-response-time": 2.178
+        },
+        "requests": 25,
+        "transfer": 2306326
+      },
+      "after": {
+        "page": "calendar",
+        "route": "/structura-anului-scolar-2026-2027/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 100,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 814.8346999999999,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 446.25205,
+          "server-response-time": 4.203
+        },
+        "requests": 23,
+        "transfer": 589088
+      },
+      "failed": []
+    },
+    {
+      "route": "/regulament-de-ordine-interioara/",
+      "device": "mobile",
+      "samples": 1,
+      "before": {
+        "page": "legal",
+        "route": "/regulament-de-ordine-interioara/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 98,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1858.3858,
+          "cumulative-layout-shift": 0.04449093424318167,
+          "total-blocking-time": 41,
+          "first-contentful-paint": 1858.3858,
+          "server-response-time": 2.698
+        },
+        "requests": 17,
+        "transfer": 199403
+      },
+      "after": {
+        "page": "legal",
+        "route": "/regulament-de-ordine-interioara/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 94,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1935.7258000000002,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 230.5,
+          "first-contentful-paint": 1785.7258000000002,
+          "server-response-time": 101.965
+        },
+        "requests": 19,
+        "transfer": 186632
+      },
+      "failed": [
+        "total-blocking-time"
+      ]
+    },
+    {
+      "route": "/regulament-de-ordine-interioara/",
+      "device": "desktop",
+      "samples": 1,
+      "before": {
+        "page": "legal",
+        "route": "/regulament-de-ordine-interioara/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 100,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 707.9782500000001,
+          "cumulative-layout-shift": 0.01425770977767153,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 437.88695,
+          "server-response-time": 3.001
+        },
+        "requests": 20,
+        "transfer": 1044289
+      },
+      "after": {
+        "page": "legal",
+        "route": "/regulament-de-ordine-interioara/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 100,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 550.32475,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 1.5,
+          "first-contentful-paint": 467.9462500000001,
+          "server-response-time": 2.823
+        },
+        "requests": 22,
+        "transfer": 232059
+      },
+      "failed": []
+    },
+    {
+      "route": "/evenimente/atelierul-lui-mos-craciun/",
+      "device": "mobile",
+      "samples": 1,
+      "before": {
+        "page": "event",
+        "route": "/evenimente/atelierul-lui-mos-craciun/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 81,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 4727.070499999999,
+          "cumulative-layout-shift": 0.04449093424318167,
+          "total-blocking-time": 27,
+          "first-contentful-paint": 2052.2329,
+          "server-response-time": 2.059
+        },
+        "requests": 32,
+        "transfer": 1557064
+      },
+      "after": {
+        "page": "event",
+        "route": "/evenimente/atelierul-lui-mos-craciun/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 93,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 3007.72575,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 106.5,
+          "first-contentful-paint": 1774.3806,
+          "server-response-time": 99.82300000000001
+        },
+        "requests": 35,
+        "transfer": 593413
+      },
+      "failed": [
+        "largest-contentful-paint"
+      ]
+    },
+    {
+      "route": "/evenimente/atelierul-lui-mos-craciun/",
+      "device": "desktop",
+      "samples": 1,
+      "before": {
+        "page": "event",
+        "route": "/evenimente/atelierul-lui-mos-craciun/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 99,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 976.8268000000002,
+          "cumulative-layout-shift": 0.01425770977767153,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 462.642975,
+          "server-response-time": 2.264
+        },
+        "requests": 33,
+        "transfer": 1648488
+      },
+      "after": {
+        "page": "event",
+        "route": "/evenimente/atelierul-lui-mos-craciun/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 100,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 801.0379,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 485.688775,
+          "server-response-time": 3.726
+        },
+        "requests": 36,
+        "transfer": 462794
+      },
+      "failed": []
+    },
+    {
+      "route": "/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/",
+      "device": "mobile",
+      "samples": 1,
+      "before": {
+        "page": "album",
+        "route": "/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 80,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 4814.2374,
+          "cumulative-layout-shift": 0.04449093424318167,
+          "total-blocking-time": 17.5,
+          "first-contentful-paint": 2115.8645,
+          "server-response-time": 2.466
+        },
+        "requests": 38,
+        "transfer": 1257368
+      },
+      "after": {
+        "page": "album",
+        "route": "/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 93,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2974.536400000001,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 114.00000000000023,
+          "first-contentful-paint": 1894.5260000000003,
+          "server-response-time": 78.40400000000001
+        },
+        "requests": 36,
+        "transfer": 442992
+      },
+      "failed": [
+        "largest-contentful-paint"
+      ]
+    },
+    {
+      "route": "/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/",
+      "device": "desktop",
+      "samples": 1,
+      "before": {
+        "page": "album",
+        "route": "/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 93,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1749.1768000000002,
+          "cumulative-layout-shift": 0.01425770977767153,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 423.1768,
+          "server-response-time": 2.4610000000000003
+        },
+        "requests": 42,
+        "transfer": 2106065
+      },
+      "after": {
+        "page": "album",
+        "route": "/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 99,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 853.5525,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 479.121,
+          "server-response-time": 6.334999999999999
+        },
+        "requests": 43,
+        "transfer": 638481
+      },
+      "failed": []
+    },
+    {
+      "route": "/articole-pro-erudio/",
+      "device": "mobile",
+      "samples": 1,
+      "before": {
+        "page": "editorialDirectory",
+        "route": "/articole-pro-erudio/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 83,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 4349.3775,
+          "cumulative-layout-shift": 0.04449093424318167,
+          "total-blocking-time": 18,
+          "first-contentful-paint": 1973.1887500000003,
+          "server-response-time": 2.339
+        },
+        "requests": 23,
+        "transfer": 962357
+      },
+      "after": {
+        "page": "editorialDirectory",
+        "route": "/articole-pro-erudio/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 95,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2469.133875,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 134.5,
+          "first-contentful-paint": 1756.3071,
+          "server-response-time": 66.706
+        },
+        "requests": 24,
+        "transfer": 350255
+      },
+      "failed": []
+    },
+    {
+      "route": "/articole-pro-erudio/",
+      "device": "desktop",
+      "samples": 1,
+      "before": {
+        "page": "editorialDirectory",
+        "route": "/articole-pro-erudio/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 99,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 852.2840000000001,
+          "cumulative-layout-shift": 0.01425770977767153,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 442.87039999999996,
+          "server-response-time": 2.676
+        },
+        "requests": 22,
+        "transfer": 908385
+      },
+      "after": {
+        "page": "editorialDirectory",
+        "route": "/articole-pro-erudio/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 100,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 675.713725,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 8,
+          "first-contentful-paint": 494.30915,
+          "server-response-time": 6.019
+        },
+        "requests": 24,
+        "transfer": 305326
+      },
+      "failed": []
+    },
+    {
+      "route": "/cine-suntem/",
+      "device": "mobile",
+      "samples": 1,
+      "before": {
+        "page": "organization",
+        "route": "/cine-suntem/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 86,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 4062.964,
+          "cumulative-layout-shift": 0.04449093424318167,
+          "total-blocking-time": 20.5,
+          "first-contentful-paint": 1877.8783999999998,
+          "server-response-time": 2.607
+        },
+        "requests": 26,
+        "transfer": 976403
+      },
+      "after": {
+        "page": "organization",
+        "route": "/cine-suntem/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 90,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2482.8097500000003,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 290,
+          "first-contentful-paint": 1857.2478,
+          "server-response-time": 125.51599999999999
+        },
+        "requests": 29,
+        "transfer": 309799
+      },
+      "failed": [
+        "total-blocking-time"
+      ]
+    },
+    {
+      "route": "/cine-suntem/",
+      "device": "desktop",
+      "samples": 1,
+      "before": {
+        "page": "organization",
+        "route": "/cine-suntem/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 92,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1874.1052999999997,
+          "cumulative-layout-shift": 0.01425770977767153,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 437.63162499999993,
+          "server-response-time": 2.448
+        },
+        "requests": 34,
+        "transfer": 2406830
+      },
+      "after": {
+        "page": "organization",
+        "route": "/cine-suntem/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 100,
+          "accessibility": 98,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 733.38375,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 5,
+          "first-contentful-paint": 466.83025,
+          "server-response-time": 4.16
+        },
+        "requests": 37,
+        "transfer": 334184
+      },
+      "failed": []
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/",
+      "device": "mobile",
+      "samples": 1,
+      "before": {
+        "page": "summerCourse",
+        "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 80,
+          "accessibility": 94,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 5035.5568,
+          "cumulative-layout-shift": 0.04449093424318167,
+          "total-blocking-time": 10.5,
+          "first-contentful-paint": 1864.5568,
+          "server-response-time": 3.226
+        },
+        "requests": 27,
+        "transfer": 1123888
+      },
+      "after": {
+        "page": "summerCourse",
+        "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/",
+        "device": "mobile",
+        "samples": 1,
+        "scores": {
+          "performance": 93,
+          "accessibility": 94,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2492.4548,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 193.5,
+          "first-contentful-paint": 1807.3032000000003,
+          "server-response-time": 121.04199999999999
+        },
+        "requests": 25,
+        "transfer": 381131
+      },
+      "failed": []
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/",
+      "device": "desktop",
+      "samples": 1,
+      "before": {
+        "page": "summerCourse",
+        "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 91,
+          "accessibility": 94,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1911.1232,
+          "cumulative-layout-shift": 0.01425770977767153,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 480.6848,
+          "server-response-time": 3.044
+        },
+        "requests": 30,
+        "transfer": 2248766
+      },
+      "after": {
+        "page": "summerCourse",
+        "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/",
+        "device": "desktop",
+        "samples": 1,
+        "scores": {
+          "performance": 99,
+          "accessibility": 94,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 861.3526000000002,
+          "cumulative-layout-shift": 0,
+          "total-blocking-time": 0,
+          "first-contentful-paint": 514.933525,
+          "server-response-time": 4.138999999999999
+        },
+        "requests": 33,
+        "transfer": 633193
+      },
+      "failed": []
+    }
+  ]
+}

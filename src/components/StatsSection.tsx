@@ -10,18 +10,18 @@ const StatsSection = () => {
     <section className="py-12 -mt-20 relative z-20">
       <div className="container mx-auto px-4">
         <div className="bg-primary rounded-2xl shadow-2xl p-8">
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
-            {stats.map((stat, index) => (
-              <div key={index} className="text-center">
-                <h3 className="text-4xl lg:text-5xl font-bold text-primary-foreground mb-2">
-                  {stat.number}
-                </h3>
-                <p className="text-primary-foreground/80 font-medium">
+          <dl className="grid grid-cols-2 lg:grid-cols-4 gap-8" aria-label="Date despre Pro Erudio">
+            {stats.map(stat => (
+              <div key={stat.label} className="flex flex-col text-center">
+                <dt className="order-last text-primary-foreground/80 font-medium">
                   {stat.label}
-                </p>
+                </dt>
+                <dd className="text-4xl lg:text-5xl font-bold text-primary-foreground mb-2">
+                  {stat.number}
+                </dd>
               </div>
             ))}
-          </div>
+          </dl>
         </div>
       </div>
     </section>

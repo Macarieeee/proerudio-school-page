@@ -1,0 +1,4254 @@
+{
+  "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+  "pages": [
+    {
+      "path": "/",
+      "htmlBytes": 88065,
+      "gzipHtml": 13467,
+      "htmlHash": "67b9efe70795f95760d11a955e0e80e76727e57ead4769e6db499dcdb467fc5b",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/friendly-home-B9nADqyB.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-Bqy2Ku8a.js"
+      ],
+      "fontLinks": 0,
+      "images": 12,
+      "eagerImages": 3,
+      "responsiveImages": 1,
+      "unsizedImages": 10,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1081805,
+      "hero": "/assets/friendly-children-classroom-BOatI2fJ.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/echipa-pro-erudio/",
+      "htmlBytes": 54354,
+      "gzipHtml": 13447,
+      "htmlHash": "8f832a27d77494b72e4180caa4e6a163b8c2297ca79279970effc57ee614a69e",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BIxrADG7.js"
+      ],
+      "fontLinks": 0,
+      "images": 21,
+      "eagerImages": 3,
+      "responsiveImages": 18,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 2286457,
+      "hero": "/media/045ce9c81ff58c4144d9.jpg",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cine-suntem/roxana-popescu/",
+      "htmlBytes": 35074,
+      "gzipHtml": 8108,
+      "htmlHash": "2ab3c4168e4f047552b2387cb926298b81b8e26f0b43c7df9ef0b89ed3f8d4ee",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BAkaEE4Z.js"
+      ],
+      "fontLinks": 0,
+      "images": 7,
+      "eagerImages": 3,
+      "responsiveImages": 5,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1642469,
+      "hero": "/assets/de65556dc03f9a-1920w-CaaCLM-d.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cine-suntem/elena-marin/",
+      "htmlBytes": 33321,
+      "gzipHtml": 7278,
+      "htmlHash": "7b29a25cc94f8596577609fcc85b884437596b83fe51658be68441c75b2abb0c",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BLsfySEf.js"
+      ],
+      "fontLinks": 0,
+      "images": 7,
+      "eagerImages": 3,
+      "responsiveImages": 5,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1493415,
+      "hero": "/assets/de65556dc03f9a-1920w-CaaCLM-d.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/speranta-atasiei-2/",
+      "htmlBytes": 32014,
+      "gzipHtml": 6828,
+      "htmlHash": "3fca63d91fa6ecd0f3fa2afeb27a4c39919a3a782d1e0616b25955fd2cbd44ff",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-9o0Dy8KE.js"
+      ],
+      "fontLinks": 0,
+      "images": 7,
+      "eagerImages": 3,
+      "responsiveImages": 5,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1492064,
+      "hero": "/assets/de65556dc03f9a-1920w-CaaCLM-d.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cine-suntem/ioana-marin/",
+      "htmlBytes": 30176,
+      "gzipHtml": 6459,
+      "htmlHash": "427b743007129031ee5ec7736c6a42c91a9f1727491cd2043baa87b1b83a7178",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-Cq48RqPW.js"
+      ],
+      "fontLinks": 0,
+      "images": 7,
+      "eagerImages": 3,
+      "responsiveImages": 5,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1510646,
+      "hero": "/assets/de65556dc03f9a-1920w-CaaCLM-d.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cine-suntem/paula-vasii/",
+      "htmlBytes": 31447,
+      "gzipHtml": 6909,
+      "htmlHash": "dee26917e2f0736d76b4e631ea6dacdfe32ce676a2bf9cdf926efe3e1d84009f",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-DpctGdNZ.js"
+      ],
+      "fontLinks": 0,
+      "images": 7,
+      "eagerImages": 3,
+      "responsiveImages": 5,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1599485,
+      "hero": "/assets/de65556dc03f9a-1920w-CaaCLM-d.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/simona-luncasu/",
+      "htmlBytes": 31633,
+      "gzipHtml": 6920,
+      "htmlHash": "36f13b967cae03934107b7b066da9c329ff024b052fb5e07a47c8796e51c1230",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-IIO42q0G.js"
+      ],
+      "fontLinks": 0,
+      "images": 7,
+      "eagerImages": 3,
+      "responsiveImages": 5,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1493745,
+      "hero": "/assets/de65556dc03f9a-1920w-CaaCLM-d.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cristina-raluca-oprea/",
+      "htmlBytes": 31864,
+      "gzipHtml": 6945,
+      "htmlHash": "04b4c37a0cfa920f8d3c2adac28a0c30c56d2d01b20af227d3dc8c1fd6257997",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BE6KV6_K.js"
+      ],
+      "fontLinks": 0,
+      "images": 7,
+      "eagerImages": 3,
+      "responsiveImages": 5,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1556791,
+      "hero": "/assets/de65556dc03f9a-1920w-CaaCLM-d.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/corina-gugulus/",
+      "htmlBytes": 32002,
+      "gzipHtml": 7054,
+      "htmlHash": "41ee696cefd5c16479cb82e8b4ea5c2b5c8f2786236505dd52d7c18e45893e21",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-CAoM88Zq.js"
+      ],
+      "fontLinks": 0,
+      "images": 7,
+      "eagerImages": 3,
+      "responsiveImages": 5,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1542181,
+      "hero": "/assets/de65556dc03f9a-1920w-CaaCLM-d.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/adelina-gheorghe/",
+      "htmlBytes": 27704,
+      "gzipHtml": 5754,
+      "htmlHash": "882995637bedc2efd56ec804f1ca8d8f1457294dc286bd2411cb5812ef8341cf",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-DwjSMWMA.js"
+      ],
+      "fontLinks": 0,
+      "images": 7,
+      "eagerImages": 3,
+      "responsiveImages": 5,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1528473,
+      "hero": "/assets/de65556dc03f9a-1920w-CaaCLM-d.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/alexandra-florina-matei/",
+      "htmlBytes": 32828,
+      "gzipHtml": 7221,
+      "htmlHash": "605d12640238af4c4dcefd6189bfc5c2492f52c1c964939f228d4e213cc99797",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-DtbD0LJy.js"
+      ],
+      "fontLinks": 0,
+      "images": 7,
+      "eagerImages": 3,
+      "responsiveImages": 5,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1583053,
+      "hero": "/assets/de65556dc03f9a-1920w-CaaCLM-d.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cine-suntem/sorina-dumitru/",
+      "htmlBytes": 32465,
+      "gzipHtml": 6968,
+      "htmlHash": "e174e181d2e1bcfc9dc8b2380dbd8bd4fb29f10a0bd5707f2a8a2694eba0faeb",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-DiQd6BHT.js"
+      ],
+      "fontLinks": 0,
+      "images": 7,
+      "eagerImages": 3,
+      "responsiveImages": 5,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1497577,
+      "hero": "/assets/de65556dc03f9a-1920w-CaaCLM-d.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/andra-vasile/",
+      "htmlBytes": 31554,
+      "gzipHtml": 6721,
+      "htmlHash": "d543bf813bae76d6b10a344092950a694f9f5e2b79c7a9b1e058a511c31852e9",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-Cbm-OvYU.js"
+      ],
+      "fontLinks": 0,
+      "images": 7,
+      "eagerImages": 3,
+      "responsiveImages": 5,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1664477,
+      "hero": "/assets/de65556dc03f9a-1920w-CaaCLM-d.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/dilan-yalcin/",
+      "htmlBytes": 32287,
+      "gzipHtml": 7126,
+      "htmlHash": "56b084b655b911ec2761440abb13f4287db15890ff583dcd4481cbff00506d66",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-COJ6oGUR.js"
+      ],
+      "fontLinks": 0,
+      "images": 7,
+      "eagerImages": 3,
+      "responsiveImages": 5,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1663491,
+      "hero": "/assets/de65556dc03f9a-1920w-CaaCLM-d.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/maria-mirabela-chirculete/",
+      "htmlBytes": 32182,
+      "gzipHtml": 6923,
+      "htmlHash": "c7d379c5624421dfcd248d90679abaf4ee5a5aa57f65ec70c26624cbe5d307ee",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BdnBtQ6C.js"
+      ],
+      "fontLinks": 0,
+      "images": 7,
+      "eagerImages": 3,
+      "responsiveImages": 5,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1679697,
+      "hero": "/assets/de65556dc03f9a-1920w-CaaCLM-d.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/test-de-plasare/",
+      "htmlBytes": 29616,
+      "gzipHtml": 6107,
+      "htmlHash": "6a135dc255f502cd1865958bd9aef0ccb0c3aee5e7effea638c80e31e6c8fe5a",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css",
+        "/assets/index-B4tiAqfJ.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BVdBrSLy.js"
+      ],
+      "fontLinks": 0,
+      "images": 6,
+      "eagerImages": 3,
+      "responsiveImages": 4,
+      "unsizedImages": 1,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1061141,
+      "hero": "/assets/91d59a9cdd27df-1920w-E9-o2657.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/inscriere-cursuri-pro-erudio/",
+      "htmlBytes": 46662,
+      "gzipHtml": 9292,
+      "htmlHash": "b08c4b360b2e3fbdb4fbb125e1d976dd5ec659251181d07b057c4e0ce5fbca45",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BPeYKk8d.js"
+      ],
+      "fontLinks": 0,
+      "images": 20,
+      "eagerImages": 3,
+      "responsiveImages": 17,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1972127,
+      "hero": "/assets/inscriere-cursuri-pro-erudio-Cj1h5Dpp.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+      "htmlBytes": 34892,
+      "gzipHtml": 7621,
+      "htmlHash": "1ce45d96a8603d93f23d47c13a745a41af52e3d07d411a8c7e44a416288e8ab3",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-c7ftG00v.js"
+      ],
+      "fontLinks": 0,
+      "images": 7,
+      "eagerImages": 3,
+      "responsiveImages": 4,
+      "unsizedImages": 1,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1366621,
+      "hero": "/assets/90ffe34d94f27d-1920w-BeEvDH-S.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/fa-o-fapta-buna/",
+      "htmlBytes": 29813,
+      "gzipHtml": 6424,
+      "htmlHash": "3ec05fbf4d4217196235846c31972ed2bc66539c72c368776cccef3c257c4097",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BwgPu0I9.js"
+      ],
+      "fontLinks": 0,
+      "images": 7,
+      "eagerImages": 3,
+      "responsiveImages": 4,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1002157,
+      "hero": "/assets/478d7dff10d3d4-1920w-D73SuIjI.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/da-valoare-diplomelor-tale/",
+      "htmlBytes": 33391,
+      "gzipHtml": 7180,
+      "htmlHash": "698d32e1a643dc74c028c1a7200747d872777a650ebc43df1b780b65439ca48d",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BySRp2Wy.js"
+      ],
+      "fontLinks": 0,
+      "images": 7,
+      "eagerImages": 3,
+      "responsiveImages": 4,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1047210,
+      "hero": "/assets/624a8370297e6f-1920w-Bjkuk6yK.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/file-de-poveste/",
+      "htmlBytes": 70487,
+      "gzipHtml": 10044,
+      "htmlHash": "9ee8432feba157da77c2fbfb003705394c5b542229d83ff59d657d8390c771fc",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/ExpandableCardGrid-C-Dl03r4.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-C--wn5Zn.js"
+      ],
+      "fontLinks": 0,
+      "images": 36,
+      "eagerImages": 3,
+      "responsiveImages": 34,
+      "unsizedImages": 1,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 4952193,
+      "hero": "/assets/galerii-foto-DFpPPfPU.jpg",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/articole-pro-erudio/",
+      "htmlBytes": 44186,
+      "gzipHtml": 7187,
+      "htmlHash": "ab5d0d89e5cc968c1257f4c83630976c480d2c305f6de871ff9cfa0b6e54eb33",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/ExpandableCardGrid-C-Dl03r4.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-6J-jnaa1.js"
+      ],
+      "fontLinks": 0,
+      "images": 13,
+      "eagerImages": 3,
+      "responsiveImages": 11,
+      "unsizedImages": 1,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1051820,
+      "hero": "/assets/ff382ce0d0cd83-1920w-BWBd4-IA.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-si-adolescenti/",
+      "htmlBytes": 43160,
+      "gzipHtml": 9154,
+      "htmlHash": "c112f01ef8e014dd259e71c6c75f2e30bc09778575fa95491662769c02cb0075",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-DEKBwGQW.js"
+      ],
+      "fontLinks": 0,
+      "images": 16,
+      "eagerImages": 3,
+      "responsiveImages": 4,
+      "unsizedImages": 11,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1817875,
+      "hero": "/assets/06b4ffffcac75a-1920w-B9OgkOdQ.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+      "htmlBytes": 49401,
+      "gzipHtml": 10617,
+      "htmlHash": "c10ba84ac8cd09345b539fe518df92dceb941588fefcfc79de88ae2bc2e89570",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/ImportantNotice-Cd7x5zfG.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-D8th7FC5.js"
+      ],
+      "fontLinks": 0,
+      "images": 16,
+      "eagerImages": 3,
+      "responsiveImages": 7,
+      "unsizedImages": 8,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1569858,
+      "hero": "/assets/curs-de-limba-engleza-join-us-in-englishland-Bk-vR_wc.jpeg",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-for-english/",
+      "htmlBytes": 45333,
+      "gzipHtml": 9742,
+      "htmlHash": "268f577b88ef76af63c98d5934f36a0d5d76b1fb966d54db2c112e94965f9177",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/ImportantNotice-Cd7x5zfG.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-AuoKqNZ4.js"
+      ],
+      "fontLinks": 0,
+      "images": 16,
+      "eagerImages": 3,
+      "responsiveImages": 7,
+      "unsizedImages": 8,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1693185,
+      "hero": "/assets/8dc75ae4c37584-1920w-BWWxywST.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/",
+      "htmlBytes": 45263,
+      "gzipHtml": 9620,
+      "htmlHash": "b62fd2432a8e02e2d987b2d1ee6b8ea83d66937462dce5d2466eb93298e91505",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/ImportantNotice-Cd7x5zfG.css",
+        "/assets/OptionalExamNotice-BMw74-3M.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-ByF3v3At.js"
+      ],
+      "fontLinks": 0,
+      "images": 17,
+      "eagerImages": 3,
+      "responsiveImages": 7,
+      "unsizedImages": 9,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1809213,
+      "hero": "/assets/2e5ee5ae32d66e-1920w-jVJuIJAm.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-fce-cae-cpe/",
+      "htmlBytes": 42420,
+      "gzipHtml": 9309,
+      "htmlHash": "5dde51200a7d878b6f6332f23c90c132308ef7f5e03ca4eaa2cdf5977b7f6e76",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/ImportantNotice-Cd7x5zfG.css",
+        "/assets/OptionalExamNotice-BMw74-3M.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-C9490HiR.js"
+      ],
+      "fontLinks": 0,
+      "images": 10,
+      "eagerImages": 3,
+      "responsiveImages": 7,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1497629,
+      "hero": "/assets/cbbdbf324dedca-1920w-BiyRp_VA.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ielts/",
+      "htmlBytes": 46686,
+      "gzipHtml": 10250,
+      "htmlHash": "6814ba08b53a642d3d2f8d2b98c0ac0601a061e5b6d053cc2b68b1ffed051f2c",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/ImportantNotice-Cd7x5zfG.css",
+        "/assets/OptionalExamNotice-BMw74-3M.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-C-GmHU3g.js"
+      ],
+      "fontLinks": 0,
+      "images": 10,
+      "eagerImages": 3,
+      "responsiveImages": 7,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1232017,
+      "hero": "/assets/f052c8ee8b8ed3-1920w-CmCVr1I-.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-pentru-tineri-head-for-toefl/",
+      "htmlBytes": 46269,
+      "gzipHtml": 10034,
+      "htmlHash": "f5cba79035faa548b9b747ecbe671a22c9d7ca472b718c4d16055237e4d8dd24",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/ImportantNotice-Cd7x5zfG.css",
+        "/assets/OptionalExamNotice-BMw74-3M.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-DafnVKeG.js"
+      ],
+      "fontLinks": 0,
+      "images": 10,
+      "eagerImages": 3,
+      "responsiveImages": 7,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1251027,
+      "hero": "/assets/00e9c0994828c5-1920w-Dvd_KW7x.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/modul-optional-de-pregatire-pentru-examenele-cambridge-english/",
+      "htmlBytes": 39172,
+      "gzipHtml": 8194,
+      "htmlHash": "6f8a6162e69046cb9a35d7469fee6b0f65bb3fb72824e3aa9642f93487431a62",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css",
+        "/assets/index-DYXgOnyX.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-VX33hNOm.js"
+      ],
+      "fontLinks": 0,
+      "images": 10,
+      "eagerImages": 3,
+      "responsiveImages": 7,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1578233,
+      "hero": "/assets/5ce355f41494a7-1920w-CgRGX5zh.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cambridge-mock-tests/",
+      "htmlBytes": 35973,
+      "gzipHtml": 7487,
+      "htmlHash": "3a5425daa2814b8a7a6855db0715233138f0620daeee74e1a22a6f41db8512c0",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-DKNV0Ews.js"
+      ],
+      "fontLinks": 0,
+      "images": 10,
+      "eagerImages": 3,
+      "responsiveImages": 7,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1250195,
+      "hero": "/assets/images-qKq-3Skl.jpeg",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-weekend-in-limba-engleza/cursuri-interactive-de-conversatie-cu-profesori-internationali/",
+      "htmlBytes": 44633,
+      "gzipHtml": 10187,
+      "htmlHash": "7c71eb5c5839779b1d4de5a380f934603f9a9cfb9733498592fd7966b9cf3a44",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BPi6TiFZ.js"
+      ],
+      "fontLinks": 0,
+      "images": 10,
+      "eagerImages": 3,
+      "responsiveImages": 7,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1398339,
+      "hero": "/assets/cursuri-interactive-de-conversatie-cu-profesori-internationali-DqDJfcdu.jpg",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/",
+      "htmlBytes": 43853,
+      "gzipHtml": 9815,
+      "htmlHash": "2a26f1b30dbc1f8bd6df395804b511899afbc7d5a2abb209b4d9af82347fd02f",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-Bb1TtEPv.js"
+      ],
+      "fontLinks": 0,
+      "images": 14,
+      "eagerImages": 3,
+      "responsiveImages": 10,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1734786,
+      "hero": "/assets/48a745fa8554a9-1920w-BIyYI1nB.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-limba-germana-pentru-copii-si-adolescenti/",
+      "htmlBytes": 54519,
+      "gzipHtml": 10915,
+      "htmlHash": "4876098790fb12538b748c0a5a894385331908d673fa750fbc68e76aa93cf113",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/ImportantNotice-Cd7x5zfG.css",
+        "/assets/friendly-site-evGNNIG1.css",
+        "/assets/index-BMQ5vP4J.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BW9qFFmv.js"
+      ],
+      "fontLinks": 0,
+      "images": 17,
+      "eagerImages": 3,
+      "responsiveImages": 14,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 2011901,
+      "hero": "/assets/2d7306bcf9d7ee-1920w-C__0kRyM.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/parler-francais-cest-cool/",
+      "htmlBytes": 51579,
+      "gzipHtml": 10853,
+      "htmlHash": "3c0f9a5c970d3e2eea202817bda539c1293c6ec5d6b590896ee6cc4078694a34",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/ImportantNotice-Cd7x5zfG.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-Dqd_capW.js"
+      ],
+      "fontLinks": 0,
+      "images": 17,
+      "eagerImages": 3,
+      "responsiveImages": 14,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 2011901,
+      "hero": "/assets/course-banner-3-Bn-JH1j3.jpg",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/descopera-magia-dansului/",
+      "htmlBytes": 71101,
+      "gzipHtml": 14910,
+      "htmlHash": "e72f69dcfbe332e6915615d6a0a15cd3afe2b3758362ca0967d5e9628e7d9076",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-lByEi2GL.js"
+      ],
+      "fontLinks": 0,
+      "images": 34,
+      "eagerImages": 3,
+      "responsiveImages": 30,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3661990,
+      "hero": "/assets/dance_classes_2-BRVsizBx.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-limba-japoneza-pentru-copii/",
+      "htmlBytes": 77372,
+      "gzipHtml": 16190,
+      "htmlHash": "874e4c84ac2b0b91fafba36c67d3c0c9af934e3a76fc19b69d17b0148940fef5",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/ImportantNotice-Cd7x5zfG.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-JZAFtMkT.js"
+      ],
+      "fontLinks": 0,
+      "images": 34,
+      "eagerImages": 3,
+      "responsiveImages": 30,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3742764,
+      "hero": "/assets/af4264443c35d8-1254w-0TxqkpfH.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/",
+      "htmlBytes": 67450,
+      "gzipHtml": 10272,
+      "htmlHash": "caef96cedf2c206c55444f79f271345da5f21cb1c7f1c2386b2dd2c22612db3c",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-Cbro51qY.js"
+      ],
+      "fontLinks": 0,
+      "images": 51,
+      "eagerImages": 3,
+      "responsiveImages": 48,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 4109509,
+      "hero": "/assets/0bf537be440946-1800w-D4KDh8uD.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-4-7-ani/",
+      "htmlBytes": 33634,
+      "gzipHtml": 6749,
+      "htmlHash": "795f85f344873eccd6c6000a0f65cc932a8ae8dc43a631d76101b5643a5f57ab",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-FwqeN3N3.js"
+      ],
+      "fontLinks": 0,
+      "images": 7,
+      "eagerImages": 3,
+      "responsiveImages": 4,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1272651,
+      "hero": "/assets/c5a6b575842341-1920w-BBKLap_r.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-8-11-ani/",
+      "htmlBytes": 71133,
+      "gzipHtml": 14449,
+      "htmlHash": "86ebca25096afed2e910ae05e27ae5295eb8b1c25b90a52041b87591d107f6c2",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-CXShP7Gc.js"
+      ],
+      "fontLinks": 0,
+      "images": 33,
+      "eagerImages": 3,
+      "responsiveImages": 29,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3864618,
+      "hero": "/assets/c5a6b575842341-1920w-BBKLap_r.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/animal-kingdom/",
+      "htmlBytes": 70898,
+      "gzipHtml": 14539,
+      "htmlHash": "ae028c009b0a03fdefb7579520a38d41cd7cc84ee46b1df5feec4699b113ff9e",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-MXbmBNyl.js"
+      ],
+      "fontLinks": 0,
+      "images": 33,
+      "eagerImages": 3,
+      "responsiveImages": 30,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3865364,
+      "hero": "/assets/c990743373133c-1920w-BNhT0667.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/english-summer-courses/",
+      "htmlBytes": 77711,
+      "gzipHtml": 14842,
+      "htmlHash": "10a3599629e05586a90b536bb53045bd87a2118eb38e4b6f235e98de3cac2576",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/CourseComparison-D4l-edNs.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-Dw7qBM2C.js"
+      ],
+      "fontLinks": 0,
+      "images": 32,
+      "eagerImages": 3,
+      "responsiveImages": 29,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3663588,
+      "hero": "/assets/289a99662ee079-1920w-C_EL4ysu.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words/",
+      "htmlBytes": 71358,
+      "gzipHtml": 14745,
+      "htmlHash": "46c6a4b576b202e7a9fdcba1bf2654630eaf1baa2c34b56677109341a7266dfc",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BneTt4fk.js"
+      ],
+      "fontLinks": 0,
+      "images": 32,
+      "eagerImages": 3,
+      "responsiveImages": 29,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3765008,
+      "hero": "/assets/2f5abd4c651a7a-1920w-BziLYeIC.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/summer-fun-with-my-favourite-teacher/",
+      "htmlBytes": 31860,
+      "gzipHtml": 6328,
+      "htmlHash": "bdbf48bc3c2788c867d2dd5fd382fb39af22a7f9716f458917b7cc6801789a75",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-CWB8eHVx.js"
+      ],
+      "fontLinks": 0,
+      "images": 7,
+      "eagerImages": 3,
+      "responsiveImages": 4,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1001275,
+      "hero": "/media/ffd75b478ed94f8a928f.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-through-songs-copii-9-12-ani/",
+      "htmlBytes": 70606,
+      "gzipHtml": 14259,
+      "htmlHash": "7c3006c3d74e9ad2725123261f58d29854edd507f1b8587c2ecd27812cf8633e",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-B8r2hBe8.js"
+      ],
+      "fontLinks": 0,
+      "images": 32,
+      "eagerImages": 3,
+      "responsiveImages": 29,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3692868,
+      "hero": "/assets/875f0cd2b672c1-1920w-BfK9qBnc.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/be-dramatic-copii-9-12-ani/",
+      "htmlBytes": 71333,
+      "gzipHtml": 14196,
+      "htmlHash": "eecb70e5b2ac1fb4797d63880c5fe6fa9716068593cd248a2414a53a96d862a9",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-DyDviSeB.js"
+      ],
+      "fontLinks": 0,
+      "images": 32,
+      "eagerImages": 3,
+      "responsiveImages": 29,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3532224,
+      "hero": "/assets/download-BkbP-bM2.jpeg",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words-2/",
+      "htmlBytes": 73059,
+      "gzipHtml": 15299,
+      "htmlHash": "d544d0b6520394dfabea58c99df0fcb256303dfa1fddb9748d0cc73ebc340370",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-CKUQJBd6.js"
+      ],
+      "fontLinks": 0,
+      "images": 32,
+      "eagerImages": 3,
+      "responsiveImages": 29,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3765008,
+      "hero": "/assets/2f5abd4c651a7a-1920w-BziLYeIC.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/editors-club/",
+      "htmlBytes": 73829,
+      "gzipHtml": 15081,
+      "htmlHash": "f32a24be9ba6221cb79d42ecdf827dd8e75e66f57cd88cb12b642016eed75e92",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/CourseComparison-D4l-edNs.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-7oQu2ZQE.js"
+      ],
+      "fontLinks": 0,
+      "images": 33,
+      "eagerImages": 3,
+      "responsiveImages": 30,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3612724,
+      "hero": "/assets/b0af525cc4648b-1467w-DUqTAkTp.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-summer-boost/",
+      "htmlBytes": 75084,
+      "gzipHtml": 15102,
+      "htmlHash": "e3c6344f8401025c77100e26856f0f5d56e0f9fcf6f6abf6c3675db52a90b8f6",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-D2WdIbjM.js"
+      ],
+      "fontLinks": 0,
+      "images": 32,
+      "eagerImages": 3,
+      "responsiveImages": 29,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3532224,
+      "hero": "/assets/english-summer-boost-cambridge-D3XPqMha.jpg",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-over-a-glass-of-lemonade-copii-13-18-ani/",
+      "htmlBytes": 71589,
+      "gzipHtml": 14537,
+      "htmlHash": "d64ebcaf5ada72bfb7fbf5fe42976cd4a0ac13b841c1e6d6dc831be2443bccdc",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-APmQx3RT.js"
+      ],
+      "fontLinks": 0,
+      "images": 32,
+      "eagerImages": 3,
+      "responsiveImages": 29,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3532224,
+      "hero": "/assets/3afd7962e92217458ad4e0ec5e0e03f32e9d02ca_1600x1200-F0DVHQ5t.jpg",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/cinematics-copii-13-18-ani/",
+      "htmlBytes": 72482,
+      "gzipHtml": 14829,
+      "htmlHash": "df7faf968640046f65d069d31077ebfdaee065b423c0223134c99fcbead64c53",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-C6vY8AfX.js"
+      ],
+      "fontLinks": 0,
+      "images": 33,
+      "eagerImages": 3,
+      "responsiveImages": 29,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3628038,
+      "hero": "/assets/360_F_910386838_ieZpDKPnoAPW7yULHHohWtxqdIga2yPc-BL8dCgm9.jpg",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-5-8-ani/",
+      "htmlBytes": 72181,
+      "gzipHtml": 14651,
+      "htmlHash": "661ba4cec3d1608be1011c1785723d519691164bfbbeac698453d75ae2a94ce7",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css",
+        "/assets/summer-language-pages-BLM7Etft.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-C4EHO5Rx.js"
+      ],
+      "fontLinks": 0,
+      "images": 32,
+      "eagerImages": 3,
+      "responsiveImages": 29,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3532224,
+      "hero": "/assets/how-to-help-your-child-focus-in-school-scaled-CFe5GM6h.jpeg",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-9-13-ani/",
+      "htmlBytes": 72915,
+      "gzipHtml": 15009,
+      "htmlHash": "fa41974f775c273b8126894487996eab0a156cc1caf8c85a9e33d63359f2ff65",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css",
+        "/assets/summer-language-pages-BLM7Etft.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-CjYr3S1K.js"
+      ],
+      "fontLinks": 0,
+      "images": 32,
+      "eagerImages": 3,
+      "responsiveImages": 29,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3532224,
+      "hero": "/assets/DEP827-crop-ocqSl4Q6.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/apprendre-en-samusant/",
+      "htmlBytes": 73152,
+      "gzipHtml": 14852,
+      "htmlHash": "312ebac2deb9d31d9c23aa323b335880b263e1b9a2274098ef01161dca7d9baa",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css",
+        "/assets/summer-language-pages-BLM7Etft.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-DBpHGR2g.js"
+      ],
+      "fontLinks": 0,
+      "images": 32,
+      "eagerImages": 3,
+      "responsiveImages": 29,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3532224,
+      "hero": "/assets/d06147f58de787-1920w-BmKLUpO4.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/alte-cursuri-de-vara/hola-spaniola/",
+      "htmlBytes": 70855,
+      "gzipHtml": 14532,
+      "htmlHash": "5a235829c3e63e895b634d7b900d641f2943d88045ddf4250b825f65e242518c",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css",
+        "/assets/summer-language-pages-BLM7Etft.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-ULax7snu.js"
+      ],
+      "fontLinks": 0,
+      "images": 33,
+      "eagerImages": 3,
+      "responsiveImages": 30,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3647374,
+      "hero": "/assets/the-average-student-myth-5qXCU9nt.jpg",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/alte-cursuri-de-vara/japonia-cool/",
+      "htmlBytes": 78981,
+      "gzipHtml": 16478,
+      "htmlHash": "d00e800336d70cd6370843c50ce854fd64f3899fa72a840e8a4264dc93a0b06b",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/CourseComparison-D4l-edNs.css",
+        "/assets/friendly-site-evGNNIG1.css",
+        "/assets/summer-language-pages-BLM7Etft.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-DhUvWNLH.js"
+      ],
+      "fontLinks": 0,
+      "images": 33,
+      "eagerImages": 3,
+      "responsiveImages": 30,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3572996,
+      "hero": "/assets/2_School-kids-in-classroom-BGGgrfw1.avif",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/happy-confident-me/",
+      "htmlBytes": 72385,
+      "gzipHtml": 14693,
+      "htmlHash": "25a5aebb867ed019665b237efe0fbc79f0fd35c68993424c5313555f9dea4adc",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-Bzlqz-Fw.js"
+      ],
+      "fontLinks": 0,
+      "images": 32,
+      "eagerImages": 3,
+      "responsiveImages": 29,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3746912,
+      "hero": "/assets/71e23d55414580-1920w-dfBAGRhQ.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-de-dezvoltare-emotionala-cu-psiholog/",
+      "htmlBytes": 69786,
+      "gzipHtml": 14394,
+      "htmlHash": "6d8caf453cdcc8519f528970ccca03f15c25d995318b757b489f322a4ada9d00",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-CFsCh1nl.js"
+      ],
+      "fontLinks": 0,
+      "images": 18,
+      "eagerImages": 3,
+      "responsiveImages": 15,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 2179743,
+      "hero": "/assets/837ab16aef5eb0-1920w-DK7Hs1Vz.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/",
+      "htmlBytes": 70511,
+      "gzipHtml": 14338,
+      "htmlHash": "bda276a89a2df405b2dc1c6a3cf83746a75c3f3606babfc1c6041a383ae8e231",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-ZHGmZMF7.js"
+      ],
+      "fontLinks": 0,
+      "images": 32,
+      "eagerImages": 3,
+      "responsiveImages": 29,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 4000254,
+      "hero": "/assets/3263cdb5131f76-1920w-B5j0y7sr.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/calatorie-in-pasi-de-dans/",
+      "htmlBytes": 71928,
+      "gzipHtml": 14457,
+      "htmlHash": "8d0f924cd87564bf190f71381613ff79e67acb64aee9dac3380038ac43c663ce",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BEJ0-1Cv.js"
+      ],
+      "fontLinks": 0,
+      "images": 32,
+      "eagerImages": 3,
+      "responsiveImages": 29,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3532224,
+      "hero": "/media/0da96e6e6c121fc38710.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/evenimente/",
+      "htmlBytes": 31543,
+      "gzipHtml": 6036,
+      "htmlHash": "926a1344671e9b3bffcbf667a4ab30058a59d65c4809255a204b8f8e47036662",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/friendly-site-evGNNIG1.css",
+        "/assets/content-presentation-CVTjVrdj.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BAKl4-zv.js"
+      ],
+      "fontLinks": 0,
+      "images": 12,
+      "eagerImages": 3,
+      "responsiveImages": 10,
+      "unsizedImages": 1,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1478690,
+      "hero": "/assets/about-classroom-C9_E-MDH.jpg",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/atelier-de-dansuri-de-craciun/",
+      "htmlBytes": 36479,
+      "gzipHtml": 7677,
+      "htmlHash": "bc704151ae2236bdfc916eeac6d25e504a15c39d6c5f6fadddcf286a5d24ba69",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-t-Nezjme.js"
+      ],
+      "fontLinks": 0,
+      "images": 12,
+      "eagerImages": 3,
+      "responsiveImages": 9,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1509913,
+      "hero": "/media/6aca9bfad25129c9731f.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/atelier-de-dansuri-populare/",
+      "htmlBytes": 37272,
+      "gzipHtml": 7449,
+      "htmlHash": "59f39f36ed7bf30edc992747a2afeb895e571212ad27bf5a3fa4d3a2854bf52e",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-pdi_kxIJ.js"
+      ],
+      "fontLinks": 0,
+      "images": 12,
+      "eagerImages": 3,
+      "responsiveImages": 9,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1876197,
+      "hero": "/assets/04ec606182244e-1920w-qM0dOjsd.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/evenimente/halloween-party/",
+      "htmlBytes": 43765,
+      "gzipHtml": 8616,
+      "htmlHash": "902e6e0e9f78a2b123fc37370f34fad8a9b14f104dd5326addd3a16ad7888d05",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-CjjBQm3H.js"
+      ],
+      "fontLinks": 0,
+      "images": 12,
+      "eagerImages": 3,
+      "responsiveImages": 9,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1410107,
+      "hero": "/media/6b7a1ee694eb68ced8f0.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/evenimente/bring-a-friend-week/",
+      "htmlBytes": 35465,
+      "gzipHtml": 7169,
+      "htmlHash": "1a191a64ea9287d0d1d93a4a696c4132cf364438d715494c2c6a8fee994e0c2b",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-HCWyXPPs.js"
+      ],
+      "fontLinks": 0,
+      "images": 12,
+      "eagerImages": 3,
+      "responsiveImages": 9,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1561969,
+      "hero": "/assets/ecd670f0585798-1920w-C27aFMjc.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/evenimente/atelierul-lui-mos-craciun/",
+      "htmlBytes": 36607,
+      "gzipHtml": 7311,
+      "htmlHash": "af5885d1ff4e07022a0ab4fd49c769f5a7b120aac75102b6662bb45608ad34a7",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/friendly-site-evGNNIG1.css",
+        "/assets/content-presentation-CVTjVrdj.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-kG8gyRpA.js"
+      ],
+      "fontLinks": 0,
+      "images": 14,
+      "eagerImages": 3,
+      "responsiveImages": 9,
+      "unsizedImages": 4,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1447421,
+      "hero": "/media/064805e2548c403d40ff.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/evenimente/simulare-cambridge-english-exams/",
+      "htmlBytes": 57475,
+      "gzipHtml": 12606,
+      "htmlHash": "bb3dd72808f2f121f0ba235d5f802cf074404f1edf7b86587600e115e3230f97",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/ImportantNotice-Cd7x5zfG.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-D-JNgXQV.js"
+      ],
+      "fontLinks": 0,
+      "images": 12,
+      "eagerImages": 3,
+      "responsiveImages": 9,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1462991,
+      "hero": "/assets/be23420eb2e8bf-1920w-DXY5CpRp.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/mos-nicolae-vine-cu-surprize-la-pro-erudio/",
+      "htmlBytes": 42096,
+      "gzipHtml": 10546,
+      "htmlHash": "115346cb47052474429097598f0489e97ebdb7f2cb31e0bcf4865b13b3e1b55a",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-yP4e99dQ.js"
+      ],
+      "fontLinks": 0,
+      "images": 8,
+      "eagerImages": 3,
+      "responsiveImages": 4,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1184553,
+      "hero": "/media/9deca7a404f724b9886b.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/evenimente/playday-pro-erudio/",
+      "htmlBytes": 49113,
+      "gzipHtml": 11664,
+      "htmlHash": "5faff8b0c61ac506505269f3229b436e0b97ad4ca9e3714c4c33df340b37cfe0",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-Yg3BfQRF.js"
+      ],
+      "fontLinks": 0,
+      "images": 13,
+      "eagerImages": 3,
+      "responsiveImages": 9,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1491897,
+      "hero": "/media/ecca8632b3f02108a2ff.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/contact/",
+      "htmlBytes": 43618,
+      "gzipHtml": 7861,
+      "htmlHash": "823c4f29602a78addf3e173ca6a5d3ba36267a9ff81fd240f8b1d91793eb5d5c",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/friendly-home-B9nADqyB.css",
+        "/assets/friendly-site-evGNNIG1.css",
+        "/assets/index-Bty6rnRF.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-Dus96lhn.js"
+      ],
+      "fontLinks": 0,
+      "images": 6,
+      "eagerImages": 3,
+      "responsiveImages": 4,
+      "unsizedImages": 1,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 961375,
+      "externalResources": []
+    },
+    {
+      "path": "/cine-suntem/",
+      "htmlBytes": 44934,
+      "gzipHtml": 10017,
+      "htmlHash": "661f5822d89b4a070b03411c11ac48d03cfd9efed5010f6ca19e42bb61d09321",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-QdxwKfNP.js"
+      ],
+      "fontLinks": 0,
+      "images": 22,
+      "eagerImages": 3,
+      "responsiveImages": 19,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 2300727,
+      "hero": "/media/561e3af0ca702cd62104.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+      "htmlBytes": 57056,
+      "gzipHtml": 13918,
+      "htmlHash": "e0ed04104e42b14cbcff80ae7c3bbf911fc99cbfa93fc9a341233d2f0d19719b",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css",
+        "/assets/index-DLrOA9YW.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BfafOr35.js"
+      ],
+      "fontLinks": 0,
+      "images": 16,
+      "eagerImages": 3,
+      "responsiveImages": 11,
+      "unsizedImages": 5,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1685929,
+      "hero": "/media/cabddd656cc1725b9fe3.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/8-motive-sa-mi-trimit-copilul-tabara/",
+      "htmlBytes": 39619,
+      "gzipHtml": 8856,
+      "htmlHash": "c608c1a3c8c862753f15471dce47d812b7e614b90e206fa58ef9d7063337d41b",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css",
+        "/assets/index-D8EKiBnw.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-HNLQ8NLJ.js"
+      ],
+      "fontLinks": 0,
+      "images": 7,
+      "eagerImages": 3,
+      "responsiveImages": 4,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1067367,
+      "hero": "/assets/summer-camp-romania-BXBvvshf.jpg",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/expresii-din-limbi-straine-folosite-in-viata-de-zi-cu-zi/",
+      "htmlBytes": 49956,
+      "gzipHtml": 12070,
+      "htmlHash": "8e9ab04431edd1a720f5b506d29ef73a7ec04b7cbcb8a5f05409c402913458a6",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-Np4VKw1C.js"
+      ],
+      "fontLinks": 0,
+      "images": 14,
+      "eagerImages": 3,
+      "responsiveImages": 11,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1526443,
+      "hero": "/media/91b59f2b68ef37307f5a.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite/",
+      "htmlBytes": 64795,
+      "gzipHtml": 14896,
+      "htmlHash": "b065c1dbacee729374670cfb933c2e8eb621c23f038e1e0dab4c374763285d64",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-CVFV6xoU.js"
+      ],
+      "fontLinks": 0,
+      "images": 14,
+      "eagerImages": 3,
+      "responsiveImages": 11,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1605757,
+      "hero": "/media/c4b3657aaa2b4efdbb26.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/structura-anului-scolar-2026-2027/",
+      "htmlBytes": 50105,
+      "gzipHtml": 11650,
+      "htmlHash": "b235cce7bcb2ced9fda71afff7855ebc661f83c1463b972c7f0bbd7fb3d2c36d",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-2BeKqsn6.js"
+      ],
+      "fontLinks": 0,
+      "images": 14,
+      "eagerImages": 3,
+      "responsiveImages": 11,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 2198745,
+      "hero": "/media/f7fe61e5256ecd6b52ae.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-weekend-in-limba-engleza/curs-de-limba-engleza-style-up/",
+      "htmlBytes": 43040,
+      "gzipHtml": 9361,
+      "htmlHash": "604260528d5b2d50de6fb31a5d52658d74ae75e98817635e664736ece641349c",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-4v0gWK3I.js"
+      ],
+      "fontLinks": 0,
+      "images": 11,
+      "eagerImages": 3,
+      "responsiveImages": 8,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1117153,
+      "hero": "/media/bd3ec7dfbfa63a1fcd78.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-weekend-in-limba-engleza/curs-de-limba-engleza-act-out/",
+      "htmlBytes": 40722,
+      "gzipHtml": 8275,
+      "htmlHash": "78244d7137afff74f74e7a5463bb2bcb6c76084b0f5254a316453abee3cfbebb",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-61w-k9A6.js"
+      ],
+      "fontLinks": 0,
+      "images": 11,
+      "eagerImages": 3,
+      "responsiveImages": 8,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1117153,
+      "hero": "/media/3b421986f520a347f2d8.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-weekend-in-limba-engleza/curs-in-limba-engleza-speak-up/",
+      "htmlBytes": 37685,
+      "gzipHtml": 7831,
+      "htmlHash": "a84054c6ea5132be6c47a970e61f1a035b0c9e468c54e75db73a78e9b8ace211",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BSX_fYKO.js"
+      ],
+      "fontLinks": 0,
+      "images": 11,
+      "eagerImages": 3,
+      "responsiveImages": 8,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1117153,
+      "hero": "/media/8fae9139650e517c609b.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-limba-spaniola-pentru-copii/",
+      "htmlBytes": 60647,
+      "gzipHtml": 13114,
+      "htmlHash": "c2eb9fc58ff4efd4f42dcda0fbee2ba36f8e1ebbd9c2339096b9ee99fd7726e2",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/CourseComparison-D4l-edNs.css",
+        "/assets/ImportantNotice-Cd7x5zfG.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BSqHvm1n.js"
+      ],
+      "fontLinks": 0,
+      "images": 18,
+      "eagerImages": 3,
+      "responsiveImages": 15,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 2011901,
+      "hero": "/media/b403ea55fb0eb6e23f7c.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-teatru-pentru-copii/",
+      "htmlBytes": 70004,
+      "gzipHtml": 14100,
+      "htmlHash": "cd2cfe6b0ce10af470db1494bef0cb3ae43a9e3a02cbfba1e2fd3ec3cf1234f3",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/CourseComparison-D4l-edNs.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-C2Gjjr05.js"
+      ],
+      "fontLinks": 0,
+      "images": 20,
+      "eagerImages": 3,
+      "responsiveImages": 15,
+      "unsizedImages": 5,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 2056957,
+      "hero": "/media/f4a1a42f2c134362d045.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-sah-pentru-copii/",
+      "htmlBytes": 62102,
+      "gzipHtml": 14304,
+      "htmlHash": "3dc4c9e3b6febb8f0e3e757171447d41f829bf75b1db673cd81eff25e4b3f5d1",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-COnBsq8J.js"
+      ],
+      "fontLinks": 0,
+      "images": 19,
+      "eagerImages": 3,
+      "responsiveImages": 15,
+      "unsizedImages": 4,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 2015495,
+      "hero": "/media/b424940e266a0f038186.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/parinti-informati-copii-motivati-galerie-foto/",
+      "htmlBytes": 44714,
+      "gzipHtml": 10156,
+      "htmlHash": "2474c494abeb82966eb601ed099bb8d7fa554ccdc287f0fa214e55f96bbd7946",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-LO3tTGwb.js"
+      ],
+      "fontLinks": 0,
+      "images": 13,
+      "eagerImages": 3,
+      "responsiveImages": 10,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1774551,
+      "hero": "/media/b9b908cd9dfdeed2d49b.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/storytime-5-6-ani-galerie-foto/",
+      "htmlBytes": 46090,
+      "gzipHtml": 10652,
+      "htmlHash": "8f728354205da7fc2ab5f3e0aae1e93ef29c7ba393f2a04d3dd616fb0270b68d",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-C0RZxALp.js"
+      ],
+      "fontLinks": 0,
+      "images": 14,
+      "eagerImages": 3,
+      "responsiveImages": 11,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1719479,
+      "hero": "/media/9cad36f693c49f1e0be4.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/playday-la-pro-erudio/",
+      "htmlBytes": 47627,
+      "gzipHtml": 11535,
+      "htmlHash": "b1801d98c2eb9c6ca1093aa5f496658aa8960edf8269cef53d96623de3814faa",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BsX4NJaj.js"
+      ],
+      "fontLinks": 0,
+      "images": 14,
+      "eagerImages": 3,
+      "responsiveImages": 11,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1719479,
+      "hero": "/media/5326764c28446e963b47.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/storytime-13-24-iulie/",
+      "htmlBytes": 47205,
+      "gzipHtml": 11225,
+      "htmlHash": "8797619cc51e248238d545864e62260ec884dff6e5536eeb858dd706a4f8a955",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-CIq8oaXB.js"
+      ],
+      "fontLinks": 0,
+      "images": 14,
+      "eagerImages": 3,
+      "responsiveImages": 11,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1719479,
+      "hero": "/media/064e1ec7d38da952673f.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/jurnalul-unui-pusti/",
+      "htmlBytes": 46132,
+      "gzipHtml": 11625,
+      "htmlHash": "a36ab2c39a8833b74288a29122ab607c02c0fdbcbbf196aae4f41acffe3128e0",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/friendly-site-evGNNIG1.css",
+        "/assets/content-presentation-CVTjVrdj.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-IfKh5SiS.js"
+      ],
+      "fontLinks": 0,
+      "images": 16,
+      "eagerImages": 3,
+      "responsiveImages": 10,
+      "unsizedImages": 6,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1751921,
+      "hero": "/media/766a9f836ed6f348c5a0.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/distractie-la-caldurica/",
+      "htmlBytes": 44353,
+      "gzipHtml": 10469,
+      "htmlHash": "d7bcee1d0d677d2ba090ff9a98a058b786c08310366abd3a4ec29037d30c8ff2",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-B4BXbEtm.js"
+      ],
+      "fontLinks": 0,
+      "images": 13,
+      "eagerImages": 3,
+      "responsiveImages": 10,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1800235,
+      "hero": "/media/9a40f5e1d843c8b706f5.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/halloween-party-2015/",
+      "htmlBytes": 45702,
+      "gzipHtml": 11317,
+      "htmlHash": "8f8f4ceab088f33e2a17fdb0767b79a1dc8657db6eaf7146710ccaa0c936061b",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-Bal5Gv4Z.js"
+      ],
+      "fontLinks": 0,
+      "images": 14,
+      "eagerImages": 3,
+      "responsiveImages": 10,
+      "unsizedImages": 4,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1820173,
+      "hero": "/media/693948a57f3e83324181.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1/",
+      "htmlBytes": 56643,
+      "gzipHtml": 15026,
+      "htmlHash": "003e52b6c791a83eab7968cf4276b31c8eaee188cc7027998386632dbdfe4fca",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-CdqCyNzZ.js"
+      ],
+      "fontLinks": 0,
+      "images": 23,
+      "eagerImages": 3,
+      "responsiveImages": 20,
+      "unsizedImages": 13,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1715379,
+      "hero": "/media/c9eba31193216af21b9f.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/puppet-theatre-13-24-iulie/",
+      "htmlBytes": 46933,
+      "gzipHtml": 10882,
+      "htmlHash": "0018b0476dd9647323f60dc2aa59df120239292e63ea640f4d47f751cf1c5898",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-DdpF5CgS.js"
+      ],
+      "fontLinks": 0,
+      "images": 14,
+      "eagerImages": 3,
+      "responsiveImages": 11,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1719479,
+      "hero": "/media/d7bd4e2639e5972a66a7.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/storytime-6-8-ani-galerie-foto/",
+      "htmlBytes": 45811,
+      "gzipHtml": 10184,
+      "htmlHash": "4b63a5da19ebc500c9fc9ec690e8fabdc936e7f5cf76cc229b80bd498bbc9bcc",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-Bc5cE17I.js"
+      ],
+      "fontLinks": 0,
+      "images": 14,
+      "eagerImages": 3,
+      "responsiveImages": 11,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1719479,
+      "hero": "/media/9f2e9e0d4327b4420d79.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/christmas-is-coming/",
+      "htmlBytes": 51845,
+      "gzipHtml": 11394,
+      "htmlHash": "6e1dbb689c018f58108bec238ca70c8474e4d5ad9f4ea715e74fca560bb49273",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-winc-Rhj.js"
+      ],
+      "fontLinks": 0,
+      "images": 14,
+      "eagerImages": 3,
+      "responsiveImages": 11,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1719479,
+      "hero": "/media/fcdcea59c4959a37bda2.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/halloween-party-2016/",
+      "htmlBytes": 48493,
+      "gzipHtml": 11678,
+      "htmlHash": "4c6267bd68b355fa710af101dd3c36bd9d815703bfacd888c3866f57a37a3abd",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BtX-v09A.js"
+      ],
+      "fontLinks": 0,
+      "images": 15,
+      "eagerImages": 3,
+      "responsiveImages": 12,
+      "unsizedImages": 4,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 2045257,
+      "hero": "/media/eaccefdc6a3d426502ac.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/petreceri-halloween-2017/",
+      "htmlBytes": 48186,
+      "gzipHtml": 11132,
+      "htmlHash": "12e80c66c66002c55b58bf58ae713f900fe387cc44e6ff057e904a1e00eee5f6",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-vqmtOChc.js"
+      ],
+      "fontLinks": 0,
+      "images": 13,
+      "eagerImages": 3,
+      "responsiveImages": 10,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1995079,
+      "hero": "/media/c8937453e614ca7fe550.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/",
+      "htmlBytes": 51364,
+      "gzipHtml": 11918,
+      "htmlHash": "8a3871ca2769010d6c26f6b360095648cb89984080e04380cc44ddb79d67c682",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BNcYiXrK.js"
+      ],
+      "fontLinks": 0,
+      "images": 32,
+      "eagerImages": 3,
+      "responsiveImages": 11,
+      "unsizedImages": 4,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 2151775,
+      "hero": "/media/aeb54338a03b692140a7.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/conversatie-cu-profesor-nativ-englez-cadoul-meu-de-mos-nicolae/",
+      "htmlBytes": 45085,
+      "gzipHtml": 10529,
+      "htmlHash": "8d29cc7dbb65c6bc2445c60d9e902dfdecde6a635ee4ada7a3c9b486ae52d1ab",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BqVc1gNC.js"
+      ],
+      "fontLinks": 0,
+      "images": 14,
+      "eagerImages": 3,
+      "responsiveImages": 10,
+      "unsizedImages": 4,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1807643,
+      "hero": "/media/3a4edbb812234605a029.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/copilul-asculta-doar-daca-tipi-mit-sau-realitate/",
+      "htmlBytes": 56492,
+      "gzipHtml": 14633,
+      "htmlHash": "4a44a6a7596ca1c33bf3a4266fdc0e2e6213cad1924531e7366dce5122f95228",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-AElfyL4W.js"
+      ],
+      "fontLinks": 0,
+      "images": 19,
+      "eagerImages": 3,
+      "responsiveImages": 16,
+      "unsizedImages": 8,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1691833,
+      "hero": "/media/736d78a9179c9bb9c752.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/structura-anului-scolar/",
+      "htmlBytes": 50007,
+      "gzipHtml": 11616,
+      "htmlHash": "9c88d5b0f9f931f1ce062410c17fbcc7d687e83e41662e769b14600912f8c8f7",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-DF3Dllqx.js"
+      ],
+      "fontLinks": 0,
+      "images": 14,
+      "eagerImages": 3,
+      "responsiveImages": 11,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 2091973,
+      "hero": "/media/ee17c35e2696a11dba77.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/structura-anului-scolar-2024-2025/",
+      "htmlBytes": 51213,
+      "gzipHtml": 11644,
+      "htmlHash": "fe2187662a2c6885d8149109ffbb7bb67f0d0c55697e227912ac317541048d14",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-CurZuCsO.js"
+      ],
+      "fontLinks": 0,
+      "images": 14,
+      "eagerImages": 3,
+      "responsiveImages": 11,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 2045141,
+      "hero": "/media/d8b969849ee83dd643eb.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/structura-anului-scolar-2023-2024/",
+      "htmlBytes": 51939,
+      "gzipHtml": 11675,
+      "htmlHash": "404bfb46bdf4ba8105e624b66fb54640500b1eb4b6655d8acc65a889473080de",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-CTeQTH10.js"
+      ],
+      "fontLinks": 0,
+      "images": 14,
+      "eagerImages": 3,
+      "responsiveImages": 11,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 2045141,
+      "hero": "/media/e6492556ff054e0f59f2.jpg",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/ateliere-de-dezvoltare-emotionala-pentru-copii-2/",
+      "htmlBytes": 45818,
+      "gzipHtml": 10884,
+      "htmlHash": "a926c007c8d4ec1fdfbce66a1d6ba344da18768e8423a95dd16f53b94f31a346",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-mpuIje7t.js"
+      ],
+      "fontLinks": 0,
+      "images": 8,
+      "eagerImages": 3,
+      "responsiveImages": 5,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1034493,
+      "hero": "/media/ce1871a9076bec4717a1.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/proiectul-arta/pictaaam/",
+      "htmlBytes": 52010,
+      "gzipHtml": 11533,
+      "htmlHash": "39d3980cb8ef764f53605b76b900f868cf41d76de02cf496103ec093ae923ddf",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/CourseComparison-D4l-edNs.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-COx7qAAS.js"
+      ],
+      "fontLinks": 0,
+      "images": 12,
+      "eagerImages": 3,
+      "responsiveImages": 9,
+      "unsizedImages": 4,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1171069,
+      "hero": "/media/b8c2ba8f7421e0cfed1d.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/proiectul-arta/cutiuta-magica/",
+      "htmlBytes": 50999,
+      "gzipHtml": 11421,
+      "htmlHash": "dcb361212cba2c6a8f14d3082b87768a8c23f2f980ea3862e7f4f87803c1fa86",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/CourseComparison-D4l-edNs.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BM7OFetK.js"
+      ],
+      "fontLinks": 0,
+      "images": 12,
+      "eagerImages": 3,
+      "responsiveImages": 9,
+      "unsizedImages": 4,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1171069,
+      "hero": "/media/922368fb7a57c6b57db5.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/proiectul-arta/",
+      "htmlBytes": 36518,
+      "gzipHtml": 7434,
+      "htmlHash": "5f66e53af67ab6e150f0d4a2f6d16e8194606e6873dfbe22d08a0961865e1c27",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-ZmJBtrlP.js"
+      ],
+      "fontLinks": 0,
+      "images": 13,
+      "eagerImages": 3,
+      "responsiveImages": 7,
+      "unsizedImages": 5,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1230828,
+      "hero": "/assets/about-classroom-C9_E-MDH.jpg",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/proiectul-arta/clubul-iubeste-arta/",
+      "htmlBytes": 63354,
+      "gzipHtml": 14250,
+      "htmlHash": "0392df761725c51eec778ed705eaae6dbe09ab6580280b204dd0e5f8ff291ccd",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BaW2KY3s.js"
+      ],
+      "fontLinks": 0,
+      "images": 12,
+      "eagerImages": 3,
+      "responsiveImages": 9,
+      "unsizedImages": 4,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1171069,
+      "hero": "/media/a6928b2fb1d5dfdb0eb7.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/planeta-animalelor/",
+      "htmlBytes": 60095,
+      "gzipHtml": 12857,
+      "htmlHash": "cc3a92a80645bfdcb6dbaba3a6c27217e0706bb100a0931fc4348978588dfa93",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/CourseComparison-D4l-edNs.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-DFQehOv9.js"
+      ],
+      "fontLinks": 0,
+      "images": 19,
+      "eagerImages": 3,
+      "responsiveImages": 16,
+      "unsizedImages": 4,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 2020725,
+      "hero": "/media/46115cd2c7abfc07818d.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/o-lume-de-poveste/",
+      "htmlBytes": 70481,
+      "gzipHtml": 14822,
+      "htmlHash": "17310536aa5cd76ae8d8463aa2ffcdabfb5c2ba96db2bfddcad54126575c6db3",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/CourseComparison-D4l-edNs.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-D7UIGAzQ.js"
+      ],
+      "fontLinks": 0,
+      "images": 20,
+      "eagerImages": 3,
+      "responsiveImages": 17,
+      "unsizedImages": 4,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 2140885,
+      "hero": "/media/b408adfd530f771ee9e6.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/creioane-si-culori/",
+      "htmlBytes": 65100,
+      "gzipHtml": 13387,
+      "htmlHash": "2e08fa325adadde551d693108e37b368512c3da489443efee52f71b232c41916",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/CourseComparison-D4l-edNs.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-CAbvzUva.js"
+      ],
+      "fontLinks": 0,
+      "images": 19,
+      "eagerImages": 3,
+      "responsiveImages": 16,
+      "unsizedImages": 4,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 2020725,
+      "hero": "/media/5f37a6723d2596338c43.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/puppet-theatre-copii-4-6-ani/",
+      "htmlBytes": 78234,
+      "gzipHtml": 15593,
+      "htmlHash": "664df1b14296aaa7af5a67e005d02b50b092ea26da7d73670ccd8645cd2d3159",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/CourseComparison-D4l-edNs.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-Dsd3OPya.js"
+      ],
+      "fontLinks": 0,
+      "images": 35,
+      "eagerImages": 3,
+      "responsiveImages": 31,
+      "unsizedImages": 5,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3649154,
+      "hero": "/media/014e55ba91f30883410f.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-1-copii-8-11-ani/",
+      "htmlBytes": 69994,
+      "gzipHtml": 14073,
+      "htmlHash": "06cc2f9ed43b4b64d03ed7480c1f421cb9222a2a97119863d126adeb3f8be3a2",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-DluazQmt.js"
+      ],
+      "fontLinks": 0,
+      "images": 33,
+      "eagerImages": 3,
+      "responsiveImages": 30,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3532224,
+      "hero": "/media/4cffc9525054ef01da15.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-2-copii-8-11-ani/",
+      "htmlBytes": 72856,
+      "gzipHtml": 14319,
+      "htmlHash": "c8cb5a26b2df949b657c1a162cbf4e1826b43865d74ff028a9e30304682c3d17",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/CourseComparison-D4l-edNs.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BchdoAx0.js"
+      ],
+      "fontLinks": 0,
+      "images": 33,
+      "eagerImages": 3,
+      "responsiveImages": 30,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3532224,
+      "hero": "/media/25d455ee14337d02c0c7.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-romana-si-engleza/the-earth-is-alive-copii-6-10-ani/",
+      "htmlBytes": 75560,
+      "gzipHtml": 14592,
+      "htmlHash": "acb245f591f3f36f33973bd43698766863f79aeb2a352a34e3457cc0ef4d420f",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/CourseComparison-D4l-edNs.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-3KhRqeJe.js"
+      ],
+      "fontLinks": 0,
+      "images": 33,
+      "eagerImages": 3,
+      "responsiveImages": 30,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3532224,
+      "hero": "/media/dd6d07de9150059807f3.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/british-games-cursuri-intensive-de-vara/",
+      "htmlBytes": 77839,
+      "gzipHtml": 15145,
+      "htmlHash": "8d114fcaaf416e3e22e7a5180d808a49b1b09391c99430d1f85461ecdc4d1171",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/CourseComparison-D4l-edNs.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-ONDXwoTB.js"
+      ],
+      "fontLinks": 0,
+      "images": 33,
+      "eagerImages": 3,
+      "responsiveImages": 30,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3532224,
+      "hero": "/media/cb51c8218644b813124e.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/dig-into-reading/",
+      "htmlBytes": 75523,
+      "gzipHtml": 15132,
+      "htmlHash": "713dac220fbce92511b87b867fe4c39428527d207b40e697a5e84d06677fc325",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/CourseComparison-D4l-edNs.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-CilJotbY.js"
+      ],
+      "fontLinks": 0,
+      "images": 33,
+      "eagerImages": 3,
+      "responsiveImages": 30,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3593806,
+      "hero": "/media/8a2139d55e4c80da129e.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/head-for-exams-copii-13-18-ani/",
+      "htmlBytes": 60855,
+      "gzipHtml": 12749,
+      "htmlHash": "a67cc6413a96f2c320f5722d443f0dcca7aaa2be7caf00049671ceeab6f3f136",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-fX-KqvIN.js"
+      ],
+      "fontLinks": 0,
+      "images": 25,
+      "eagerImages": 3,
+      "responsiveImages": 22,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 2676259,
+      "hero": "/media/5fd3ef2f7522f7b0d069.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/summer-school-perfect-fit/",
+      "htmlBytes": 70897,
+      "gzipHtml": 13954,
+      "htmlHash": "a0358f19a7411c569c2e297c5bcd94ce10221c3e616e7c45f0c254205624f278",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-B6YWwEvx.js"
+      ],
+      "fontLinks": 0,
+      "images": 33,
+      "eagerImages": 3,
+      "responsiveImages": 30,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3532224,
+      "hero": "/media/7ceb77338e356318a05d.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/love-gaming-learn-english/",
+      "htmlBytes": 74590,
+      "gzipHtml": 14455,
+      "htmlHash": "ad281836998cdc926df38c818c6a13beb1c071ddc1c2a130c572778dc46b94ec",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/CourseComparison-D4l-edNs.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-Dm5PpsjQ.js"
+      ],
+      "fontLinks": 0,
+      "images": 33,
+      "eagerImages": 3,
+      "responsiveImages": 30,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3532224,
+      "hero": "/media/0780d4c792cbad9f0af6.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/",
+      "htmlBytes": 62717,
+      "gzipHtml": 11693,
+      "htmlHash": "fe0f6970b927b8eab972276276dd9f596698ff770286753cd8d3cb7215573cbc",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BkS6Y1VN.js"
+      ],
+      "fontLinks": 0,
+      "images": 32,
+      "eagerImages": 3,
+      "responsiveImages": 28,
+      "unsizedImages": 6,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 2919486,
+      "hero": "/assets/about-classroom-C9_E-MDH.jpg",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/",
+      "htmlBytes": 33529,
+      "gzipHtml": 6727,
+      "htmlHash": "78e0e90421be3bea46847920f67c0552959ed3408b422588823064db39942f4e",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-Q0TC1H7k.js"
+      ],
+      "fontLinks": 0,
+      "images": 10,
+      "eagerImages": 3,
+      "responsiveImages": 8,
+      "unsizedImages": 1,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1416237,
+      "hero": "/assets/about-classroom-C9_E-MDH.jpg",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/",
+      "htmlBytes": 36073,
+      "gzipHtml": 7283,
+      "htmlHash": "c2a2d8095fce98a9c2aaa6a08825947248eb42bb064e9c95c0b24555f59c20b9",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-xxmwn86d.js"
+      ],
+      "fontLinks": 0,
+      "images": 11,
+      "eagerImages": 3,
+      "responsiveImages": 9,
+      "unsizedImages": 1,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1405256,
+      "hero": "/assets/about-classroom-C9_E-MDH.jpg",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/be-your-own-kind-of-beautiful/",
+      "htmlBytes": 73410,
+      "gzipHtml": 15106,
+      "htmlHash": "c6b1269889c480e6848ff517930871a9b5450e2cea49e5cc7bf0e48ffc7ff4f1",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-Da7AZ7AK.js"
+      ],
+      "fontLinks": 0,
+      "images": 34,
+      "eagerImages": 3,
+      "responsiveImages": 31,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3660525,
+      "hero": "/assets/about-classroom-C9_E-MDH.jpg",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/tomorrows-leaders/",
+      "htmlBytes": 77132,
+      "gzipHtml": 15423,
+      "htmlHash": "af92ca85521bc01c061a751a52ea321d3a2fd4887b184f8584b24e0b3e40fec0",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/CourseComparison-D4l-edNs.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-DrccnqXC.js"
+      ],
+      "fontLinks": 0,
+      "images": 34,
+      "eagerImages": 3,
+      "responsiveImages": 31,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3567082,
+      "hero": "/media/3a73d7712981cc93b143.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/ziua-certificatelor-cambridge/",
+      "htmlBytes": 37245,
+      "gzipHtml": 7788,
+      "htmlHash": "d54cc53943064c44a49f38866ffacd2c6aff733076123efc30c2b59d324eaeb1",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-DOD1uuh7.js"
+      ],
+      "fontLinks": 0,
+      "images": 13,
+      "eagerImages": 3,
+      "responsiveImages": 10,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1410107,
+      "hero": "/media/cabddd656cc1725b9fe3.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cine-suntem/adelinda-selaru/",
+      "htmlBytes": 32892,
+      "gzipHtml": 7226,
+      "htmlHash": "701dc4667a47a6ac7bd99de1d891bb1afee5103475c8f62dfa2583176f4f724c",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BViXNf_4.js"
+      ],
+      "fontLinks": 0,
+      "images": 8,
+      "eagerImages": 3,
+      "responsiveImages": 5,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1542451,
+      "hero": "/assets/de65556dc03f9a-1920w-CaaCLM-d.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cine-suntem/ioana-zabava/",
+      "htmlBytes": 30889,
+      "gzipHtml": 6522,
+      "htmlHash": "48eeb09fe3715483659ff971dbe12337f634bf703a37482177b4938938a7b801",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-s2dP3xPu.js"
+      ],
+      "fontLinks": 0,
+      "images": 8,
+      "eagerImages": 3,
+      "responsiveImages": 5,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1514185,
+      "hero": "/assets/de65556dc03f9a-1920w-CaaCLM-d.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cine-suntem/monica-arsenie/",
+      "htmlBytes": 30328,
+      "gzipHtml": 6431,
+      "htmlHash": "978aade03b196f58227da0e58337dfb2359a8bd0c2b0522b45577e73e85ce046",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-D0Ta7T9k.js"
+      ],
+      "fontLinks": 0,
+      "images": 8,
+      "eagerImages": 3,
+      "responsiveImages": 5,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1531887,
+      "hero": "/assets/de65556dc03f9a-1920w-CaaCLM-d.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cine-suntem/adelina-chirieci/",
+      "htmlBytes": 32400,
+      "gzipHtml": 6873,
+      "htmlHash": "6a223ceaad1e8edc80c8e9b0f0be1769f411fc5cccae045de448d46caac012f8",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-Dowjiw19.js"
+      ],
+      "fontLinks": 0,
+      "images": 8,
+      "eagerImages": 3,
+      "responsiveImages": 5,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1520027,
+      "hero": "/assets/de65556dc03f9a-1920w-CaaCLM-d.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cine-suntem/alexandru-lica/",
+      "htmlBytes": 29836,
+      "gzipHtml": 6423,
+      "htmlHash": "b8cbf31d5f1e4633fd5357f840c6aa40968b550d1c2230f8180649bc6fd81e0d",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BoDJmBen.js"
+      ],
+      "fontLinks": 0,
+      "images": 8,
+      "eagerImages": 3,
+      "responsiveImages": 5,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1513851,
+      "hero": "/assets/de65556dc03f9a-1920w-CaaCLM-d.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cine-suntem/ana-maria-barbu/",
+      "htmlBytes": 31055,
+      "gzipHtml": 6638,
+      "htmlHash": "9860b5fba94fcc058019ed5d620c9f44e0b70171bd95f51c116d23dc64221e33",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BbESr8E8.js"
+      ],
+      "fontLinks": 0,
+      "images": 8,
+      "eagerImages": 3,
+      "responsiveImages": 5,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1545893,
+      "hero": "/assets/de65556dc03f9a-1920w-CaaCLM-d.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cine-suntem/aura-taranu/",
+      "htmlBytes": 31444,
+      "gzipHtml": 6702,
+      "htmlHash": "da036d77c7886c28edbbc10b4e66fee6bd13463caca3fd11a1081646e0b2c1bb",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-DddqPZKQ.js"
+      ],
+      "fontLinks": 0,
+      "images": 8,
+      "eagerImages": 3,
+      "responsiveImages": 5,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1514099,
+      "hero": "/assets/de65556dc03f9a-1920w-CaaCLM-d.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cine-suntem/ionela-alina-croitoru/",
+      "htmlBytes": 30563,
+      "gzipHtml": 6353,
+      "htmlHash": "c34b1519921472d340f2d390b890ca7858802128f2b8a88e2fe0a47c2a8334b1",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BTpfaH1n.js"
+      ],
+      "fontLinks": 0,
+      "images": 8,
+      "eagerImages": 3,
+      "responsiveImages": 4,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1503063,
+      "hero": "/assets/de65556dc03f9a-1920w-CaaCLM-d.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cine-suntem/luis-fernandez/",
+      "htmlBytes": 30341,
+      "gzipHtml": 6373,
+      "htmlHash": "e39f36906627b5b20e848eab49e4b6dfdb64b567e1f57156f4c3e6a22ab34a27",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-B49NDeAg.js"
+      ],
+      "fontLinks": 0,
+      "images": 7,
+      "eagerImages": 3,
+      "responsiveImages": 5,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1498145,
+      "hero": "/assets/de65556dc03f9a-1920w-CaaCLM-d.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cine-suntem/loreta-neculai/",
+      "htmlBytes": 32483,
+      "gzipHtml": 7114,
+      "htmlHash": "288c516a77dd5b784952997d423fa55674c16bb04d593991248b638f552d7088",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-Dl2I5J_M.js"
+      ],
+      "fontLinks": 0,
+      "images": 8,
+      "eagerImages": 3,
+      "responsiveImages": 5,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1541099,
+      "hero": "/assets/de65556dc03f9a-1920w-CaaCLM-d.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cine-suntem/titica-iasmina/",
+      "htmlBytes": 31575,
+      "gzipHtml": 6553,
+      "htmlHash": "2b5cef3acd08b4e55e64b8f9bb10cb2902151063651879286dbb49867ab204c7",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-8dOynbkW.js"
+      ],
+      "fontLinks": 0,
+      "images": 8,
+      "eagerImages": 3,
+      "responsiveImages": 5,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1686985,
+      "hero": "/assets/de65556dc03f9a-1920w-CaaCLM-d.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cine-suntem/hunter-wilson/",
+      "htmlBytes": 32930,
+      "gzipHtml": 6991,
+      "htmlHash": "9dce6fc7e180710fb3ef1d51a2e8398a0bf0182e22dc23534f391a56bf40ae31",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-Dyr4pDbF.js"
+      ],
+      "fontLinks": 0,
+      "images": 7,
+      "eagerImages": 3,
+      "responsiveImages": 4,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1518559,
+      "hero": "/assets/de65556dc03f9a-1920w-CaaCLM-d.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cine-suntem/catalina-irimia/",
+      "htmlBytes": 30992,
+      "gzipHtml": 6443,
+      "htmlHash": "302ea1723d5768d21ea9528ba7c2d534966e9c2e59a274147574825d80f397bd",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BSC75H6F.js"
+      ],
+      "fontLinks": 0,
+      "images": 8,
+      "eagerImages": 3,
+      "responsiveImages": 5,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1502719,
+      "hero": "/assets/de65556dc03f9a-1920w-CaaCLM-d.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cine-suntem/miguel-angel-villaescusa/",
+      "htmlBytes": 28660,
+      "gzipHtml": 6076,
+      "htmlHash": "9ed6112e4f8b51db6509fe910bbd18ed5440e8efb6849220a7170bab6aaf0e04",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-DBr-uoH5.js"
+      ],
+      "fontLinks": 0,
+      "images": 7,
+      "eagerImages": 4,
+      "responsiveImages": 4,
+      "unsizedImages": 1,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1534411,
+      "hero": "/assets/de65556dc03f9a-1920w-CaaCLM-d.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/jocul-modul-perfect-de-a-pune-bazele-unei-educatii-solide/",
+      "htmlBytes": 54533,
+      "gzipHtml": 13835,
+      "htmlHash": "7d8cee5e6d462525d141c8acaff53aaaccc58300b63d71a68083803bdb4b0634",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-D_7TqmmV.js"
+      ],
+      "fontLinks": 0,
+      "images": 16,
+      "eagerImages": 3,
+      "responsiveImages": 11,
+      "unsizedImages": 5,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1625767,
+      "hero": "/media/d5e5511df4336e519088.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/structura-anului-scolar-2021-2022/",
+      "htmlBytes": 52196,
+      "gzipHtml": 11848,
+      "htmlHash": "68cd93cfc4b0603cd7adc5efc253a4089e059973a1a389b13367eb526fcaeb1d",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-DanxaVwh.js"
+      ],
+      "fontLinks": 0,
+      "images": 14,
+      "eagerImages": 3,
+      "responsiveImages": 11,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 2045141,
+      "hero": "/media/abbca23aa8b881ddc7e1.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/structura-anului-scolar-2020-2021/",
+      "htmlBytes": 52056,
+      "gzipHtml": 11651,
+      "htmlHash": "0a851301100cf12ec5637632cd04a21234130d02491a7c0b71f2dd5f5b9c5d48",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-Tjf5d9MN.js"
+      ],
+      "fontLinks": 0,
+      "images": 14,
+      "eagerImages": 3,
+      "responsiveImages": 11,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 2121713,
+      "hero": "/media/46995417d8e8b72e146b.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/structura-anului-scolar-2018-2019/",
+      "htmlBytes": 50173,
+      "gzipHtml": 11538,
+      "htmlHash": "42dde24e26ce65f2b36078b64db04e236833fc88e67a24bd7d12e0537bb27fa1",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-D2XKMq41.js"
+      ],
+      "fontLinks": 0,
+      "images": 14,
+      "eagerImages": 3,
+      "responsiveImages": 11,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 2137053,
+      "hero": "/media/7ca9c877f5e70c2cee81.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cine-suntem/georgeta-nedelcu/",
+      "htmlBytes": 30072,
+      "gzipHtml": 6537,
+      "htmlHash": "cc6dcc9d090bec2ebc49629cd4861a196856282dbde81dca88678cfd34902b60",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BCvzhqmU.js"
+      ],
+      "fontLinks": 0,
+      "images": 7,
+      "eagerImages": 3,
+      "responsiveImages": 5,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1488955,
+      "hero": "/assets/de65556dc03f9a-1920w-CaaCLM-d.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/",
+      "htmlBytes": 32145,
+      "gzipHtml": 6120,
+      "htmlHash": "8448a5714667f965e837722cad6d4c3ab3f3e3952e8bd00d23298f46a5d3ff33",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-2NO5oxHB.js"
+      ],
+      "fontLinks": 0,
+      "images": 11,
+      "eagerImages": 3,
+      "responsiveImages": 8,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1220833,
+      "hero": "/media/da7f95db54b1b57b0482.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligentei-emotionale-la-copii/",
+      "htmlBytes": 60209,
+      "gzipHtml": 14262,
+      "htmlHash": "9e126fa6f624e3cafbb35635dd7b504e4c66ab591e08c0236ce5d8210d1099af",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-DAcqFMDy.js"
+      ],
+      "fontLinks": 0,
+      "images": 19,
+      "eagerImages": 3,
+      "responsiveImages": 16,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 2068915,
+      "hero": "/media/0331433f2de481ad0580.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/its-funny-and-you-know-it/",
+      "htmlBytes": 74228,
+      "gzipHtml": 14886,
+      "htmlHash": "433b4c05a22b3227a912bba25ae5efcfba76052ad87b73666fcc71d017d638b2",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BheCMtbH.js"
+      ],
+      "fontLinks": 0,
+      "images": 34,
+      "eagerImages": 3,
+      "responsiveImages": 31,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3575814,
+      "hero": "/media/19747bcc64dae3cb868f.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/successful-writers-copii-9-12-ani/",
+      "htmlBytes": 73043,
+      "gzipHtml": 14947,
+      "htmlHash": "2ce43bf0a05c916a48c654a557a0ba0653d06d39ddf978b3b1087f0318138ad1",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-DI1TvvE4.js"
+      ],
+      "fontLinks": 0,
+      "images": 34,
+      "eagerImages": 3,
+      "responsiveImages": 31,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3578178,
+      "hero": "/media/37cb399f2ca69f88ec30.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/planeta-animalelor/",
+      "htmlBytes": 57076,
+      "gzipHtml": 11641,
+      "htmlHash": "7884bc3fd4b5aafa8f148369820dcbf7b2d23ce4a208bd11e263e8f86084c131",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/CourseComparison-D4l-edNs.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-C-oggIBa.js"
+      ],
+      "fontLinks": 0,
+      "images": 20,
+      "eagerImages": 3,
+      "responsiveImages": 17,
+      "unsizedImages": 4,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 2020725,
+      "hero": "/media/46115cd2c7abfc07818d.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/creioane-si-culori/",
+      "htmlBytes": 64853,
+      "gzipHtml": 13343,
+      "htmlHash": "1e62c62f9f93351e78617a1a8038a1de795b2407c139604e71fbcba78c82b804",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/CourseComparison-D4l-edNs.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-Dmpui08C.js"
+      ],
+      "fontLinks": 0,
+      "images": 20,
+      "eagerImages": 3,
+      "responsiveImages": 17,
+      "unsizedImages": 4,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 2020725,
+      "hero": "/media/5f37a6723d2596338c43.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog-3/",
+      "htmlBytes": 75574,
+      "gzipHtml": 15219,
+      "htmlHash": "c5867f6f16c8054bb7cb9392ad8df7596de1edc4a4cc810d0f23c807c8cb9fa3",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-DQ4_I2V-.js"
+      ],
+      "fontLinks": 0,
+      "images": 34,
+      "eagerImages": 3,
+      "responsiveImages": 31,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3590378,
+      "hero": "/media/5d448e8ae9eb434f1185.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog-2/",
+      "htmlBytes": 77552,
+      "gzipHtml": 15652,
+      "htmlHash": "7f89bb095cbabb053ee757f07b3d47aac045edfdec28efe31d06f33d57237f2d",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/CourseDetailsCard-BGkljxyf.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BOb6qA5x.js"
+      ],
+      "fontLinks": 0,
+      "images": 34,
+      "eagerImages": 3,
+      "responsiveImages": 31,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3606640,
+      "hero": "/media/4d6bcc3c6ccd170fa25e.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog/",
+      "htmlBytes": 74164,
+      "gzipHtml": 14733,
+      "htmlHash": "e5dd406f1f643b64ac1b8117c90d92dd03838fa43731921a7c9c9061ceb2836a",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-VpbhcE_z.js"
+      ],
+      "fontLinks": 0,
+      "images": 35,
+      "eagerImages": 3,
+      "responsiveImages": 31,
+      "unsizedImages": 4,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 3650252,
+      "hero": "/media/3d029a29b55441680f44.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta/",
+      "htmlBytes": 61616,
+      "gzipHtml": 13394,
+      "htmlHash": "f85a335f3d3c119e7de7cd5bb02bd64a85b2e4e155a212f2783e84448d380db6",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-QdCN2iyy.js"
+      ],
+      "fontLinks": 0,
+      "images": 14,
+      "eagerImages": 3,
+      "responsiveImages": 11,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1547105,
+      "hero": "/media/3ca26cae0b3f9fa81264.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-pregatire-pentru-examene/",
+      "htmlBytes": 31859,
+      "gzipHtml": 6117,
+      "htmlHash": "becc1fe7dbc1d9727cd51061c19e25d54863f2ad80a12e9259bd63a54ef99e19",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-ZsQIaiUn.js"
+      ],
+      "fontLinks": 0,
+      "images": 10,
+      "eagerImages": 3,
+      "responsiveImages": 8,
+      "unsizedImages": 1,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1248560,
+      "hero": "/assets/about-classroom-C9_E-MDH.jpg",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cine-suntem/anamaria-mihai/",
+      "htmlBytes": 32403,
+      "gzipHtml": 6934,
+      "htmlHash": "d664a6399c6d8be89d421703cdea6f1bce7273835c62423edba20ae5e17a0ff3",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-jMtrWfzT.js"
+      ],
+      "fontLinks": 0,
+      "images": 7,
+      "eagerImages": 3,
+      "responsiveImages": 5,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1495995,
+      "hero": "/assets/de65556dc03f9a-1920w-CaaCLM-d.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/",
+      "htmlBytes": 37546,
+      "gzipHtml": 8407,
+      "htmlHash": "22ebe21677983e5db03bc71adf184590037a93426cb23a89d88563b18d3c546b",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-DIN3gSVR.js"
+      ],
+      "fontLinks": 0,
+      "images": 9,
+      "eagerImages": 3,
+      "responsiveImages": 6,
+      "unsizedImages": 2,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1094054,
+      "hero": "/media/5ff7ba40d0dbd3049ae1.jpg",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/de-ce-limba-engleza/",
+      "htmlBytes": 51479,
+      "gzipHtml": 12954,
+      "htmlHash": "744e15325dabccb33d5711f8b4cebc94b6fd8ac28b7775d431f6b7890aaea9af",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-DFPAAAZY.js"
+      ],
+      "fontLinks": 0,
+      "images": 15,
+      "eagerImages": 3,
+      "responsiveImages": 12,
+      "unsizedImages": 4,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1600415,
+      "hero": "/media/6990a188467e65494d01.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/structura-anului-scolar-2017-2018/",
+      "htmlBytes": 50983,
+      "gzipHtml": 10986,
+      "htmlHash": "b82220c096af08343cad659ba748234010059d9647cd97631fe549cbf5a3ce60",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BVc3osbe.js"
+      ],
+      "fontLinks": 0,
+      "images": 14,
+      "eagerImages": 3,
+      "responsiveImages": 11,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 2065373,
+      "hero": "/media/e437a60d9c03afc0ee96.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/structura-anului-scolar-2016-2017/",
+      "htmlBytes": 48977,
+      "gzipHtml": 10673,
+      "htmlHash": "a36dd142c90d44d40cd1eb02feaeef936a0121c51fa7f561324a72238a81e3ab",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-EsueSlz5.js"
+      ],
+      "fontLinks": 0,
+      "images": 14,
+      "eagerImages": 3,
+      "responsiveImages": 11,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1794503,
+      "hero": "/media/1b6906cf4b328ee1336b.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/structura-anului-scolar-2015-2016/",
+      "htmlBytes": 49770,
+      "gzipHtml": 10712,
+      "htmlHash": "ac1ef0842a4ec816d3f6d3e3d21808429ae41057ea5ce6c299df4a1b6c4ac8aa",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-DOQy-u4w.js"
+      ],
+      "fontLinks": 0,
+      "images": 14,
+      "eagerImages": 3,
+      "responsiveImages": 11,
+      "unsizedImages": 3,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1651685,
+      "hero": "/media/3a42fc424b392347fee2.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/cum-sa-i-cultiv-copilului-meu-dragul-de-lectura/",
+      "htmlBytes": 48789,
+      "gzipHtml": 11930,
+      "htmlHash": "2fc15d936aa84385f9c574800d66e044feb725cd651f9dc7fe824c2185a5d594",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-DRR-tOHu.js"
+      ],
+      "fontLinks": 0,
+      "images": 15,
+      "eagerImages": 3,
+      "responsiveImages": 12,
+      "unsizedImages": 4,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1579519,
+      "hero": "/media/1b740a1545d7bb6c2767.webp",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/declaratie-de-consimtamant/",
+      "htmlBytes": 28374,
+      "gzipHtml": 5961,
+      "htmlHash": "ea4940db30ad2d9f7f9d1a1fbb40e4371e7ce5e6e8dc37c4ea9d9d2f01fb8b7a",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-BYKH9l28.js"
+      ],
+      "fontLinks": 0,
+      "images": 5,
+      "eagerImages": 2,
+      "responsiveImages": 3,
+      "unsizedImages": 1,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 937891,
+      "externalResources": []
+    },
+    {
+      "path": "/regulament-de-ordine-interioara/",
+      "htmlBytes": 42023,
+      "gzipHtml": 10557,
+      "htmlHash": "f6ce486fcd2d5b959ff55ec4a46538555f6836e416f61403bab309fc6e59f586",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-Dfn5Rkgd.js"
+      ],
+      "fontLinks": 0,
+      "images": 5,
+      "eagerImages": 2,
+      "responsiveImages": 3,
+      "unsizedImages": 1,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 937891,
+      "externalResources": []
+    },
+    {
+      "path": "/niveluri-limba-engleza-a1-a2-b1-b2-c1-c2/",
+      "htmlBytes": 49524,
+      "gzipHtml": 10270,
+      "htmlHash": "18f08354f5315d51c964aba40ae0871e4b737b41c40ee4dd2baf01afa5243d1a",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/content-presentation-CVTjVrdj.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-Bz_sp_IQ.js"
+      ],
+      "fontLinks": 0,
+      "images": 6,
+      "eagerImages": 3,
+      "responsiveImages": 4,
+      "unsizedImages": 1,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 1179418,
+      "hero": "/assets/niveluri-limba-engleza-a1-a2-b1-b2-c1-c2-CAEDnu_o.jpg",
+      "heroPriority": "high",
+      "externalResources": []
+    },
+    {
+      "path": "/termeni-si-conditii-de-utilizare/",
+      "htmlBytes": 42827,
+      "gzipHtml": 11384,
+      "htmlHash": "f6291546833ca691b2b6df7e9c77607b263f0b974c930c87e7cec36b7fd4f833",
+      "entry": "/assets/index-CNvL7y-r.js",
+      "stylesheets": [
+        "/assets/index-CG_J9ucx.css",
+        "/assets/friendly-site-evGNNIG1.css"
+      ],
+      "modulePreloads": [
+        "/assets/index-DLNFoJnC.js"
+      ],
+      "fontLinks": 0,
+      "images": 5,
+      "eagerImages": 2,
+      "responsiveImages": 3,
+      "unsizedImages": 1,
+      "cssBackgrounds": 0,
+      "declaredImageBytes": 937891,
+      "externalResources": []
+    }
+  ],
+  "definition": "Declared media counts unique default src and CSS backgrounds, including hidden/lazy. It is an upper-bound indicator, not actual transfer or srcset selection."
+}

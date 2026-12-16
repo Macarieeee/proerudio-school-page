@@ -1,0 +1,30 @@
+{
+  "input": "FREEZE1; snapshot of /assets and /media; only module and modulepreload priorities change",
+  "html": [
+    {
+      "route": "/",
+      "controlSHA256": "5bd492c019d9b20ba2cf646f0ba0ba969242072f166c10844e2e26334720785f",
+      "experimentSHA256": "35ffed7242c5c9c0926d79598b66f6e534065dfe6250231c2bb1e302681ed4c6",
+      "changed": 2
+    },
+    {
+      "route": "/file-de-poveste/",
+      "controlSHA256": "cd3eb478657fa18d6a23f549fadf01a498ffd60903bb9ffdcd6378183638104f",
+      "experimentSHA256": "9bc83777f6d1d41acfccba80462531e758f67f72c33a30703c76533f44d396f1",
+      "changed": 2
+    },
+    {
+      "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+      "controlSHA256": "cfe04395d21acfd255b9fd7a103e68430241475f49439171c342bd28c0bc8ed8",
+      "experimentSHA256": "4ba599449c4f74ba1b8fd5ceb2c301ce33f9babd97ad3b2eb0d4f2182d141706",
+      "changed": 2
+    },
+    {
+      "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+      "controlSHA256": "c4a6cc730691c98a3cea2eec1a63f82f087b69a659810c4239776ae20c94fd4c",
+      "experimentSHA256": "86a0623094c23a56854ad5f846899b3132e2479b5b794fb0c23609220f05c2b5",
+      "changed": 2
+    }
+  ],
+  "root": "C:\\Users\\Mihai\\AppData\\Local\\Temp\\proerudio-stage2-priority-copy-quQlZU"
+}

@@ -1,11 +1,16 @@
-import teacherBanner from '@/assets/2.jpg';
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import teacherBanner640w from '@/assets/optimized/de65556dc03f9a-640w.webp';
+import teacherBanner1280w from '@/assets/optimized/de65556dc03f9a-1280w.webp';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { UsersRound as ContentUsersRoundIcon, Languages as ContentLanguagesIcon, GraduationCap as ContentGraduationCapIcon, BriefcaseBusiness as ContentBriefcaseBusinessIcon, ClipboardCheck as ContentClipboardCheckIcon } from 'lucide-react';
+import teacherBanner from '@/assets/optimized/de65556dc03f9a-1920w.webp';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
+      <ResponsivePhoto variant="hero" srcSet={`${teacherBanner640w} 640w, ${teacherBanner1280w} 1280w, ${teacherBanner} 1920w`} sizes="100vw" src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -23,16 +28,16 @@ export default function Page() {
           {"Pro Erudio · School of English"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          {"Aura Taranu"}
+          {"Aura Țăranu"}
         </h1>
       </div>
     </section>
   }>
-    <article className={"page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
       <section className={"mobile-page-intro"} aria-label={"Aura Taranu"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2021/10/aurataranu.webp"} alt={"Aura Taranu"} decoding={"async"} />
+        <img loading="lazy" src={"/media/baf2e5a23c6ca95fb241.webp"} alt={"Aura Taranu"} decoding={"async"} />
         <h1>
-          {"Aura Taranu"}
+          {"Aura Țăranu"}
         </h1>
       </section>
       <div>
@@ -48,14 +53,14 @@ export default function Page() {
                         <div>
                           <div>
                             <div>
-                              <h2>
+                              <ContentHeading as="h2" icon={ContentUsersRoundIcon}>
                                 {"Aura Țăranu"}
-                              </h2>
-                              <h6>
+                              </ContentHeading>
+                              <ContentHeading as="p" data-heading-style="h6" icon={ContentLanguagesIcon}>
                                 <span>
                                   {"PROFESOR LIMBA ENGLEZĂ"}
                                 </span>
-                              </h6>
+                              </ContentHeading>
                             </div>
                           </div>
                         </div>
@@ -67,7 +72,7 @@ export default function Page() {
                           <div>
                             <figure className={"original-intro-image"}>
                               <div>
-                                <img decoding={"async"} src={"https://www.proerudio.ro/wp-content/uploads/2021/10/aurataranu.webp"} alt={""} title={"aurataranu"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2021/10/aurataranu.webp 425w, https://www.proerudio.ro/wp-content/uploads/2021/10/aurataranu-226x300.webp 226w, https://www.proerudio.ro/wp-content/uploads/2021/10/aurataranu-110x146.webp 110w, https://www.proerudio.ro/wp-content/uploads/2021/10/aurataranu-38x50.webp 38w, https://www.proerudio.ro/wp-content/uploads/2021/10/aurataranu-56x75.webp 56w"} sizes={"(max-width:767px) 425px, 425px"} />
+                                <img loading="lazy" decoding={"async"} src={"/media/baf2e5a23c6ca95fb241.webp"} alt={""} title={"aurataranu"} srcSet={"/media/baf2e5a23c6ca95fb241.webp 425w, /media/bdd93870685e04c1c9fe.webp 226w, /media/8bcbbbc178e2df95d758.webp 110w, /media/e1c4782dee5ecba0f7cc.webp 38w, /media/582ce0075d2c59bb1cdd.webp 56w"} sizes={"(max-width:767px) 425px, 425px"} />
                               </div>
                             </figure>
                           </div>
@@ -79,33 +84,33 @@ export default function Page() {
                         <div>
                           <div>
                             <div>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentGraduationCapIcon}>
                                 {"Formare profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
-                                  {"Absolventă a Facultății de Limbi Moderne Aplicate, specializarea engleză- spaniolă, Universitatea din București, 2012 (temă licență"}
+                                  {"Absolventă a Facultății de Limbi Moderne Aplicate, specializarea engleză–spaniolă, Universitatea din București, 2012 (temă licență"}
                                   {"“Biomaterials/Materials Applied in Medicine and Dentistry”)"}
                                 </li>
                                 <li>
                                   {"Cambridge Advanced Certificate, obținut în urma examenului susținut la Consiliul Britanic și organizat de Cambridge ESOL Examinations, 2008"}
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentBriefcaseBusinessIcon}>
                                 {"Experiență"}
                                 {" profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
-                                  {"Profesor limba engleză la „Pro Erudio” School of English, 2013 – prezent"}
+                                  {"Profesor de limba engleză la „Pro Erudio” School of English, 2013 – prezent"}
                                 </li>
                                 <li>
-                                  {"Profesor de limba engleză la Colegiul National „Gheorghe Lazar”, an școlar 2011-2012"}
+                                  {"Profesor de limba engleză la Colegiul Național „Gheorghe Lazăr”, an școlar 2011-2012"}
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentClipboardCheckIcon}>
                                 {"Participare la cursuri și alte atestări"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   {"The 2014 National Conference for English Language Teachers, Fischer International"}
@@ -126,17 +131,17 @@ export default function Page() {
                                   {"Teacher Development Seminar, 2013, Sitka- Centrul de carte străină, Cambridge University Press, Cambridge English Language Assessment"}
                                 </li>
                                 <li>
-                                  {"“The Oxford Winter Day Workshops”, organizat de ISMB si Oxford University Press, Bucuresti, 2012"}
+                                  {"“The Oxford Winter Day Workshops”, organizat de ISMB și Oxford University Press, București, 2012"}
                                 </li>
                                 <li>
-                                  {"“A Fresh Approach: Bringing Learning to Life”, Lewis School of English, seminar acreditat de Consilul Britanic, 2012"}
+                                  {"“A Fresh Approach: Bringing Learning to Life”, Lewis School of English, seminar acreditat de Consiliul Britanic, 2012"}
                                 </li>
                                 <li>
                                   {"Curs pentru ghid local de turism organizat de CeDes Cercetare și Dezvoltare, 2012"}
                                 </li>
                                 <li>
                                   {"Coordonator grup tabăra educațională de limba engleză"}
-                                  {" în România British Camps (Cheile Gradistei), august 2014"}
+                                  {" în România British Camps (Cheile Grădiștei), august 2014"}
                                 </li>
                               </ul>
                             </div>

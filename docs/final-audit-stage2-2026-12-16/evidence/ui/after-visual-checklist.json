@@ -1,0 +1,513 @@
+{
+  "widths": [
+    360,
+    1440
+  ],
+  "artifact": "5bd492c019d9b20ba2cf646f0ba0ba969242072f166c10844e2e26334720785f",
+  "review": "Inspecție manuală comparabilă a montajelor și modulelor capturate. PASS: defectul descris de criteriu nu a fost observat în porțiunea capturată. Nu este o inspecție integrală a rutei.",
+  "notes": {
+    "identity": "Marca și logo-ul din antetul comun. Rutele de eroare și arhivă sunt excluse din această verificare de marcă.",
+    "typography": "Organizarea lizibilă a titlurilor, cardurilor și textului vizibil. Sintaxa Markdown rămasă în Cambridge Day afectează lectura.",
+    "images": "Fotografii proporționate și contrast vizual peste fotografia hero. Interferență cu textul din fotografie în oferta de cursuri 4–11 ani.",
+    "spacing": "Spațiere și aliniere în starea statică a paginii. Suprapunerea de focus la prima vizită are test distinct.",
+    "proportions": "Proporțiile imaginilor și cardurilor efectiv disponibile în cadru."
+  },
+  "changes": {
+    "typography": "Eliminate blocurile cu marcaje Markdown vizibile din Cambridge Day și verificată introducerea pe mobil și desktop.",
+    "images": "Stratul de culoare reduce concurența dintre textul imprimat pe fotografie și titlul hero 4–11 ani la 360 px; sigla/forma din fundal rămâne vizibilă."
+  },
+  "identity": {
+    "passed": 57,
+    "checked": 57
+  },
+  "typography": {
+    "passed": 59,
+    "checked": 59
+  },
+  "images": {
+    "passed": 59,
+    "checked": 59
+  },
+  "spacing": {
+    "passed": 59,
+    "checked": 59
+  },
+  "proportions": {
+    "passed": 59,
+    "checked": 59
+  },
+  "records": [
+    {
+      "route": "/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/echipa-pro-erudio/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/cine-suntem/roxana-popescu/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/cine-suntem/elena-marin/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/test-de-plasare/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/inscriere-cursuri-pro-erudio/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/fa-o-fapta-buna/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/da-valoare-diplomelor-tale/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/file-de-poveste/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/articole-pro-erudio/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/cursuri-de-limba-engleza-pentru-copii-si-adolescenti/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ielts/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/modul-optional-de-pregatire-pentru-examenele-cambridge-english/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/cambridge-mock-tests/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/alte-cursuri-pentru-copii/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/alte-cursuri-pentru-copii/cursuri-de-limba-germana-pentru-copii-si-adolescenti/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/parler-francais-cest-cool/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/cursuri-de-vara/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-4-7-ani/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/english-summer-courses/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/apprendre-en-samusant/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/evenimente/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/evenimente/halloween-party/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/evenimente/bring-a-friend-week/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/evenimente/playday-pro-erudio/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/contact/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/cine-suntem/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/8-motive-sa-mi-trimit-copilul-tabara/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/structura-anului-scolar-2026-2027/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-teatru-pentru-copii/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-sah-pentru-copii/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/storytime-5-6-ani-galerie-foto/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/jurnalul-unui-pusti/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/planeta-animalelor/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-romana-si-engleza/the-earth-is-alive-copii-6-10-ani/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/ziua-certificatelor-cambridge/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/cine-suntem/monica-arsenie/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/cine-suntem/alexandru-lica/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/cine-suntem/loreta-neculai/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/its-funny-and-you-know-it/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/successful-writers-copii-9-12-ani/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog-3/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog-2/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/structura-anului-scolar-2015-2016/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/declaratie-de-consimtamant/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/regulament-de-ordine-interioara/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/niveluri-limba-engleza-a1-a2-b1-b2-c1-c2/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/termeni-si-conditii-de-utilizare/",
+      "identity": "PASS",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/stage2-ui-404-neexistenta/",
+      "identity": "NOT RUN",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    },
+    {
+      "route": "/tabara-in-anglia-2018/",
+      "identity": "NOT RUN",
+      "typography": "PASS",
+      "images": "PASS",
+      "spacing": "PASS",
+      "proportions": "PASS"
+    }
+  ]
+}

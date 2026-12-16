@@ -1,14 +1,18 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { getPageImage as getContentPageImage } from '@/lib/page-images';
+import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
+import { Languages as ContentLanguagesIcon, MessageCircle as ContentMessageCircleIcon, UsersRound as ContentUsersRoundIcon, PencilLine as ContentPencilLineIcon, ClipboardCheck as ContentClipboardCheckIcon } from 'lucide-react';
 import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/cursuri-interactive-de-conversatie-cu-profesori-internationali.jpg';
 import ContentPageLayout from '@/components/ContentPageLayout';
-import image1 from "@/assets/cursuri-de-conversatie.jpg";
+import image1 from "@/assets/optimized/9ff3d201abcce9-1200w.webp";
 import image2 from "@/assets/about-classroom.jpg";
 
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body py-16 md:py-20" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground"}>
-      <img src={heroImage} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={heroImage} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto px-4 py-20 md:py-24"}>
         <div className={"max-w-4xl text-background"}>
@@ -32,9 +36,8 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 text-card-foreground shadow-sm md:p-10"}>
-      <section className={"mobile-page-intro"} aria-label={"Cursuri interactive cu profesori internaționali"}>
-        <img src={image1 + ""} alt={"Cursuri interactive cu profesori internaționali"} decoding={"async"} />
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 text-card-foreground shadow-sm md:p-10 structured-content content-theme-teal">
+      <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"Cursuri interactive cu profesori internaționali"}>
         <h1>
           {"Cursuri interactive cu profesori internaționali"}
         </h1>
@@ -43,19 +46,20 @@ export default function Page() {
         </p>
       </section>
       <div>
-        <h4>
+        <ContentHeading as="p" data-heading-style="h4" icon={ContentLanguagesIcon}>
           <span>
             {"Pentru copii cu nivel minim elementar de limba engleză."}
           </span>
-        </h4>
-        <p>
+        </ContentHeading>
+        <ArticleIntroduction title={"Cursuri interactive/de conversație cu profesori internaționali"} label={"Conversație în limba engleză"} icon={ContentMessageCircleIcon}><p>{"Optica părinților și cea a profesorilor cu privire la modul în care ar trebui învățată o limbă străină în zilele noastre diferă extrem de mult: de la părerea că tot ce ai nevoie este să petreci timp într-o țară în care limba maternă este limba țintă a cursantului, până la părerea că așa cum noi am învățat totul din cărți, copiii noștri trebuie să procedeze la fel, ajutați fiind de toate…"}</p></ArticleIntroduction>
+<p>
           {"Optica părinților și cea a profesorilor cu privire la modul în care ar trebui învățată o limbă străină în zilele noastre diferă extrem de mult: de la părerea că tot ce ai nevoie este să petreci timp într-o țară în care limba maternă este limba țintă a cursantului, până la părerea că așa cum noi am învățat totul din cărți, copiii noștri trebuie să procedeze la fel, ajutați fiind de toate resursele tehnologiei moderne de care noi, evident, nu ne-am bucurat în anii școlii."}
         </p>
-        <h3>
+        <ContentHeading as="h3" icon={ContentMessageCircleIcon}>
           <span>
             {"Vezi mai jos detaliile acestui curs"}
           </span>
-        </h3>
+        </ContentHeading>
         <p>
           {"La Pro Erudio încercăm să îmbinăm cele două modalități de învățare a limbii engleze pentru o învățare eficientă, recunoscând meritele ambelor metode. Cursurile obișnuite de limba engleză sunt ținute de profesori calificați, profesori români de limba engleză, pentru a aduce învățarea cât mai aproape de nevoile cursantului. Încercăm să sintetizăm aici câteva dintre beneficiile învățării limbii engleze sub îndrumarea unui profesor român de limba engleză:"}
         </p>
@@ -64,22 +68,22 @@ export default function Page() {
             {"posibilitatea traducerii în momentul în care toate celelalte metode de a explica/demonstra/reprezenta au eșuat;"}
           </li>
           <li>
-            {"cunoașterea dificultăților specifice pe care le întâmpina copiii români în învățarea limbii engleze, deci oferirea de explicații punctuale pentru a le elimina cu ușurință ( de exemplu în limba română spunem “confortabil”, în timp ce în limba engleză cuvântul corect este “comfortable”, cu “m”, nu “n” – diferența pe care doar un cunoscător al ambelor limbi o poate puncta);"}
+            {"cunoașterea dificultăților specifice pe care le întâmpină copiii români în învățarea limbii engleze, deci oferirea de explicații punctuale pentru a le elimina cu ușurință (de exemplu în limba română spunem “confortabil”, în timp ce în limba engleză cuvântul corect este “comfortable”, cu “m”, nu “n” – diferența pe care doar un cunoscător al ambelor limbi o poate puncta);"}
           </li>
           <li>
-            {"posibilitatea de comparare a felului în care ne exprimăm corect în limba engleză, spre deosebire de limba română pentru a evita, de exemplu, o topica greșită ( spunem “a red shoe”, nu “a shoe red”, așa cum am spune sub influență limbii materne)"}
+            {"posibilitatea de comparare a felului în care ne exprimăm corect în limba engleză, spre deosebire de limba română pentru a evita, de exemplu, o topică greșită ( spunem “a red shoe”, nu “a shoe red”, așa cum am spune sub influența limbii materne)"}
           </li>
           <li>
             {"înțelegerea prin asocierea cu limba română a mesajului pe care copilul dorește să îl transmită chiar și atunci când este foarte diferit de felul în care ar trebui exprimat în engleză și oferirea de ghidaj corespunzător (de exemplu expresiile idiomatice de genul “beat the fields”"}
-            {" - “a bate câmpii” traducere cuvânt cu cuvânt din limba română - sunt greu de înțeles de o persoană nevorbitoare de limba română că fiind “beat around/about the bush” din limba engleză)"}
+            {" - “a bate câmpii” traducere cuvânt cu cuvânt din limba română - sunt greu de înțeles de o persoană nevorbitoare de limba română ca fiind “beat around/about the bush” din limba engleză)"}
           </li>
           <li>
-            {"cunoașterea gramaticii române și predarea prin comparație (chiar și în limba română acolo unde este cazul) este foarte eficientă deoarece reduce ani de corectură și consolidare prin exerciții repetitive la o explicație de câteva minute, explicație urmată desigur de efortul de a urmă regulă pentru a formă automatisme (de exemplu explicația că în limba engleză, spre deosebire de limba română, cuvântul “money” se folosește doar la singular);"}
+            {"cunoașterea gramaticii române și predarea prin comparație (chiar și în limba română acolo unde este cazul) este foarte eficientă deoarece reduce ani de corectură și consolidare prin exerciții repetitive la o explicație de câteva minute, explicație urmată desigur de efortul de a urma regula pentru a forma automatisme (de exemplu explicația că în limba engleză, spre deosebire de limba română, cuvântul “money” se folosește doar la singular);"}
           </li>
         </ul>
         <p>
           <strong>
-            {"Toate avantajele mai sus enumerate nu înseamnă că interacțiunea cu cu trainer internaționali nu este deosebit de importantă. Iată și câteva motive:"}
+            {"Toate avantajele mai sus enumerate nu înseamnă că interacțiunea cu profesori internaționali nu este deosebit de importantă. Iată și câteva motive:"}
           </strong>
         </p>
         <ul>
@@ -96,27 +100,27 @@ export default function Page() {
             {"subiecte de discuție orientate pe nevoile copilului, adesea chiar la sugestia lor;"}
           </li>
           <li>
-            {"creșterea motivației pentru învățarea limbii engleze întrucât copilul înțelege că învățarea se face cu un scop precis, acela de a folosi cunoștințele acumulate la curs în situații din viața reală (de exemplu călătorii sau discutii online cu partenerii de joacă de alte naționalități);"}
+            {"creșterea motivației pentru învățarea limbii engleze întrucât copilul înțelege că învățarea se face cu un scop precis, acela de a folosi cunoștințele acumulate la curs în situații din viața reală (de exemplu călătorii sau discuții online cu partenerii de joacă de alte naționalități);"}
           </li>
           <li>
             {"creșterea stimei de sine și a încrederii că se poate face înțeles de copii de alte naționalități dacă amândoi știu limba engleză;"}
           </li>
           <li>
-            {"și nu în ultimul rând, faptul că aceste ateliere sunt programate în timpul weekend-ului, când se poate bucura de interacțiunea de la curs fără presiunea temelor de la școală."}
+            {"și nu în ultimul rând, faptul că aceste ateliere sunt programate în timpul weekendului, când se poate bucura de interacțiunea de la curs fără presiunea temelor de la școală."}
           </li>
         </ul>
-        <h3>
+        <ContentHeading as="h3" icon={ContentMessageCircleIcon}>
           {"Cursuri de conversație "}
           <span>
             {"cu trainer internațional "}
           </span>
           {"în weekend"}
-        </h3>
-        <h4>
+        </ContentHeading>
+        <ContentHeading as="h4" icon={ContentMessageCircleIcon}>
           <span>
             {"Ești gata să pornești într-o aventură lingvistică ca nimeni altul? "}
           </span>
-        </h4>
+        </ContentHeading>
         <p>
           <span>
             {"Alătură-te cursului nostru interactiv ("}
@@ -132,7 +136,7 @@ export default function Page() {
         </p>
         <p>
           <span>
-            {"Cu fiecare cuvânt și expresie pe care o înveți, nu numai că vei stăpâni o nouă limbă, dar vei descoperi și bogata tapiserie a culturii, obiceiurilor și tradițiilor care fac parte dintr-o alta cultură. "}
+            {"Cu fiecare cuvânt și expresie pe care o înveți, nu numai că vei stăpâni o nouă limbă, dar vei descoperi și bogata tapiserie a culturii, obiceiurilor și tradițiilor care fac parte dintr-o altă cultură. "}
           </span>
         </p>
         <p>
@@ -140,11 +144,11 @@ export default function Page() {
             {"Cufundă-te într-o călătorie de comunicare, în care vei discuta despre o mulțime de subiecte interacționând cu colegii tăi, jucând jocuri conversaționale în care vei dobândi fluență în exprimare, coerență în organizarea discursului, rapiditate în procesarea întrebării și pregătirea răspunsului, spontaneitate și creativitate în argumentare!"}
           </span>
         </p>
-        <p>
+        <ContentHeading as="h3" icon={ContentUsersRoundIcon}>
           <strong>
             {"Dintre subiectele abordate (grupa de vârstă 7-12, nivel minim elementar) amintim:"}
           </strong>
-        </p>
+        </ContentHeading>
         <ul>
           <li>
             {"My Family"}
@@ -174,11 +178,11 @@ export default function Page() {
         <p>
           {"Temele vor fi abordate prin joc și cu mult material didactic de sprijin."}
         </p>
-        <p>
+        <ContentHeading as="h3" icon={ContentUsersRoundIcon}>
           <strong>
             {"Dintre subiectele abordate (grupa de vârstă 12+, nivel minim B1) amintim:"}
           </strong>
-        </p>
+        </ContentHeading>
         <ul>
           <li>
             {"Mâncare exotică? Cât de aventuros ești?"}
@@ -202,37 +206,25 @@ export default function Page() {
         <p>
           {"Dacă temele de conversație pe care le propunem nu te inspiră, nicio problemă! Propune altele și ne vom conforma!"}
         </p>
-        <h4>
+        <ContentHeading as="h4" icon={ContentPencilLineIcon}>
           {"Înscrie-te astăzi și lasă magia limbii să ne unească pe toți!"}
-        </h4>
-        <CourseDetailsCard>
-          <div className={"course-details-header"}>
-            <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image2 + "\")"}}>
-              <img src={image2 + ""} alt={""} />
-            </div>
-            <h2>
+        </ContentHeading>
+        <CourseDetailsCard
+  heading={<><h2>
               {"ATELIERE CU TRAINER INTERNAȚIONAL"}
-            </h2>
-            <div className={"course-price"}>
-              <sup>
-                {"Lei"}
-              </sup>
-              <span>
-                {"250"}
-              </span>
-              <sup>
-                {"Modul"}
-              </sup>
-            </div>
-            <hr />
-            <p>
+            </h2></>}
+  category={<><p>
               <big>
                 {"Ateliere interactive / de conversație cu profesor internațional"}
               </big>
-            </p>
-          </div>
-          <div className={"course-details-facts"}>
-            <ul>
+            </p></>}
+  image={{ src: getContentPageImage("/cursuri-de-weekend-in-limba-engleza/cursuri-interactive-de-conversatie-cu-profesori-internationali/") }}
+  fallbackPhoto={<div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image2 + "\")"}}>
+              <img loading="lazy" src={image2 + ""} alt={""} />
+            </div>}
+  tariff={{ kind: 'standard', price: {"amount":"250","currency":"Lei","unit":"modul"} }}
+  facts={<>
+            <ul className="course-facts-list">
               <li className={"course-fact"}>
                 <span className={"course-fact-icon"}>
                   <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
@@ -256,7 +248,7 @@ export default function Page() {
                 <strong>
                   {"Durată curs: "}
                 </strong>
-                {"55 minute"}
+                {"55 de minute"}
               </li>
 
               <li className={"course-fact"}>
@@ -293,13 +285,13 @@ export default function Page() {
             <p>
               {"Atelierele vor fi susținute de colega noastră Dilan Yalcin, profesor de origine turcă, pe care o parte dintre elevii noștri au cunoscut-o în taberele English Explorers Camps."}
             </p>
-          </div>
-          <div className={"course-details-footer"}>
-            <a href={"/inscriere-cursuri-pro-erudio/"} className={"course-enroll-button"}>
+          </>}
+  action={<>
+            <a href="/inscriere-cursuri-pro-erudio/?course=cursuri-interactive-de-conversatie-cu-profesori-internationali#inscriere" className={"course-enroll-button"}>
               {"Inscrie-te la acest curs"}
             </a>
-          </div>
-        </CourseDetailsCard>
+          </>}
+/>
         <div data-href={"https://www.facebook.com/proerudio"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"false"}></div>
       </div>
       <section className={"not-prose mt-14 border-t pt-10"}>
@@ -307,13 +299,14 @@ export default function Page() {
           <p className={"mb-2 text-xs font-semibold uppercase tracking-[0.16em] text-primary"}>
             {"Continuă pregătirea"}
           </p>
-          <h2 className={"!m-0 !border-0 !p-0 !text-xl font-bold !text-foreground md:!text-2xl"}>
+          <ContentHeading as="h2" icon={ContentClipboardCheckIcon} className={"!m-0 !border-0 !p-0 !text-xl font-bold !text-foreground md:!text-2xl"}>
             {"Alte cursuri de pregătire pentru examene"}
-          </h2>
+          </ContentHeading>
         </div>
         <div id={":r0:"} className={"related-content-grid"}>
           <a className={"related-content-card"} href={"/modul-optional-de-pregatire-pentru-examenele-cambridge-english/"}>
-            <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/modul-optional-de-pregatire-pentru-examenele-cambridge-english/")}")`}}>
+            <div className="related-content-media isolate">
+              <CardBackgroundPhoto src={getPageImage("/modul-optional-de-pregatire-pentru-examenele-cambridge-english/")} />
               <h3>
                 {"Modul opțional de pregătire pentru examenele Cambridge English"}
               </h3>
@@ -322,9 +315,7 @@ export default function Page() {
               <span className={"related-content-badge"}>
                 {"Cursuri Pro Erudio"}
               </span>
-              <p>
-                {"Consolidare și simulări înaintea examenelor Cambridge English."}
-              </p>
+              <p>{"Află ce presupune modulul opțional de pregătire pentru examenele Cambridge English și cum poți cere detalii despre înscriere."}</p>
               <span className={"related-content-action"}>
                 {"Vezi cursul"}
                 <span aria-hidden={"true"}>
@@ -334,7 +325,8 @@ export default function Page() {
             </div>
           </a>
           <a className={"related-content-card"} href={"/cambridge-mock-tests/"}>
-            <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cambridge-mock-tests/")}")`}}>
+            <div className="related-content-media isolate">
+              <CardBackgroundPhoto src={getPageImage("/cambridge-mock-tests/")} />
               <h3>
                 {"Cambridge Mock Tests"}
               </h3>
@@ -343,9 +335,7 @@ export default function Page() {
               <span className={"related-content-badge"}>
                 {"Cursuri Pro Erudio"}
               </span>
-              <p>
-                {"Simulări în condiții de examen pentru evaluarea realistă a nivelului și a progresului."}
-              </p>
+              <p>{"Exersează pentru Cambridge English cu simulări digitale pentru B1 Preliminary, B2 First și C1 Advanced."}</p>
               <span className={"related-content-action"}>
                 {"Vezi cursul"}
                 <span aria-hidden={"true"}>
@@ -355,12 +345,13 @@ export default function Page() {
             </div>
           </a>
           <a className="related-content-card" href="/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/">
-            <div className="related-content-media" style={{ backgroundImage: `url("${getPageImage('/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/')}")` }}>
+            <div className="related-content-media isolate">
+              <CardBackgroundPhoto src={getPageImage('/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/')} />
               <h3>Curs de limba engleză – <strong>HEAD FOR KEY/PRELIMINARY</strong></h3>
             </div>
             <div className="related-content-body">
               <span className="related-content-badge">12 - 14 ani</span>
-              <p>Pregătire pentru examenele Cambridge English A2 Key și B1 Preliminary, la sediu și online.</p>
+              <p>{"Pregătire pentru A2 Key for Schools și B1 Preliminary for Schools. Află cum exersează cursanții competențele și formatul examenului."}</p>
               <span className="related-content-action">Vezi cursul <span aria-hidden="true">→</span></span>
             </div>
           </a>

@@ -1,3 +1,6 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { ArticleIntroduction } from '@/components/ContentPresentation';
+import { Award as ContentAwardIcon } from 'lucide-react';
 import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 
@@ -5,15 +8,15 @@ import ContentPageLayout from '@/components/ContentPageLayout';
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={"https://www.proerudio.ro/wp-content/uploads/2026/01/Atelier-dansuri-Pro-Erudio-gratuit.jpg"} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={"/media/cabddd656cc1725b9fe3.webp"} srcSet={`${import.meta.env.BASE_URL}media/adc0b24581a8557c3209.webp 640w, ${import.meta.env.BASE_URL}media/cabddd656cc1725b9fe3.webp 1200w`} sizes="100vw" alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
-        <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/articole-pro-erudio/"}>
+        <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/evenimente/"}>
           <svg xmlns={"http://www.w3.org/2000/svg"} width={"24"} height={"24"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"} className={"lucide lucide-arrow-left h-4 w-4"}>
             <path d={"m12 19-7-7 7-7"}></path>
             <path d={"M19 12H5"}></path>
           </svg>
-          {"Toate articolele"}
+          {"Toate evenimentele"}
         </a>
         <p className={"mb-4 flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.2em] text-background/75"}>
           <svg xmlns={"http://www.w3.org/2000/svg"} width={"24"} height={"24"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"} className={"lucide lucide-book-open h-4 w-4"}>
@@ -45,9 +48,9 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-green">
       <section className={"mobile-page-intro"} aria-label={"ZIUA CERTIFICATELOR CAMBRIDGE!"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2026/01/Atelier-dansuri-Pro-Erudio-gratuit.jpg"} alt={"ZIUA CERTIFICATELOR CAMBRIDGE!"} decoding={"async"} />
+        <img loading="lazy" src={"/media/cabddd656cc1725b9fe3.webp"} alt={"Copii care susțin un examen de limba engleză"} decoding={"async"} />
         <h1>
           {"ZIUA CERTIFICATELOR CAMBRIDGE!"}
         </h1>
@@ -66,7 +69,6 @@ export default function Page() {
                 <div>
                   <div>
                     <div>
-                      <img src={"https://www.proerudio.ro/wp-content/uploads/2026/01/Atelier-dansuri-Pro-Erudio-gratuit-1116x628.jpg"} alt={""} decoding={"async"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2026/01/Atelier-dansuri-Pro-Erudio-gratuit-1116x628.jpg 1116w, https://www.proerudio.ro/wp-content/uploads/2026/01/Atelier-dansuri-Pro-Erudio-gratuit-300x169.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2026/01/Atelier-dansuri-Pro-Erudio-gratuit-1024x576.jpg 1024w, https://www.proerudio.ro/wp-content/uploads/2026/01/Atelier-dansuri-Pro-Erudio-gratuit-768x432.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2026/01/Atelier-dansuri-Pro-Erudio-gratuit-1536x864.jpg 1536w, https://www.proerudio.ro/wp-content/uploads/2026/01/Atelier-dansuri-Pro-Erudio-gratuit-133x75.jpg 133w, https://www.proerudio.ro/wp-content/uploads/2026/01/Atelier-dansuri-Pro-Erudio-gratuit-480x270.jpg 480w, https://www.proerudio.ro/wp-content/uploads/2026/01/Atelier-dansuri-Pro-Erudio-gratuit.jpg 1920w"} sizes={"(max-width:767px) 480px, (max-width:1116px) 100vw, 1116px"} className={"original-intro-image"} />
                     </div>
                   </div>
                 </div>
@@ -85,23 +87,20 @@ export default function Page() {
                           <div>
                             <div>
                               <div>
-                                <p>
-                                  {"### **ZIUA CERTIFICATELOR CAMBRIDGE!**"}
-                                </p>
-                                <p>
+                                <ArticleIntroduction title={"ZIUA CERTIFICATELOR CAMBRIDGE!"} label={"Reușite Pro Erudio"} icon={ContentAwardIcon}><p>
                                   {"Fiecare examen Cambridge reprezintă mult mai mult decât un rezultat. În spatele fiecărui certificat se află luni de învățare, exercițiu, perseverență, emoții și dorința de a deveni mai bun."}
+                                </p></ArticleIntroduction>
+                                <p>
+                                  {"De aceea, în fiecare an ne bucurăm să organizăm festivitatea de decernare a certificatelor Cambridge – un moment special dedicat elevilor noștri și familiilor lor."}
                                 </p>
                                 <p>
-                                  {"De aceea, în fiecare an ne bucurăm să organizăm **Festivitatea de Decernare a Certificatelor Cambridge** – un moment special dedicat elevilor noștri și familiilor lor."}
-                                </p>
-                                <p>
-                                  {"Indiferent de nivelul susținut, de la **Young Learners** până la **C2 Proficiency**, fiecare elev merită să fie sărbătorit pentru parcursul său. Credem că adevărata reușită nu constă doar în certificatul primit, ci și în curajul de a accepta o provocare, în efortul depus de-a lungul întregului an și în încrederea câștigată pas cu pas."}
+                                  {"Indiferent de nivelul susținut, de la Young Learners până la C2 Proficiency, fiecare elev merită să fie sărbătorit pentru parcursul său. Credem că adevărata reușită nu constă doar în certificatul primit, ci și în curajul de a accepta o provocare, în efortul depus de-a lungul întregului an și în încrederea câștigată pas cu pas."}
                                 </p>
                                 <p>
                                   {"Într-o atmosferă caldă și prietenoasă, îi întâmpinăm pe elevi alături de părinți, bunici, frați și prieteni pentru a împărtăși împreună bucuria acestui moment."}
                                 </p>
                                 <p>
-                                  {"Festivitatea include **înmânarea certificatelor Cambridge**, fotografii care să păstreze amintirea acestei realizări, un mic răsfăț dulce și timp petrecut împreună cu profesorii și colegii."}
+                                  {"Festivitatea include înmânarea certificatelor Cambridge, fotografii care să păstreze amintirea acestei realizări, un mic răsfăț dulce și timp petrecut împreună cu profesorii și colegii."}
                                 </p>
                                 <p>
                                   {"Pentru cei mici, este o ocazie de a trăi emoția primului certificat internațional și de a simți cât de mândri suntem de ei. Pentru elevii mai mari, este un moment de recunoaștere a muncii și dedicării lor, dar și un prilej de a privi cu încredere către următoarele obiective."}
@@ -112,45 +111,35 @@ export default function Page() {
                                 <p>
                                   {"Vă așteptăm cu drag să transformăm împreună această reușită într-o amintire frumoasă pentru întreaga familie!"}
                                 </p>
+                                <h3>
+                                  {"Locul festivității"}
+                                </h3>
                                 <p>
-                                  {"##### **📍 Locație**"}
+                                  {"Festivitatea va avea loc la Pro Erudio – sediul Orizont, Drumul Taberei."}
                                 </p>
                                 <p>
-                                  {"Festivitatea va avea loc la **Pro Erudio – Sediul Orizont, Drumul Taberei**."}
+                                  <a href="https://www.google.com/maps/place/Pro+Erudio+-+Sediul+Orizont+Drumul+Taberei/@44.4256361,26.0576685,19z/data=!4m6!3m5!1s0x40b1ff74f1000a4f:0x40147a3fc643e732!8m2!3d44.4257771!4d26.0589508!16s%2Fg%2F11cj174vvs?entry=ttu">Vezi locația pe Google Maps</a>
+                                </p>
+                                <h3>
+                                  {"Data și ora"}
+                                </h3>
+                                <p>
+                                  {"Pentru data și ora festivității, contactează secretariatul."}
                                 </p>
                                 <p>
-                                  {"[Vezi locația pe Google Maps](https://www.google.com/maps/place/Pro+Erudio+-+Sediul+Orizont+Drumul+Taberei/@44.4256361,26.0576685,19z/data=!4m6!3m5!1s0x40b1ff74f1000a4f:0x40147a3fc643e732!8m2!3d44.4257771!4d26.0589508!16s%2Fg%2F11cj174vvs?entry=ttu)"}
+                                  {"Pentru informații suplimentare privind participarea, consultă "}<a href="/contact/">pagina de contact</a>{"."}
                                 </p>
+                                <h3>
+                                  {"Fotografii"}
+                                </h3>
                                 <p>
-                                  {"##### **📅 Data și ora**"}
-                                </p>
-                                <p>
-                                  {"**Data:** [DE COMPLETAT]"}
-                                  <br />
-                                  {"\n**Ora:** [DE COMPLETAT]"}
-                                </p>
-                                <p>
-                                  {"Pentru informații suplimentare și detalii privind participarea, ne puteți contacta prin email la **[EMAIL DE COMPLETAT]**."}
-                                </p>
-                                <p>
-                                  {"##### **🎥 Filmulețe de la festivitate**"}
-                                </p>
-                                <p>
-                                  {"[LINK YOUTUBE – DE ADĂUGAT]"}
-                                </p>
-                                <p>
-                                  {"##### **📸 Fotografii**"}
-                                </p>
-                                <p>
-                                  {"[Click aici pentru a vizualiza albumul foto de pe Facebook](https://www.facebook.com/media/set/?set=a.13899957259111122"}
-                                  {"&"}
-                                  {"type=3)"}
+                                  <a href="https://www.facebook.com/media/set/?set=a.13899957259111122">Vezi albumul foto pe Facebook</a>
                                 </p>
                                 <p>
                                   {"Te așteptăm cu drag!"}
                                 </p>
                                 <p>
-                                  {"**Echipa Pro Erudio**"}
+                                  {"Echipa Pro Erudio"}
                                 </p>
                               </div>
                             </div>
@@ -172,7 +161,8 @@ export default function Page() {
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
         <a className={"related-content-card"} href={"/examen-cambridge-english-de-ce-sa-il-sustii/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/examen-cambridge-english-de-ce-sa-il-sustii/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/examen-cambridge-english-de-ce-sa-il-sustii/")} />
             <h3>
               {"Examen Cambridge English – De ce să îl susții?"}
             </h3>
@@ -181,9 +171,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Un examen Cambridge English are ca scop testarea cunoștințelor de limbă engleză. În urma rezultatelor obținute la examen, candidatul primește un certificat"}
-            </p>
+            <p>{"Află ce evaluează examenele Cambridge English, cum alegi nivelul potrivit și la ce poate fi util un certificat."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -192,111 +180,11 @@ export default function Page() {
             </span>
           </div>
         </a>
-        <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-7/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-7/")}")`}}>
-            <h3>
-              {"Jurnal de tabara English Adventure Camp 2015 – Ziua 7"}
-            </h3>
-          </div>
-          <div className={"related-content-body"}>
-            <span className={"related-content-badge"}>
-              {"Articole"}
-            </span>
-            <p>
-              {"Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 7 Duminică, 30 august, Poiana Brașov 2015 – Ziua 7 În dimineață ultimei zile de tabăra copiii"}
-            </p>
-            <span className={"related-content-action"}>
-              {"Citește articolul"}
-              <span aria-hidden={"true"}>
-                {"→"}
-              </span>
-            </span>
-          </div>
-        </a>
-        <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-6/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-6/")}")`}}>
-            <h3>
-              {"Jurnal de tabara English Adventure Camp 2015 – Ziua 6"}
-            </h3>
-          </div>
-          <div className={"related-content-body"}>
-            <span className={"related-content-badge"}>
-              {"Articole"}
-            </span>
-            <p>
-              {"După un binemeritat somn, ne-am trezit gata pentru o nouă aventură. Ne-am aliniat, pregătiți pentru încălzire. Pentru dimineață ghizii ne-au pregătit o drumeție."}
-            </p>
-            <span className={"related-content-action"}>
-              {"Citește articolul"}
-              <span aria-hidden={"true"}>
-                {"→"}
-              </span>
-            </span>
-          </div>
-        </a>
-        <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-5/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-5/")}")`}}>
-            <h3>
-              {"Jurnal de tabara English Adventure Camp 2015 – Ziua 5"}
-            </h3>
-          </div>
-          <div className={"related-content-body"}>
-            <span className={"related-content-badge"}>
-              {"Articole"}
-            </span>
-            <p>
-              {"Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 5 Vineri, 28 august, Poiana Brașov 2015 – Ziua 5 A venit în sfârșit ziua a"}
-            </p>
-            <span className={"related-content-action"}>
-              {"Citește articolul"}
-              <span aria-hidden={"true"}>
-                {"→"}
-              </span>
-            </span>
-          </div>
-        </a>
-        <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-4/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-4/")}")`}}>
-            <h3>
-              {"Jurnal de tabara English Adventure Camp 2015 – Ziua 4"}
-            </h3>
-          </div>
-          <div className={"related-content-body"}>
-            <span className={"related-content-badge"}>
-              {"Articole"}
-            </span>
-            <p>
-              {"Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 4 Joi, 27 august, Poiana Brașov 2015 – Ziua 4 Ne-am trezit în dimineață zilei"}
-            </p>
-            <span className={"related-content-action"}>
-              {"Citește articolul"}
-              <span aria-hidden={"true"}>
-                {"→"}
-              </span>
-            </span>
-          </div>
-        </a>
-        <a className={"related-content-card"} href={"/jurnal-de-tabara-english-adventure-camp-2015-ziua-3/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-adventure-camp-2015-ziua-3/")}")`}}>
-            <h3>
-              {"Jurnal de tabara English Adventure Camp 2015 – Ziua 3"}
-            </h3>
-          </div>
-          <div className={"related-content-body"}>
-            <span className={"related-content-badge"}>
-              {"Articole"}
-            </span>
-            <p>
-              {"Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 3 Miercuri, 26 august, Poiana Brașov 2015 O nouă zi, o nouă aventură. După trezirea"}
-            </p>
-            <span className={"related-content-action"}>
-              {"Citește articolul"}
-              <span aria-hidden={"true"}>
-                {"→"}
-              </span>
-            </span>
-          </div>
-        </a>
+
+
+
+
+
       </div>
     </section>
   </ContentPageLayout>;

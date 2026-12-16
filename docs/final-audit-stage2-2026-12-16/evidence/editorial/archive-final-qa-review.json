@@ -1,0 +1,855 @@
+[
+  {
+    "file": "migration/camp-archive/tabara-de-limba-engleza-si-aventura-in-romania-moinesti/index.tsx",
+    "edits": [
+      {
+        "before": "Înscrie-te la Tabără",
+        "after": "Înscrie-te la tabără",
+        "reason": "Majusculă în textul butonului.",
+        "match": "literal"
+      },
+      {
+        "before": "Descoperă Programele",
+        "after": "Descoperă programele",
+        "reason": "Majusculă în textul butonului.",
+        "match": "literal"
+      },
+      {
+        "before": "Despre Taberele Noastre",
+        "after": "Despre taberele noastre",
+        "reason": "Majuscule în titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "Supraveghere permanentă, reguli stricte pentru siguranța copiilor, activități de aventură și personal calificat, atenție constantă din partea personalului pentru bunăstarea copiilor, program de somn în intervalul orar 23:00-07:00.",
+        "after": "Supraveghere permanentă, reguli stricte pentru siguranța copiilor, activități de aventură și personal calificat, atenție constantă din partea personalului pentru bunăstarea copiilor și program de somn în intervalul orar 23:00–07:00.",
+        "reason": "Punctuația unei enumerări. Orele sunt păstrate.",
+        "match": "literal"
+      },
+      {
+        "before": "Învățare prin Joc",
+        "after": "Învățare prin joc",
+        "reason": "Majusculă în titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "sunt interactive și în general bazate pe competiția între echipe",
+        "after": "sunt interactive și, în general, bazate pe competiția între echipe",
+        "reason": "Punctuația incidentalei."
+      },
+      {
+        "before": "Tipuri de Tabere",
+        "after": "Tipuri de tabere",
+        "reason": "Majusculă în titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "activități de aventură in aer liber (rafting, escalada, scrimă, canotaj, tir cu arcul, etc.)",
+        "after": "activități de aventură în aer liber (rafting, escaladă, scrimă, canotaj, tir cu arcul etc.)",
+        "reason": "Diacritice și punctuația enumerării."
+      },
+      {
+        "before": "Vezi Detalii",
+        "after": "Vezi detalii",
+        "reason": "Majusculă în textul butonului.",
+        "match": "literal"
+      },
+      {
+        "before": "Moinești, Județul Bacău",
+        "after": "Moinești, județul Bacău",
+        "reason": "Substantiv comun în toponimul explicativ.",
+        "match": "literal"
+      },
+      {
+        "before": "Poiana Mărului, Județul Brașov",
+        "after": "Poiana Mărului, județul Brașov",
+        "reason": "Substantiv comun în toponimul explicativ.",
+        "match": "literal"
+      },
+      {
+        "before": "O  tabăra este un mod  ideal",
+        "after": "O tabără este un mod ideal",
+        "reason": "Forma nearticulată și spațiile duble."
+      },
+      {
+        "before": "participării la tabăra, iată o listă sumară:",
+        "after": "participării la tabără, iată o listă sumară:",
+        "reason": "Forma substantivului în context."
+      },
+      {
+        "before": "prin proiecte si activități în echipe. Legarea de noi prietenii este in acest fel garantată.",
+        "after": "prin proiecte și activități în echipe. Legarea de noi prietenii este în acest fel garantată.",
+        "reason": "Diacritice."
+      },
+      {
+        "before": "este îmbunătățirea abilităților de lucru în echipă pentru toți copiii și leadership pentru conducătorii de echipă.",
+        "after": "este îmbunătățirea abilităților de lucru în echipă pentru toți copiii și a abilităților de lider pentru conducătorii de echipă.",
+        "reason": "Construcție paralelă și exprimare firească."
+      },
+      {
+        "before": "aproximativ 15-20 de minute",
+        "after": "aproximativ 15–20 de minute",
+        "reason": "Tipografia intervalului. Valorile sunt păstrate."
+      },
+      {
+        "before": "Începe Testul Gratuit",
+        "after": "Începe testul gratuit",
+        "reason": "Majuscule în textul acțiunii.",
+        "match": "literal"
+      },
+      {
+        "before": "Test de amplasament nivel engleză",
+        "after": "Test de plasare pentru limba engleză",
+        "reason": "Terminologie consecventă cu titlul secțiunii.",
+        "match": "literal"
+      }
+    ],
+    "flags": [
+      "Titlul cardului fixeaz? destina?ia ?n Irlanda de Nord, iar institu?ia numit? este Dublin City University. Denumirea ?i institu?ia trebuie verificate ?mpreun?; destina?ia nu a fost corectat? prin presupunere.",
+      "Textul comun invit? la programele din vara 2026 ?i indic? formularul istoric. Relevan?a comercial? actual? necesit? confirmare."
+    ]
+  },
+  {
+    "file": "migration/camp-archive/tabara-de-limba-engleza-si-aventura-in-romania-moinesti-2026/index.tsx",
+    "edits": [
+      {
+        "before": "Înscrie-te la Tabără",
+        "after": "Înscrie-te la tabără",
+        "reason": "Majusculă în textul butonului.",
+        "match": "literal"
+      },
+      {
+        "before": "Descoperă Programele",
+        "after": "Descoperă programele",
+        "reason": "Majusculă în textul butonului.",
+        "match": "literal"
+      },
+      {
+        "before": "Despre Taberele Noastre",
+        "after": "Despre taberele noastre",
+        "reason": "Majuscule în titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "Supraveghere permanentă, reguli stricte pentru siguranța copiilor, activități de aventură și personal calificat, atenție constantă din partea personalului pentru bunăstarea copiilor, program de somn în intervalul orar 23:00-07:00.",
+        "after": "Supraveghere permanentă, reguli stricte pentru siguranța copiilor, activități de aventură și personal calificat, atenție constantă din partea personalului pentru bunăstarea copiilor și program de somn în intervalul orar 23:00–07:00.",
+        "reason": "Punctuația unei enumerări. Orele sunt păstrate.",
+        "match": "literal"
+      },
+      {
+        "before": "Învățare prin Joc",
+        "after": "Învățare prin joc",
+        "reason": "Majusculă în titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "sunt interactive și în general bazate pe competiția între echipe",
+        "after": "sunt interactive și, în general, bazate pe competiția între echipe",
+        "reason": "Punctuația incidentalei."
+      },
+      {
+        "before": "Tipuri de Tabere",
+        "after": "Tipuri de tabere",
+        "reason": "Majusculă în titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "activități de aventură in aer liber (rafting, escalada, scrimă, canotaj, tir cu arcul, etc.)",
+        "after": "activități de aventură în aer liber (rafting, escaladă, scrimă, canotaj, tir cu arcul etc.)",
+        "reason": "Diacritice și punctuația enumerării."
+      },
+      {
+        "before": "Vezi Detalii",
+        "after": "Vezi detalii",
+        "reason": "Majusculă în textul butonului.",
+        "match": "literal"
+      },
+      {
+        "before": "Moinești, Județul Bacău",
+        "after": "Moinești, județul Bacău",
+        "reason": "Substantiv comun în toponimul explicativ.",
+        "match": "literal"
+      },
+      {
+        "before": "Poiana Mărului, Județul Brașov",
+        "after": "Poiana Mărului, județul Brașov",
+        "reason": "Substantiv comun în toponimul explicativ.",
+        "match": "literal"
+      },
+      {
+        "before": "O  tabăra este un mod  ideal",
+        "after": "O tabără este un mod ideal",
+        "reason": "Forma nearticulată și spațiile duble."
+      },
+      {
+        "before": "participării la tabăra, iată o listă sumară:",
+        "after": "participării la tabără, iată o listă sumară:",
+        "reason": "Forma substantivului în context."
+      },
+      {
+        "before": "prin proiecte si activități în echipe. Legarea de noi prietenii este in acest fel garantată.",
+        "after": "prin proiecte și activități în echipe. Legarea de noi prietenii este în acest fel garantată.",
+        "reason": "Diacritice."
+      },
+      {
+        "before": "este îmbunătățirea abilităților de lucru în echipă pentru toți copiii și leadership pentru conducătorii de echipă.",
+        "after": "este îmbunătățirea abilităților de lucru în echipă pentru toți copiii și a abilităților de lider pentru conducătorii de echipă.",
+        "reason": "Construcție paralelă și exprimare firească."
+      },
+      {
+        "before": "aproximativ 15-20 de minute",
+        "after": "aproximativ 15–20 de minute",
+        "reason": "Tipografia intervalului. Valorile sunt păstrate."
+      },
+      {
+        "before": "Începe Testul Gratuit",
+        "after": "Începe testul gratuit",
+        "reason": "Majuscule în textul acțiunii.",
+        "match": "literal"
+      },
+      {
+        "before": "Test de amplasament nivel engleză",
+        "after": "Test de plasare pentru limba engleză",
+        "reason": "Terminologie consecventă cu titlul secțiunii.",
+        "match": "literal"
+      }
+    ],
+    "flags": [
+      "Titlul cardului fixeaz? destina?ia ?n Irlanda de Nord, iar institu?ia numit? este Dublin City University. Denumirea ?i institu?ia trebuie verificate ?mpreun?; destina?ia nu a fost corectat? prin presupunere.",
+      "Textul comun invit? la programele din vara 2026 ?i indic? formularul istoric. Relevan?a comercial? actual? necesit? confirmare."
+    ]
+  },
+  {
+    "file": "migration/camp-archive/tabara-de-limba-engleza-si-aventura-in-romania-poiana-marului-2025/index.tsx",
+    "edits": [
+      {
+        "before": "Înscrie-te la Tabără",
+        "after": "Înscrie-te la tabără",
+        "reason": "Majusculă în textul butonului.",
+        "match": "literal"
+      },
+      {
+        "before": "Descoperă Programele",
+        "after": "Descoperă programele",
+        "reason": "Majusculă în textul butonului.",
+        "match": "literal"
+      },
+      {
+        "before": "Despre Taberele Noastre",
+        "after": "Despre taberele noastre",
+        "reason": "Majuscule în titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "Supraveghere permanentă, reguli stricte pentru siguranța copiilor, activități de aventură și personal calificat, atenție constantă din partea personalului pentru bunăstarea copiilor, program de somn în intervalul orar 23:00-07:00.",
+        "after": "Supraveghere permanentă, reguli stricte pentru siguranța copiilor, activități de aventură și personal calificat, atenție constantă din partea personalului pentru bunăstarea copiilor și program de somn în intervalul orar 23:00–07:00.",
+        "reason": "Punctuația unei enumerări. Orele sunt păstrate.",
+        "match": "literal"
+      },
+      {
+        "before": "Învățare prin Joc",
+        "after": "Învățare prin joc",
+        "reason": "Majusculă în titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "sunt interactive și în general bazate pe competiția între echipe",
+        "after": "sunt interactive și, în general, bazate pe competiția între echipe",
+        "reason": "Punctuația incidentalei."
+      },
+      {
+        "before": "Tipuri de Tabere",
+        "after": "Tipuri de tabere",
+        "reason": "Majusculă în titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "activități de aventură in aer liber (rafting, escalada, scrimă, canotaj, tir cu arcul, etc.)",
+        "after": "activități de aventură în aer liber (rafting, escaladă, scrimă, canotaj, tir cu arcul etc.)",
+        "reason": "Diacritice și punctuația enumerării."
+      },
+      {
+        "before": "Vezi Detalii",
+        "after": "Vezi detalii",
+        "reason": "Majusculă în textul butonului.",
+        "match": "literal"
+      },
+      {
+        "before": "Moinești, Județul Bacău",
+        "after": "Moinești, județul Bacău",
+        "reason": "Substantiv comun în toponimul explicativ.",
+        "match": "literal"
+      },
+      {
+        "before": "Poiana Mărului, Județul Brașov",
+        "after": "Poiana Mărului, județul Brașov",
+        "reason": "Substantiv comun în toponimul explicativ.",
+        "match": "literal"
+      },
+      {
+        "before": "O  tabăra este un mod  ideal",
+        "after": "O tabără este un mod ideal",
+        "reason": "Forma nearticulată și spațiile duble."
+      },
+      {
+        "before": "participării la tabăra, iată o listă sumară:",
+        "after": "participării la tabără, iată o listă sumară:",
+        "reason": "Forma substantivului în context."
+      },
+      {
+        "before": "prin proiecte si activități în echipe. Legarea de noi prietenii este in acest fel garantată.",
+        "after": "prin proiecte și activități în echipe. Legarea de noi prietenii este în acest fel garantată.",
+        "reason": "Diacritice."
+      },
+      {
+        "before": "este îmbunătățirea abilităților de lucru în echipă pentru toți copiii și leadership pentru conducătorii de echipă.",
+        "after": "este îmbunătățirea abilităților de lucru în echipă pentru toți copiii și a abilităților de lider pentru conducătorii de echipă.",
+        "reason": "Construcție paralelă și exprimare firească."
+      },
+      {
+        "before": "aproximativ 15-20 de minute",
+        "after": "aproximativ 15–20 de minute",
+        "reason": "Tipografia intervalului. Valorile sunt păstrate."
+      },
+      {
+        "before": "Începe Testul Gratuit",
+        "after": "Începe testul gratuit",
+        "reason": "Majuscule în textul acțiunii.",
+        "match": "literal"
+      },
+      {
+        "before": "Test de amplasament nivel engleză",
+        "after": "Test de plasare pentru limba engleză",
+        "reason": "Terminologie consecventă cu titlul secțiunii.",
+        "match": "literal"
+      }
+    ],
+    "flags": [
+      "Titlul cardului fixeaz? destina?ia ?n Irlanda de Nord, iar institu?ia numit? este Dublin City University. Denumirea ?i institu?ia trebuie verificate ?mpreun?; destina?ia nu a fost corectat? prin presupunere.",
+      "Textul comun invit? la programele din vara 2026 ?i indic? formularul istoric. Relevan?a comercial? actual? necesit? confirmare.",
+      "Modulul indic? edi?ia Poiana M?rului 2025 prin URL, iar textul comun propune vara 2026. Am p?strat ambele valori istorice."
+    ]
+  },
+  {
+    "file": "migration/camp-archive/tabara-de-limba-engleza-si-aventura-in-romania-poiana-marului-2026/index.tsx",
+    "edits": [
+      {
+        "before": "Înscrie-te la Tabără",
+        "after": "Înscrie-te la tabără",
+        "reason": "Majusculă în textul butonului.",
+        "match": "literal"
+      },
+      {
+        "before": "Descoperă Programele",
+        "after": "Descoperă programele",
+        "reason": "Majusculă în textul butonului.",
+        "match": "literal"
+      },
+      {
+        "before": "Despre Taberele Noastre",
+        "after": "Despre taberele noastre",
+        "reason": "Majuscule în titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "Supraveghere permanentă, reguli stricte pentru siguranța copiilor, activități de aventură și personal calificat, atenție constantă din partea personalului pentru bunăstarea copiilor, program de somn în intervalul orar 23:00-07:00.",
+        "after": "Supraveghere permanentă, reguli stricte pentru siguranța copiilor, activități de aventură și personal calificat, atenție constantă din partea personalului pentru bunăstarea copiilor și program de somn în intervalul orar 23:00–07:00.",
+        "reason": "Punctuația unei enumerări. Orele sunt păstrate.",
+        "match": "literal"
+      },
+      {
+        "before": "Învățare prin Joc",
+        "after": "Învățare prin joc",
+        "reason": "Majusculă în titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "sunt interactive și în general bazate pe competiția între echipe",
+        "after": "sunt interactive și, în general, bazate pe competiția între echipe",
+        "reason": "Punctuația incidentalei."
+      },
+      {
+        "before": "Tipuri de Tabere",
+        "after": "Tipuri de tabere",
+        "reason": "Majusculă în titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "activități de aventură in aer liber (rafting, escalada, scrimă, canotaj, tir cu arcul, etc.)",
+        "after": "activități de aventură în aer liber (rafting, escaladă, scrimă, canotaj, tir cu arcul etc.)",
+        "reason": "Diacritice și punctuația enumerării."
+      },
+      {
+        "before": "Vezi Detalii",
+        "after": "Vezi detalii",
+        "reason": "Majusculă în textul butonului.",
+        "match": "literal"
+      },
+      {
+        "before": "Moinești, Județul Bacău",
+        "after": "Moinești, județul Bacău",
+        "reason": "Substantiv comun în toponimul explicativ.",
+        "match": "literal"
+      },
+      {
+        "before": "Poiana Mărului, Județul Brașov",
+        "after": "Poiana Mărului, județul Brașov",
+        "reason": "Substantiv comun în toponimul explicativ.",
+        "match": "literal"
+      },
+      {
+        "before": "O  tabăra este un mod  ideal",
+        "after": "O tabără este un mod ideal",
+        "reason": "Forma nearticulată și spațiile duble."
+      },
+      {
+        "before": "participării la tabăra, iată o listă sumară:",
+        "after": "participării la tabără, iată o listă sumară:",
+        "reason": "Forma substantivului în context."
+      },
+      {
+        "before": "prin proiecte si activități în echipe. Legarea de noi prietenii este in acest fel garantată.",
+        "after": "prin proiecte și activități în echipe. Legarea de noi prietenii este în acest fel garantată.",
+        "reason": "Diacritice."
+      },
+      {
+        "before": "este îmbunătățirea abilităților de lucru în echipă pentru toți copiii și leadership pentru conducătorii de echipă.",
+        "after": "este îmbunătățirea abilităților de lucru în echipă pentru toți copiii și a abilităților de lider pentru conducătorii de echipă.",
+        "reason": "Construcție paralelă și exprimare firească."
+      },
+      {
+        "before": "aproximativ 15-20 de minute",
+        "after": "aproximativ 15–20 de minute",
+        "reason": "Tipografia intervalului. Valorile sunt păstrate."
+      },
+      {
+        "before": "Începe Testul Gratuit",
+        "after": "Începe testul gratuit",
+        "reason": "Majuscule în textul acțiunii.",
+        "match": "literal"
+      },
+      {
+        "before": "Test de amplasament nivel engleză",
+        "after": "Test de plasare pentru limba engleză",
+        "reason": "Terminologie consecventă cu titlul secțiunii.",
+        "match": "literal"
+      }
+    ],
+    "flags": [
+      "Titlul cardului fixeaz? destina?ia ?n Irlanda de Nord, iar institu?ia numit? este Dublin City University. Denumirea ?i institu?ia trebuie verificate ?mpreun?; destina?ia nu a fost corectat? prin presupunere.",
+      "Textul comun invit? la programele din vara 2026 ?i indic? formularul istoric. Relevan?a comercial? actual? necesit? confirmare."
+    ]
+  },
+  {
+    "file": "migration/camp-archive/tabara-in-anglia-2018/index.tsx",
+    "edits": [
+      {
+        "before": "Imediat ce am aterizat pe aeroportul din Londra, am trecut de securitate, care este foarte bine pusă la punct ( ne-au adresat câteva întrebări si ne-au facut poze) ne-am intalnit cu Peter, the driver. Șoferul a fost foarte amabil, dar drumul a fost mai lung decât ne așteptam din cauza aglomerației, fiind weekend si vreme buna, englezii plecau la plaja. Printre discuțiile cu domnul sofer am aflat ca 30 grade în Marea Britanie inseamna caniculă și ca deja frunzele si iarba sunt galbene din cauza arsitei, lucru pe care l-am observat si noi. Tot de la dumnealui am primit si primele laude că vorbim foarte bine limba engleză. Pe parcursul drumului de la aeroport am dormit, iar cand am ajuns in Winchester, domnul Peter ne-a explicat, pe scurt, câteva lucruri despre oras. Vom afla mai multe, când vom merge si noi la plimbare.",
+        "after": "Imediat ce am aterizat pe aeroportul din Londra, am trecut de controlul de securitate, care este foarte bine pus la punct (ne-au adresat câteva întrebări și ne-au făcut poze), apoi ne-am întâlnit cu Peter, șoferul. Șoferul a fost foarte amabil, dar drumul a fost mai lung decât ne așteptam din cauza aglomerației. Fiind weekend și vreme bună, englezii plecau la plajă. Printre altele, șoferul ne-a spus că 30 de grade în Marea Britanie înseamnă caniculă și că deja frunzele și iarba sunt galbene din cauza arșiței, lucru pe care l-am observat și noi. Tot de la dumnealui am primit și primele laude că vorbim foarte bine limba engleză. Pe parcursul drumului de la aeroport am dormit, iar când am ajuns în Winchester, domnul Peter ne-a explicat, pe scurt, câteva lucruri despre oraș. Vom afla mai multe când vom merge și noi la plimbare.",
+        "reason": "Diacritice, punctua?ie ?i acord ?n jurnal; numele, orele, valorile ?i relatarea sunt p?strate.",
+        "match": "literal"
+      },
+      {
+        "before": "În campus, am fost preluați de managerul centrului si de inca un supervisor si am fost conduși in Ocean Lounge, o sală mare cu proiector, in care ni s-a spus ca se vor desfasura activitatile de seara si unde putem veni pentru relaxare sau o gustare de fructe si in timpul zilei. Aici am vazut mai mulți copii tolaniti pe fotolii sau pe covorase, ascultand muzică dupa pofta inimii sau relaxandu-se pe propriile telefoane. Ceva mai tarziu am pus si noi “Dragostea din tei”, spre incantarea tuturor J. Ni s-a dat prânzul",
+        "after": "În campus, am fost preluați de managerul centrului și de încă un supervizor. Am fost conduși în Ocean Lounge, o sală mare cu proiector, în care ni s-a spus că se vor desfășura activitățile de seară și unde puteam veni pentru relaxare sau pentru o gustare de fructe și în timpul zilei. Aici am văzut mai mulți copii tolăniți pe fotolii sau pe covorașe, ascultând muzică după pofta inimii sau relaxându-se cu telefoanele. Ceva mai târziu am pus și noi „Dragostea din tei”, spre încântarea tuturor. Ni s-a dat prânzul",
+        "reason": "Diacritice, punctua?ie ?i acord ?n jurnal; numele, orele, valorile ?i relatarea sunt p?strate.",
+        "match": "literal"
+      },
+      {
+        "before": " (la pachet) pentru ca ajunsesem dupa ora prânzului, care se serveste in Marea Britanie putin mai devreme decât în Romania, mai exact incepand de la ora 11.45.",
+        "after": " (la pachet), pentru că ajunsesem după ora prânzului, care se servește în Marea Britanie puțin mai devreme decât în România, mai exact începând de la ora 11.45.",
+        "reason": "Diacritice, punctua?ie ?i acord ?n jurnal; numele, orele, valorile ?i relatarea sunt p?strate.",
+        "match": "literal"
+      },
+      {
+        "before": "Dupa pranz, ni s-a făcut o prezentare a taberei, ni s-au explicat regulile si am primit câte o mapă fiecare. Aici am gasit programul saptamanii, o hartă a orasului, regulile de la International Projects, un pix si o brățară. Bratarile au trei culori: rosu pentru cei mai mici ca varsta si care trebuie însoțiți mereu de către un supervisor, galben pentru cei care se pot plimba neinsotiti prin campus si verde pentru cei mari, care se pot plimba si in oras neinsotiti. Noi avem două brățări rosii si restul galbene. Am fost conduși in camere, iar apoi copiii s-au mai relaxat in Ocean Lounge unde s-a proiectat un film si apoi am mers la cina. Și aceasta este putin mai devreme fata de cum ne asteptam, începe la 17.45 si dureaza 45 de minute. Dupa cina am invatat doua dansuri ale celor de la IP (International Projects) si am avut timp liber cam o ora si jumatate in care copiii au socializat si au jucat carti. La orele 22.30, cand este stingerea, toata lumea era in pat.",
+        "after": "După prânz, ni s-a făcut o prezentare a taberei, ni s-au explicat regulile și am primit câte o mapă fiecare. Acolo am găsit programul săptămânii, o hartă a orașului, regulile de la International Projects, un pix și o brățară. Brățările au trei culori: roșu pentru cei mai mici, care trebuie însoțiți mereu de un supervizor, galben pentru cei care se pot plimba neînsoțiți prin campus și verde pentru cei mari, care se pot plimba neînsoțiți și în oraș. Noi avem două brățări roșii și restul galbene. Am fost conduși în camere, iar apoi copiii s-au mai relaxat în Ocean Lounge, unde s-a proiectat un film. Apoi am mers la cină. Și aceasta este puțin mai devreme decât ne așteptam: începe la 17.45 și durează 45 de minute. După cină, am învățat două dansuri ale celor de la IP (International Projects) și am avut cam o oră și jumătate de timp liber, în care copiii au socializat și au jucat cărți. La ora 22.30, când este stingerea, toată lumea era în pat.",
+        "reason": "Diacritice, punctua?ie ?i acord ?n jurnal; numele, orele, valorile ?i relatarea sunt p?strate.",
+        "match": "literal"
+      },
+      {
+        "before": "Astăzi ne-am trezit devreme, la 6.30 pentru ca avem excursia la Londra. Am plecat cu autocarul, tot cu Peter the driver. Drumul a fost si de data aceasta aglomerat si am ajuns la Londra putin mai devreme de ora prânzului. Am fost însoțiți de unul din supervizorii de la IP, care a fost si ghidul nostru prin Londra. Prima oprire a fost Houses of Parliament, pe care am admirat-o si fotografiat-o. In imediata apropiere se afla Westminster Abbey unde au avut loc celebrele nunti din familia regala britanica. Am mers mai departe si am vazut vestita atracție, London Eye, dar, din pacate, timpul nu ne-a permis sa ne si dam in faimoasa roata.",
+        "after": "Astăzi ne-am trezit devreme, la 6.30, pentru că avem excursia la Londra. Am plecat cu autocarul, tot cu șoferul Peter. Drumul a fost aglomerat și de data aceasta și am ajuns la Londra puțin mai devreme de ora prânzului. Am fost însoțiți de unul dintre supervizorii de la IP, care a fost și ghidul nostru prin Londra. Prima oprire a fost la Houses of Parliament, unde am admirat și am fotografiat clădirea. În imediata apropiere se află Westminster Abbey, unde au avut loc celebrele nunți din familia regală britanică. Am mers mai departe și am văzut vestita atracție London Eye, dar, din păcate, timpul nu ne-a permis să ne și dăm în faimoasa roată.",
+        "reason": "Diacritice, punctua?ie ?i acord ?n jurnal; numele, orele, valorile ?i relatarea sunt p?strate.",
+        "match": "literal"
+      },
+      {
+        "before": "Dupa o scurta plimbare am ajuns la James’ Park, despre care am aflat ca era folosit de Henric al VIII-lea pentru vânătoare și pentru a admira o mulțime de animale si păsări exotice. Mai tarziu, printr-un decret regal, a putut fi vizitat de către toți oamenii de rand. Aici am luat si prânzul, pe iarba. Am reluat plimbarea si am mers la Palatul Buckingham, despre care am aflat ca are peste 700 de încăperi. Steagul era arborat, ceea ce însemna că regina era acasa. Am mai facut cateva poze si am plecat spre Trafalgar Square. De aici am avut timp liber, pe care l-am petrecut in parte la o terasa pentru ca ne era foarte sete, dupa care am mers la cumpărături pe faimoasa Oxford Street.",
+        "after": "După o scurtă plimbare, am ajuns la James’ Park, despre care am aflat că era folosit de Henric al VIII-lea pentru vânătoare și pentru a admira o mulțime de animale și păsări exotice. Mai târziu, printr-un decret regal, a putut fi vizitat de oamenii de rând. Aici am luat și prânzul, pe iarbă. Am reluat plimbarea și am mers la Palatul Buckingham, despre care am aflat că are peste 700 de încăperi. Steagul era arborat, ceea ce însemna că regina era acasă. Am mai făcut câteva poze și am plecat spre Trafalgar Square. De aici am avut timp liber, pe care l-am petrecut în parte la o terasă, pentru că ne era foarte sete, după care am mers la cumpărături pe faimoasa Oxford Street.",
+        "reason": "Diacritice, punctua?ie ?i acord ?n jurnal; numele, orele, valorile ?i relatarea sunt p?strate.",
+        "match": "literal"
+      },
+      {
+        "before": " Pana sa ajungem acolo, am intrat intr-un magazin foarte animat special dedicat lumii Harry Potter, de unde ne-am cumparat fiecare cate ceva. Am avut aproape o oră timp liber pe Oxford Street, băieții si-au cumparat adidasi, fetele haine sau suveniruri, unii dintre noi au si mancat ceva si am plecat inapoi spre Trafalgar Square, unde era punctul de întâlnire cu ghidul nostru. Pe drum, ne-am oprit la o înghețată, iar spre surpriza noastră, vânzătoarea era chiar din Romania. Din pacate, n-am putut vedea Big Ben pentru ca era in renovare, dar asta înseamnă că trebuie să venim si anul viitor, poate atunci vom fi mai norocosi :). Ne-am intors spre zona unde am lasat autocarul, iar drumul la întoarcere in campus ni s-a părut foarte lung pentru ca ne era foarte foame. Acasa, în campus, ne aștepta cina, din pacate, la pachet, pentru ca am ajuns dupa ora cinei. Am mers pe un mic deal in campus intr-o zona de picnic, unde ne-am savurat sandwich-urile. Suntem nerabdatori să vedem ce ne reserva ziua de mâine.",
+        "after": " Până să ajungem acolo, am intrat într-un magazin foarte animat, dedicat lumii Harry Potter, de unde ne-am cumpărat fiecare câte ceva. Am avut aproape o oră de timp liber pe Oxford Street. Băieții și-au cumpărat adidași, fetele și-au luat haine sau suveniruri, unii dintre noi au și mâncat ceva, apoi am plecat înapoi spre Trafalgar Square, unde era punctul de întâlnire cu ghidul nostru. Pe drum, ne-am oprit la o înghețată, iar, spre surpriza noastră, vânzătoarea era chiar din România. Din păcate, n-am putut vedea Big Ben, pentru că era în renovare, dar asta înseamnă că trebuie să venim și anul viitor. Poate atunci vom fi mai norocoși :). Ne-am întors spre zona unde am lăsat autocarul, iar drumul înapoi în campus ni s-a părut foarte lung, pentru că ne era foarte foame. Acasă, în campus, ne aștepta cina, din păcate la pachet, pentru că am ajuns după ora cinei. Am mers pe un mic deal din campus, într-o zonă de picnic, unde ne-am savurat sandvișurile. Suntem nerăbdători să vedem ce ne rezervă ziua de mâine.",
+        "reason": "Diacritice, punctua?ie ?i acord ?n jurnal; numele, orele, valorile ?i relatarea sunt p?strate.",
+        "match": "literal"
+      },
+      {
+        "before": "Ziua a treia a inceput cu trezitul putin mai tarziu, la 7, în loc de 6.30. Am luat micul dejun si apoi am mers în",
+        "after": "Ziua a treia a început cu trezitul puțin mai târziu, la 7, în loc de 6.30. Am luat micul dejun și apoi am mers în",
+        "reason": "Diacritice, punctua?ie ?i acord ?n jurnal; numele, orele, valorile ?i relatarea sunt p?strate.",
+        "match": "literal"
+      },
+      {
+        "before": " Ocean Lounge pentru a vedea listele in care suntem repartizați fiecare pentru testul preliminar. Testul a cuprins un exercitiu cu intrebari tip grila si un exercitiu de redactare. Apoi au discutat despre Winchester si ce este de vazut si facut in timpul sederii in tabara si au mai facut cateva jocuri de cunoastere si socializare.",
+        "after": " Ocean Lounge pentru a vedea listele pe care eram repartizați pentru testul preliminar. Testul a cuprins un exercițiu cu întrebări tip grilă și un exercițiu de redactare. Apoi au discutat despre Winchester, despre ce este de văzut și de făcut în timpul șederii în tabără, și au mai făcut câteva jocuri de cunoaștere și socializare.",
+        "reason": "Diacritice, punctua?ie ?i acord ?n jurnal; numele, orele, valorile ?i relatarea sunt p?strate.",
+        "match": "literal"
+      },
+      {
+        "before": " Impresia generală a fost una foarte buna referitoare la primul contact cu profesorii si cursurile. După orele de engleză, am mers la prânz, mâncarea este buna si destul de variată. In fiecare zi dupa pranz si dupa cina exista TTT, o perioada de 15 minute in care copiii vorbesc cu supervizorii despre ce vor sa faca in continuare. Ca activități de după-amiază, cativa dintre noi au mers la o plimbare in Winchester, care are loc în fiecare zi ca una dintre activitatile la alegere, iar alții au rămas în campus si au jucat “Capture the flag!”. După cina, ne-am relaxat la un film în Ocean Lounge. Stingerea este mereu la 22.30.",
+        "after": " Impresia generală despre primul contact cu profesorii și cursurile a fost foarte bună. După orele de engleză, am mers la prânz. Mâncarea este bună și destul de variată. În fiecare zi, după prânz și după cină, există TTT, o perioadă de 15 minute în care copiii vorbesc cu supervizorii despre ce vor să facă în continuare. Ca activități de după-amiază, câțiva dintre noi au mers la o plimbare în Winchester, care are loc în fiecare zi ca una dintre activitățile la alegere, iar alții au rămas în campus și au jucat „Capture the flag!”. După cină, ne-am relaxat la un film în Ocean Lounge. Stingerea este mereu la 22.30.",
+        "reason": "Diacritice, punctua?ie ?i acord ?n jurnal; numele, orele, valorile ?i relatarea sunt p?strate.",
+        "match": "literal"
+      },
+      {
+        "before": "Astăzi imediat după micul dejun, am avut orele de engleza. Copiii sunt foarte încântați atat de profesori, cat si de lucrurile noi care le sunt prezentate. După engleza, au o jumătate de oră sa se pregătească de pranz. Masa de prânz este diversificată, dar copiii mai au pofta si de altceva si nimic nu poate rivaliza cu o pizza la cafeteria din campus, pe lângă ce mănâncă la cantina. Acum stim deja rutina dupa pranz: o sesiune TTT, unde copiii se înscriu pentru următoarele activitati si sunt impartiti pe grupe. Astazi cativa dintre noi am fost din nou la plimbare prin oras, Sonia a ales atelierul “pastry decorations”, unde a si mancat prăjitură pe care a ornat-o, iar ceilalți baieti s-au dus sa joace fotbal. Activitatile in aer liber au decurs foarte bine. În oras, am vazut o bucată din poarta medievală a vechiului oras, muzeul in care se afla masa regelui Arthur (nu am avut timp sa vizitam, speram ca in zilele urmatoare sa reusim). De asemenea, aici s-a născut faimoasa scriitoare Jane Austen și vrem să aflăm mai multe detalii si despre ea. Partea pietonală a orasului este foarte frumoasa, putem observa un sincretism de nou si vechi foarte placut: clădiri vechi si monument alaturi de restaurante si magazine moderne. De altfel, tot în centru este si o piață in aer liber de fructe, legume si produse de panificatie. Lucru clar: Winchester este un oras foarte frumos.",
+        "after": "Astăzi, imediat după micul dejun, am avut orele de engleză. Copiii sunt foarte încântați atât de profesori, cât și de lucrurile noi care le sunt prezentate. După engleză, au o jumătate de oră să se pregătească de prânz. Masa de prânz este variată, dar copiii mai au poftă și de altceva. Pe lângă ce mănâncă la cantină, nimic nu poate rivaliza cu o pizza la bufetul din campus. Acum știm deja rutina după prânz: o sesiune TTT, în care copiii se înscriu pentru următoarele activități și sunt împărțiți pe grupe. Astăzi, câțiva dintre noi am fost din nou la plimbare prin oraș. Sonia a ales atelierul „pastry decorations”, unde a și mâncat prăjitura pe care a ornat-o, iar ceilalți băieți s-au dus să joace fotbal. Activitățile în aer liber au decurs foarte bine. În oraș, am văzut o bucată din poarta medievală a vechiului oraș și muzeul în care se află masa regelui Arthur. Nu am avut timp să vizităm muzeul, dar sperăm ca în zilele următoare să reușim. De asemenea, aici s-a născut faimoasa scriitoare Jane Austen și vrem să aflăm mai multe detalii și despre ea. Partea pietonală a orașului este foarte frumoasă. Putem observa o îmbinare plăcută de nou și vechi: clădiri vechi și monumente, alături de restaurante și magazine moderne. De altfel, tot în centru este și o piață în aer liber de fructe, legume și produse de panificație. Un lucru este clar: Winchester este un oraș foarte frumos.",
+        "reason": "Diacritice, punctua?ie ?i acord ?n jurnal; numele, orele, valorile ?i relatarea sunt p?strate.",
+        "match": "literal"
+      },
+      {
+        "before": "După cina a urmat din nou o ședință de TTT, iar ca activități de seara am avut concurs de dans. Toti copiii au fost împărțiți în trei echipe, iar din fiecare echipă dansau, pe rand, cativa reprezentanti. Copiii s-au distrat foarte mult, Lotus dansând la aproape toate dansurile. Juriul era format din trei supervizori care acordau puncte in asa fel incat sa existe o oarecare egalitate între echipe. Ne-am distrat pe cinste. La 10.30 a fost din nou stingerea.",
+        "after": "După cină a urmat din nou o ședință de TTT, iar ca activitate de seară am avut un concurs de dans. Toți copiii au fost împărțiți în trei echipe, iar din fiecare echipă dansau, pe rând, câțiva reprezentanți. Copiii s-au distrat foarte mult, Lotus dansând la aproape toate dansurile. Juriul era format din trei supervizori care acordau puncte în așa fel încât să existe o oarecare egalitate între echipe. Ne-am distrat pe cinste. La 10.30 a fost din nou stingerea.",
+        "reason": "Diacritice, punctua?ie ?i acord ?n jurnal; numele, orele, valorile ?i relatarea sunt p?strate.",
+        "match": "literal"
+      },
+      {
+        "before": "Astăzi in cadrul cursurilor de engleza am discutat despre muzică și festivaluri. Apoi am luat prânzul si la orele 13.00 ne-am dus la autocare pentru ca urma excursia de jumătate de zi. Destinația noastră era Portsmouth, un oraș-port nu foarte departe de Winchester. Am avut si putin timp liber acolo si am admirat portul in care se afla o navă victoriană, care putea fi vizitată si un turn, construit recent, în 2005, in genul celor din Emiratele Arabe Unite. Din cate am inteles, ei ar fi construit turnul, scria Emirates pe logo. Am urcat in turn, la 100 m înălțime in doar cateva secunde. Exista posibilitatea si de a face bungee jumping de pe clădire, dar nu ne-am aventurat pana acolo. Pana sa intram ni s-a pus un filmuleț cu un scurt istoric al orașului și cu personalitățile sale. Am aflat ca Charles Dickens s-a născut aici. De asemenea, orașul este legat si de Sherlock Holmes, regina Victoria si altii. De sus, din turn am putut observa intreg portul si orasul, o priveliște minunata. Atracția principală a fost porțiunea de podea de sticla. Trebuia să ne descălțăm ca sa putem păși pe ea. A fost o experiență unică și foarte interesanta care ne-a fascinat pe toti. Nu s-a lăsat mai prejos nici aparatul de VR care te făcea sa-ti imaginezi ca esti sus pe turn si ca mergi pe una din barnele lui. Minunat! Din pacate, nu am avut timp de shopping, am luat ceva de mancare de la o patiserie si am fugit spre autocare.",
+        "after": "Astăzi, la cursurile de engleză, am discutat despre muzică și festivaluri. Apoi am luat prânzul și, la ora 13.00, ne-am dus la autocare, pentru că urma excursia de jumătate de zi. Destinația noastră era Portsmouth, un oraș-port nu foarte departe de Winchester. Am avut și puțin timp liber acolo. Am admirat portul, în care se afla o navă victoriană care putea fi vizitată, și un turn construit recent, în 2005, în genul celor din Emiratele Arabe Unite. Din câte am înțeles, ei ar fi construit turnul, fiindcă pe siglă scria „Emirates”. Am urcat în turn, la 100 m înălțime, în doar câteva secunde. Exista și posibilitatea de a face bungee jumping de pe clădire, dar nu ne-am aventurat până acolo. Până să intrăm, ni s-a pus un filmuleț cu un scurt istoric al orașului și cu personalitățile sale. Am aflat că Charles Dickens s-a născut aici. De asemenea, orașul este legat și de Sherlock Holmes, de regina Victoria și de alții. De sus, din turn, am putut observa întregul port și orașul. Priveliștea a fost minunată. Atracția principală a fost porțiunea de podea din sticlă. Trebuia să ne descălțăm ca să putem păși pe ea. A fost o experiență unică și foarte interesantă, care ne-a fascinat pe toți. Nu s-a lăsat mai prejos nici aparatul de realitate virtuală, care te făcea să-ți imaginezi că ești sus pe turn și că mergi pe una dintre bârnele lui. Minunat! Din păcate, nu am avut timp de cumpărături. Am luat ceva de mâncare de la o patiserie și am fugit spre autocare.",
+        "reason": "Diacritice, punctua?ie ?i acord ?n jurnal; numele, orele, valorile ?i relatarea sunt p?strate.",
+        "match": "literal"
+      },
+      {
+        "before": "Din fericire, am ajuns la timp pentru cina si seara a fost concursul de selfie-uri, care a fost foarte distractiv. Copiii au fost împărțiți în patru echipe, fiecare fiind condusă de către un superviser, care făcea si selfie-urile. A fost foarte amuzant. Cativa băieți nu au vrut sa alerge, fiind obosiți dupa excursie, si au optat pentru un film in Ocean Lounge. La 22.30 ne-am dus in camere.",
+        "after": "Din fericire, am ajuns la timp pentru cină, iar seara a fost concursul de selfie-uri, care a fost foarte distractiv. Copiii au fost împărțiți în patru echipe, fiecare fiind condusă de un supervizor, care făcea și selfie-urile. A fost foarte amuzant. Câțiva băieți nu au vrut să alerge, fiind obosiți după excursie, și au optat pentru un film în Ocean Lounge. La 22.30 ne-am dus în camere.",
+        "reason": "Diacritice, punctua?ie ?i acord ?n jurnal; numele, orele, valorile ?i relatarea sunt p?strate.",
+        "match": "literal"
+      },
+      {
+        "before": "Astăzi am avut din nou cursuri de engleză, de unde copiii vin foarte încântați. Si profesorii sunt altii in fiecare zi, asa ca pot vedea mai multe stiluri de predare. După prânz, cativa dintre noi au fost din nou la plimbare prin oras, altii au preferat să participe la “pimp your t-shirt” unde au primit tricouri albe pe care le-au vopsit in diferite culori. Pretul tricoului a fost de o liră. Paralel s-a desfășurat meciul de baschet, la care au participat si câțiva dintre baietii din grupul nostru. După cina si discutiile de la TTT urma sa mergem pe un deal din apropiere si sa facem picnic, însă Anglia ne-a arătat inca o data ca vremea aici este schimbatoare si nu am mai putut merge la picnic fiindca a inceput ploaia. În loc de picnic am mers în Ocean Lounge si am dansat cu toții. Copiilor le-a plăcut foarte mult activitatea.",
+        "after": "Astăzi am avut din nou cursuri de engleză, de la care copiii vin foarte încântați. Profesorii sunt și ei alții în fiecare zi, așa că pot vedea mai multe stiluri de predare. După prânz, câțiva dintre noi au fost din nou la plimbare prin oraș. Alții au preferat să participe la „pimp your t-shirt”, unde au primit tricouri albe pe care le-au vopsit în diferite culori. Prețul tricoului a fost de o liră. În paralel, s-a desfășurat meciul de baschet, la care au participat și câțiva dintre băieții din grupul nostru. După cină și discuțiile de la TTT, urma să mergem pe un deal din apropiere și să facem un picnic. Anglia ne-a arătat însă încă o dată că vremea aici este schimbătoare și nu am mai putut merge la picnic, fiindcă a început ploaia. În loc de picnic, am mers în Ocean Lounge și am dansat cu toții. Copiilor le-a plăcut foarte mult activitatea.",
+        "reason": "Diacritice, punctua?ie ?i acord ?n jurnal; numele, orele, valorile ?i relatarea sunt p?strate.",
+        "match": "literal"
+      },
+      {
+        "before": "La cursul de engleza de astăzi s-a discutat despre istoria așezărilor, a Londrei în special, despre cum era Londra înainte și cum este astăzi, despre avantajele și dezavantajele locuitului in capitala Regatului Unit. De asemenea, copiii au trebuit să își descrie si ei orașele din care provin, cu avantajele si dezavantajele fiecarui loc. După prânz, a urmat si premierea, unde copiii au primit diplome pe care scrie nivelul de limba engleza si un feedback din partea profesorului. Ca activități de după amiază au fost din nou plimbarea prin oras, unde ne-a prins ploaia si un meci de baseball, care nici acesta nu s-a mai tinut, tot din cauza vremii. În schimb, copiii au vizionat un film in Ocean. După cina si TTT a fost seara talentelor si toata lumea s-a simțit minunat. Au cântat și dansat, iar la sfârșit, organizatorii le-au multumit pentru tabara, i-au ridicat de pe scaune si i-au aplaudat pe fundalul melodiei “We are the champions”. Momentul a fost emotionant.",
+        "after": "La cursul de engleză de astăzi s-a discutat despre istoria așezărilor, în special despre istoria Londrei. Am vorbit despre cum era Londra înainte și cum este astăzi, despre avantajele și dezavantajele vieții în capitala Regatului Unit. De asemenea, copiii au trebuit să își descrie și ei orașele din care provin, cu avantajele și dezavantajele fiecărui loc. După prânz a urmat și premierea. Copiii au primit diplome pe care scrie nivelul de limbă engleză, precum și aprecieri din partea profesorului. După-amiază au fost programate o nouă plimbare prin oraș și un meci de baseball. La plimbare ne-a prins ploaia, iar meciul nu s-a mai ținut, tot din cauza vremii. În schimb, copiii au vizionat un film în Ocean Lounge. După cină și TTT a fost seara talentelor și toată lumea s-a simțit minunat. Au cântat și au dansat, iar la sfârșit organizatorii le-au mulțumit pentru tabără, i-au ridicat de pe scaune și i-au aplaudat pe fundalul melodiei „We are the champions”. Momentul a fost emoționant.",
+        "reason": "Diacritice, punctua?ie ?i acord ?n jurnal; numele, orele, valorile ?i relatarea sunt p?strate.",
+        "match": "literal"
+      },
+      {
+        "before": " Am terminat putin mai repede activitatea ca sa avem timp de bagaje pentru ca maine, fiind weekend, ne trezim, din nou, mai devreme.",
+        "after": " Am terminat activitatea puțin mai repede ca să avem timp de bagaje, pentru că mâine, fiind weekend, ne trezim din nou mai devreme.",
+        "reason": "Diacritice, punctua?ie ?i acord ?n jurnal; numele, orele, valorile ?i relatarea sunt p?strate.",
+        "match": "literal"
+      },
+      {
+        "before": "Astăzi ne-am trezit din nou mai devreme, la 6.30 si la 7.15 eram la micul dejun. După aceea, ne-am terminat bagajele, pe care incepusem sa le impachetam de seara si la 10.00 toata lumea a eliberat camerele. Ne-am dus bagajele in Ocean Lounge si ne-am mai relaxat acolo. Prânzul a fost la pachet, pentru ca toate grupurile plecau. Noi aveam microbuzul care venea sa ne duca la aeroport la orele 14.00. Pana atunci cativa dintre băieți s-au dus cu unul din supervizori la fotbal, iar restul am plecat, din nou, prin oras. Fiecare a mancat pranzul la activitatea la care era. Cina a fost si ea tot la pachet. Drumul spre aeroport nu a mai fost asa aglomerat si am ajuns aproximativ pe la 16.15. Până la check-in mai aveam timp, asa ca am mâncat sandwich-urile pe care le aveam pentru cina si apoi am intrat in aeroport.",
+        "after": "Astăzi ne-am trezit din nou mai devreme, la 6.30, și la 7.15 eram la micul dejun. După aceea, ne-am terminat bagajele, pe care începuserăm să le împachetăm de seara, iar la 10.00 toată lumea a eliberat camerele. Ne-am dus bagajele în Ocean Lounge și ne-am mai relaxat acolo. Prânzul a fost la pachet, pentru că toate grupurile plecau. Microbuzul nostru venea să ne ducă la aeroport la ora 14.00. Până atunci, câțiva dintre băieți s-au dus cu unul dintre supervizori la fotbal, iar restul am plecat din nou prin oraș. Fiecare a mâncat prânzul la activitatea la care era. Cina a fost tot la pachet. Drumul spre aeroport nu a mai fost așa aglomerat și am ajuns pe la 16.15. Până la check-in mai aveam timp, așa că am mâncat sandvișurile pe care le aveam pentru cină și apoi am intrat în aeroport.",
+        "reason": "Diacritice, punctua?ie ?i acord ?n jurnal; numele, orele, valorile ?i relatarea sunt p?strate.",
+        "match": "literal"
+      },
+      {
+        "before": "Aici am avut ceva peripeții, aeroportul parandu-ni-se tuturor “ciudat “. Ghișeele nu erau marcate decât cu numere, nu si cu compania aeriană, nu înțelegeam la ce cozi trebuie sa stam si nu găseam nicio tabela sa vedem daca s-a deschis check-in-ul. In cele din urma am gasit ghiseul de self-check, unde copiii au ramas la rand, timp in care eu am mers cu unul din ei sa facem check-in normal pentru ca aveam nevoie si de boarding pass. La security check verificarea a fost foarte minuțioasa, unora li s-a cerut sa se descalte, ne-au cautat in geanta de mana pe fiecare si au dat cu o soluție pe ea, probabil cautau urme de droguri. A durat mai mult decat de obicei pentru fiecare in parte. Apoi am mers sa ne cumparam niste apa si am gasit un loc unde sa asteptam sa se afișeze poarta. Partea buna a fost ca in fiecare magazin se afla cate o tabela pe care puteai urmări afisajul zborurilor. Au afișat poarta cu foarte putin timp inainte de decolare si am plecat in mare graba intr-acolo, dar cand am ajuns anuntasera ca un alt zbor va avea imbarcarea de la poarta noastra si am pornit din nou in fuga catre cealalta poarta. Am reusit sa intram printre primii, având prioritate de îmbarcare. În total, zborul a avut aproape o oră intarziere la plecare, dar am ajuns doar cu o jumătate de oră intarziere la aterizare. Copiii s-au îmbrățișat și-au luat la revedere inainte sa ajunga la părinți si au facut planuri despre cum sa se intalneasca si in viitor, poate intr-o alta tabara. M-am bucurat foarte mult că s-au legat prietenii frumoase si ca tabara a fost o experiență foarte frumoasa.",
+        "after": "Aici am avut câteva peripeții. Aeroportul ni s-a părut tuturor „ciudat”. Ghișeele erau marcate doar cu numere, fără numele companiei aeriene. Nu înțelegeam la ce cozi trebuie să stăm și nu găseam niciun panou de pe care să vedem dacă s-a deschis check-in-ul. În cele din urmă, am găsit ghișeul de check-in automat, unde copiii au rămas la rând. Între timp, eu am mers cu unul dintre ei la ghișeul obișnuit, pentru că aveam nevoie și de cartea de îmbarcare. Controlul de securitate a fost foarte minuțios. Unora li s-a cerut să se descalțe, iar agenții au căutat în geanta de mână a fiecăruia și au aplicat o soluție pe ea. Probabil căutau urme de droguri. A durat mai mult decât de obicei pentru fiecare în parte. Apoi am mers să ne cumpărăm niște apă și am găsit un loc unde să așteptăm afișarea porții. Partea bună a fost că în fiecare magazin se afla câte un panou cu informații despre zboruri. Au afișat poarta cu foarte puțin timp înainte de decolare și am plecat în mare grabă într-acolo. Când am ajuns, anunțaseră însă că un alt zbor va avea îmbarcarea de la poarta noastră și am pornit din nou în fugă către cealaltă poartă. Am reușit să intrăm printre primii, având prioritate la îmbarcare. În total, zborul a avut aproape o oră întârziere la plecare, dar am ajuns doar cu o jumătate de oră întârziere la aterizare. Copiii s-au îmbrățișat, și-au luat la revedere înainte să ajungă la părinți și au făcut planuri despre cum să se întâlnească și în viitor, poate într-o altă tabără. M-am bucurat foarte mult că s-au legat prietenii frumoase și că tabăra a fost o experiență foarte frumoasă.",
+        "reason": "Diacritice, punctua?ie ?i acord ?n jurnal; numele, orele, valorile ?i relatarea sunt p?strate.",
+        "match": "literal"
+      },
+      {
+        "before": "Share this...",
+        "after": "Distribuie…",
+        "reason": "Textul acțiunii de distribuire, în limba paginii.",
+        "match": "literal"
+      },
+      {
+        "before": "Linkedin",
+        "after": "LinkedIn",
+        "reason": "Numele serviciului.",
+        "match": "literal"
+      },
+      {
+        "before": "Atelierele lui Moș Crăciun (9 și 10 decembrie 2017) Distracția din Atelierul lui Moș Crăciun, alături de Rudolph și spiridușul Ioana,",
+        "after": "Distracție la Atelierul lui Moș Crăciun, alături de Rudolph și spiridușul Ioana.",
+        "reason": "Descriere de card neterminată, cu titlu repetat.",
+        "match": "literal"
+      },
+      {
+        "before": "PETRECERI HALLOWEEN 2017 Anul acesta pentru petrecerea de Halloween am avut mai multe serii, în urma cererilor numeroase de participare. Mulțumim",
+        "after": "Anul acesta am organizat mai multe serii pentru petrecerea de Halloween, în urma numeroaselor cereri de participare. Mulțumim!",
+        "reason": "Descriere de card și punctuație.",
+        "match": "literal"
+      },
+      {
+        "before": "În atmosfera mai mohorâtă de inceput de toamna, o petrecere tematică de Halloween este alegerea perfectă pentru o dupa-amiaza de sambata. Sarbatoarea de Halloween",
+        "after": "În atmosfera mai mohorâtă de început de toamnă, o petrecere tematică de Halloween este alegerea perfectă pentru o după-amiază de sâmbătă.",
+        "reason": "Diacritice și eliminarea fragmentului neterminat.",
+        "match": "literal"
+      },
+      {
+        "before": "Distracție la căldurică Deși iarnă cu zăpadă se lasă așteptată, “Distracția la căldurică” nu a avut nimic de pierdut. Ne-am",
+        "after": "Deși iarna cu zăpadă se lasă așteptată, „Distracția la căldurică” nu a avut nimic de pierdut.",
+        "reason": "Diacritică, ghilimele și eliminarea fragmentului neterminat.",
+        "match": "literal"
+      },
+      {
+        "before": "Christmas is coming… Vine Crăciunul și ca în fiecare an, ne pregătim intens pentru sărbătoarea cea mai iubită de copii.",
+        "after": "Vine Crăciunul și, ca în fiecare an, ne pregătim intens pentru sărbătoarea cea mai iubită de copii.",
+        "reason": "Punctuație și eliminarea titlului repetat.",
+        "match": "literal"
+      },
+      {
+        "before": "Conversație cu profesor nativ englez – Cadoul meu de Moș Nicolae De unde o fi știut Moș",
+        "after": "Conversație cu profesor nativ englez – Cadoul meu de Moș Nicolae",
+        "reason": "Eliminarea fragmentului de descriere neterminat.",
+        "match": "literal"
+      }
+    ],
+    "flags": [
+      "Jurnalul spune c? Jane Austen s-a n?scut ?n Winchester. Afirma?ia istoric? necesit? verificare ?naintea unei corecturi factuale.",
+      "James? Park este denumirea sursei. Verifica?i numele complet al parcului dac? se dore?te o corectur? factual?.",
+      "Afirma?ia atribuit? unui interlocutor despre construirea turnului din Portsmouth este o relatare bazat? pe sigl?. Necesit? verificare; p?strat? ca relatare.",
+      "Ora stingerii este 10.30 ?n ziua a IV-a, ?n timp ce alte zile spun 22.30. Orele sursei sunt p?strate.",
+      "Denumirile ?i codurile fotografiilor istorice sunt p?strate."
+    ]
+  },
+  {
+    "file": "migration/camp-archive/tabara-in-marea-britanie-grosvenor-hall-activity-centre/index.tsx",
+    "edits": [
+      {
+        "before": "Înscrie-te la Tabără",
+        "after": "Înscrie-te la tabără",
+        "reason": "Majusculă în textul butonului.",
+        "match": "literal"
+      },
+      {
+        "before": "Descoperă Programele",
+        "after": "Descoperă programele",
+        "reason": "Majusculă în textul butonului.",
+        "match": "literal"
+      },
+      {
+        "before": "Despre Taberele Noastre",
+        "after": "Despre taberele noastre",
+        "reason": "Majuscule în titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "Supraveghere permanentă, reguli stricte pentru siguranța copiilor, activități de aventură și personal calificat, atenție constantă din partea personalului pentru bunăstarea copiilor, program de somn în intervalul orar 23:00-07:00.",
+        "after": "Supraveghere permanentă, reguli stricte pentru siguranța copiilor, activități de aventură și personal calificat, atenție constantă din partea personalului pentru bunăstarea copiilor și program de somn în intervalul orar 23:00–07:00.",
+        "reason": "Punctuația unei enumerări. Orele sunt păstrate.",
+        "match": "literal"
+      },
+      {
+        "before": "Învățare prin Joc",
+        "after": "Învățare prin joc",
+        "reason": "Majusculă în titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "sunt interactive și în general bazate pe competiția între echipe",
+        "after": "sunt interactive și, în general, bazate pe competiția între echipe",
+        "reason": "Punctuația incidentalei."
+      },
+      {
+        "before": "Tipuri de Tabere",
+        "after": "Tipuri de tabere",
+        "reason": "Majusculă în titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "activități de aventură in aer liber (rafting, escalada, scrimă, canotaj, tir cu arcul, etc.)",
+        "after": "activități de aventură în aer liber (rafting, escaladă, scrimă, canotaj, tir cu arcul etc.)",
+        "reason": "Diacritice și punctuația enumerării."
+      },
+      {
+        "before": "Vezi Detalii",
+        "after": "Vezi detalii",
+        "reason": "Majusculă în textul butonului.",
+        "match": "literal"
+      },
+      {
+        "before": "Moinești, Județul Bacău",
+        "after": "Moinești, județul Bacău",
+        "reason": "Substantiv comun în toponimul explicativ.",
+        "match": "literal"
+      },
+      {
+        "before": "Poiana Mărului, Județul Brașov",
+        "after": "Poiana Mărului, județul Brașov",
+        "reason": "Substantiv comun în toponimul explicativ.",
+        "match": "literal"
+      },
+      {
+        "before": "O  tabăra este un mod  ideal",
+        "after": "O tabără este un mod ideal",
+        "reason": "Forma nearticulată și spațiile duble."
+      },
+      {
+        "before": "participării la tabăra, iată o listă sumară:",
+        "after": "participării la tabără, iată o listă sumară:",
+        "reason": "Forma substantivului în context."
+      },
+      {
+        "before": "prin proiecte si activități în echipe. Legarea de noi prietenii este in acest fel garantată.",
+        "after": "prin proiecte și activități în echipe. Legarea de noi prietenii este în acest fel garantată.",
+        "reason": "Diacritice."
+      },
+      {
+        "before": "este îmbunătățirea abilităților de lucru în echipă pentru toți copiii și leadership pentru conducătorii de echipă.",
+        "after": "este îmbunătățirea abilităților de lucru în echipă pentru toți copiii și a abilităților de lider pentru conducătorii de echipă.",
+        "reason": "Construcție paralelă și exprimare firească."
+      },
+      {
+        "before": "aproximativ 15-20 de minute",
+        "after": "aproximativ 15–20 de minute",
+        "reason": "Tipografia intervalului. Valorile sunt păstrate."
+      },
+      {
+        "before": "Începe Testul Gratuit",
+        "after": "Începe testul gratuit",
+        "reason": "Majuscule în textul acțiunii.",
+        "match": "literal"
+      },
+      {
+        "before": "Test de amplasament nivel engleză",
+        "after": "Test de plasare pentru limba engleză",
+        "reason": "Terminologie consecventă cu titlul secțiunii.",
+        "match": "literal"
+      }
+    ],
+    "flags": [
+      "Titlul cardului fixeaz? destina?ia ?n Irlanda de Nord, iar institu?ia numit? este Dublin City University. Denumirea ?i institu?ia trebuie verificate ?mpreun?; destina?ia nu a fost corectat? prin presupunere.",
+      "Textul comun invit? la programele din vara 2026 ?i indic? formularul istoric. Relevan?a comercial? actual? necesit? confirmare.",
+      "Titlul programului folose?te Grosvenor Hall Activity Centre, cardul comun abreviaz? Grosvenor Activity Centre. Denumirea istoric? ar trebui confirmat?."
+    ]
+  },
+  {
+    "file": "migration/inactive-pages/8-motive-sa-mi-trimit-copilul-in-tabara/index.tsx",
+    "edits": [
+      {
+        "before": " tabăra este un mod",
+        "after": " tabără este un mod",
+        "reason": "Forma nearticulată după «o» în introducere.",
+        "match": "literal"
+      },
+      {
+        "before": "o experiență complexă presărată cu teamă, curiozitate, dar și entuziasm și satisfacție",
+        "after": "o experiență complexă, presărată cu teamă și curiozitate, dar și cu entuziasm și satisfacție",
+        "reason": "Punctuație și paralelism."
+      },
+      {
+        "before": "pe mama și pe tată să te ajute",
+        "after": "pe mama și pe tata să te ajute",
+        "reason": "Forme familiale consecvente."
+      },
+      {
+        "before": "Odată ajunși în tabăra,",
+        "after": "Odată ajunși în tabără,",
+        "reason": "Forma corectă în context."
+      },
+      {
+        "before": "nu au la fel de multă vacanță ca și copiii, de aceea este confortabil pentru ei să",
+        "after": "nu au la fel de mult concediu câtă vacanță au copiii. De aceea, este liniștitor pentru ei să",
+        "reason": "Comparație corectă și despărțirea propozițiilor."
+      },
+      {
+        "before": " știe că în tabăra copilul este pe mâini bune și în siguranță.",
+        "after": " știe că în tabără copilul este pe mâini bune și în siguranță.",
+        "reason": "Forma corectă în context."
+      },
+      {
+        "before": "minte… însă în tabăra putem găsi",
+        "after": "minte… însă în tabără putem găsi",
+        "reason": "Forma corectă în context."
+      },
+      {
+        "before": "În tabăra va sta afară",
+        "after": "În tabără va sta afară",
+        "reason": "Forma corectă în context."
+      },
+      {
+        "before": "(spre exemplu când trece",
+        "after": "(de exemplu, când trece",
+        "reason": "Punctuația exemplificării."
+      },
+      {
+        "before": "pe scurt: învață",
+        "after": "pe scurt, învață",
+        "reason": "Punctuația locuțiunii adverbiale."
+      },
+      {
+        "before": "activități în aer liber, deci o ocazie de a vedea, simți, miroși, încerca senzații noi, ocazia de a se apropia de natură.",
+        "after": "activități în aer liber, oferindu-le ocazia de a vedea, a simți, a mirosi și a încerca lucruri noi și de a se apropia de natură.",
+        "reason": "Formulare paralelă și eliminarea repetiției accidentale."
+      },
+      {
+        "before": "Copiii se întorc de obicei din tabăra după",
+        "after": "Copiii se întorc de obicei din tabără după",
+        "reason": "Forma corectă în context."
+      },
+      {
+        "before": "vor seta pasul și tonul",
+        "after": "vor stabili ritmul și tonul",
+        "reason": "Formulare firească în română."
+      },
+      {
+        "before": "în rândul copiilor, iar tabăra este locul ideal pentru a redobândi aceste abilități. Un studiu din 2014 condus de Universitatea din California, Los Angeles, a revelat că după doar o săptămână de tabără",
+        "after": "în rândul copiilor, iar tabăra este locul ideal pentru a redobândi aceste abilități. Un studiu din 2014, coordonat de Universitatea din California, Los Angeles, a arătat că după doar o săptămână de tabără",
+        "reason": "Formulare firească și punctuație. Afirmația despre studiu rămâne atribuită sursei istorice."
+      },
+      {
+        "before": "programele noastre de tabăra pentru vara 2016",
+        "after": "programele noastre de tabără pentru vara 2016",
+        "reason": "Diacritică. Anul sursei este păstrat.",
+        "match": "literal"
+      },
+      {
+        "before": "10 motive pentru a invata o limba straina indiferent de varsta",
+        "after": "10 motive pentru a învăța o limbă străină indiferent de vârstă",
+        "reason": "Diacritice în titlu sau text alternativ.",
+        "match": "literal"
+      },
+      {
+        "before": "10 motive pentru a învăța o limbă străină indiferent de vârstă Ne străduim să învățăm o limbă străină dintr-o multitudine",
+        "after": "Ne străduim să învățăm o limbă străină din mai multe motive.",
+        "reason": "Descriere de card neterminată și titlu repetat. Formulare bazată pe același sens.",
+        "match": "literal"
+      },
+      {
+        "before": "O tabăra este un mod ideal de a experimenta activități noi (inclusiv exersarea limbii engleze cu trainer nativ),de a se distra și a-și face prieteni noi.",
+        "after": "O tabără este un mod ideal de a experimenta activități noi (inclusiv exersarea limbii engleze cu trainer nativ), de a se distra și de a-și face prieteni noi.",
+        "reason": "Diacritică, spațiu și paralelism.",
+        "match": "literal"
+      },
+      {
+        "before": "Structura anului școlar 2026-2027 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro Erudio",
+        "after": "Structura anului școlar 2026-2027 la Pro Erudio și cele mai importante activități.",
+        "reason": "Descriere de card cu titlu repetat. Anii sunt păstrați.",
+        "match": "literal"
+      },
+      {
+        "before": "Structura anului școlar 2025-2026 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro Erudio",
+        "after": "Structura anului școlar 2025-2026 la Pro Erudio și cele mai importante activități.",
+        "reason": "Descriere de card cu titlu repetat. Anii sunt păstrați.",
+        "match": "literal"
+      },
+      {
+        "before": "Structura anului școlar 2024-2025 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro",
+        "after": "Structura anului școlar 2024-2025 la Pro Erudio și cele mai importante activități.",
+        "reason": "Descriere de card trunchiată și titlu repetat. Anii sunt păstrați.",
+        "match": "literal"
+      }
+    ],
+    "flags": [
+      "Articolul datat 18 noiembrie 2025 trimite la programe din 2016. Oferta este istoric?; actualizarea datei sau a campaniei ar necesita confirmare.",
+      "Afirma?ia despre studiul UCLA din 2014 apare f?r? o citare asociat?. Am p?strat atribuirea f?r? s? adaug o surs? neverificat?."
+    ]
+  },
+  {
+    "file": "migration/inactive-pages/join-us-in-englishland-2/index.tsx",
+    "edits": [],
+    "flags": []
+  }
+]

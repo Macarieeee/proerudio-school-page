@@ -1,0 +1,16 @@
+{
+  "utc": "2026-12-16T13:56:36.999618+00:00",
+  "logicalCpus": 12,
+  "node": {
+    "idle": 0,
+    "total": 48436,
+    "usage": 100
+  },
+  "windowsGetSystemTimes": {
+    "idleMs": 0.0,
+    "totalMs": 59625.0,
+    "usage": 100.0
+  },
+  "absoluteDifferencePercentagePoints": 0.0,
+  "note": "Same three-second interval, independent native Windows kernel counter; no browser processes changed."
+}

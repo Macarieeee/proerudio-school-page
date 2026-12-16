@@ -1,3 +1,6 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
+import { CalendarDays as ContentCalendarDaysIcon, Info as ContentInfoIcon, BookOpen as ContentBookOpenIcon } from 'lucide-react';
 import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 
@@ -5,7 +8,7 @@ import ContentPageLayout from '@/components/ContentPageLayout';
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={"https://www.proerudio.ro/wp-content/uploads/2022/09/Structura-anului-scolar-2022-2023.jpg"} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={"/media/e6492556ff054e0f59f2.jpg"} srcSet={`${import.meta.env.BASE_URL}media/5433b32bab2857cd2ab3.webp 640w, ${import.meta.env.BASE_URL}media/e6492556ff054e0f59f2.jpg 792w`} sizes="100vw" alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/articole-pro-erudio/"}>
@@ -45,9 +48,9 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-blue">
       <section className={"mobile-page-intro"} aria-label={"Structura anului școlar 2023-2024"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2022/09/Structura-anului-scolar-2022-2023.jpg"} alt={"Structura anului școlar 2023-2024"} decoding={"async"} />
+        <img loading="lazy" src={"/media/e6492556ff054e0f59f2.jpg"} alt={"Structura anului școlar 2023-2024"} decoding={"async"} />
         <h1>
           {"Structura anului școlar 2023-2024"}
         </h1>
@@ -66,7 +69,7 @@ export default function Page() {
                 <div>
                   <div>
                     <div>
-                      <img alt={""} decoding={"async"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2022/09/Structura-anului-scolar-2022-2023.jpg 792w, https://www.proerudio.ro/wp-content/uploads/2022/09/Structura-anului-scolar-2022-2023-300x159.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2022/09/Structura-anului-scolar-2022-2023-768x407.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2022/09/Structura-anului-scolar-2022-2023-260x138.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2022/09/Structura-anului-scolar-2022-2023-50x27.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2022/09/Structura-anului-scolar-2022-2023-141x75.jpg 141w"} sizes={"(max-width:767px) 480px, (max-width:792px) 100vw, 792px"} src={"https://www.proerudio.ro/wp-content/uploads/2022/09/Structura-anului-scolar-2022-2023.jpg"} className={"original-intro-image"} />
+                      <img loading="lazy" alt={""} decoding={"async"} srcSet={"/media/e6492556ff054e0f59f2.jpg 792w, /media/6c9345a9d46ee94c49b1.webp 300w, /media/78be16d8d54d3a02a55a.webp 768w, /media/50386d0d7fe997efc0a0.webp 260w, /media/a27f44220f24f3169e2c.webp 50w, /media/c913384ab910a4d8a1a5.webp 141w"} sizes={"(max-width:767px) 480px, (max-width:792px) 100vw, 792px"} src={"/media/e6492556ff054e0f59f2.jpg"} className={"original-intro-image"} />
                     </div>
                   </div>
                 </div>
@@ -85,7 +88,7 @@ export default function Page() {
                           <div>
                             <div>
                               <div>
-                                <h2>
+                                <ContentHeading as="h2" icon={ContentCalendarDaysIcon}>
                                   <span>
                                     <span>
                                       {"Structura anului școlar 2023-2024"}
@@ -93,15 +96,16 @@ export default function Page() {
                                       {"\nși cele mai importante activități"}
                                     </span>
                                   </span>
-                                </h2>
+                                </ContentHeading>
                               </div>
                             </div>
                             <div>
                               <div>
-                                <p>
+                                <ArticleIntroduction title={"Structura anului școlar 2023-2024"} label={"Calendar școlar"} icon={ContentCalendarDaysIcon}><p>Arhiva anului școlar 2023–2024 cuprinde modulele, vacanțele, testele de progres și evenimentele Pro Erudio.</p></ArticleIntroduction>
+<p>
                                   <span>
                                     <strong>
-                                      {"Structura anului școlar la Pro Erudio o urmează în mare pe cea din învățământul de stat, asa cum a fost publicată în Monitorul Oficial, aprobată prin Ordinul ministrului Educației nr. 3800/09 martie 2023"}
+                                      {"Structura anului școlar la Pro Erudio o urmează în mare pe cea din învățământul de stat, așa cum a fost publicată în Monitorul Oficial, aprobată prin Ordinul ministrului Educației nr. 3800/09 martie 2023"}
                                     </strong>
                                     {", cu diferența că la noi prima zi de curs va fi"}
                                     <strong>
@@ -114,13 +118,13 @@ export default function Page() {
                             </div>
                             <div>
                               <div>
-                                <h4>
+                                <ContentHeading as="p" data-heading-style="h4" icon={ContentCalendarDaysIcon}>
                                   {"Anul școlar 2023-2024 la Pro Erudio cuprinde "}
                                   <strong>
                                     {"35 de săptămâni de cursuri"}
                                   </strong>
                                   {" distribuite în cinci module, după cum urmează:"}
-                                </h4>
+                                </ContentHeading>
                               </div>
                             </div>
                             <div>
@@ -130,69 +134,69 @@ export default function Page() {
                                     <strong>
                                       {"cursuri:"}
                                     </strong>
-                                    {"de luni, 11 septembrie 2023, pana vineri, 27 octombrie 2023;"}
+                                    {"de luni, 11 septembrie 2023, până vineri, 27 octombrie 2023;"}
                                   </li>
                                   <li>
                                     <strong>
-                                      {"vacanță:"}
+                                      {"vacanță:"}
                                     </strong>
-                                    {"de sambata, 28 octombrie 2023, pana duminica, 5 noiembrie 2023;"}
-                                  </li>
-                                  <li>
-                                    <strong>
-                                      {"cursuri:"}
-                                    </strong>
-                                    {"de luni, 6 noiembrie 2023, pana vineri, 22 decembrie 2023;"}
-                                  </li>
-                                  <li>
-                                    <strong>
-                                      {"vacanță:"}
-                                    </strong>
-                                    {"de sambata, 23 decembrie 2023, pana duminica, 7 ianuarie 2024;"}
+                                    {"de sâmbătă, 28 octombrie 2023, până duminică, 5 noiembrie 2023;"}
                                   </li>
                                   <li>
                                     <strong>
                                       {"cursuri:"}
                                     </strong>
-                                    {"de luni, 8 ianuarie 2024, pana vineri, 18 februarie 2024;"}
+                                    {"de luni, 6 noiembrie 2023, până vineri, 22 decembrie 2023;"}
                                   </li>
                                   <li>
                                     <strong>
-                                      {"vacanță:"}
+                                      {"vacanță:"}
                                     </strong>
-                                    {"de sambata, 19 februarie 2024, pana duminica, 25 februarie 2024;"}
-                                  </li>
-                                  <li>
-                                    <strong>
-                                      {"cursuri:"}
-                                    </strong>
-                                    {"de luni, 26 februarie 2024 pana vineri, 26 aprilie 2024;"}
-                                  </li>
-                                  <li>
-                                    <strong>
-                                      {"vacanță:"}
-                                    </strong>
-                                    {"27 aprilie 2024, pana marti, 7 mai 2024;"}
+                                    {"de sâmbătă, 23 decembrie 2023, până duminică, 7 ianuarie 2024;"}
                                   </li>
                                   <li>
                                     <strong>
                                       {"cursuri:"}
                                     </strong>
-                                    {"de miercuri, 8 mai 2024, pana vineri, 21 iunie 2024;"}
+                                    {"de luni, 8 ianuarie 2024, până vineri, 18 februarie 2024;"}
                                   </li>
                                   <li>
                                     <strong>
-                                      {"vacanță:"}
+                                      {"vacanță:"}
                                     </strong>
-                                    {"sambata, 22 iunie 2024, pana duminica, 8 septembrie 2024"}
+                                    {"de sâmbătă, 19 februarie 2024, până duminică, 25 februarie 2024;"}
+                                  </li>
+                                  <li>
+                                    <strong>
+                                      {"cursuri:"}
+                                    </strong>
+                                    {"de luni, 26 februarie 2024 până vineri, 26 aprilie 2024;"}
+                                  </li>
+                                  <li>
+                                    <strong>
+                                      {"vacanță:"}
+                                    </strong>
+                                    {"27 aprilie 2024, până marți, 7 mai 2024;"}
+                                  </li>
+                                  <li>
+                                    <strong>
+                                      {"cursuri:"}
+                                    </strong>
+                                    {"de miercuri, 8 mai 2024, până vineri, 21 iunie 2024;"}
+                                  </li>
+                                  <li>
+                                    <strong>
+                                      {"vacanță:"}
+                                    </strong>
+                                    {"sâmbătă, 22 iunie 2024, până duminică, 8 septembrie 2024"}
                                   </li>
                                 </ul>
-                                <p>
+                                <ContentHeading as="h3" icon={ContentCalendarDaysIcon}>
                                   <strong>
                                     {"ZILE LIBERE"}
                                   </strong>
                                   {"până la sfârșitul anului școlar 2023-2024 vor fi:"}
-                                </p>
+                                </ContentHeading>
                                 <ul>
                                   <li>
                                     {"Sfântul Andrei (joi, 30 noiembrie)"}
@@ -211,11 +215,11 @@ export default function Page() {
                             </div>
                             <div>
                               <div>
-                                <h4>
+                                <ContentHeading as="h4" icon={ContentInfoIcon}>
                                   <strong>
                                     {"IMPORTANT!"}
                                   </strong>
-                                </h4>
+                                </ContentHeading>
                                 <ol>
                                   <li>
                                     <span>
@@ -237,7 +241,7 @@ export default function Page() {
                                   </li>
                                   <li>
                                     <span>
-                                      {"Zilele libere de la școala de stat (de exemplu simulări de examen, alegeri electorale etc) sau date de Primăria Municipiului București din diverse motive, inclusiv condiții meteo nefavorabile, nu sunt în mod automat zile libere și la noi. În aceste condiții, este posibil să mutăm cursurile în mediul online (dar nu neapărat), angajându-ne să vă anunțam urgent modalitatea de logare la curs, așa cum am făcut-o mereu. Dacă decizia mutării cursurilor în mediul online se ia cu minim 24 de ore înainte de curs, informarea se va face printr-un email, un anunț pe pagina noastră de Facebook și unul în formă tipărită la sediu, în sala de așteptare. Dacă timpul este mai scurt de atât, anunțul se va face prin mesaj text pe telefon (cu confirmare de primire) pentru a ne asigura că toți părinții primesc informarea în timp util."}
+                                      {"Zilele libere de la școala de stat (de exemplu simulări de examen, alegeri electorale etc) sau date de Primăria Municipiului București din diverse motive, inclusiv condiții meteo nefavorabile, nu sunt în mod automat zile libere și la noi. În aceste condiții, este posibil să mutăm cursurile în mediul online (dar nu neapărat), angajându-ne să vă anunțăm urgent modalitatea de logare la curs, așa cum am făcut-o mereu. Dacă decizia mutării cursurilor în mediul online se ia cu cel puțin 24 de ore înainte de curs, informarea se va face printr-un email, un anunț pe pagina noastră de Facebook și unul în formă tipărită la sediu, în sala de așteptare. Dacă timpul este mai scurt de atât, anunțul se va face prin mesaj text pe telefon (cu confirmare de primire) pentru a ne asigura că toți părinții primesc informarea în timp util."}
                                     </span>
                                   </li>
                                 </ol>
@@ -245,11 +249,11 @@ export default function Page() {
                             </div>
                             <div>
                               <div>
-                                <h4>
+                                <ContentHeading as="h4" icon={ContentCalendarDaysIcon}>
                                   <strong>
                                     {"Perioade teste de progres"}
                                   </strong>
-                                </h4>
+                                </ContentHeading>
                                 <p>
                                   <span>
                                     {"Cele "}
@@ -271,11 +275,11 @@ export default function Page() {
                             </div>
                             <div>
                               <div>
-                                <h4>
+                                <ContentHeading as="h4" icon={ContentBookOpenIcon}>
                                   <strong>
                                     {"Alte activități:"}
                                   </strong>
-                                </h4>
+                                </ContentHeading>
                                 <p>
                                   <span>
                                     <strong>
@@ -301,7 +305,7 @@ export default function Page() {
                                 </p>
                                 <p>
                                   <strong>
-                                    {"Simulare examene OSD, limba germană"}
+                                    {"Simulare examene ÖSD, limba germană"}
                                   </strong>
                                   <br />
                                   {"\n– Sâmbătă, 16 martie 2024"}
@@ -361,7 +365,7 @@ export default function Page() {
                                 <div>
                                   <div className={"course-share"}>
                                     <span>
-                                      {"Share this..."}
+                                      {"Distribuie"}
                                     </span>
                                     <br />
                                     <ul className={"course-share-links"}>
@@ -436,8 +440,8 @@ export default function Page() {
                                               </g>
                                             </svg>
                                           </span>
-                                          <div title={"Linkedin"}>
-                                            {"Linkedin"}
+                                          <div title={"LinkedIn"}>
+                                            {"LinkedIn"}
                                           </div>
                                         </a>
                                       </li>
@@ -464,7 +468,8 @@ export default function Page() {
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2026-2027/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2026-2027/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar-2026-2027/")} />
             <h3>
               {"Structura anului școlar 2026-2027"}
             </h3>
@@ -473,9 +478,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2026-2027 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro Erudio"}
-            </p>
+            <p>{"Consultă structura anului școlar 2026–2027 la Pro Erudio: module, vacanțe, zile libere, teste de progres și evenimente."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -485,7 +488,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar/")} />
             <h3>
               {"Structura anului școlar 2025-2026"}
             </h3>
@@ -494,9 +498,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2025-2026 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro Erudio"}
-            </p>
+            <p>{"Arhiva calendarului Pro Erudio pentru 2025–2026, cu module, vacanțe, zile libere și activități ale școlii."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -506,7 +508,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2024-2025/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2024-2025/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar-2024-2025/")} />
             <h3>
               {"Structura anului școlar 2024-2025"}
             </h3>
@@ -515,9 +518,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2024-2025 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro"}
-            </p>
+            <p>{"Consultă arhiva anului școlar 2024–2025 la Pro Erudio, cu perioadele de curs, vacanțele și activitățile planificate."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -527,7 +528,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2021-2022/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2021-2022/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar-2021-2022/")} />
             <h3>
               {"Structura anului școlar 2021-2022"}
             </h3>
@@ -536,9 +538,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar la Pro Erudio o urmează pe cea din învățământul de stat, așa cum este prezentată în Ordinul ministrului Educației și Cercetării"}
-            </p>
+            <p>{"Arhivă a calendarului Pro Erudio pentru 2021–2022, cu semestrele, vacanțele și activitățile din acel an școlar."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -548,7 +548,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2020-2021/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2020-2021/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar-2020-2021/")} />
             <h3>
               {"Structura anului școlar 2020-2021"}
             </h3>
@@ -557,9 +558,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2020-2021 și cele mai importante activități Structura anului școlar la Pro Erudio urmează structura"}
-            </p>
+            <p>{"Arhivă pentru anul școlar 2020–2021 la Pro Erudio: semestre, vacanțe, zile libere, teste și simulări Cambridge."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -569,7 +568,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2018-2019/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2018-2019/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar-2018-2019/")} />
             <h3>
               {"Structura anului școlar 2018-2019"}
             </h3>
@@ -578,9 +578,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2018-2019 și cele mai importante activități Structura anului școlar la Pro Erudio urmează structura anului școlar din învățământul"}
-            </p>
+            <p>{"Vezi calendarul arhivat al Pro Erudio pentru 2018–2019, cu perioadele de curs, vacanțele și principalele activități."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>

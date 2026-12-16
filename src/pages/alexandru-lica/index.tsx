@@ -1,11 +1,16 @@
-import teacherBanner from '@/assets/2.jpg';
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import teacherBanner640w from '@/assets/optimized/de65556dc03f9a-640w.webp';
+import teacherBanner1280w from '@/assets/optimized/de65556dc03f9a-1280w.webp';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { UsersRound as ContentUsersRoundIcon, GraduationCap as ContentGraduationCapIcon, BriefcaseBusiness as ContentBriefcaseBusinessIcon } from 'lucide-react';
+import teacherBanner from '@/assets/optimized/de65556dc03f9a-1920w.webp';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
+      <ResponsivePhoto variant="hero" srcSet={`${teacherBanner640w} 640w, ${teacherBanner1280w} 1280w, ${teacherBanner} 1920w`} sizes="100vw" src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -28,9 +33,9 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
       <section className={"mobile-page-intro"} aria-label={"Alexandru Lica"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/alexandrulica.jpg"} alt={"Alexandru Lica"} decoding={"async"} />
+        <img loading="lazy" src={"/media/9bd3c87945b7cc891e1c.webp"} alt={"Alexandru Lica"} decoding={"async"} />
         <h1>
           {"Alexandru Lica"}
         </h1>
@@ -48,20 +53,16 @@ export default function Page() {
                         <div>
                           <div>
                             <div>
-                              <h2>
-                                <img decoding={"async"} alt={"alexandrulica"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/alexandrulica-226x300.jpg 226w, https://www.proerudio.ro/wp-content/uploads/2016/01/alexandrulica-110x146.jpg 110w, https://www.proerudio.ro/wp-content/uploads/2016/01/alexandrulica-38x50.jpg 38w, https://www.proerudio.ro/wp-content/uploads/2016/01/alexandrulica-56x75.jpg 56w, https://www.proerudio.ro/wp-content/uploads/2016/01/alexandrulica.jpg 425w"} sizes={"(max-width:767px) 226px, 226px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/alexandrulica-226x300.jpg"} className={"original-intro-image"} />
-                              </h2>
-                              <h2>
+                              <figure>
+                                <img loading="lazy" decoding={"async"} alt={"Alexandru Lică"} srcSet={"/media/6200014b78117adde81f.webp 226w, /media/04c42d90bfd9dc95e0b3.webp 110w, /media/70a57ce7c5d737a40310.webp 38w, /media/fff6c95d39e66266bdea.webp 56w, /media/9bd3c87945b7cc891e1c.webp 425w"} sizes={"(max-width:767px) 226px, 226px"} src={"/media/6200014b78117adde81f.webp"} className={"original-intro-image"} />
+                              </figure>
+                              <ContentHeading as="h2" icon={ContentUsersRoundIcon}>
                                 {"Alexandru Lică"}
-                              </h2>
-                              <h6>
-                                <span>
-                                  {"INSTRUCTOR JONGLERIE"}
-                                </span>
-                              </h6>
-                              <h3>
+                              </ContentHeading>
+                              <p className="font-semibold">{"Instructor de jonglerie"}</p>
+                              <ContentHeading as="h3" icon={ContentGraduationCapIcon}>
                                 {"Formare profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   {"Formare în circ; ateliere organizate în cadrul liceului de artă Dinu Lipatti din Pitești de către organizația The Serious Road Trip; 2002"}
@@ -77,10 +78,10 @@ export default function Page() {
                                   {"Formator în circ; Certificat YOUTH PASS, 2014"}
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentBriefcaseBusinessIcon}>
                                 {"Experiență"}
                                 {" profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   {"2002-2005 Animator de circ la “Carava Bucuriei”, organizator The Serious Trip;"}
@@ -92,7 +93,7 @@ export default function Page() {
                                   {"2007-2009 Laureat și participant al concursurilor naționale de dans sportiv și dans modern;"}
                                 </li>
                                 <li>
-                                  {"2008 si 2009 Performer la Babel Festivalul de Teatru de la Târgoviște;"}
+                                  {"2008 și 2009 Performer la Babel Festivalul de Teatru de la Târgoviște;"}
                                 </li>
                                 <li>
                                   {"2010 Performer și antrenor de dans la Tvrdjava teater din Serbia;"}
@@ -110,10 +111,10 @@ export default function Page() {
                                   {"2012-2014 Animator de circ și dansator pe litoral;"}
                                 </li>
                                 <li>
-                                  {"2013 Voluntar FestiPop în Franta;"}
+                                  {"2013 Voluntar FestiPop în Franța;"}
                                 </li>
                                 <li>
-                                  {"2013 Voluntar Copiii Circului in Timișoara;"}
+                                  {"2013 Voluntar Copiii Circului în Timișoara;"}
                                 </li>
                               </ul>
                             </div>

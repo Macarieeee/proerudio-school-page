@@ -1,11 +1,16 @@
-import teacherBanner from '@/assets/2.jpg';
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import teacherBanner640w from '@/assets/optimized/de65556dc03f9a-640w.webp';
+import teacherBanner1280w from '@/assets/optimized/de65556dc03f9a-1280w.webp';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { GraduationCap as ContentGraduationCapIcon, BriefcaseBusiness as ContentBriefcaseBusinessIcon } from 'lucide-react';
+import teacherBanner from '@/assets/optimized/de65556dc03f9a-1920w.webp';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
+      <ResponsivePhoto variant="hero" srcSet={`${teacherBanner640w} 640w, ${teacherBanner1280w} 1280w, ${teacherBanner} 1920w`} sizes="100vw" src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -28,7 +33,7 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
       <div>
         <div itemProp={"mainContentOfPage"}>
           <div data-id={"11137"}></div>
@@ -43,16 +48,16 @@ export default function Page() {
                           <div>
                             <div>
                               <section className={"team-profile-header"}>
-                                <img decoding={"async"} src={"https://www.proerudio.ro/wp-content/uploads/2026/09/Paula-Vasii.jpeg"} alt={"Paula Văsii"} title={"Paula Vasii"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2026/09/Paula-Vasii.jpeg 2048w, https://www.proerudio.ro/wp-content/uploads/2026/09/Paula-Vasii-300x272.jpeg 300w, https://www.proerudio.ro/wp-content/uploads/2026/09/Paula-Vasii-1024x928.jpeg 1024w, https://www.proerudio.ro/wp-content/uploads/2026/09/Paula-Vasii-768x696.jpeg 768w, https://www.proerudio.ro/wp-content/uploads/2026/09/Paula-Vasii-1536x1392.jpeg 1536w, https://www.proerudio.ro/wp-content/uploads/2026/09/Paula-Vasii-83x75.jpeg 83w, https://www.proerudio.ro/wp-content/uploads/2026/09/Paula-Vasii-693x628.jpeg 693w, https://www.proerudio.ro/wp-content/uploads/2026/09/Paula-Vasii-480x435.jpeg 480w"} sizes={"180px"} />
+                                <img loading="lazy" decoding={"async"} src={"/media/563f1eb445e81d36e788.webp"} alt={"Paula Văsii"} title={"Paula Vasii"} srcSet={"/media/563f1eb445e81d36e788.webp 2048w, /media/d0e856f066610ec54b50.webp 300w, /media/890245be89b5a878f901.webp 1024w, /media/e181e79b643a77143bd6.webp 768w, /media/008c03b4044798025c72.webp 1536w, /media/92800194d769931f9cb9.webp 83w, /media/b4c7a62b6a1ce91fe75f.webp 693w, /media/469b5c5294501dadd84e.webp 480w"} sizes={"180px"} />
                                 <div>
                                   <h2>
                                     {"Paula Văsii"}
                                   </h2>
-                                  <h6>
+                                  <p data-heading-style="h6">
                                     <span>
                                       {"PROFESOR DE LIMBA ENGLEZĂ/GERMANĂ"}
                                     </span>
-                                  </h6>
+                                  </p>
                                   <a href={"/echipa-pro-erudio/"}>
                                     {"← Înapoi la echipă"}
                                   </a>
@@ -77,9 +82,9 @@ export default function Page() {
                         <div>
                           <div>
                             <div>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentGraduationCapIcon}>
                                 {"Formare profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   <span>
@@ -93,7 +98,7 @@ export default function Page() {
                                 </li>
                                 <li>
                                   <span>
-                                    {"Absolventă a modulului psiho-pedagogic, Facultatea de Psihologie, București, specializarea engleză-germană, 2005-2008;"}
+                                    {"Absolventă a modulului psihopedagogic, Facultatea de Psihologie, București, specializarea engleză-germană, 2005-2008;"}
                                   </span>
                                 </li>
                                 <li>
@@ -102,9 +107,9 @@ export default function Page() {
                                   </span>
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentBriefcaseBusinessIcon}>
                                 {"Experiență profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   <span>
@@ -122,9 +127,9 @@ export default function Page() {
                                   </span>
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentGraduationCapIcon}>
                                 {"Participare la cursuri de dezvoltare profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   <span>

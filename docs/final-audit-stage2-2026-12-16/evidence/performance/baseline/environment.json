@@ -1,0 +1,47 @@
+{
+  "phase": "baseline",
+  "fingerprint": "0d60e791fc5957f2d91b3001eee4322873eda7696d90dd1f088f82f5bff7f18c",
+  "node": "v22.12.0",
+  "platform": "win32",
+  "kernel": "10.0.26300",
+  "processor": "Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz",
+  "logicalCpus": 12,
+  "memoryBytes": 17014837248,
+  "principalRepeats": 3,
+  "additionalRepeats": 1,
+  "routes": {
+    "home": "/",
+    "contact": "/contact/",
+    "annual": "/inscriere-cursuri-pro-erudio/",
+    "summer": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+    "englishland": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+    "mock": "/cambridge-mock-tests/",
+    "gallery": "/file-de-poveste/",
+    "article": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+    "summerDirectory": "/cursuri-de-vara/"
+  },
+  "additional": {
+    "team": "/echipa-pro-erudio/",
+    "profile": "/cine-suntem/roxana-popescu/",
+    "calendar": "/structura-anului-scolar-2026-2027/",
+    "legal": "/regulament-de-ordine-interioara/",
+    "event": "/evenimente/atelierul-lui-mos-craciun/",
+    "album": "/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/",
+    "editorialDirectory": "/articole-pro-erudio/",
+    "organization": "/cine-suntem/",
+    "summerCourse": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/"
+  },
+  "categories": [
+    "performance",
+    "accessibility",
+    "best-practices",
+    "seo"
+  ],
+  "edgeFlags": [
+    "--headless=new",
+    "--disable-gpu",
+    "--disable-extensions",
+    "--no-first-run"
+  ],
+  "profiles": "Lighthouse mobile defaults and official desktop-config, simulated throttling, fresh browser profile each run, gzip for text. Full resolved settings and user agent in every raw report."
+}

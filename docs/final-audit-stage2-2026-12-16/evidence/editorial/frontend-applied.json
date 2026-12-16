@@ -1,0 +1,2277 @@
+[
+  {
+    "path": "/echipa-pro-erudio/",
+    "file": "src/pages/echipa-pro-erudio/index.tsx",
+    "issues": [
+      {
+        "before": "în limba engleză și alte limbi străine",
+        "after": "în limba engleză și în alte limbi străine",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "nivelul super începător Pre A1 (Starters)",
+        "after": "nivelul Pre A1 (Starters)",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Linkedin",
+        "after": "LinkedIn",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Cine suntem? Suntem o echipă formată din profesori tineri și pasionați de meseria noastră. Având cel puțin 10 […]",
+        "after": "Cunoaște echipa Pro Erudio, abordarea școlii în predarea limbilor străine și parcursul ei de la înființare.",
+        "reason": "Descriere SEO completă și relevantă",
+        "certainty": "confirmed",
+        "outcome": "covered_by_editorial_metadata",
+        "occurrences": 0,
+        "evidence": {
+          "title": "Echipa Pro Erudio",
+          "description": "Cunoaște profesorii Pro Erudio, povestea școlii și abordarea ei în predarea limbilor străine pentru copii și adolescenți."
+        }
+      }
+    ],
+    "confirmationNeeded": [
+      "Confirmați anul recunoașterii Gold Preparation Centre (2024 pe această pagină, 2025 în articolul despre examene) și perioadele certificatelor. Nu actualizați cifra de 250 sau vechimea individuală fără confirmare."
+    ],
+    "structuralEdits": []
+  },
+  {
+    "path": "/cine-suntem/paula-vasii/",
+    "file": "src/pages/paula-vasii/index.tsx",
+    "issues": [
+      {
+        "before": "modulului psiho-pedagogic",
+        "after": "modulului psihopedagogic",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Paula Văsii Formare profesională Absolventă a Colegiului Național Gheorghe Lazăr, București, Filologie, 2001-2005; Licențiată în Filologie, Facultatea […]",
+        "after": "Paula Văsii predă limba engleză și germană. Descoperă formarea sa profesională și cursurile de dezvoltare pe care le-a urmat.",
+        "reason": "Descriere SEO completă și relevantă",
+        "certainty": "confirmed",
+        "outcome": "covered_by_editorial_metadata",
+        "occurrences": 0,
+        "evidence": {
+          "title": "Paula Văsii",
+          "description": "Paula Văsii predă limba engleză și germană. Descoperă formarea sa profesională și cursurile de dezvoltare pe care le-a urmat."
+        }
+      }
+    ],
+    "confirmationNeeded": [
+      "Confirmați dacă rolurile cu formularea „2019–prezent” din CV mai sunt actuale."
+    ],
+    "structuralEdits": []
+  },
+  {
+    "path": "/alexandra-florina-matei/",
+    "file": "src/pages/alexandra-florina-matei/index.tsx",
+    "issues": [
+      {
+        "before": "Grădință",
+        "after": "Grădiniță",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Conferinta Uniscan si EEC",
+        "after": "Conferința Uniscan și EEC",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "The Internațional Conference",
+        "after": "The International Conference",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Teaching English în the Age of Digital Culture",
+        "after": "Teaching English in the Age of Digital Culture",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "The 2015 Național Conference",
+        "after": "The 2015 National Conference",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Fischer Internațional",
+        "after": "Fischer International",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "MONTESSORI METHODOLOGY ÎN LANGUAGE TEACHING",
+        "after": "MONTESSORI METHODOLOGY IN LANGUAGE TEACHING",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "ativitati pentru copii",
+        "after": "activități pentru copii",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Internațional Business|Vilnius/Lituania",
+        "after": "International Business, Vilnius, Lituania",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Alexandra Florina Matei Formare profesională 2006 – 2009 Facultate de Litere, specializarea limba și literatură română – engleză, Universitatea […]",
+        "after": "Află mai multe despre formarea și experiența Alexandrei Florina Matei în predarea limbii engleze, jurnalism și proiecte educaționale.",
+        "reason": "Descriere SEO completă și relevantă",
+        "certainty": "confirmed",
+        "outcome": "covered_by_editorial_metadata",
+        "occurrences": 0,
+        "evidence": {
+          "title": "Alexandra Florina Matei",
+          "description": "Află mai multe despre formarea și experiența Alexandrei Florina Matei în predarea limbii engleze, jurnalism și proiecte educaționale."
+        }
+      }
+    ],
+    "confirmationNeeded": [
+      "Confirmați titlurile exacte ale conferințelor/certificărilor și statutul profesional curent. Cuvintele din titlurile în engleză au fost corectate numai când eroarea este vizibilă."
+    ],
+    "structuralEdits": []
+  },
+  {
+    "path": "/test-de-plasare/",
+    "file": "src/pages/test-de-plasare/index.tsx",
+    "issues": [
+      {
+        "before": "Test de plasare la Pro Erudio School of English.",
+        "after": "Alege testul de engleză potrivit vârstei tale pentru a-ți evalua vocabularul, gramatica și exprimarea scrisă.",
+        "reason": "Descriere SEO completă și relevantă",
+        "certainty": "confirmed",
+        "outcome": "covered_by_editorial_metadata",
+        "occurrences": 0,
+        "evidence": {
+          "title": "Test de plasare la limba engleză",
+          "description": "Alege testul de engleză potrivit vârstei tale pentru a-ți evalua vocabularul, gramatica și exprimarea scrisă."
+        }
+      },
+      {
+        "before": "fără să consulți internetul, cărți sau alte surse",
+        "after": "fără să consulți internetul, cărțile sau alte surse",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "identificăm punctele tale forte sau slabe",
+        "after": "identificăm punctele tale forte și aspectele de îmbunătățit",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Pentru a completa formularul, accesează pagina originală.",
+        "after": "Deschide formularul extern pentru a începe testul.",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      }
+    ],
+    "confirmationNeeded": [
+      "Verificați la operator durata de maximum 30 de minute și dacă toate testele externe active declanșează contactul după completare."
+    ],
+    "structuralEdits": []
+  },
+  {
+    "path": "/file-de-poveste/",
+    "file": "src/pages/galerii-foto/index.tsx",
+    "issues": [
+      {
+        "before": "Galeria foto contine imagini de la activitatile Pro Erudio. Imagini de la cursurile de limba engleza sau arte, teatru si dezvoltare personala",
+        "after": "Descoperă imagini de la cursurile de engleză și de la atelierele de artă, teatru și dezvoltare personală Pro Erudio.",
+        "reason": "Descriere SEO completă și relevantă",
+        "certainty": "confirmed",
+        "outcome": "covered_by_editorial_metadata",
+        "occurrences": 0,
+        "evidence": {
+          "title": "File de poveste – galerii foto",
+          "description": "Descoperă imagini de la cursurile de engleză și de la atelierele de artă, teatru și dezvoltare personală Pro Erudio."
+        }
+      },
+      {
+        "before": "Atelierul de dansuri de Craciun",
+        "after": "Atelierul de dansuri de Crăciun",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Jurnalul unui pusti",
+        "after": "Jurnalul unui puști",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Curs de vara de limba engleza",
+        "after": "Curs de vară de limba engleză",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 2
+      },
+      {
+        "before": "Cursuri de vara in limba engleza Cinematics",
+        "after": "Cursuri de vară în limba engleză Cinematics",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied_manually",
+        "occurrences": 0,
+        "evidence": "Titlul JSX are numele cursului în strong."
+      },
+      {
+        "before": "de inceput de toamna",
+        "after": "de început de toamnă",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "o dupa-amiaza de sambata",
+        "after": "o după-amiază de sâmbătă",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Sarbatoarea de Halloween",
+        "after": "Sărbătoarea de Halloween",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Halloween Party– 2015",
+        "after": "Halloween Party – 2015",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "o săptămâna întreagă",
+        "after": "o săptămână întreagă",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Deși iarnă cu zăpadă se lasă așteptată",
+        "after": "Deși iarna cu zăpadă se lasă așteptată",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      }
+    ],
+    "confirmationNeeded": [
+      "«Duminică, 7 decembrie 2026» nu corespunde calendarului. 7 decembrie 2026 este luni. Confirmați dacă anunțul aparține altui an sau alte date; nu schimbați data automat."
+    ],
+    "structuralEdits": [
+      "Corectat textul din titlul cardului Cinematics, păstrând accentul vizual și linkul."
+    ]
+  },
+  {
+    "path": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/",
+    "file": "src/pages/curs-de-limba-engleza-head-for-ketpet/index.tsx",
+    "issues": [
+      {
+        "before": "Curs de limba engleza Head For Key/Preliminary",
+        "after": "Curs de limba engleză Head for Key/Preliminary",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied_manually",
+        "occurrences": 0,
+        "evidence": "Etichete și valori JSX separate, corectate fără schimbarea condițiilor."
+      },
+      {
+        "before": "iți dă încredere",
+        "after": "îți dă încredere",
+        "reason": "Diacritice sau formulare în descrierea SEO",
+        "certainty": "confirmed",
+        "outcome": "covered_by_editorial_metadata",
+        "occurrences": 0,
+        "evidence": {
+          "title": "Head for Key/Preliminary – pregătire Cambridge English",
+          "description": "Pregătire pentru A2 Key for Schools și B1 Preliminary for Schools. Află cum exersează cursanții competențele și formatul examenului."
+        }
+      },
+      {
+        "before": "CURS DE LIMBA ENGLEZA",
+        "after": "CURS DE LIMBA ENGLEZĂ",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Frecventa: un curs / săptamână",
+        "after": "Frecvență: un curs pe săptămână",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied_manually",
+        "occurrences": 0,
+        "evidence": "Etichete și valori JSX separate, corectate fără schimbarea condițiilor."
+      },
+      {
+        "before": "Număr participanți: maxim 10 în grupă",
+        "after": "Număr de participanți: maximum 10 în grupă",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied_manually",
+        "occurrences": 0,
+        "evidence": "Etichete și valori JSX separate, corectate fără schimbarea condițiilor."
+      },
+      {
+        "before": "o dorință mai puternică pentru a învăța",
+        "after": "o dorință mai puternică de a învăța",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "iar reușita un nou avânt",
+        "after": "iar reușita îți dă un nou avânt",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "probele de reading sau writing, etc.",
+        "after": "probele de reading sau writing etc.",
+        "reason": "Diacritice sau formulare în descrierea SEO",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      }
+    ],
+    "confirmationNeeded": [
+      "Confirmați luna simulării, durata, frecvența și capacitatea curentă; intervalul 12–14 ani a fost confirmat anterior."
+    ],
+    "structuralEdits": [
+      "Uniformizat numele cursului în etichete și titluri.",
+      "Diacritice în titlul introducerii.",
+      "Diacritice în eticheta frecvenței.",
+      "Frecvența rămâne un curs pe săptămână.",
+      "Etichetă gramaticală pentru capacitate.",
+      "Capacitatea de 10 cursanți a fost păstrată."
+    ]
+  },
+  {
+    "path": "/cambridge-mock-tests/",
+    "file": "src/pages/cambridge-mock-tests/index.tsx",
+    "issues": [
+      {
+        "before": "Cambridge Mock Tests Pregătirea pentru un examen Cambridge devine mult mai eficientă atunci când elevii pot exersa într-un […]",
+        "after": "Exersează pentru Cambridge English cu simulări digitale pentru B1 Preliminary, B2 First și C1 Advanced.",
+        "reason": "Descriere SEO completă și relevantă",
+        "certainty": "confirmed",
+        "outcome": "covered_by_editorial_metadata",
+        "occurrences": 0,
+        "evidence": {
+          "title": "Cambridge Mock Tests – simulări digitale",
+          "description": "Exersează pentru Cambridge English cu simulări digitale pentru B1 Preliminary, B2 First și C1 Advanced."
+        }
+      },
+      {
+        "before": "Mock testele digitale",
+        "after": "Simulările digitale",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Preliminary / B1",
+        "after": "B1 Preliminary (PET)",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "FCE / B2 First",
+        "after": "B2 First (FCE)",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "C1 Advanced / CAE",
+        "after": "C1 Advanced (CAE)",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      }
+    ],
+    "confirmationNeeded": [],
+    "structuralEdits": []
+  },
+  {
+    "path": "/descopera-magia-dansului/",
+    "file": "src/pages/descopera-magia-dansului/index.tsx",
+    "issues": [
+      {
+        "before": "🎉 Descoperă Magia Dansului! 🎉 […]",
+        "after": "Curs de dans la sediul Pro Erudio Orizont pentru copii de 4–12 ani, cu jocuri ritmice, exerciții de coordonare și coregrafii.",
+        "reason": "Descriere SEO completă și relevantă",
+        "certainty": "confirmed",
+        "outcome": "covered_by_editorial_metadata",
+        "occurrences": 0,
+        "evidence": {
+          "title": "Descoperă magia dansului! – curs pentru copii",
+          "description": "Curs de dans la sediul Pro Erudio Orizont pentru copii, cu jocuri ritmice, exerciții de coordonare și coregrafii."
+        }
+      },
+      {
+        "before": "Corpul copiilor, însă, e",
+        "after": "Corpul copiilor însă e",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "a exprimarii prin dans",
+        "after": "a exprimării prin dans",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "rezervă-l acum pe al copilului tău",
+        "after": "rezervă acum un loc pentru copilul tău",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      }
+    ],
+    "confirmationNeeded": [
+      "Confirmați orarul luni/miercuri, cursul gratuit și starea înscrierilor. Cardul The Earth Is Alive are 6–10 ani în titlu și 9–12 ani în descriere."
+    ],
+    "structuralEdits": []
+  },
+  {
+    "path": "/animal-kingdom/",
+    "file": "src/pages/animal-kingdom/index.tsx",
+    "issues": [
+      {
+        "before": "Animal Kingdom Curs de vară de limba engleză Disponibil la sediu și online! Pentru copii de 8 - 11 ani […]",
+        "after": "Animal Kingdom este un curs de engleză pentru copii de 8–11 ani, cu jocuri și provocări despre animale și habitatele lor.",
+        "reason": "Descriere SEO completă și relevantă",
+        "certainty": "confirmed",
+        "outcome": "covered_by_editorial_metadata",
+        "occurrences": 0,
+        "evidence": {
+          "title": "Animal Kingdom – curs de engleză despre animale",
+          "description": "Animal Kingdom este un curs de engleză pentru copii, cu jocuri, prezentări și provocări despre animale și habitatele lor."
+        }
+      },
+      {
+        "before": "sau că girafă este o ciudățenie",
+        "after": "sau că girafa este o ciudățenie",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Își vor îmbogăți cultură generală",
+        "after": "Își vor îmbogăți cultura generală",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "activități de ‘speaking’",
+        "after": "activități de conversație",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      }
+    ],
+    "confirmationNeeded": [
+      "Confirmați disponibilitatea la sediu/online, durata modulelor și condițiile reducerii."
+    ],
+    "structuralEdits": []
+  },
+  {
+    "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/be-dramatic-copii-9-12-ani/",
+    "file": "src/pages/be-dramatic-copii-9-12-ani/index.tsx",
+    "issues": [
+      {
+        "before": "inscrie-te la cursurile de vara Be DRAMAtic si invata sa transpui textul in replici, apoi etaleaza-ti talentele actoricesti. Te vom initia in tainele dulcelui grai englezesc, iti vei exersa intonatia si dezvolta prezenta scenica.",
+        "after": "La Be DRAMAtic!, copiii de 9–12 ani adaptează texte pentru scenă, improvizează și exersează pronunția și intonația în engleză.",
+        "reason": "Descriere SEO completă și relevantă",
+        "certainty": "confirmed",
+        "outcome": "covered_by_editorial_metadata",
+        "occurrences": 0,
+        "evidence": {
+          "title": "Be DRAMAtic! – engleză prin teatru",
+          "description": "La Be DRAMAtic!, copiii adaptează texte pentru scenă, improvizează și exersează pronunția și intonația în engleză."
+        }
+      },
+      {
+        "before": "îți vei exersa intonația și dezvolta prezența scenică",
+        "after": "îți vei exersa intonația și îți vei dezvolta prezența scenică",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Galerie “cursuri de vară 2015“",
+        "after": "Galerie „Cursuri de vară 2015”",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied_manually",
+        "occurrences": 0,
+        "evidence": "Ghilimele și textul linkului au fost corectate separat."
+      }
+    ],
+    "confirmationNeeded": [
+      "Verificați dacă pagina trebuie să ofere înscrieri curente sau numai descrierea și filmul istoric. Păstrați anul galeriei 2015."
+    ],
+    "structuralEdits": [
+      "Corectat numele și ghilimelele galeriei 2015 fără a schimba destinația.",
+      "Înlocuit fragmentul de introducere duplicat sau întrerupt cu un rezumat al paginii. Paragraful complet a rămas în corp."
+    ]
+  },
+  {
+    "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/cinematics-copii-13-18-ani/",
+    "file": "src/pages/cinematics-copii-13-18-ani/index.tsx",
+    "issues": [
+      {
+        "before": "Vom descoperi tematici si motive comune, proiectarea societatii in film si, desigur, implicarea noastra ca indivizi in povestile de pe marile ecrane. Vom discuta despre influenta filmului in vietile noastre si puterea realitatii in lumea filmului.",
+        "after": "Explorează lumea filmului în limba engleză la cursul Cinematics: istoria cinematografiei, genuri de film și discuții despre adaptări.",
+        "reason": "Descriere SEO completă și relevantă",
+        "certainty": "confirmed",
+        "outcome": "covered_by_editorial_metadata",
+        "occurrences": 0,
+        "evidence": {
+          "title": "Cinematics – curs de engleză prin film",
+          "description": "Explorează lumea filmului în limba engleză la cursul Cinematics: istoria cinematografiei, genuri de film și discuții despre adaptări."
+        }
+      },
+      {
+        "before": "și&nbsp;desigur",
+        "after": "și, desigur,",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied_manually",
+        "occurrences": 0,
+        "evidence": "Entitatea era împărțită în două șiruri JSX."
+      },
+      {
+        "before": "implicarea noastră că indivizi",
+        "after": "implicarea noastră ca indivizi",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Filme istorice, biografice și documentarele",
+        "after": "Filme istorice, biografice și documentare",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "“Twilight” “Stăpânul inelelor”",
+        "after": "„Twilight”, „Stăpânul inelelor”",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Albă că Zăpadă",
+        "after": "Albă-ca-Zăpada",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Să îmbogățeasca",
+        "after": "Să îmbogățească",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "citeste mai multe",
+        "after": "citește mai multe",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      }
+    ],
+    "confirmationNeeded": [
+      "Vârsta din titlu 13–18 ani diferă de vârsta 13–17 ani din detalii. Confirmați varianta actuală."
+    ],
+    "structuralEdits": [
+      "Înlocuit entitatea HTML afișată literal și punctuat incidenta."
+    ]
+  },
+  {
+    "path": "/cursuri-de-vara/alte-cursuri-de-vara/japonia-cool/",
+    "file": "src/pages/japonia-cool/index.tsx",
+    "issues": [
+      {
+        "before": "Curs de vară pentru copii și adolescenți Japonia Cool – Introducere în limba și cultura japoneză De ce cultura japoneză? […]",
+        "after": "Japonia Cool este un curs de vară despre limba și cultura japoneză, cu dialoguri, ateliere de origami și activități tematice.",
+        "reason": "Descriere SEO completă și relevantă",
+        "certainty": "confirmed",
+        "outcome": "covered_by_editorial_metadata",
+        "occurrences": 0,
+        "evidence": {
+          "title": "Japonia Cool – limba și cultura japoneză",
+          "description": "Japonia Cool este un curs de vară despre limba și cultura japoneză, cu dialoguri, ateliere de origami și activități tematice."
+        }
+      },
+      {
+        "before": "Răspunsul este simplu. Întrucât este un amestec unic de tradiții milenare și inovație modernă, caracterizată prin respect, armonie (和-wa), minimalism și o profundă legătură cu natura, toate aceste trăsături reprezentând pentru civilizațiile vestice o atracție de nestăvilit.",
+        "after": "Răspunsul este simplu: cultura japoneză îmbină tradițiile milenare cu inovația modernă. Respectul, armonia (和, wa), minimalismul și legătura cu natura fac parte din farmecul ei.",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "în cadrul unui curs intensiv, interactiv și educativ. Programul",
+        "after": "în cadrul unui curs intensiv, interactiv și educativ? Programul",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "În cele 10 întâlniri copiii vor învăța să",
+        "after": "În cele 10 întâlniri, copiii vor învăța să",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "kimono-ul",
+        "after": "kimonoul",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      }
+    ],
+    "confirmationNeeded": [
+      "Textul promite 10 întâlniri, dar comparația afișează module de 5 ședințe. Confirmați relația dintre cele două durate, testul de plasare și disponibilitatea."
+    ],
+    "structuralEdits": []
+  },
+  {
+    "path": "/evenimente/",
+    "file": "src/pages/evenimente/index.tsx",
+    "issues": [
+      {
+        "before": "Evenimente la Pro Erudio School of English.",
+        "after": "Descoperă evenimentele Pro Erudio: ateliere, Cambridge Day, Halloween Party, simulări Cambridge English și activități Playday.",
+        "reason": "Descriere SEO completă și relevantă",
+        "certainty": "confirmed",
+        "outcome": "covered_by_editorial_metadata",
+        "occurrences": 0,
+        "evidence": {
+          "title": "Evenimente Pro Erudio",
+          "description": "Descoperă evenimentele Pro Erudio: ateliere, Cambridge Day, Halloween Party, simulări Cambridge English și activități Playday."
+        }
+      },
+      {
+        "before": "Bring a friend week",
+        "after": "Bring a Friend Week",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "shared_owner_followup",
+        "occurrences": 0,
+        "evidence": "Eticheta provine din src/data/events.json prin EventCards și din navigație, în afara proprietății acordate. Schimbarea locală ar diverge de meniul site-ului."
+      }
+    ],
+    "confirmationNeeded": [],
+    "structuralEdits": []
+  },
+  {
+    "path": "/evenimente/atelierul-lui-mos-craciun/",
+    "file": "src/pages/atelierul-lui-mos-craciun/index.tsx",
+    "issues": [
+      {
+        "before": "Sezonul sărbătorilor se apropie cu pași grăbiți. Așa cum v-am obișnuit, luna decembrie este luna cadourilor și la Pro Erudio. Astfel, îi invităm pe copilași sâmbătă, 9 […]",
+        "after": "Prezentarea atelierului de creație Atelierul lui Moș Crăciun, organizat la Pro Erudio în decembrie 2017, cu activități pe grupe de vârstă.",
+        "reason": "Descriere SEO completă și relevantă",
+        "certainty": "confirmed",
+        "outcome": "covered_by_editorial_metadata",
+        "occurrences": 0,
+        "evidence": {
+          "title": "Atelierul lui Moș Crăciun – ediția 2017",
+          "description": "Prezentarea atelierului de creație Atelierul lui Moș Crăciun, organizat la Pro Erudio în decembrie 2017, cu activități pe grupe de vârstă."
+        }
+      },
+      {
+        "before": "sâmbătă, 9 decembrie,la",
+        "after": "sâmbătă, 9 decembrie, la",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied_manually",
+        "occurrences": 0,
+        "evidence": "Spațiu adăugat după data evidențiată; ziua și ora originale rămân."
+      },
+      {
+        "before": "sau un sms",
+        "after": "sau un SMS",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Termen limită",
+        "after": "Termen-limită",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      }
+    ],
+    "confirmationNeeded": [
+      "Pagina descrie organizarea din 2017. Confirmați dacă trebuie etichetată mai explicit ca arhivă și dacă există o ediție actuală. Nu relansați formularul/CTA-ul, termenul sau tariful vechi. Verificați numele partenerului, deoarece textul «în colaborare cu ,» este incomplet în corp."
+    ],
+    "structuralEdits": [
+      "Separat data, titlul atelierului și ora în propoziție; alternativa logo-ului citește Pui de Om, confirmat vizual."
+    ]
+  },
+  {
+    "path": "/cine-suntem/",
+    "file": "src/pages/cine-suntem/index.tsx",
+    "issues": [
+      {
+        "before": "Cine suntem? Suntem o echipa formata din profesori tineri și pasionati de meseria noastra. Avand cel putin […]",
+        "after": "Cunoaște profesorii Pro Erudio și felul în care îi încurajăm pe copii să vorbească limbile străine cu încredere.",
+        "reason": "Descriere SEO completă și relevantă",
+        "certainty": "confirmed",
+        "outcome": "covered_by_editorial_metadata",
+        "occurrences": 0,
+        "evidence": {
+          "title": "Cine suntem – școala Pro Erudio",
+          "description": "Vezi cum predăm limbile străine la Pro Erudio și cum îi ajutăm pe copii să se exprime cu mai multă încredere."
+        }
+      },
+      {
+        "before": "Click aici pentru descrierea cursurilor.",
+        "after": "Vezi descrierea cursurilor.",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      }
+    ],
+    "confirmationNeeded": [],
+    "structuralEdits": []
+  },
+  {
+    "path": "/structura-anului-scolar-2026-2027/",
+    "file": "src/pages/structura-anului-scolar-2026-2027/index.tsx",
+    "issues": [
+      {
+        "before": "Structura anului școlar 2026-2027 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro Erudio […]",
+        "after": "Consultă structura anului școlar 2026–2027 la Pro Erudio: module, vacanțe, zile libere, teste de progres și evenimente.",
+        "reason": "Descriere SEO completă și relevantă",
+        "certainty": "confirmed",
+        "outcome": "covered_by_editorial_metadata",
+        "occurrences": 0,
+        "evidence": {
+          "title": "Structura anului școlar 2026–2027",
+          "description": "Consultă structura anului școlar 2026–2027 la Pro Erudio: module, vacanțe, zile libere, teste de progres și evenimente."
+        }
+      },
+      {
+        "before": "asa cum",
+        "after": "așa cum",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Monitorul Oficial Nr.",
+        "after": "Monitorul Oficial nr.",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Perioade teste de progress",
+        "after": "Perioadele testelor de progres",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "cu minim 24 de ore",
+        "after": "cu cel puțin 24 de ore",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "pe whatsapp sau prin sms",
+        "after": "pe WhatsApp sau prin SMS",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Săptămână dinaintea sărbătorilor",
+        "after": "Săptămâna dinaintea sărbătorilor",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "au posibilitata să invite",
+        "after": "au posibilitatea să invite",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Bring a FriendWeek,adică",
+        "after": "Bring a Friend Week, adică",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied_manually",
+        "occurrences": 0,
+        "evidence": "Spațiu introdus în eticheta evenimentului și după virgulă la limite JSX."
+      },
+      {
+        "before": "deci vor desfășura ore obișnuite de curs",
+        "after": "deci se vor desfășura ore obișnuite de curs",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      }
+    ],
+    "confirmationNeeded": [
+      "Introducerea spune «luni, 15 septembrie 2026», deși modulul 1 începe luni, 14 septembrie 2026, iar 15 septembrie este marți. Operatorul trebuie să confirme data efectivă. Păstrați celelalte date până la confirmare."
+    ],
+    "structuralEdits": [
+      "Corectat numele evenimentului și spațiile dintre elementele inline fără modificarea datelor publicate."
+    ]
+  },
+  {
+    "path": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-teatru-pentru-copii/",
+    "file": "src/pages/cursuri-de-teatru-pentru-copii/index.tsx",
+    "issues": [
+      {
+        "before": "Teatru pentru copii - Cursuri in care dezvoltam expresivitatea copiilor prin exercitii de respiratie, mimica, controlarea expresiilor de mirare, fericire",
+        "after": "Cursuri de teatru pentru copii, cu jocuri de improvizație, dicție, pantomimă și exerciții de expresivitate.",
+        "reason": "Descriere SEO completă și relevantă",
+        "certainty": "confirmed",
+        "outcome": "covered_by_editorial_metadata",
+        "occurrences": 0,
+        "evidence": {
+          "title": "Cursuri de teatru pentru copii",
+          "description": "Cursuri de teatru pentru copii, cu jocuri de improvizație, dicție, pantomimă și exerciții de expresivitate."
+        }
+      },
+      {
+        "before": "să ne regasim",
+        "after": "să ne regăsim",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "aptitudiniilor",
+        "after": "aptitudinilor",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "interacționarii",
+        "after": "interacționării",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "pe doua module",
+        "after": "pe două module",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Click aici pentru Galeria foto.",
+        "after": "Vezi galeria foto.",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied_manually",
+        "occurrences": 0,
+        "evidence": "Ancora are acum un text semnificativ; URL-ul este păstrat."
+      },
+      {
+        "before": "citeste mai multe…",
+        "after": "Citește mai multe…",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied_manually",
+        "occurrences": 0,
+        "evidence": "Două linkuri biografice corectate; punctele de suspensie apar în nodul următor."
+      },
+      {
+        "before": "vă recomandam filmulețul",
+        "after": "vă recomandăm filmulețul",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "doua ore",
+        "after": "două ore",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 2
+      }
+    ],
+    "confirmationNeeded": [
+      "Cursul include o secțiune de arhivă și un orar de secretariat imprimat care poate diferi de Contact. Confirmați disponibilitatea formatorilor, orele și statutul modulelor."
+    ],
+    "structuralEdits": [
+      "Eliminate trei titluri goale. Text explicit pentru galeria foto și linkurile biografice.",
+      "Eliminat cadrul decorativ CF7, zona goală aria-live și îndemnul către formularul original inexistent. Notificarea de arhivă și linkul către secretariat sunt păstrate."
+    ]
+  },
+  {
+    "path": "/storytime-13-24-iulie/",
+    "file": "src/pages/storytime-13-24-iulie/index.tsx",
+    "issues": [
+      {
+        "before": "Curs de vara de limba engleza STORYTIME",
+        "after": "Curs de vară de limba engleză Storytime",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied_manually",
+        "occurrences": 0,
+        "evidence": "Titlul JSX este împărțit în jurul numelui cursului."
+      },
+      {
+        "before": "Storytime – seria 13-24 iulie (8 - 10 ani) Poveștile sunt o mare parte din viața noastră, fie că e vorba de […]",
+        "after": "Arhivă Storytime pentru copii de 8–10 ani: povești în engleză, jocuri de vocabular, teatru și o galerie foto.",
+        "reason": "Descriere SEO completă și relevantă",
+        "certainty": "confirmed",
+        "outcome": "covered_by_editorial_metadata",
+        "occurrences": 0,
+        "evidence": {
+          "title": "Storytime 8–10 ani – seria din iulie",
+          "description": "Arhivă Storytime pentru copii de 8–10 ani: povești în engleză, jocuri de vocabular, teatru și o galerie foto."
+        }
+      },
+      {
+        "before": "Micky Mouse",
+        "after": "Mickey Mouse",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Galerie foto completa",
+        "after": "Galerie foto completă",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "sala cu papuși",
+        "after": "sala cu păpuși",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "de scurt metraj",
+        "after": "de scurtmetraj",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Asteptăm",
+        "after": "Așteptăm",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      }
+    ],
+    "confirmationNeeded": [],
+    "structuralEdits": [
+      "Diacritice în titlul afișat și separarea intervalului."
+    ]
+  },
+  {
+    "path": "/puppet-theatre-13-24-iulie/",
+    "file": "src/pages/puppet-theatre-13-24-iulie/index.tsx",
+    "issues": [
+      {
+        "before": "PUPPET THEATRE – seria 13 – 24 iulie (4 - 6 ani) Vara este momentul cel mai potrivit să încercăm ceva nou. […]",
+        "after": "Arhivă Puppet Theatre: copiii de 4–6 ani au exersat engleza prin jocuri, cântece și reprezentări cu marionete.",
+        "reason": "Descriere SEO completă și relevantă",
+        "certainty": "confirmed",
+        "outcome": "covered_by_editorial_metadata",
+        "occurrences": 0,
+        "evidence": {
+          "title": "Puppet Theatre 4–6 ani – seria din iulie",
+          "description": "Arhivă Puppet Theatre: copiii de 4–6 ani au exersat engleza prin jocuri, cântece și reprezentații cu marionete."
+        }
+      },
+      {
+        "before": "să ne urmariți",
+        "after": "să ne urmăriți",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Dar să nu credeti ca",
+        "after": "Dar să nu credeți că",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Galerie foto completa",
+        "after": "Galerie foto completă",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      }
+    ],
+    "confirmationNeeded": [],
+    "structuralEdits": [
+      "Înlocuit fragmentul de introducere duplicat sau întrerupt cu un rezumat al paginii. Paragraful complet a rămas în corp."
+    ]
+  },
+  {
+    "path": "/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/",
+    "file": "src/pages/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/index.tsx",
+    "issues": [
+      {
+        "before": "Atelierele lui Moș Crăciun (9 și 10 decembrie 2017) Distracția din Atelierul lui Moș Crăciun, alături de Rudolph și spiridușul Ioana, […]",
+        "after": "Galerie foto de la atelierele lui Moș Crăciun din 9 și 10 decembrie 2017, cu globuri pictate și activități de sărbători.",
+        "reason": "Descriere SEO completă și relevantă",
+        "certainty": "confirmed",
+        "outcome": "covered_by_editorial_metadata",
+        "occurrences": 0,
+        "evidence": {
+          "title": "Atelierele lui Moș Crăciun – galerie foto 2017",
+          "description": "Galerie foto de la atelierele lui Moș Crăciun din decembrie 2017, cu globuri pictate și activități de sărbători."
+        }
+      },
+      {
+        "before": "membrii de onoare a armatei",
+        "after": "membri de onoare ai armatei",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "agațătoarea",
+        "after": "agățătoarea",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "din inițiative proprie",
+        "after": "din inițiativă proprie",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      }
+    ],
+    "confirmationNeeded": [
+      "Nu schimbați numele partenerilor sau mențiunile din ediția 2017."
+    ],
+    "structuralEdits": [
+      "Înlocuit fragmentul de introducere duplicat sau întrerupt cu un rezumat al paginii. Paragraful complet a rămas în corp."
+    ]
+  },
+  {
+    "path": "/structura-anului-scolar-2023-2024/",
+    "file": "src/pages/structura-anului-scolar-2023-2024/index.tsx",
+    "issues": [
+      {
+        "before": "Structura anului școlar 2023-2024 și cele mai importante activități Structura anului școlar la Pro Erudio o urmează […]",
+        "after": "Arhivă pentru anul școlar 2023–2024 la Pro Erudio: perioade de curs, vacanțe, teste de progres și evenimente.",
+        "reason": "Descriere SEO completă și relevantă",
+        "certainty": "confirmed",
+        "outcome": "covered_by_editorial_metadata",
+        "occurrences": 0,
+        "evidence": {
+          "title": "Structura anului școlar 2023–2024",
+          "description": "Arhivă pentru anul școlar 2023–2024 la Pro Erudio: perioade de curs, vacanțe, teste de progres și evenimente."
+        }
+      },
+      {
+        "before": "asa cum",
+        "after": "așa cum",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 2
+      },
+      {
+        "before": "pana vineri",
+        "after": "până vineri",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 5
+      },
+      {
+        "before": "pana duminica",
+        "after": "până duminică",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 4
+      },
+      {
+        "before": "de sambata",
+        "after": "de sâmbătă",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 3
+      },
+      {
+        "before": "pana marti",
+        "after": "până marți",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "sambata, 22 iunie",
+        "after": "sâmbătă, 22 iunie",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "vă anunțam urgent",
+        "after": "vă anunțăm urgent",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "cu minim 24 de ore",
+        "after": "cu cel puțin 24 de ore",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Simulare examene OSD",
+        "after": "Simulare examene ÖSD",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      }
+    ],
+    "confirmationNeeded": [
+      "Introducerea indică 18 septembrie 2023, lista începe cu 11 septembrie 2023. În februarie 2024, zilele «vineri, 18» și «sâmbătă, 19» nu coincid cu datele afișate. Acesta este un document istoric; confirmați înainte de schimbări."
+    ],
+    "structuralEdits": [
+      "Înlocuit fragmentul de introducere duplicat sau întrerupt cu un rezumat al paginii. Paragraful complet a rămas în corp."
+    ]
+  },
+  {
+    "path": "/alte-cursuri-pentru-copii/proiectul-arta/clubul-iubeste-arta/",
+    "file": "src/pages/clubul-iubeste-arta/index.tsx",
+    "issues": [
+      {
+        "before": "Clubul Iubeste ARTA",
+        "after": "Clubul iubește ARTA",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 2
+      },
+      {
+        "before": "corelată artei",
+        "after": "asociată cu arta",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "ținerea în mâna",
+        "after": "ținerea în mână",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "unei diversități mare",
+        "after": "unei mari diversități",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "visual-spațial",
+        "after": "vizual-spațial",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "mai multe despre lume decât ce pot învață",
+        "after": "mai multe despre lume decât pot învăța",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "feed-back pozitiv",
+        "after": "feedback pozitiv",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "care ii vor asista pe copii in luarea deciziilor",
+        "after": "care îi vor ajuta pe copii să ia decizii",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "RASPUNDERE",
+        "after": "RĂSPUNDERE",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Pot învață",
+        "after": "Pot învăța",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "să-și învingă teamă",
+        "after": "să-și învingă teama",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Pentru membrii:",
+        "after": "Pentru membri:",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "este realizat in colaborare",
+        "after": "este realizat în colaborare",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      }
+    ],
+    "confirmationNeeded": [
+      "Confirmați dacă evenimentele de sâmbătă, durata de 2 ore și oferta de participare sunt actuale și dacă atribuirea citatului către Kerry Freedman poate fi documentată."
+    ],
+    "structuralEdits": []
+  },
+  {
+    "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-1-copii-8-11-ani/",
+    "file": "src/pages/deutsch-durch-geschichten-1-copii-8-11-ani/index.tsx",
+    "issues": [
+      {
+        "before": "Î ncepând",
+        "after": "Începând",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied_manually",
+        "occurrences": 0,
+        "evidence": "Paragraful din corp folosește un singur șir pentru cuvântul Î​​ncepând."
+      },
+      {
+        "before": "versuri etc spontan",
+        "after": "versuri etc., spontan",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "În cadrul cursului de vară de limba germană, vă propunem un curs de învățare prin povești. Mai întâi copiilor li se prezintă vocabularul necesar înțelegerii poveștii, învață un cântec sau participă la un joc pentru consolidarea vocabularului, după care ascultă povestea, o citesc,",
+        "after": "Curs de vară de limba germană prin povești, cântece, jocuri și interpretare pe roluri, pentru înțelegerea textelor și exersarea vocabularului.",
+        "reason": "Descriere SEO completă și relevantă",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      }
+    ],
+    "confirmationNeeded": [
+      "Titlul spune 6–9 ani, detaliile 4–8 ani, URL-ul 8–11 ani. Nu schimbați vârstele sau ruta fără confirmare."
+    ],
+    "structuralEdits": [
+      "Reunit primul cuvânt al paragrafului și punctuat începutul de frază.",
+      "Înlocuit fragmentul de introducere duplicat sau întrerupt cu un rezumat al paginii. Paragraful complet a rămas în corp."
+    ]
+  },
+  {
+    "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/head-for-exams-copii-13-18-ani/",
+    "file": "src/pages/head-for-exams-copii-13-18-ani/index.tsx",
+    "issues": [
+      {
+        "before": "Cursuri de vară de limba engleza Head for Exams Cursuri pentru copii de 13 - 18 ani. Pregătire pentru examenele de limba engleză. […]",
+        "after": "Head for Exams este un curs intensiv de vară pentru adolescenți de 13–18 ani care se pregătesc pentru un examen de limba engleză.",
+        "reason": "Descriere SEO completă și relevantă",
+        "certainty": "confirmed",
+        "outcome": "covered_by_editorial_metadata",
+        "occurrences": 0,
+        "evidence": {
+          "title": "Head for Exams – pregătire intensivă de vară",
+          "description": "Un curs de vară pentru adolescenți care vor să își consolideze engleza și să se pregătească pentru un examen de limbă."
+        }
+      },
+      {
+        "before": "Cursuri de vară de limba engleza",
+        "after": "Cursuri de vară de limba engleză",
+        "reason": "Diacritice sau formulare în descrierea SEO",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Mai multe imagini gasiti accesand acest link",
+        "after": "Vezi mai multe fotografii",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "CURS DE VARA DE LIMBA ENGLEZA",
+        "after": "CURS DE VARĂ DE LIMBA ENGLEZĂ",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "4 saptamani",
+        "after": "4 săptămâni",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Frecventa",
+        "after": "Frecvența",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Varsta recomandata",
+        "after": "Vârsta recomandată",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Orarul cursului vor fi anuntate dupa efectuarea inscrierii",
+        "after": "Orarul cursului va fi anunțat după înscriere",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Cursantii noi",
+        "after": "Cursanții noi",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      }
+    ],
+    "confirmationNeeded": [
+      "Confirmați dacă oferta intensivă de 4 săptămâni este actuală înainte de schimbarea condițiilor sau a înscrierii."
+    ],
+    "structuralEdits": [
+      "Eliminat cadrul decorativ CF7, zona goală aria-live și îndemnul către formularul original inexistent. Notificarea de arhivă și linkul către secretariat sunt păstrate."
+    ]
+  },
+  {
+    "path": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/",
+    "file": "src/pages/cursuri-de-vara-de-dezvoltare-personala/index.tsx",
+    "issues": [
+      {
+        "before": "Cursuri de vara de dezvoltare personala",
+        "after": "Cursuri de vară de dezvoltare personală",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 2
+      },
+      {
+        "before": "si Cursuri de sah",
+        "after": "și cursuri de șah",
+        "reason": "Diacritice sau formulare în descrierea SEO",
+        "certainty": "confirmed",
+        "outcome": "covered_by_editorial_metadata",
+        "occurrences": 0,
+        "evidence": {
+          "title": "Cursuri de vară de dezvoltare personală",
+          "description": "Explorează activitățile de dezvoltare personală din vacanță, cu jocuri de grup, ateliere creative și cursuri de educație emoțională."
+        }
+      },
+      {
+        "before": "la vârstă descoperirilor",
+        "after": "la vârsta descoperirilor",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "în urmă prioritizării",
+        "after": "în urma prioritizării",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Indiferent de vârstă, personalitatea și talentul copilului",
+        "after": "Indiferent de vârsta, personalitatea și talentul copilului",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      }
+    ],
+    "confirmationNeeded": [
+      "Metadescrierea promovează teatru și șah, iar corpul listează preponderent dezvoltare emoțională și activități creative. Operatorul trebuie să confirme oferta curentă."
+    ],
+    "structuralEdits": [
+      "Înlocuit fragmentul de introducere duplicat sau întrerupt cu un rezumat al paginii. Paragraful complet a rămas în corp."
+    ]
+  },
+  {
+    "path": "/cine-suntem/ioana-zabava/",
+    "file": "src/pages/ioana-zabava/index.tsx",
+    "issues": [
+      {
+        "before": "Ioana Zabava",
+        "after": "Ioana Zăbavă",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 2
+      },
+      {
+        "before": "Modulului Psiho-pedagogic",
+        "after": "modulului psihopedagogic",
+        "reason": "Diacritice sau formulare în descrierea SEO",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Cadrului European Comun de Referinta",
+        "after": "Cadrului european comun de referință",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Experienta profesionala",
+        "after": "Experiență profesională",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "formare profesionala si alte activități",
+        "after": "formare profesională și alte activități",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      }
+    ],
+    "confirmationNeeded": [],
+    "structuralEdits": []
+  },
+  {
+    "path": "/cine-suntem/aura-taranu/",
+    "file": "src/pages/aura-taranu/index.tsx",
+    "issues": [
+      {
+        "before": "Aura Taranu",
+        "after": "Aura Țăranu",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 2
+      },
+      {
+        "before": "engleză- spaniolă",
+        "after": "engleză–spaniolă",
+        "reason": "Diacritice sau formulare în descrierea SEO",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Profesor limba engleză",
+        "after": "Profesor de limba engleză",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Colegiul National „Gheorghe Lazar”",
+        "after": "Colegiul Național „Gheorghe Lazăr”",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "ISMB si Oxford University Press, Bucuresti",
+        "after": "ISMB și Oxford University Press, București",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Consilul Britanic",
+        "after": "Consiliul Britanic",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Cheile Gradistei",
+        "after": "Cheile Grădiștei",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      }
+    ],
+    "confirmationNeeded": [
+      "Confirmați statutul «2013 – prezent» și forma exactă a certificatului Cambridge din 2008; nu normalizați retroactiv fără dovadă."
+    ],
+    "structuralEdits": []
+  },
+  {
+    "path": "/cine-suntem/hunter-wilson/",
+    "file": "src/pages/hunter-wilson/index.tsx",
+    "issues": [
+      {
+        "before": "Hunter Wilson Formare profesională Absolvent al Facultatii de Lingvistică, Co-major REES (Russian and East European Studies, Studii ale limbilor Rusa si Est Europene), Universitatea din […]",
+        "after": "Profilul lui Hunter Wilson, cu formare în lingvistică și experiență în predarea limbii engleze copiilor și adulților.",
+        "reason": "Descriere SEO completă și relevantă",
+        "certainty": "confirmed",
+        "outcome": "covered_by_editorial_metadata",
+        "occurrences": 0,
+        "evidence": {
+          "title": "Hunter Wilson",
+          "description": "Profil de arhivă al lui Hunter Wilson, cu formare în lingvistică și experiență în predarea limbii engleze copiilor și adulților."
+        }
+      },
+      {
+        "before": "Facultatii de Lingvistică",
+        "after": "Facultății de Lingvistică",
+        "reason": "Diacritice sau formulare în descrierea SEO",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Rusa si Est Europene",
+        "after": "rusă și est-europene",
+        "reason": "Diacritice sau formulare în descrierea SEO",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Facultatea de Litere, Iasi",
+        "after": "Facultatea de Litere, Iași",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "in cadrul Universitatii Al.I.Cuza, Iasi",
+        "after": "în cadrul Universității Al. I. Cuza, Iași",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "in Cluj-Napoca, Romania",
+        "after": "în Cluj-Napoca, România",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Scoala Germana,,Insam’’",
+        "after": "Școala Germană „Insam”",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "si la Centrul Pedagogic Inovational „Ion Groza”, Chisinau",
+        "after": "și la Centrul Pedagogic Inovațional „Ion Groza”, Chișinău",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "pentru adulti",
+        "after": "pentru adulți",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "in Iasi, Romania",
+        "after": "în Iași, România",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "din româna în engleza",
+        "after": "din română în engleză",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "împreuna cu",
+        "after": "împreună cu",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "de învățare diferita",
+        "after": "de învățare diferită",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      }
+    ],
+    "confirmationNeeded": [
+      "Confirmați formularea calificării TOEFL asociată cu nivelul C2 și dacă experiența de «6 ani» trebuie păstrată ca în profilul arhivat."
+    ],
+    "structuralEdits": []
+  },
+  {
+    "path": "/structura-anului-scolar-2020-2021/",
+    "file": "src/pages/structura-anului-scolar-2020-2021/index.tsx",
+    "issues": [
+      {
+        "before": "Structura anului școlar 2020-2021 și cele mai importante activități Structura anului școlar la Pro Erudio urmează structura […]",
+        "after": "Arhivă pentru anul școlar 2020–2021 la Pro Erudio: semestre, vacanțe, zile libere, teste și simulări Cambridge.",
+        "reason": "Descriere SEO completă și relevantă",
+        "certainty": "confirmed",
+        "outcome": "covered_by_editorial_metadata",
+        "occurrences": 0,
+        "evidence": {
+          "title": "Structura anului școlar 2020–2021",
+          "description": "Arhivă pentru anul școlar 2020–2021 la Pro Erudio: semestre, vacanțe, zile libere, teste și simulări Cambridge."
+        }
+      },
+      {
+        "before": "anii antreriori",
+        "after": "anii anteriori",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "sambata, 30 ianuarie",
+        "after": "sâmbătă, 30 ianuarie",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Vacanță de vara",
+        "after": "Vacanță de vară",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "dupa ultimul curs",
+        "after": "după ultimul curs",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "marti, 1 decembrie",
+        "after": "marți, 1 decembrie",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "marti, 1 iunie",
+        "after": "marți, 1 iunie",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "periodele aglomerate",
+        "after": "perioadele aglomerate",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "perioda tezelor",
+        "after": "perioada tezelor",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Săptămână dinaintea sărbătorilor",
+        "after": "Săptămâna dinaintea sărbătorilor",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      }
+    ],
+    "confirmationNeeded": [
+      "Data «sâmbătă, 18 iunie 2021» nu corespunde calendarului. Păstrați arhiva până la confirmarea datei corecte."
+    ],
+    "structuralEdits": [
+      "Înlocuit fragmentul de introducere duplicat sau întrerupt cu un rezumat al paginii. Paragraful complet a rămas în corp."
+    ]
+  },
+  {
+    "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/its-funny-and-you-know-it/",
+    "file": "src/pages/its-funny-and-you-know-it/index.tsx",
+    "issues": [
+      {
+        "before": "Cursuri intensive de vară It’s Funny and You Know It! Limba engleză pentru copii haioși de 12 - 16 ani […]",
+        "after": "Curs de engleză pentru adolescenți de 12–16 ani, cu jocuri de cuvinte, comedie și activități despre umorul în film și literatură.",
+        "reason": "Descriere SEO completă și relevantă",
+        "certainty": "confirmed",
+        "outcome": "covered_by_editorial_metadata",
+        "occurrences": 0,
+        "evidence": {
+          "title": "It’s Funny and You Know It! – curs de engleză despre umor",
+          "description": "Curs de engleză cu jocuri de cuvinte, comedie și activități despre umorul în film și literatură. Pagina include programul istoric."
+        }
+      },
+      {
+        "before": "în această vara",
+        "after": "în această vară",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "bun simt al umorului",
+        "after": "bun simț al umorului",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "propriul simt al umorului",
+        "after": "propriul simț al umorului",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "vom învață",
+        "after": "vom învăța",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      }
+    ],
+    "confirmationNeeded": [
+      "Calendarul afișat este pentru vara 2019; confirmați înainte de a promova o ediție actuală."
+    ],
+    "structuralEdits": [
+      "Eliminat cadrul decorativ CF7, zona goală aria-live și îndemnul către formularul original inexistent. Notificarea de arhivă și linkul către secretariat sunt păstrate.",
+      "Tabelul de aliniere din arhiva 2019 a devenit listă semantică. Toate cele patru intervale au aceleași date."
+    ]
+  },
+  {
+    "path": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog-2/",
+    "file": "src/pages/curs-de-dezvoltare-personala-cu-psiholog-2/index.tsx",
+    "issues": [
+      {
+        "before": "Curs de dezvoltare personală cu psiholog Dezvoltare emoțională pentru copii de 7 - 11 ani nteligența emoțională este acea abilitate a omului de […]",
+        "after": "Curs de dezvoltare emoțională pentru copii de 7–11 ani, cu jocuri de rol, activități creative și exerciții de gestionare a emoțiilor.",
+        "reason": "Descriere SEO completă și relevantă",
+        "certainty": "confirmed",
+        "outcome": "covered_by_editorial_metadata",
+        "occurrences": 0,
+        "evidence": {
+          "title": "Dezvoltare emoțională cu psiholog – 7–11 ani",
+          "description": "Curs de dezvoltare emoțională pentru copii de 7–11 ani, cu jocuri de rol, activități creative și exerciții de gestionare a emoțiilor."
+        }
+      },
+      {
+        "before": "interconectați&nbsp;și",
+        "after": "interconectați și",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied_manually",
+        "occurrences": 0,
+        "evidence": "Entitatea era împărțită între două expresii JSX."
+      },
+      {
+        "before": "că inteligență emoțională",
+        "after": "că inteligența emoțională",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "cu experientă, cât și cu emoția pe care le trăiește persoană",
+        "after": "cu experiența, cât și cu emoția pe care le trăiește persoana",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "a-i simți frică",
+        "after": "a-i simți frica",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "intelgenței",
+        "after": "inteligenței",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "să relaționam",
+        "after": "să relaționăm",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "să putem față",
+        "after": "să le putem face față",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "ababilitatea",
+        "after": "abilitatea",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "a ne implică",
+        "after": "a ne implica",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "pentru a-i ajută",
+        "after": "pentru a-i ajuta",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Dezvoltare inteligentei emoționale",
+        "after": "Dezvoltarea inteligenței emoționale",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "1 ședința individuală",
+        "after": "o ședință individuală",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      }
+    ],
+    "confirmationNeeded": [
+      "Calendarul vară 2018 are «18–6iulie» fără luna de început. Confirmați intervalele, păstrați-le istorice și evitați să inventați date sau relații între tipurile de ședințe."
+    ],
+    "structuralEdits": [
+      "Eliminat textul literal &nbsp; din introducere.",
+      "Eliminat cadrul decorativ CF7, zona goală aria-live și îndemnul către formularul original inexistent. Notificarea de arhivă și linkul către secretariat sunt păstrate.",
+      "Tabelul de aliniere din arhiva 2018 a devenit listă. Luna lipsă din primul interval nu a fost inferată."
+    ]
+  },
+  {
+    "path": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/",
+    "file": "src/pages/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/index.tsx",
+    "issues": [
+      {
+        "before": "Cursuri de limba engleza pentru copii de 4 - 11 ani",
+        "after": "Cursuri de limba engleză pentru copii de 4–11 ani",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 2
+      },
+      {
+        "before": "Join us in Englishland si Join us for English sunt cursuri de limba engleză pentru copii de 4 - 11 ani. Cursuri de initiere in limba engleza",
+        "after": "Descoperă cursurile de engleză Join Us in Englishland și Join Us for English pentru copii de 4–11 ani și alege programul potrivit.",
+        "reason": "Descriere SEO completă și relevantă",
+        "certainty": "confirmed",
+        "outcome": "covered_by_editorial_metadata",
+        "occurrences": 0,
+        "evidence": {
+          "title": "Cursuri de engleză pentru copii de 4–11 ani",
+          "description": "Compară Join Us in Englishland și Join Us for English pentru a alege cursul potrivit etapei de învățare a copilului tău."
+        }
+      },
+      {
+        "before": "pe langa obiectivele",
+        "after": "pe lângă obiectivele",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "se adreseaza copiilor",
+        "after": "se adresează copiilor",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "pe întelegerea mesajului",
+        "after": "pe înțelegerea mesajului",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      }
+    ],
+    "confirmationNeeded": [],
+    "structuralEdits": []
+  },
+  {
+    "path": "/cum-sa-i-cultiv-copilului-meu-dragul-de-lectura/",
+    "file": "src/pages/cum-sa-i-cultiv-copilului-meu-dragul-de-lectura/index.tsx",
+    "issues": [
+      {
+        "before": "Cum sa-i cultiv copilului meu dragul de lectura",
+        "after": "Cum să-i cultiv copilului meu dragul de lectură",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 2
+      },
+      {
+        "before": "Cum să-i cultiv copilului meu dragul de lectură Școala s-a terminat, vara a sosit și ultimul lucru care ar trebui […]",
+        "after": "Idei pentru a cultiva plăcerea lecturii la copii în vacanță, de la alegerea cărților la activități în familie și vizite la bibliotecă.",
+        "reason": "Descriere SEO completă și relevantă",
+        "certainty": "confirmed",
+        "outcome": "covered_by_editorial_metadata",
+        "occurrences": 0,
+        "evidence": {
+          "title": "Cum să-i cultiv copilului meu dragul de lectură?",
+          "description": "Idei pentru a cultiva plăcerea lecturii la copii în vacanță, de la alegerea cărților la activități de familie și vizite la bibliotecă."
+        }
+      },
+      {
+        "before": "dezvoltandu-le",
+        "after": "dezvoltându-le",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "ca parghii",
+        "after": "ca pârghii",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Urmariți",
+        "after": "Urmăriți",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "dumneavoastra",
+        "after": "dumneavoastră",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 2
+      },
+      {
+        "before": "să constientizati copilul că",
+        "after": "să-i arătați copilului că",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "parinții",
+        "after": "părinții",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "decat orice",
+        "after": "decât orice",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "atunci poate reciti oricand",
+        "after": "atunci când poate reciti oricând",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Nu fortați",
+        "after": "Nu forțați",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "Fiți flexibil și ascultați-i motivele",
+        "after": "Fiți flexibili și ascultați-i motivele",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "limba romană",
+        "after": "limba română",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "atunci cand informația",
+        "after": "atunci când informația",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      },
+      {
+        "before": "șezlong in curtea",
+        "after": "șezlong în curtea",
+        "reason": "Corectură de ortografie, punctuație, gramatică sau nomenclatură",
+        "certainty": "confirmed",
+        "outcome": "applied",
+        "occurrences": 1
+      }
+    ],
+    "confirmationNeeded": [
+      "Afirmația generală despre activitatea cerebrală în limbi străine și efectul volumului de lectură necesită sursă sau reformulare editorială, fără a altera sensul articolului."
+    ],
+    "structuralEdits": []
+  }
+]

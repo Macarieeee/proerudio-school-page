@@ -1,0 +1,35 @@
+{
+  "baseline": {
+    "samples": 72,
+    "min": 12.2,
+    "median": 20.1,
+    "q3": 25.3,
+    "max": 36.4,
+    "withinBaselineMax": 72,
+    "started": "2026-12-16T12:24:39.837Z",
+    "ended": "2026-12-16T12:42:47.111Z",
+    "comparable": true
+  },
+  "final-first": {
+    "samples": 72,
+    "min": 11.1,
+    "median": 25.700000000000003,
+    "q3": 61.6,
+    "max": 94.5,
+    "withinBaselineMax": 43,
+    "started": "2026-12-16T13:13:01.101Z",
+    "ended": "2026-12-16T13:34:59.484Z",
+    "comparable": false
+  },
+  "final": {
+    "samples": 72,
+    "min": 15.6,
+    "median": 48.9,
+    "q3": 79.6,
+    "max": 100,
+    "withinBaselineMax": 24,
+    "started": "2026-12-16T13:41:12.676Z",
+    "ended": "2026-12-16T14:12:57.332Z",
+    "comparable": false
+  }
+}

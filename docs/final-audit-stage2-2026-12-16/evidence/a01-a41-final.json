@@ -1,0 +1,927 @@
+{
+  "states": [
+    {
+      "id": "A01",
+      "name": "Vulnerabilitate Vite și expunerea serverului de dezvoltare",
+      "before": "RESOLVED",
+      "status": "RESOLVED",
+      "test": "PASS",
+      "evidence": "Vite 6.4.6 și loopback implicit. Zero vulnerabilități cunoscute în auditul npm al celor 456 de dependențe. [Audit](evidence/dependency-audit-final.json) · [Configurație](../../vite.config.ts)"
+    },
+    {
+      "id": "A02",
+      "name": "55 de formulare placeholder în 54 de pagini",
+      "before": "RESOLVED BY MIGRATION",
+      "status": "RESOLVED BY MIGRATION",
+      "test": "PASS",
+      "evidence": "Crawl-ul celor 166 de rute nu a semnalat formulare placeholder. Cele două formulare active au trecut probele browser. [Crawl](evidence/qa/final-static.json) · [PHP](evidence/backend/browser-freeze2.tap)"
+    },
+    {
+      "id": "A03",
+      "name": "Formulare dependente de WordPress și Contact Form 7",
+      "before": "RESOLVED BY MIGRATION",
+      "status": "RESOLVED BY MIGRATION",
+      "test": "PASS",
+      "evidence": "166 de rute au funcționat cu WordPress blocat. Cele două formulare au salvat cereri prin PHP local. [Browser](evidence/qa/final-runtime.json) · [PHP](evidence/backend/browser-freeze2.tap)"
+    },
+    {
+      "id": "A04",
+      "name": "14 destinații interne inexistente",
+      "before": "RESOLVED",
+      "status": "RESOLVED",
+      "test": "PASS",
+      "evidence": "Crawl final fără destinații sau fragmente interne defecte. Cele trei linkuri semnalate la prima verificare au fost corectate. [Crawl](evidence/qa/final-static.json)"
+    },
+    {
+      "id": "A05",
+      "name": "Embeduri externe fără mecanism de consimțământ",
+      "before": "RESOLVED",
+      "status": "RESOLVED",
+      "test": "PASS",
+      "evidence": "Media externă a fost blocată înaintea acordului, încărcată după opt-in și eliminată la retragere. [Fluxuri](evidence/qa/final-regression-chromium.json) · [Preferințe în două file](evidence/backend/browser-freeze2.tap)"
+    },
+    {
+      "id": "A06",
+      "name": "Posibila expunere a diplomelor și datelor minorilor",
+      "before": "RESOLVED",
+      "status": "RESOLVED",
+      "test": "PASS",
+      "evidence": "Primul contact folosește datele adultului și câmpurile cererii de curs. Probe separate pentru consimțământ și formă de stocare. [Backend](FINAL_BACKEND_REPORT.md)"
+    },
+    {
+      "id": "A07",
+      "name": "Pagini duplicate indexabile",
+      "before": "RESOLVED BY MIGRATION",
+      "status": "RESOLVED BY MIGRATION",
+      "test": "PASS",
+      "evidence": "166 de rute canonice și 116 aliasuri disjuncte. Răspunsurile HTTP native ale configurației Apache rămân verificare de hosting. [Crawl și aliasuri](evidence/qa/final-static.json)"
+    },
+    {
+      "id": "A08",
+      "name": "Metadata lipsă sau duplicate",
+      "before": "RESOLVED",
+      "status": "RESOLVED",
+      "test": "PASS",
+      "evidence": "Prezența, unicitatea și concordanța titlurilor, descrierilor și canonicalelor au fost verificate pe toate rutele. [Crawl](evidence/qa/final-static.json) · [SEO](FINAL_SEO_REPORT.md)"
+    },
+    {
+      "id": "A09",
+      "name": "Limba HTML incorectă",
+      "before": "RESOLVED",
+      "status": "RESOLVED",
+      "test": "PASS",
+      "evidence": "`lang=\"ro\"` în 166 de documente prerandate și în matricea browser. [Crawl](evidence/qa/final-static.json) · [Fără JavaScript](evidence/qa/final-no-js.json)"
+    },
+    {
+      "id": "A10",
+      "name": "Lipsa structured data",
+      "before": "RESOLVED",
+      "status": "RESOLVED",
+      "test": "PASS",
+      "evidence": "JSON-LD parseabil în HTML și actualizat după navigarea SPA și Back/Forward. [Crawl](evidence/qa/final-static.json) · [Fluxuri](evidence/qa/final-stage2-flows-chromium.json)"
+    },
+    {
+      "id": "A11",
+      "name": "Open Graph și social metadata incomplete",
+      "before": "RESOLVED",
+      "status": "RESOLVED",
+      "test": "PASS",
+      "evidence": "Metadata Open Graph și Twitter a trecut inventarul complet al paginilor. [SEO](FINAL_SEO_REPORT.md)"
+    },
+    {
+      "id": "A12",
+      "name": "19 pagini fără linkuri interne de intrare",
+      "before": "RESOLVED",
+      "status": "RESOLVED",
+      "test": "PASS",
+      "evidence": "Zero pagini orfane. Profilul Corina are o intrare de pe pagina echipei. [Graf](evidence/qa/final-route-graph.json)"
+    },
+    {
+      "id": "A13",
+      "name": "Imagini foarte mari",
+      "before": "RESOLVED",
+      "status": "RESOLVED",
+      "test": "PASS",
+      "evidence": "Sunt verificate variantele responsive, dimensiunile și decodarea imaginilor generate, plus încărcarea locală în matricea de browser. [Manifest imagini](evidence/performance/media-generation.json) · [Browser](evidence/qa/final-runtime.json)"
+    },
+    {
+      "id": "A14",
+      "name": "Galerii cu sute de imagini încărcate eager",
+      "before": "RESOLVED",
+      "status": "RESOLVED",
+      "test": "PASS",
+      "evidence": "Albumul 2017 se extinde de la 18 la 171, în loturi, cu focus și imagini lazy. Galeria principală trece verificarea la derulare. [Album](evidence/qa/final-gallery-batches.json) · [Galerie](evidence/qa/final-regression-chromium.json)"
+    },
+    {
+      "id": "A15",
+      "name": "Bundle JavaScript prea mare",
+      "before": "PARTIALLY RESOLVED",
+      "status": "PARTIALLY RESOLVED",
+      "test": "FAIL",
+      "evidence": "Remediere parțială. Importul metadata lazy a fost verificat în trei motoare. Patru valori mediane au depășit pragurile orientative pe mobil, iar încărcarea CPU face diferențele înainte/după neconcludente. [Performanță](FINAL_PERFORMANCE_REPORT.md) · [Comparabilitate](evidence/qa/final-lighthouse-comparability.json)"
+    },
+    {
+      "id": "A16",
+      "name": "Utilizarea createRoot peste HTML-ul SSG",
+      "before": "RESOLVED",
+      "status": "RESOLVED",
+      "test": "PASS",
+      "evidence": "Reutilizarea nodurilor principale și a metadatelor SSG, fără erori de hidratare în matrice. [Runtime](evidence/qa/final-runtime.json)"
+    },
+    {
+      "id": "A17",
+      "name": "MutationObserver global și rescrierea linkurilor",
+      "before": "RESOLVED",
+      "status": "RESOLVED",
+      "test": "PASS",
+      "evidence": "Navigație delegată și aliasuri explicite. Clientul folosește contractul de rutare verificat fără rescrierea globală a linkurilor. [Rutare](../../src/components/SiteRouting.tsx) · [Fluxuri](evidence/qa/final-regression-chromium.json)"
+    },
+    {
+      "id": "A18",
+      "name": "Extragerea fragilă a datelor din JSX",
+      "before": "RESOLVED",
+      "status": "RESOLVED",
+      "test": "PASS",
+      "evidence": "Verificate 40 de oferte comparabile și 44 de oferte individuale, inclusiv structura rândurilor și linkul de înscriere. [TAP](evidence/qa/final-node.tap)"
+    },
+    {
+      "id": "A19",
+      "name": "Lipsa Error Boundary pentru rutele lazy",
+      "before": "RESOLVED",
+      "status": "RESOLVED",
+      "test": "PASS",
+      "evidence": "Încărcarea unui modul a fost întreruptă controlat, iar reîncărcarea manuală a restabilit pagina în cele trei motoare. [Regresii](evidence/qa/final-regression-chromium.json)"
+    },
+    {
+      "id": "A20",
+      "name": "TypeScript și ESLint insuficient de stricte",
+      "before": "RESOLVED",
+      "status": "RESOLVED",
+      "test": "PASS",
+      "evidence": "TypeScript strict și ESLint pe sursa integrată. [TypeScript](evidence/typecheck-freeze2.log) · [ESLint](evidence/lint-freeze2.log)"
+    },
+    {
+      "id": "A21",
+      "name": "Probleme de accesibilitate ale navigației",
+      "before": "RESOLVED",
+      "status": "RESOLVED",
+      "test": "PASS",
+      "evidence": "Deschidere și închidere cu tastatura, Escape și revenire focus. Axe 46/46 în eșantionul responsive. [Regresii](evidence/qa/final-regression-chromium.json) · [Axe](evidence/qa/final-responsive.json)"
+    },
+    {
+      "id": "A22",
+      "name": "Lightbox fără focus management",
+      "before": "RESOLVED",
+      "status": "RESOLVED",
+      "test": "PASS",
+      "evidence": "Lightbox cu focus păstrat, Escape și revenire la fotografie în Chromium, Firefox și WebKit. [Regresii](evidence/qa/final-regression-webkit.json)"
+    },
+    {
+      "id": "A23",
+      "name": "Lipsa skip navigation",
+      "before": "RESOLVED",
+      "status": "RESOLVED",
+      "test": "PASS",
+      "evidence": "Primul Tab focalizează linkul de salt, apoi Enter focalizează conținutul în toate cele trei motoare. [WebKit](evidence/qa/final-stage2-flows-webkit.json)"
+    },
+    {
+      "id": "A24",
+      "name": "Imagini fără atribut alt",
+      "before": "RESOLVED",
+      "status": "RESOLVED",
+      "test": "PASS",
+      "evidence": "Zero imagini fără atribut alt în crawl-ul celor 166 de rute. [Crawl](evidence/qa/final-static.json)"
+    },
+    {
+      "id": "A25",
+      "name": "Formularul și informațiile importante sunt prea jos",
+      "before": "RESOLVED",
+      "status": "RESOLVED",
+      "test": "PASS",
+      "evidence": "Formularele, contextul de curs și ofertele au trecut controlul de layout și fluxurile de înscriere. [UI](FINAL_UI_UX_REPORT.md) · [Browser](evidence/qa/final-regression-chromium.json)"
+    },
+    {
+      "id": "A26",
+      "name": "Navigația desktop este ascunsă inutil",
+      "before": "RESOLVED",
+      "status": "RESOLVED",
+      "test": "PASS",
+      "evidence": "Navigația desktop și mobil verificată funcțional, fără overflow în 23 de familii la 11 lățimi. [Matrice](evidence/qa/final-responsive.json)"
+    },
+    {
+      "id": "A27",
+      "name": "Pierderea contextului cursului la înscriere",
+      "before": "RESOLVED",
+      "status": "RESOLVED",
+      "test": "PASS",
+      "evidence": "Linkurile de înscriere păstrează cursul și grupa, iar fluxul poate continua cu valorile preselectate. [Regresii](evidence/qa/final-regression-chromium.json) · [PHP](evidence/backend/browser-freeze2.tap)"
+    },
+    {
+      "id": "A28",
+      "name": "Validarea insuficientă a formularului anual",
+      "before": "RESOLVED",
+      "status": "RESOLVED",
+      "test": "PASS",
+      "evidence": "Formular anual valid și invalid, validare în browser, răspuns PHP 422 și confirmare 201. [PHP](evidence/backend/browser-freeze2.tap)"
+    },
+    {
+      "id": "A29",
+      "name": "Erori incomplete în formularul de vară",
+      "before": "RESOLVED",
+      "status": "RESOLVED",
+      "test": "PASS",
+      "evidence": "Formular de vară, erori pe câmp și confirmare 201 la date corecte. [PHP](evidence/backend/browser-freeze2.tap)"
+    },
+    {
+      "id": "A30",
+      "name": "Lipsa autocomplete în formulare",
+      "before": "RESOLVED",
+      "status": "RESOLVED",
+      "test": "PASS",
+      "evidence": "`autocomplete` verificat pentru nume, telefon și email în ambele formulare. [Graf și formulare](evidence/qa/final-route-graph.json)"
+    },
+    {
+      "id": "A31",
+      "name": "Butonul WhatsApp se suprapune peste formular",
+      "before": "RESOLVED",
+      "status": "RESOLVED",
+      "test": "PASS",
+      "evidence": "Acțiunea flotantă WhatsApp este ascunsă pe mobil în fluxul de înscriere. [UI](FINAL_UI_UX_REPORT.md) · [Regresii](evidence/qa/final-regression-chromium.json)"
+    },
+    {
+      "id": "A32",
+      "name": "Intervalul de vârstă contradictoriu",
+      "before": "RESOLVED",
+      "status": "RESOLVED",
+      "test": "PASS",
+      "evidence": "Intervalul 12–14 ani este consecvent în hero, ofertă și 10 carduri. [Test](evidence/qa/final-age.txt)"
+    },
+    {
+      "id": "A33",
+      "name": "Calendare vechi și perioade contradictorii",
+      "before": "PENDING BUSINESS APPROVAL",
+      "status": "PENDING BUSINESS APPROVAL",
+      "test": "BLOCKED",
+      "evidence": "Datele curente ale ofertelor și calendarului necesită confirmarea operatorului. Afișele istorice sunt tratate ca arhivă. [Confirmări](CLIENT_CONFIRMATIONS.md)"
+    },
+    {
+      "id": "A34",
+      "name": "Greșeli gramaticale și editoriale",
+      "before": "PARTIALLY RESOLVED",
+      "status": "RESOLVED",
+      "test": "PASS",
+      "evidence": "Revizie manuală pentru 166 de rute și 41 de module arhivate. Corecțiile certe și întrebările factuale sunt documentate. [Editorial](FINAL_EDITORIAL_REPORT.md) · [Registrul arhivei](evidence/editorial/archive-review.json) · [Relectura independentă](evidence/editorial/archive-final-qa-review.json)"
+    },
+    {
+      "id": "A35",
+      "name": "Imagine lipsă în șase pagini de tabere",
+      "before": "RESOLVED BY MIGRATION",
+      "status": "RESOLVED BY MIGRATION",
+      "test": "PASS",
+      "evidence": "33 documente locale retrase, reguli de migrare și pagina de arhivă hidratată coerent. Destinațiile externe rămân în afara probei locale. [Crawl](evidence/qa/final-static.json) · [Fluxuri 410](evidence/qa/final-stage2-flows-chromium.json)"
+    },
+    {
+      "id": "A36",
+      "name": "Lipsa trackingului conversiilor",
+      "before": "BLOCKED BY EXTERNAL DEPENDENCY",
+      "status": "BLOCKED BY EXTERNAL DEPENDENCY",
+      "test": "BLOCKED",
+      "evidence": "Evenimentul local unic de succes și Consent Mode au trecut. Configurarea trackingului de producție rămâne amânată. [Fluxuri locale](evidence/qa/final-regression-chromium.json) · [Confirmări](CLIENT_CONFIRMATIONS.md)"
+    },
+    {
+      "id": "A37",
+      "name": "Security headers neverificate",
+      "before": "PENDING PRODUCTION VERIFICATION",
+      "status": "PENDING PRODUCTION VERIFICATION",
+      "test": "BLOCKED",
+      "evidence": "Configurația headerelor este în artefact. Aplicarea reală depinde de Apache și găzduire. [Ghid](CPANEL_DEPLOYMENT_GUIDE.md)"
+    },
+    {
+      "id": "A38",
+      "name": "Cache și compresie neverificate",
+      "before": "PENDING PRODUCTION VERIFICATION",
+      "status": "PENDING PRODUCTION VERIFICATION",
+      "test": "BLOCKED",
+      "evidence": "Politica de cache este în artefact și compresia a fost evaluată local. Comportamentul pe cPanel necesită măsurare. [Performanță](FINAL_PERFORMANCE_REPORT.md) · [Ghid](CPANEL_DEPLOYMENT_GUIDE.md)"
+    },
+    {
+      "id": "A39",
+      "name": "Backendul formularelor și emailurilor neverificat",
+      "before": "PENDING PRODUCTION VERIFICATION",
+      "status": "PENDING PRODUCTION VERIFICATION",
+      "test": "BLOCKED",
+      "evidence": "Salvarea, idempotency, outbox, cron și retenția au teste reale locale. Recepția în inbox și configurarea cron pe cPanel necesită hosting autorizat. [Backend](FINAL_BACKEND_REPORT.md)"
+    },
+    {
+      "id": "A40",
+      "name": "Colectarea excesivă sau nejustificată a datelor",
+      "before": "PENDING LEGAL APPROVAL",
+      "status": "PENDING LEGAL APPROVAL",
+      "test": "BLOCKED",
+      "evidence": "Local, datele sunt limitate la solicitare și adultul de contact. Informarea, retenția și prelucrarea cu caracter sensibil necesită aprobările operatorului. [Confirmări](CLIENT_CONFIRMATIONS.md)"
+    },
+    {
+      "id": "A41",
+      "name": "Posibila duplicare a înscrierilor după timeout",
+      "before": "RESOLVED",
+      "status": "RESOLVED",
+      "test": "PASS",
+      "evidence": "Timeout real al clientului, răspuns 503, retry cu aceeași cheie, o confirmare și persistență idempotentă în probele serverului. [Browser](evidence/qa/final-stage2-flows-chromium.json) · [PHP](evidence/backend/final-php.tap)"
+    }
+  ],
+  "counts": {
+    "RESOLVED": 30,
+    "RESOLVED BY MIGRATION": 4,
+    "PARTIALLY RESOLVED": 1,
+    "PENDING BUSINESS APPROVAL": 1,
+    "BLOCKED BY EXTERNAL DEPENDENCY": 1,
+    "PENDING PRODUCTION VERIFICATION": 3,
+    "PENDING LEGAL APPROVAL": 1
+  },
+  "verification": {
+    "status": "PASS",
+    "phase": "final",
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "home": "67b9efe70795f95760d11a955e0e80e76727e57ead4769e6db499dcdb467fc5b",
+    "comparedTo": "0d60e791fc5957f2d91b3001eee4322873eda7696d90dd1f088f82f5bff7f18c",
+    "rawPairs": 72,
+    "rows": 36,
+    "profiles": {
+      "mobile": {
+        "screenEmulation": {
+          "mobile": true,
+          "width": 412,
+          "height": 823,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        },
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+        "maxWaitForLoad": 30000,
+        "lighthouse": "12.8.2",
+        "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0"
+      },
+      "desktop": {
+        "screenEmulation": {
+          "mobile": false,
+          "width": 1350,
+          "height": 940,
+          "deviceScaleFactor": 1,
+          "disabled": false
+        },
+        "throttling": {
+          "rttMs": 40,
+          "throughputKbps": 10240,
+          "requestLatencyMs": 0,
+          "downloadThroughputKbps": 0,
+          "uploadThroughputKbps": 0,
+          "cpuSlowdownMultiplier": 1
+        },
+        "emulatedUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+        "maxWaitForLoad": 30000,
+        "lighthouse": "12.8.2",
+        "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0"
+      }
+    },
+    "hostCpuPercent": {
+      "min": 15.6,
+      "median": 48.9,
+      "max": 100
+    },
+    "scorecard": {
+      "mobile": {
+        "routes": 9,
+        "pass": {
+          "performance": 9,
+          "lcp": 6,
+          "cls": 9,
+          "tbt": 8
+        },
+        "weightedScore": 88.88888888888889
+      },
+      "desktop": {
+        "routes": 9,
+        "pass": {
+          "performance": 9,
+          "lcp": 9,
+          "cls": 9,
+          "tbt": 9
+        },
+        "weightedScore": 100
+      }
+    },
+    "checks": [
+      {
+        "run": "home-mobile-1",
+        "route": "/",
+        "device": "mobile",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T13:41:15.295Z"
+      },
+      {
+        "run": "home-mobile-2",
+        "route": "/",
+        "device": "mobile",
+        "repeat": 2,
+        "fetchTime": "2026-12-16T13:46:22.908Z"
+      },
+      {
+        "run": "home-mobile-3",
+        "route": "/",
+        "device": "mobile",
+        "repeat": 3,
+        "fetchTime": "2026-12-16T14:00:09.881Z"
+      },
+      {
+        "run": "home-desktop-1",
+        "route": "/",
+        "device": "desktop",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T13:41:29.610Z"
+      },
+      {
+        "run": "home-desktop-2",
+        "route": "/",
+        "device": "desktop",
+        "repeat": 2,
+        "fetchTime": "2026-12-16T13:46:39.167Z"
+      },
+      {
+        "run": "home-desktop-3",
+        "route": "/",
+        "device": "desktop",
+        "repeat": 3,
+        "fetchTime": "2026-12-16T14:00:38.263Z"
+      },
+      {
+        "run": "contact-mobile-1",
+        "route": "/contact/",
+        "device": "mobile",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T13:41:46.177Z"
+      },
+      {
+        "run": "contact-mobile-2",
+        "route": "/contact/",
+        "device": "mobile",
+        "repeat": 2,
+        "fetchTime": "2026-12-16T13:46:57.690Z"
+      },
+      {
+        "run": "contact-mobile-3",
+        "route": "/contact/",
+        "device": "mobile",
+        "repeat": 3,
+        "fetchTime": "2026-12-16T14:00:55.318Z"
+      },
+      {
+        "run": "contact-desktop-1",
+        "route": "/contact/",
+        "device": "desktop",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T13:42:01.483Z"
+      },
+      {
+        "run": "contact-desktop-2",
+        "route": "/contact/",
+        "device": "desktop",
+        "repeat": 2,
+        "fetchTime": "2026-12-16T13:47:12.994Z"
+      },
+      {
+        "run": "contact-desktop-3",
+        "route": "/contact/",
+        "device": "desktop",
+        "repeat": 3,
+        "fetchTime": "2026-12-16T14:01:13.568Z"
+      },
+      {
+        "run": "annual-mobile-1",
+        "route": "/inscriere-cursuri-pro-erudio/",
+        "device": "mobile",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T13:42:17.063Z"
+      },
+      {
+        "run": "annual-mobile-2",
+        "route": "/inscriere-cursuri-pro-erudio/",
+        "device": "mobile",
+        "repeat": 2,
+        "fetchTime": "2026-12-16T13:47:30.676Z"
+      },
+      {
+        "run": "annual-mobile-3",
+        "route": "/inscriere-cursuri-pro-erudio/",
+        "device": "mobile",
+        "repeat": 3,
+        "fetchTime": "2026-12-16T14:01:35.699Z"
+      },
+      {
+        "run": "annual-desktop-1",
+        "route": "/inscriere-cursuri-pro-erudio/",
+        "device": "desktop",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T13:42:33.460Z"
+      },
+      {
+        "run": "annual-desktop-2",
+        "route": "/inscriere-cursuri-pro-erudio/",
+        "device": "desktop",
+        "repeat": 2,
+        "fetchTime": "2026-12-16T13:48:01.210Z"
+      },
+      {
+        "run": "annual-desktop-3",
+        "route": "/inscriere-cursuri-pro-erudio/",
+        "device": "desktop",
+        "repeat": 3,
+        "fetchTime": "2026-12-16T14:01:58.223Z"
+      },
+      {
+        "run": "summer-mobile-1",
+        "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+        "device": "mobile",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T13:42:49.990Z"
+      },
+      {
+        "run": "summer-mobile-2",
+        "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+        "device": "mobile",
+        "repeat": 2,
+        "fetchTime": "2026-12-16T13:48:41.519Z"
+      },
+      {
+        "run": "summer-mobile-3",
+        "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+        "device": "mobile",
+        "repeat": 3,
+        "fetchTime": "2026-12-16T14:02:20.321Z"
+      },
+      {
+        "run": "summer-desktop-1",
+        "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+        "device": "desktop",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T13:43:04.675Z"
+      },
+      {
+        "run": "summer-desktop-2",
+        "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+        "device": "desktop",
+        "repeat": 2,
+        "fetchTime": "2026-12-16T13:49:41.185Z"
+      },
+      {
+        "run": "summer-desktop-3",
+        "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+        "device": "desktop",
+        "repeat": 3,
+        "fetchTime": "2026-12-16T14:02:38.718Z"
+      },
+      {
+        "run": "englishland-mobile-1",
+        "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+        "device": "mobile",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T13:43:20.042Z"
+      },
+      {
+        "run": "englishland-mobile-2",
+        "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+        "device": "mobile",
+        "repeat": 2,
+        "fetchTime": "2026-12-16T13:50:33.872Z"
+      },
+      {
+        "run": "englishland-mobile-3",
+        "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+        "device": "mobile",
+        "repeat": 3,
+        "fetchTime": "2026-12-16T14:02:58.667Z"
+      },
+      {
+        "run": "englishland-desktop-1",
+        "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+        "device": "desktop",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T13:43:36.278Z"
+      },
+      {
+        "run": "englishland-desktop-2",
+        "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+        "device": "desktop",
+        "repeat": 2,
+        "fetchTime": "2026-12-16T13:51:09.613Z"
+      },
+      {
+        "run": "englishland-desktop-3",
+        "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+        "device": "desktop",
+        "repeat": 3,
+        "fetchTime": "2026-12-16T14:03:19.143Z"
+      },
+      {
+        "run": "mock-mobile-1",
+        "route": "/cambridge-mock-tests/",
+        "device": "mobile",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T13:43:52.978Z"
+      },
+      {
+        "run": "mock-mobile-2",
+        "route": "/cambridge-mock-tests/",
+        "device": "mobile",
+        "repeat": 2,
+        "fetchTime": "2026-12-16T13:52:03.302Z"
+      },
+      {
+        "run": "mock-mobile-3",
+        "route": "/cambridge-mock-tests/",
+        "device": "mobile",
+        "repeat": 3,
+        "fetchTime": "2026-12-16T14:03:42.295Z"
+      },
+      {
+        "run": "mock-desktop-1",
+        "route": "/cambridge-mock-tests/",
+        "device": "desktop",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T13:44:07.930Z"
+      },
+      {
+        "run": "mock-desktop-2",
+        "route": "/cambridge-mock-tests/",
+        "device": "desktop",
+        "repeat": 2,
+        "fetchTime": "2026-12-16T13:53:12.776Z"
+      },
+      {
+        "run": "mock-desktop-3",
+        "route": "/cambridge-mock-tests/",
+        "device": "desktop",
+        "repeat": 3,
+        "fetchTime": "2026-12-16T14:04:01.849Z"
+      },
+      {
+        "run": "gallery-mobile-1",
+        "route": "/file-de-poveste/",
+        "device": "mobile",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T13:44:23.493Z"
+      },
+      {
+        "run": "gallery-mobile-2",
+        "route": "/file-de-poveste/",
+        "device": "mobile",
+        "repeat": 2,
+        "fetchTime": "2026-12-16T13:54:53.281Z"
+      },
+      {
+        "run": "gallery-mobile-3",
+        "route": "/file-de-poveste/",
+        "device": "mobile",
+        "repeat": 3,
+        "fetchTime": "2026-12-16T14:04:21.219Z"
+      },
+      {
+        "run": "gallery-desktop-1",
+        "route": "/file-de-poveste/",
+        "device": "desktop",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T13:44:45.136Z"
+      },
+      {
+        "run": "gallery-desktop-2",
+        "route": "/file-de-poveste/",
+        "device": "desktop",
+        "repeat": 2,
+        "fetchTime": "2026-12-16T13:56:58.682Z"
+      },
+      {
+        "run": "gallery-desktop-3",
+        "route": "/file-de-poveste/",
+        "device": "desktop",
+        "repeat": 3,
+        "fetchTime": "2026-12-16T14:04:40.798Z"
+      },
+      {
+        "run": "article-mobile-1",
+        "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+        "device": "mobile",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T13:45:05.209Z"
+      },
+      {
+        "run": "article-mobile-2",
+        "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+        "device": "mobile",
+        "repeat": 2,
+        "fetchTime": "2026-12-16T13:57:43.447Z"
+      },
+      {
+        "run": "article-mobile-3",
+        "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+        "device": "mobile",
+        "repeat": 3,
+        "fetchTime": "2026-12-16T14:05:04.743Z"
+      },
+      {
+        "run": "article-desktop-1",
+        "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+        "device": "desktop",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T13:45:23.449Z"
+      },
+      {
+        "run": "article-desktop-2",
+        "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+        "device": "desktop",
+        "repeat": 2,
+        "fetchTime": "2026-12-16T13:58:15.728Z"
+      },
+      {
+        "run": "article-desktop-3",
+        "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+        "device": "desktop",
+        "repeat": 3,
+        "fetchTime": "2026-12-16T14:05:23.092Z"
+      },
+      {
+        "run": "summerDirectory-mobile-1",
+        "route": "/cursuri-de-vara/",
+        "device": "mobile",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T13:45:40.574Z"
+      },
+      {
+        "run": "summerDirectory-mobile-2",
+        "route": "/cursuri-de-vara/",
+        "device": "mobile",
+        "repeat": 2,
+        "fetchTime": "2026-12-16T13:59:00.285Z"
+      },
+      {
+        "run": "summerDirectory-mobile-3",
+        "route": "/cursuri-de-vara/",
+        "device": "mobile",
+        "repeat": 3,
+        "fetchTime": "2026-12-16T14:05:41.182Z"
+      },
+      {
+        "run": "summerDirectory-desktop-1",
+        "route": "/cursuri-de-vara/",
+        "device": "desktop",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T13:46:00.468Z"
+      },
+      {
+        "run": "summerDirectory-desktop-2",
+        "route": "/cursuri-de-vara/",
+        "device": "desktop",
+        "repeat": 2,
+        "fetchTime": "2026-12-16T13:59:42.955Z"
+      },
+      {
+        "run": "summerDirectory-desktop-3",
+        "route": "/cursuri-de-vara/",
+        "device": "desktop",
+        "repeat": 3,
+        "fetchTime": "2026-12-16T14:06:03.208Z"
+      },
+      {
+        "run": "team-mobile-1",
+        "route": "/echipa-pro-erudio/",
+        "device": "mobile",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T14:06:22.742Z"
+      },
+      {
+        "run": "team-desktop-1",
+        "route": "/echipa-pro-erudio/",
+        "device": "desktop",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T14:06:39.586Z"
+      },
+      {
+        "run": "profile-mobile-1",
+        "route": "/cine-suntem/roxana-popescu/",
+        "device": "mobile",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T14:07:03.625Z"
+      },
+      {
+        "run": "profile-desktop-1",
+        "route": "/cine-suntem/roxana-popescu/",
+        "device": "desktop",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T14:07:19.690Z"
+      },
+      {
+        "run": "calendar-mobile-1",
+        "route": "/structura-anului-scolar-2026-2027/",
+        "device": "mobile",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T14:07:34.063Z"
+      },
+      {
+        "run": "calendar-desktop-1",
+        "route": "/structura-anului-scolar-2026-2027/",
+        "device": "desktop",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T14:07:52.726Z"
+      },
+      {
+        "run": "legal-mobile-1",
+        "route": "/regulament-de-ordine-interioara/",
+        "device": "mobile",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T14:08:14.053Z"
+      },
+      {
+        "run": "legal-desktop-1",
+        "route": "/regulament-de-ordine-interioara/",
+        "device": "desktop",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T14:08:34.677Z"
+      },
+      {
+        "run": "event-mobile-1",
+        "route": "/evenimente/atelierul-lui-mos-craciun/",
+        "device": "mobile",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T14:08:57.906Z"
+      },
+      {
+        "run": "event-desktop-1",
+        "route": "/evenimente/atelierul-lui-mos-craciun/",
+        "device": "desktop",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T14:09:18.355Z"
+      },
+      {
+        "run": "album-mobile-1",
+        "route": "/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/",
+        "device": "mobile",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T14:09:36.045Z"
+      },
+      {
+        "run": "album-desktop-1",
+        "route": "/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/",
+        "device": "desktop",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T14:09:55.667Z"
+      },
+      {
+        "run": "editorialDirectory-mobile-1",
+        "route": "/articole-pro-erudio/",
+        "device": "mobile",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T14:10:29.063Z"
+      },
+      {
+        "run": "editorialDirectory-desktop-1",
+        "route": "/articole-pro-erudio/",
+        "device": "desktop",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T14:10:51.120Z"
+      },
+      {
+        "run": "organization-mobile-1",
+        "route": "/cine-suntem/",
+        "device": "mobile",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T14:11:12.902Z"
+      },
+      {
+        "run": "organization-desktop-1",
+        "route": "/cine-suntem/",
+        "device": "desktop",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T14:11:40.405Z"
+      },
+      {
+        "run": "summerCourse-mobile-1",
+        "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/",
+        "device": "mobile",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T14:12:10.889Z"
+      },
+      {
+        "run": "summerCourse-desktop-1",
+        "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/",
+        "device": "desktop",
+        "repeat": 1,
+        "fetchTime": "2026-12-16T14:12:41.093Z"
+      }
+    ]
+  }
+}

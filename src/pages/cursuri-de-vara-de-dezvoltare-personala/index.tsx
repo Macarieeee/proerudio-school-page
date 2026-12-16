@@ -1,3 +1,6 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
+import { Sprout as ContentSproutIcon } from 'lucide-react';
 import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 import image0 from "@/assets/about-classroom.jpg";
@@ -5,7 +8,7 @@ import image0 from "@/assets/about-classroom.jpg";
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={image0 + ""} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={image0 + ""} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -23,15 +26,15 @@ export default function Page() {
           {"Pro Erudio · School of English"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          {"Cursuri de vara de dezvoltare personala"}
+          {"Cursuri de vară de dezvoltare personală"}
         </h1>
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-purple">
       <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"Cursuri de vara de dezvoltare personala"}>
         <h1>
-          {"Cursuri de vara de dezvoltare personala"}
+          {"Cursuri de vară de dezvoltare personală"}
         </h1>
       </section>
       <div>
@@ -47,24 +50,25 @@ export default function Page() {
                         <div>
                           <div>
                             <div>
-                              <h2>
+                              <ContentHeading as="h2" icon={ContentSproutIcon}>
                                 {"Cursuri de vară"}
                                 <span>
                                   {"de dezvoltare personală"}
                                 </span>
-                              </h2>
+                              </ContentHeading>
                             </div>
                           </div>
                           <div>
                             <div>
-                              <p>
+                              <ArticleIntroduction title={"Cursuri de vara de dezvoltare personala"} label={"Dezvoltare și încredere"} icon={ContentSproutIcon}><p>Cursurile de vară le oferă copiilor ocazia să se cunoască mai bine și să lucreze împreună prin joc și activități creative.</p></ArticleIntroduction>
+<p>
                                 <span>
-                                  {"Cursurile de dezvoltare personală oferă copiilor posibilitatea de a se cunoaște mai bine pe sine, de a-și descoperi resursele personale și de a le valorifica în interacțiunea cu ceilalți, astfel încât această interacțiune să fie productivă pentru fiecare. Pentru micuții care se află la vârstă descoperirilor, astfel de cursuri le deschid drumul pentru creionarea unei personalități adaptate cerințelor sistemului social și dezvoltarea unei personalități sigure în interacțiunea cu cei din jur."}
+                                  {"Cursurile de dezvoltare personală oferă copiilor posibilitatea de a se cunoaște mai bine pe sine, de a-și descoperi resursele personale și de a le valorifica în interacțiunea cu ceilalți, astfel încât această interacțiune să fie productivă pentru fiecare. Pentru micuții care se află la vârsta descoperirilor, astfel de cursuri le deschid drumul pentru creionarea unei personalități adaptate cerințelor sistemului social și dezvoltarea unei personalități sigure în interacțiunea cu cei din jur."}
                                 </span>
                               </p>
                               <p>
                                 <span>
-                                  {"Succesul este asigurat de interacțiunea la nivel non-verbal, de prezentarea eficientă a propriei persoane, de modelarea interacțiunilor sociale, de luarea în calcul a nevoilor celorlalți/a mediului înconjurător și acționarea în consecință în urmă prioritizării conform planificării personale. În plus, atât îmbogățirea culturii generale, cât și educarea în spirit artistic conferă copilului o viziune amplă, complexă asupra universului înconjurător și îi asigură un loc privilegiat, de lider informal în grupul de prieteni."}
+                                  {"Succesul este asigurat de interacțiunea la nivel non-verbal, de prezentarea eficientă a propriei persoane, de modelarea interacțiunilor sociale, de luarea în calcul a nevoilor celorlalți/a mediului înconjurător și acționarea în consecință în urma prioritizării conform planificării personale. În plus, atât îmbogățirea culturii generale, cât și educarea în spirit artistic conferă copilului o viziune amplă, complexă asupra universului înconjurător și îi asigură un loc privilegiat, de lider informal în grupul de prieteni."}
                                 </span>
                               </p>
                               <p>
@@ -75,7 +79,7 @@ export default function Page() {
                               <p>
                                 <span>
                                   <strong>
-                                    {"Indiferent de vârstă, personalitatea și talentul copilului, cursurile sunt gândite în așa fel încât copiii să se simtă bine, să se distreze și să plece încântați de la ore și cu un bagaj de informații utile."}
+                                    {"Indiferent de vârsta, personalitatea și talentul copilului, cursurile sunt gândite în așa fel încât copiii să se simtă bine, să se distreze și să plece încântați de la ore și cu un bagaj de informații utile."}
                                   </strong>
                                 </span>
                               </p>
@@ -97,7 +101,8 @@ export default function Page() {
                           <div>
                             <div className={"related-content-grid"}>
                               <a href={"/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/planeta-animalelor/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/planeta-animalelor/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/planeta-animalelor/")} />
                                   <h3>
                                     {"Planeta animalelor"}
                                   </h3>
@@ -106,9 +111,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri de vară"}
                                   </span>
-                                  <p>
-                                    {"Planeta animalelor (pentru copii de 5-7 și 8 - 10 ani) Pentru prezentarea completă a cursului"}
-                                  </p>
+                                  <p>{"Descoperă ediția de vară a cursului Planeta animalelor, cu joacă și activități prin care copiii explorează lumea viețuitoarelor."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -118,7 +121,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/creioane-si-culori/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/creioane-si-culori/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/creioane-si-culori/")} />
                                   <h3>
                                     {"Creioane și culori"}
                                   </h3>
@@ -127,9 +131,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri de vară"}
                                   </span>
-                                  <p>
-                                    {"Creioane și culori (pentru copii de 5-7 si 8 - 10 ani) Desenul este o activitate"}
-                                  </p>
+                                  <p>{"Ediția de vară a cursului Creioane și culori le oferă copiilor ocazia să exerseze desenul și să experimenteze cu materiale și culori."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -139,7 +141,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog-3/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog-3/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog-3/")} />
                                   <h3>
                                     {"Curs de dezvoltare personală cu psiholog"}
                                   </h3>
@@ -148,9 +151,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri de vară"}
                                   </span>
-                                  <p>
-                                    {"Curs de dezvoltare personală cu psiholog Dezvoltarea inteligenței sociale la copii de 11 - 15 ani “ Inteligență socială este un garant"}
-                                  </p>
+                                  <p>{"Descoperă cursul de vară despre inteligența socială, relațiile dintre copii și gestionarea situațiilor din viața de zi cu zi."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -160,7 +161,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog-2/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog-2/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog-2/")} />
                                   <h3>
                                     {"Curs de dezvoltare personală cu psiholog"}
                                   </h3>
@@ -169,9 +171,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri de vară"}
                                   </span>
-                                  <p>
-                                    {"Curs de dezvoltare personală cu psiholog Dezvoltare emoțională pentru copii de 7 - 11 ani nteligența emoțională este acea abilitate a omului de"}
-                                  </p>
+                                  <p>{"Curs de dezvoltare emoțională pentru copii de 7–11 ani, cu jocuri de rol, activități creative și exerciții de gestionare a emoțiilor."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -181,7 +181,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog/")} />
                                   <h3>
                                     {"Curs de dezvoltare personală cu psiholog"}
                                   </h3>
@@ -190,9 +191,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri de vară"}
                                   </span>
-                                  <p>
-                                    {"Curs de dezvoltare personală cu psiholog Dezvoltare emoțională pentru copii de 4 - 7 ani ezvoltare emoțională înseamnă faptul de a"}
-                                  </p>
+                                  <p>{"Activități de vară care îi ajută pe copiii de 4–7 ani să își recunoască și să își exprime sentimentele prin joacă."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>

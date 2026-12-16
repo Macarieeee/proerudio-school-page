@@ -1,0 +1,63 @@
+[
+  {
+    "file": "src/pages/puppet-theatre-copii-4-6-ani/index.tsx",
+    "applied": [
+      [
+        "\"\\nncă de la",
+        "\"ncă de la"
+      ],
+      [
+        "secvențedin",
+        "secvențe din"
+      ],
+      [
+        "citeste mai multe",
+        "citește mai multe"
+      ],
+      [
+        "Număr participanți:",
+        "Număr de participanți:"
+      ]
+    ]
+  },
+  {
+    "file": "src/pages/storytime-copii-8-11-ani/index.tsx",
+    "applied": [
+      [
+        "\"\\\\nAlice",
+        "\"Alice"
+      ]
+    ]
+  },
+  {
+    "file": "src/pages/ioana-marin/index.tsx",
+    "applied": [
+      [
+        "Learning Day –\"",
+        "Learning Day – \""
+      ]
+    ]
+  },
+  {
+    "file": "src/pages/calatorie-in-pasi-de-dans/index.tsx",
+    "applied": [
+      [
+        "60 minute",
+        "60 de minute"
+      ]
+    ]
+  },
+  {
+    "file": "src/pages/cursuri-de-limba-spaniola-pentru-copii/index.tsx",
+    "applied": []
+  },
+  {
+    "file": "src/pages/structura-anului-scolar-2024-2025/index.tsx",
+    "applied": [
+      [
+        "{\"si\"}",
+        "{\"și\"}"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,1 @@
+﻿{"test":"Initialize private SQLite with cron working directory above private storage and sibling public_html","expected":"accepted","actual":"Registration data needs a private directory","code":5,"result":"FAIL"}

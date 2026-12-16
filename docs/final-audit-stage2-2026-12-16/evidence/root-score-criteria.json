@@ -1,0 +1,418 @@
+{
+  "criteria": [
+    {
+      "id": "C07.1",
+      "criterion": "Pagini revizuite fără erori certe rămase",
+      "baseline": {
+        "status": "FAIL",
+        "numerator": 2,
+        "denominator": 207,
+        "evidence": [
+          "FINAL_EDITORIAL_REPORT.md",
+          "evidence/editorial/score-counts.json",
+          "evidence/editorial/confirmed-residuals.json",
+          "evidence/editorial/archive-applied.json",
+          "evidence/editorial/archive-final-applied.json",
+          "evidence/editorial/archive-final-verification.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 207,
+        "denominator": 207,
+        "evidence": [
+          "FINAL_EDITORIAL_REPORT.md",
+          "evidence/editorial/score-counts.json",
+          "evidence/editorial/confirmed-residuals.json",
+          "evidence/editorial/archive-applied.json",
+          "evidence/editorial/archive-final-applied.json",
+          "evidence/editorial/archive-final-verification.json"
+        ]
+      },
+      "limitations": "166 rute active și 41 module arhivate; aliasul fără text este verificat ca alias. Notele privesc lista de defecte confirmate, nu perfecțiunea literară.",
+      "confidence": "medie: lectură integrală documentată și verificări exacte suplimentare"
+    },
+    {
+      "id": "C07.2",
+      "criterion": "Gramatică, diacritice și punctuație în corpusul revizuit",
+      "baseline": {
+        "status": "FAIL",
+        "numerator": 9106,
+        "denominator": 10277,
+        "evidence": [
+          "FINAL_EDITORIAL_REPORT.md",
+          "evidence/editorial/score-counts.json",
+          "evidence/editorial/confirmed-residuals.json",
+          "evidence/editorial/archive-applied.json",
+          "evidence/editorial/archive-final-applied.json",
+          "evidence/editorial/archive-final-verification.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 10277,
+        "denominator": 10277,
+        "evidence": [
+          "FINAL_EDITORIAL_REPORT.md",
+          "evidence/editorial/score-counts.json",
+          "evidence/editorial/confirmed-residuals.json",
+          "evidence/editorial/archive-applied.json",
+          "evidence/editorial/archive-final-applied.json",
+          "evidence/editorial/archive-final-verification.json"
+        ]
+      },
+      "limitations": "Fracția folosește registrul inițial fix: 1.171 blocuri cu defecte din 10.277. Textele comune rămân ponderate per pagină; nu sunt greșeli unice. Revizia suplimentară S2-020 are un ledger separat, deoarece pornește dintr-un snapshot intermediar fără mapare 1:1 la blocurile inițiale; corecțiile ei nu modifică retroactiv numitorul.",
+      "confidence": "medie: evaluare editorială umană asistată de potriviri exacte"
+    },
+    {
+      "id": "C07.3",
+      "criterion": "Terminologie, nomenclatură și texte UI consecvente",
+      "baseline": {
+        "status": "FAIL",
+        "numerator": 0,
+        "denominator": 3,
+        "evidence": [
+          "evidence/editorial/frontend-review.json",
+          "evidence/editorial/performance-review.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 3,
+        "denominator": 3,
+        "evidence": [
+          "FINAL_EDITORIAL_REPORT.md",
+          "evidence/editorial/score-counts.json",
+          "evidence/editorial/confirmed-residuals.json",
+          "evidence/editorial/archive-applied.json",
+          "evidence/editorial/archive-final-applied.json",
+          "evidence/editorial/archive-final-verification.json"
+        ]
+      },
+      "limitations": "Trei controale explicite: Pre A1/Starters, LinkedIn, descrieri de carduri complete; nu o măsurare universală a stilului.",
+      "confidence": "medie"
+    },
+    {
+      "id": "C07.4",
+      "criterion": "Fapte păstrate și incertitudini inventariate",
+      "baseline": {
+        "status": "FAIL",
+        "numerator": 2,
+        "denominator": 4,
+        "evidence": [
+          "evidence/editorial/factual-corrections.json",
+          "evidence/editorial/editorial-confirmations.json",
+          "evidence/baseline/snapshot.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 4,
+        "denominator": 4,
+        "evidence": [
+          "evidence/preservation-verification.json",
+          "evidence/editorial/factual-corrections.json",
+          "CLIENT_CONFIRMATIONS.md"
+        ]
+      },
+      "limitations": "Patru controale: catalog comercial păstrat; inventarierea incertitudinilor; două fapte verificabile NATO/David Copperfield. Confirmările comerciale/juridice rămân BLOCKED în categoriile lor.",
+      "confidence": "medie"
+    },
+    {
+      "id": "C14.1",
+      "criterion": "Dependențe fără alerte confirmate rămase",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 1,
+        "denominator": 1,
+        "evidence": [
+          "FINAL_SECURITY_REPORT.md",
+          "evidence/security-independent-audit.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 1,
+        "denominator": 1,
+        "evidence": [
+          "FINAL_SECURITY_REPORT.md",
+          "evidence/security-independent-audit.json"
+        ]
+      },
+      "limitations": "Audit local read-only, nu certificare de securitate. Antetele efectiv servite, hostingul și aprobările juridice nu sunt verificate prin acest criteriu.",
+      "confidence": "ridicată pentru verificările executate"
+    },
+    {
+      "id": "C14.2",
+      "criterion": "API: injection, origine, limite și idempotency",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 4,
+        "denominator": 4,
+        "evidence": [
+          "FINAL_SECURITY_REPORT.md",
+          "evidence/security-independent-audit.json",
+          "evidence/backend/baseline-php.tap"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 4,
+        "denominator": 4,
+        "evidence": [
+          "FINAL_SECURITY_REPORT.md",
+          "evidence/security-independent-audit.json"
+        ]
+      },
+      "limitations": "Audit local read-only, nu certificare de securitate. Antetele efectiv servite, hostingul și aprobările juridice nu sunt verificate prin acest criteriu.",
+      "confidence": "ridicată pentru verificările executate"
+    },
+    {
+      "id": "C14.3",
+      "criterion": "Secrete, directoare private și loguri",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 3,
+        "denominator": 3,
+        "evidence": [
+          "FINAL_SECURITY_REPORT.md",
+          "evidence/security-independent-audit.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 3,
+        "denominator": 3,
+        "evidence": [
+          "FINAL_SECURITY_REPORT.md",
+          "evidence/security-independent-audit.json"
+        ]
+      },
+      "limitations": "Audit local read-only, nu certificare de securitate. Antetele efectiv servite, hostingul și aprobările juridice nu sunt verificate prin acest criteriu.",
+      "confidence": "ridicată pentru verificările executate"
+    },
+    {
+      "id": "C14.4",
+      "criterion": "Headers, redirecturi și consimțământ — control local",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 3,
+        "denominator": 3,
+        "evidence": [
+          "FINAL_SECURITY_REPORT.md",
+          "evidence/security-independent-audit.json",
+          "evidence/qa/baseline-static.json",
+          "evidence/qa/baseline-chromium.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 3,
+        "denominator": 3,
+        "evidence": [
+          "FINAL_SECURITY_REPORT.md",
+          "evidence/security-independent-audit.json"
+        ]
+      },
+      "limitations": "Audit local read-only, nu certificare de securitate. Antetele efectiv servite, hostingul și aprobările juridice nu sunt verificate prin acest criteriu.",
+      "confidence": "ridicată pentru verificările executate"
+    },
+    {
+      "id": "C19.1",
+      "criterion": "Zero dependențe WordPress runtime/API/formulare",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 1,
+        "denominator": 1,
+        "evidence": [
+          "FINAL_WORDPRESS_INDEPENDENCE_REPORT.md",
+          "evidence/security-independent-audit.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 1,
+        "denominator": 1,
+        "evidence": [
+          "FINAL_WORDPRESS_INDEPENDENCE_REPORT.md",
+          "evidence/security-independent-audit.json"
+        ]
+      },
+      "limitations": "Atribute decorative CF7 în baseline nu erau integrare funcțională.",
+      "confidence": "ridicată pentru verificările executate"
+    },
+    {
+      "id": "C19.2",
+      "criterion": "Zero dependențe WordPress obligatorii la build/dezvoltare",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 1,
+        "denominator": 1,
+        "evidence": [
+          "evidence/baseline/build.log",
+          "FINAL_WORDPRESS_INDEPENDENCE_REPORT.md",
+          "evidence/security-independent-audit.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 1,
+        "denominator": 1,
+        "evidence": [
+          "evidence/build-freeze2.log",
+          "FINAL_WORDPRESS_INDEPENDENCE_REPORT.md",
+          "evidence/security-independent-audit.json"
+        ]
+      },
+      "limitations": "Instrumentele opționale de migrare și proveniența nu sunt necesare aplicației.",
+      "confidence": "ridicată pentru verificările executate"
+    },
+    {
+      "id": "C19.3",
+      "criterion": "Toate rutele funcționează cu infrastructura WordPress blocată",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 166,
+        "denominator": 166,
+        "evidence": [
+          "evidence/qa/baseline-chromium.json",
+          "FINAL_QA_REGRESSION_REPORT.md"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 166,
+        "denominator": 166,
+        "evidence": [
+          "evidence/qa/final-runtime.json"
+        ]
+      },
+      "limitations": "Verificare locală în Chromium; nu test pe hosting.",
+      "confidence": "ridicată pentru verificările executate"
+    },
+    {
+      "id": "C19.4",
+      "criterion": "Resurse locale și referințe istorice clasificate",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 1,
+        "denominator": 1,
+        "evidence": [
+          "FINAL_WORDPRESS_INDEPENDENCE_REPORT.md",
+          "evidence/security-independent-audit.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 1,
+        "denominator": 1,
+        "evidence": [
+          "FINAL_WORDPRESS_INDEPENDENCE_REPORT.md",
+          "evidence/security-independent-audit.json"
+        ]
+      },
+      "limitations": "1.730 URL-uri locale unice existente în artefactul final; referințele istorice sunt păstrate și clasificate.",
+      "confidence": "ridicată pentru verificările executate"
+    },
+    {
+      "id": "C20.1",
+      "criterion": "Build și regresie locală finală trecute",
+      "baseline": {
+        "status": "FAIL",
+        "numerator": 3,
+        "denominator": 4,
+        "evidence": [
+          "evidence/baseline/build.log",
+          "evidence/baseline/lint.log",
+          "evidence/baseline/typecheck.log",
+          "evidence/qa/baseline-stage2-flows.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 4,
+        "denominator": 4,
+        "evidence": [
+          "evidence/build-freeze2.log",
+          "evidence/lint-freeze2.log",
+          "evidence/typecheck-freeze2.log",
+          "FINAL_QA_REGRESSION_REPORT.md"
+        ]
+      },
+      "limitations": "Patru porți: build, lint, tipuri, regresie. Suita extinsă a descoperit defecte reale în baseline, deși suita anterioară trecea.",
+      "confidence": "ridicată pentru verificările executate"
+    },
+    {
+      "id": "C20.2",
+      "criterion": "Instalare, backup și rollback în mediu local echivalent",
+      "baseline": {
+        "status": "BLOCKED",
+        "numerator": 0,
+        "denominator": 0,
+        "evidence": [
+          "PRODUCTION_CHECKLIST.md"
+        ],
+        "limitations": "Rollback PHP/SQLite a trecut separat, dar un mediu Apache echivalent nu este disponibil."
+      },
+      "final": {
+        "status": "BLOCKED",
+        "numerator": 0,
+        "denominator": 0,
+        "evidence": [
+          "PRODUCTION_CHECKLIST.md"
+        ],
+        "limitations": "Rollback PHP/SQLite a trecut separat, dar un mediu Apache echivalent nu este disponibil."
+      },
+      "limitations": "Rollback PHP/SQLite a trecut separat, dar un mediu Apache echivalent nu este disponibil.",
+      "confidence": "fără concluzie de execuție pentru controalele blocate"
+    },
+    {
+      "id": "C20.3",
+      "criterion": "Hosting, HTTPS, headers, cache și email real",
+      "baseline": {
+        "status": "BLOCKED",
+        "numerator": 0,
+        "denominator": 0,
+        "evidence": [
+          "PRODUCTION_CHECKLIST.md"
+        ],
+        "limitations": "Nicio modificare sau verificare pe hosting; emailul real este amânat."
+      },
+      "final": {
+        "status": "BLOCKED",
+        "numerator": 0,
+        "denominator": 0,
+        "evidence": [
+          "PRODUCTION_CHECKLIST.md"
+        ],
+        "limitations": "Nicio modificare sau verificare pe hosting; emailul real este amânat."
+      },
+      "limitations": "Nicio modificare sau verificare pe hosting; emailul real este amânat.",
+      "confidence": "fără concluzie de execuție pentru controalele blocate"
+    },
+    {
+      "id": "C20.4",
+      "criterion": "Aprobări comerciale/juridice și tracking de producție",
+      "baseline": {
+        "status": "BLOCKED",
+        "numerator": 0,
+        "denominator": 0,
+        "evidence": [
+          "PRODUCTION_CHECKLIST.md"
+        ],
+        "limitations": "Necesită decizia operatorului. Trackingul rămâne dezactivat; nu este obligatoriu pentru funcționarea unui site fără analytics."
+      },
+      "final": {
+        "status": "BLOCKED",
+        "numerator": 0,
+        "denominator": 0,
+        "evidence": [
+          "PRODUCTION_CHECKLIST.md"
+        ],
+        "limitations": "Necesită decizia operatorului. Trackingul rămâne dezactivat; nu este obligatoriu pentru funcționarea unui site fără analytics."
+      },
+      "limitations": "Necesită decizia operatorului. Trackingul rămâne dezactivat; nu este obligatoriu pentru funcționarea unui site fără analytics.",
+      "confidence": "fără concluzie de execuție pentru controalele blocate"
+    }
+  ]
+}

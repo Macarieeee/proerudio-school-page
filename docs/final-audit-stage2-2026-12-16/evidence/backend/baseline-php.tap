@@ -1,0 +1,51 @@
+TAP version 13
+# Subtest: registration HTTP, validation, durable concurrent retries and isolated email worker
+    # Subtest: reject wrong origin and invalid identifiers
+    ok 1 - reject wrong origin and invalid identifiers
+      ---
+      duration_ms: 67.0188
+      ...
+    # Subtest: validates contact, course, group, site and confirmations server-side
+    ok 2 - validates contact, course, group, site and confirmations server-side
+      ---
+      duration_ms: 258.2942
+      ...
+    # Subtest: simultaneous duplicate across two PHP processes creates one record
+    ok 3 - simultaneous duplicate across two PHP processes creates one record
+      ---
+      duration_ms: 129.3814
+      ...
+    # Subtest: lost response can be replayed and changed data conflicts
+    ok 4 - lost response can be replayed and changed data conflicts
+      ---
+      duration_ms: 159.3341
+      ...
+    # Subtest: controlled email transport retries safely and removes delivered payload
+    ok 5 - controlled email transport retries safely and removes delivered payload
+      ---
+      duration_ms: 188.2177
+      ...
+    # Subtest: summer request accepted with its own course
+    ok 6 - summer request accepted with its own course
+      ---
+      duration_ms: 24.3984
+      ...
+    # Subtest: quota blocks further requests but permits retry of a known key
+    ok 7 - quota blocks further requests but permits retry of a known key
+      ---
+      duration_ms: 113.5799
+      ...
+    1..7
+ok 1 - registration HTTP, validation, durable concurrent retries and isolated email worker
+  ---
+  duration_ms: 1445.1703
+  ...
+1..1
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1639.8428

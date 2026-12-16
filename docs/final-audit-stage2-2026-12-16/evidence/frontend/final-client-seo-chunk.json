@@ -1,0 +1,35 @@
+{
+  "baseline": {
+    "entry": {
+      "file": "assets/index-Cl4ACOmY.js",
+      "raw": 400893,
+      "gzip": 119744
+    },
+    "metadataDynamicEntry": false,
+    "metadataInStaticClosure": false,
+    "metadataInHomepageHtml": null,
+    "staticImports": [
+      "index.html"
+    ],
+    "metadataDeclaredDynamic": false
+  },
+  "final": {
+    "entry": {
+      "file": "assets/index-CNvL7y-r.js",
+      "raw": 328972,
+      "gzip": 101088
+    },
+    "metadataChunk": {
+      "file": "assets/site-metadata-23b5XC_F.js",
+      "raw": 67500,
+      "gzip": 15657
+    },
+    "metadataDynamicEntry": true,
+    "metadataInStaticClosure": false,
+    "metadataInHomepageHtml": false,
+    "staticImports": [
+      "index.html"
+    ],
+    "metadataDeclaredDynamic": true
+  }
+}

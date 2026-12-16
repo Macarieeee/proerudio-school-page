@@ -1,3 +1,6 @@
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { MessageCircle as ContentMessageCircleIcon, Gift as ContentGiftIcon } from 'lucide-react';
 import { getPageImage } from "@/lib/page-images";
 import EventWelcome from '@/components/EventWelcome';
 import ContentPageLayout from '@/components/ContentPageLayout';
@@ -6,7 +9,7 @@ import ContentPageLayout from '@/components/ContentPageLayout';
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={"https://www.proerudio.ro/wp-content/uploads/2019/11/mos-nicolae2.jpg"} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={"/media/9deca7a404f724b9886b.webp"} srcSet={`${import.meta.env.BASE_URL}media/3fdfa2640b4f6bc18c38.webp 640w, ${import.meta.env.BASE_URL}media/9deca7a404f724b9886b.webp 1200w`} sizes="100vw" alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -29,9 +32,9 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content event-page event-theme-winter min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content event-page event-theme-winter min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-green">
 <section className={"mobile-page-intro"} aria-label={"Moș Nicolae vine cu surprize la Pro Erudio"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2019/11/mos-nicolae2.jpg"} alt={"Moș Nicolae vine cu surprize la Pro Erudio"} decoding={"async"} />
+        <img loading="lazy" src={"/media/9deca7a404f724b9886b.webp"} alt={"Moș Nicolae vine cu surprize la Pro Erudio"} decoding={"async"} />
         <h1>
           {"Moș Nicolae vine cu surprize la Pro Erudio"}
         </h1>
@@ -53,7 +56,7 @@ export default function Page() {
                               </p>
 <p>
                                 <span>
-                                  {"Sărbătorile de iarnă încep cu Sfântul Nicolae, iar noi, la Pro Erudio, ne bucurăm să punem zâmbete pe chipurile copiilor în spiritul vesel al sărbătorilor, oferindu-le cadouri, surprize, activități haioase, dar din care avem de învățat, discuții pe tematica sezonului, pe scurt multă, multă distracție."}
+                                  {"Sărbătorile de iarnă încep cu Sfântul Nicolae, iar noi, la Pro Erudio, ne bucurăm să punem zâmbete pe chipurile copiilor în spiritul vesel al sărbătorilor, oferindu-le cadouri, surprize, activități haioase, dar din care avem de învățat, discuții pe tematica sezonului, pe scurt, multă, multă distracție."}
                                 </span>
                               </p>
 </section>
@@ -72,7 +75,7 @@ export default function Page() {
 <ol className="event-step-list">
                                 <li>
                                   <span>
-                                    {"Să ne anunțați că doriți să rezervați un loc la clubul de conversație din weekend-ul 6-7 noiembrie 2019 și noi vă vom înmâna voucherul cadou. Dacă nu puteți ajunge la noi, vi-l putem trimite în email, dar trebuie să vă ocupați dumneavoastră de imprimarea acestuia."}
+                                    {"Să ne anunțați că doriți să rezervați un loc la clubul de conversație din weekendul 6–7 noiembrie 2019 și noi vă vom înmâna voucherul cadou. Dacă nu puteți ajunge la noi, vi-l putem trimite prin e-mail, dar trebuie să vă ocupați dumneavoastră de imprimarea acestuia."}
                                   </span>
                                 </li>
                                 <li>
@@ -82,39 +85,39 @@ export default function Page() {
                                 </li>
                                 <li>
                                   <span>
-                                    {"Să aduceți/ trimiteți copiii la curs în ziua și la ora dinainte programată pentru porția de conversație distractivă."}
+                                    {"Să aduceți sau să trimiteți copiii la curs în ziua și la ora dinainte programate pentru porția de conversație distractivă."}
                                   </span>
                                 </li>
                               </ol>
 </section>
 
 <section className="event-section">
-<h3>
+<ContentHeading as="h2" data-heading-style="h3" icon={ContentMessageCircleIcon}>
                                 {"Condiții de participare la cursul gratuit de conversație:"}
-                              </h3>
+                              </ContentHeading>
 <ul className="event-activity-list">
                                 <li>
                                   <span>
-                                    {"copilul trebuie să fie înscris deja la cursurile Pro Erudio în momentul solicitării voucherului, să aiba cel putin 8 ani (clasa a II-a) și cunoștințe minime de limbă engleză;"}
+                                    {"copilul trebuie să fie înscris deja la cursurile Pro Erudio în momentul solicitării voucherului, să aibă cel puțin 8 ani (clasa a II-a) și cunoștințe minime de limbă engleză;"}
                                   </span>
                                 </li>
                                 <li>
                                   <span>
-                                    {"sa aveți disponibilitate pentru participarea copilului la club in weekend-ul 6-7 decembrie;"}
+                                    {"să aveți disponibilitate pentru participarea copilului la club în weekendul 6–7 decembrie;"}
                                   </span>
                                 </li>
                               </ul>
 <p>
                                 <span>
-                                  {"Cluburile de conversație se vor defășura "}
+                                  {"Cluburile de conversație se vor desfășura "}
                                   <strong>
-                                    {"vineri, 6 decembrie începand cu ora 15.00"}
+                                    {"vineri, 6 decembrie începând cu ora 15.00"}
                                   </strong>
                                   {" și "}
                                   <strong>
-                                    {"sâmbătă, 7 decembrie începand cu ora 9.00"}
+                                    {"sâmbătă, 7 decembrie începând cu ora 9.00"}
                                   </strong>
-                                  {". Grupele de lucru vor fi formate din maxim 10 copii, structurate în functie de vârsta și cunostinte de limba engleza."}
+                                  {". Grupele de lucru vor fi formate din maximum 10 copii, structurate în funcție de vârstă și de cunoștințele de limba engleză."}
                                 </span>
                               </p>
 <p className="event-participation">
@@ -125,30 +128,30 @@ export default function Page() {
                                   </strong>
                                   {", iar "}
                                   <strong>
-                                    {"orarul exact se va anunta prin sms"}
+                                    {"orarul exact se va anunța prin SMS"}
                                   </strong>
-                                  {" dupa terminarea perioadei de inscriere (4 decembrie), cu minim 24 de ore înainte de ziua de desfășurare a cursurilor."}
+                                  {" după terminarea perioadei de înscriere (4 decembrie), cu minimum 24 de ore înainte de ziua de desfășurare a cursurilor."}
                                 </span>
                               </p>
 <p className="event-participation">
                                 <span>
                                   <strong>
-                                    {"Rezervările se fac printr-un email"}
+                                    {"Rezervările se fac printr-un e-mail"}
                                   </strong>
                                   {" la "}
                                   <a href={"mailto:office@proerudio.ro"}>
                                     {"office@proerudio.ro"}
                                   </a>
-                                  {"sau "}
+                                  {" sau "}
                                   <strong>
-                                    {"cu un sms"}
+                                    {"cu un SMS"}
                                   </strong>
-                                  {" la 0771 753 323 pentru a avea o situație cât mai exactă a rezervărilor. Vă rugăm să specificati numele si varsta copilului, precum si ziua pentru care doriti sa faceti rezervarea."}
+                                  {" la 0771 753 323 pentru a avea o situație cât mai exactă a rezervărilor. Vă rugăm să specificați numele și vârsta copilului, precum și ziua pentru care doriți să faceți rezervarea."}
                                 </span>
                               </p>
 <p className="event-participation">
                                 <span>
-                                  {"Va rugăm să NU faceți rezervări telefonic sau la profesorul de la grupă "}
+                                  {"Vă rugăm să NU faceți rezervări telefonic sau la profesorul de la grupă "}
                                   {"pentru a nu crea situații incomode în ziua cursului. Avem rugămintea ca solicitările de rezervare de loc să fie făcute ferm pentru a oferi posibilitatea câtor mai mulți copii de a interacționa cu un profesor vorbitor nativ."}
                                 </span>
                               </p>
@@ -158,7 +161,7 @@ export default function Page() {
                                         </strong>
                                         <strong>
                                           <a href={"/cursuri-de-limba-engleza-pentru-copii-si-adolescenti/"}>
-                                            {"limba engleză"}
+                                            {" limba engleză"}
                                           </a>
                                           {":"}
                                         </strong>
@@ -185,16 +188,16 @@ export default function Page() {
 </section>
 
 <section className="event-section">
-<h4>
+<ContentHeading as="h2" data-heading-style="h4" icon={ContentGiftIcon}>
                                         <a href={"/conversatie-cu-profesor-nativ-englez-cadoul-meu-de-mos-nicolae/"} target={"_blank"} rel={"noopener noreferrer"}>
                                           <span>
                                             {"CADOUL MEU DE MOȘ NICOLAE"}
                                           </span>
                                         </a>
-                                      </h4>
+                                      </ContentHeading>
 <figure>
                                       <a href={"/conversatie-cu-profesor-nativ-englez-cadoul-meu-de-mos-nicolae/"} target={"_blank"}>
-                                        <img decoding={"async"} alt={""} title={"Conversatie-cu-profesor-nativ-englez-Cadoul-meu-de-Mos-Nicolae"} src={getPageImage("/conversatie-cu-profesor-nativ-englez-cadoul-meu-de-mos-nicolae/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/Conversatie-cu-profesor-nativ-englez-Cadoul-meu-de-Mos-Nicolae.jpg"} />
+                                        <img loading="lazy" decoding={"async"} alt={""} title={"Conversatie-cu-profesor-nativ-englez-Cadoul-meu-de-Mos-Nicolae"} src={getPageImage("/conversatie-cu-profesor-nativ-englez-cadoul-meu-de-mos-nicolae/") || "/media/3a4edbb812234605a029.webp"} />
                                       </a>
                                     </figure>
 <p>
@@ -209,7 +212,7 @@ export default function Page() {
                                           <span>
                                             <span>
                                               <a href={"/conversatie-cu-profesor-nativ-englez-cadoul-meu-de-mos-nicolae/"} target={"_blank"} rel={"noopener noreferrer"}>
-                                                {"citeste mai multe"}
+                                                {"citește mai multe"}
                                               </a>
                                               {"…"}
                                             </span>
@@ -220,7 +223,7 @@ export default function Page() {
 
 <div className={"course-share"}>
                                             <span>
-                                              {"Share this..."}
+                                              {"Distribuie"}
                                             </span>
                                             <br />
                                             <ul className={"course-share-links"}>
@@ -295,8 +298,8 @@ export default function Page() {
                                                       </g>
                                                     </svg>
                                                   </span>
-                                                  <div title={"Linkedin"}>
-                                                    {"Linkedin"}
+                                                  <div title={"LinkedIn"}>
+                                                    {"LinkedIn"}
                                                   </div>
                                                 </a>
                                               </li>

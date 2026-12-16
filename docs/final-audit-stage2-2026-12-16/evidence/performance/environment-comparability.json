@@ -1,0 +1,80 @@
+{
+  "precondition": {
+    "filename": "idle-before-repeat-2026-12-16T13-40-01.629Z.json",
+    "started": "2026-12-16T13:40:01.629Z",
+    "ended": "2026-12-16T13:41:01.676Z",
+    "average": 5.598011245602863,
+    "intervals": [
+      7.814057826520438,
+      4.19199468526823,
+      4.531169457423633,
+      4.921124116332587,
+      6.440728674955121,
+      5.6893470219044895
+    ],
+    "limits": {
+      "average": 10,
+      "eachTenSeconds": 15
+    },
+    "status": "PASS"
+  },
+  "idleAttempts": [
+    {
+      "filename": "idle-before-repeat-2026-12-16T13-37-28.933Z.json",
+      "status": "WAIT"
+    },
+    {
+      "filename": "idle-before-repeat-2026-12-16T13-39-01.490Z.json",
+      "status": "WAIT"
+    },
+    {
+      "filename": "idle-before-repeat-2026-12-16T13-40-01.629Z.json",
+      "status": "PASS"
+    }
+  ],
+  "protocol": "Entire final cohort selected before repeat, with same build fingerprint, nine principal routes × three repeats × two devices and nine supplemental routes × one repeat × two devices.",
+  "criteria": {
+    "preflightAverageMax": 10,
+    "preflightEach10sMax": 15,
+    "runMedianMax": 25.3,
+    "observedReferenceMaximum": 36.4,
+    "fractionUnderOrEqualReferenceMaximumMin": 0.95
+  },
+  "baseline": {
+    "samples": 72,
+    "min": 12.2,
+    "median": 20.1,
+    "q3": 25.3,
+    "max": 36.4,
+    "withinBaselineMax": 72,
+    "started": "2026-12-16T12:24:39.837Z",
+    "ended": "2026-12-16T12:42:47.111Z",
+    "comparable": true
+  },
+  "first": {
+    "samples": 72,
+    "min": 11.1,
+    "median": 25.700000000000003,
+    "q3": 61.6,
+    "max": 94.5,
+    "withinBaselineMax": 43,
+    "started": "2026-12-16T13:13:01.101Z",
+    "ended": "2026-12-16T13:34:59.484Z",
+    "comparable": false
+  },
+  "official": {
+    "samples": 72,
+    "min": 15.6,
+    "median": 48.9,
+    "q3": 79.6,
+    "max": 100,
+    "withinBaselineMax": 24,
+    "started": "2026-12-16T13:41:12.676Z",
+    "ended": "2026-12-16T14:12:57.332Z",
+    "comparable": false
+  },
+  "fractionUnderOrEqualReferenceMaximum": 0.3333333333333333,
+  "status": "FAIL",
+  "deltaStatus": "N/A; noncomparable before/after delta because host-load criterion failed",
+  "limitations": "Host CPU includes browser, operating system and other processes. Three cold samples per principal route; supplemental single navigations have higher uncertainty. This is not a field CWV sample."
+}

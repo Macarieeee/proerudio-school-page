@@ -1,0 +1,963 @@
+[
+  {
+    "file": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-1/index.tsx",
+    "edits": [
+      {
+        "before": "British Camps 2015 ziua 1 – Galerie foto completă",
+        "after": "British Camps 2015 – Ziua 1 – Galerie foto completă",
+        "reason": "Diacritice, separator și majusculă în titlul galeriei."
+      },
+      {
+        "before": "Share this...",
+        "after": "Distribuie articolul",
+        "reason": "Localizarea etichetei de distribuire."
+      },
+      {
+        "before": "Dupa explozia de bucurie de la karaoke si dans",
+        "after": "După explozia de bucurie de la karaoke și dans",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "profesorii englezi si cu colegii de grupă",
+        "after": "profesorii englezi și cu colegii de grupă",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "Este prima zi in tabara de ",
+        "after": "Este prima zi în tabăra de ",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "engleza",
+        "after": "engleză",
+        "reason": "Ortografie, punctuație sau acord.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camp 2015   Fundata   Tabara Pro Erudio",
+        "after": "British Camp 2015 – Fundata – Tabăra Pro Erudio",
+        "reason": "Spațiere și diacritice în titlul materialului video."
+      }
+    ],
+    "flags": []
+  },
+  {
+    "file": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-2/index.tsx",
+    "edits": [
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 7 Ziua despărțirii. Toată lumea este tristă că tot începutul are și un sfarșit,",
+        "after": "Ziua despărțirii. Copiii și-au promis să păstreze legătura și să se revadă anul viitor.",
+        "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 6 După cursurile de dimineață am început pregătirile pentru petrecerea de bun-rămas. Am confecționat",
+        "after": "După cursurile de dimineață, copiii s-au pregătit pentru petrecerea de bun-rămas și au confecționat măști de carnaval.",
+        "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 5 Ziua a cincea a fost plină de evenimente: am jucat strategic, pe echipe,",
+        "after": "Copiii au jucat paintball pe echipe și au făcut brățările prieteniei și poduri din hârtie.",
+        "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 4 Începem ziua cu soare. Ne energizăm cu un joc muzical, apoi mergem la",
+        "after": "Începem ziua cu soare și un joc muzical, apoi mergem la cursurile de engleză în aer liber.",
+        "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 2",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 2",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": " – Jurnal de tabara – Ziua 2",
+        "after": " – Jurnal de tabără – Ziua 2",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "British Camps 2015 ziua 2 – Galerie foto completa",
+        "after": "British Camps 2015 – Ziua 2 – Galerie foto completă",
+        "reason": "Diacritice, separator și majusculă în titlul galeriei."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 7",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 7",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 6",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 6",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 5",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 5",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 4",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 4",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 3",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 3",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "Share this...",
+        "after": "Distribuie articolul",
+        "reason": "Localizarea etichetei de distribuire."
+      },
+      {
+        "before": "Linkedin",
+        "after": "LinkedIn",
+        "reason": "Capitalizarea mărcii în eticheta vizibilă."
+      },
+      {
+        "before": "de dimineata (norocosii chiar in aer liber) si mergem la piscina. Bucurie maxima",
+        "after": "de dimineață (norocoșii chiar în aer liber) și mergem la piscină. Bucurie maximă",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "reluam activitatile",
+        "after": "reluăm activitățile",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "au cules flori si",
+        "after": "au cules flori și",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "sau in grupe, fiecare dupa cum a dorit. Altii au facut desene inspirate din natura",
+        "after": "sau în grupe, fiecare după cum a dorit. Alții au făcut desene inspirate din natură",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "Urmeaza activitatile la alegere: “conders”",
+        "after": "Urmează activitățile la alegere: „conders”",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": ") pe iarba, tras cu arbaleta sau campionat de fotbal. Dupa cina, noii recruti",
+        "after": ") pe iarbă, tras cu arbaleta sau campionat de fotbal. După cină, noii recruți",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "Au facut fata tuturor provocarilor.",
+        "after": "Au făcut față tuturor provocărilor.",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "Felicitari! Bine ați venit în tabără!",
+        "after": "Felicitări! Bine ați venit în tabără!",
+        "reason": "Ortografie, punctuație sau acord."
+      }
+    ],
+    "flags": [
+      "Denumirea activității „conders” apare așa în arhivă. Confirmați denumirea înainte de o eventuală corectare.",
+      "Linkul „profesorii englezi” trimite la cursul TOEFL. Relația contextuală cere confirmare, destinația a fost păstrată."
+    ]
+  },
+  {
+    "file": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-3/index.tsx",
+    "edits": [
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 7 Ziua despărțirii. Toată lumea este tristă că tot începutul are și un sfarșit,",
+        "after": "Ziua despărțirii. Copiii și-au promis să păstreze legătura și să se revadă anul viitor.",
+        "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 6 După cursurile de dimineață am început pregătirile pentru petrecerea de bun-rămas. Am confecționat",
+        "after": "După cursurile de dimineață, copiii s-au pregătit pentru petrecerea de bun-rămas și au confecționat măști de carnaval.",
+        "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 5 Ziua a cincea a fost plină de evenimente: am jucat strategic, pe echipe,",
+        "after": "Copiii au jucat paintball pe echipe și au făcut brățările prieteniei și poduri din hârtie.",
+        "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 4 Începem ziua cu soare. Ne energizăm cu un joc muzical, apoi mergem la",
+        "after": "Începem ziua cu soare și un joc muzical, apoi mergem la cursurile de engleză în aer liber.",
+        "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 2 Incepem o zi minunata de vara dupa toamna de ieri. Facem cursurile de",
+        "after": "După cursurile de dimineață, copiii au mers la piscină. La atelierul de colaj au creat opere de artă din flori culese de ei.",
+        "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 3",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 3",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "British Camps 2015 ziua 3 – Galerie foto completa",
+        "after": "British Camps 2015 – Ziua 3 – Galerie foto completă",
+        "reason": "Diacritice, separator și majusculă în titlul galeriei."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 7",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 7",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 6",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 6",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 5",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 5",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 4",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 4",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 2",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 2",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "Share this...",
+        "after": "Distribuie articolul",
+        "reason": "Localizarea etichetei de distribuire."
+      },
+      {
+        "before": "Linkedin",
+        "after": "LinkedIn",
+        "reason": "Capitalizarea mărcii în eticheta vizibilă."
+      },
+      {
+        "before": " – Jurnal de tabără – Ziua",
+        "after": " – Jurnal de tabără – Ziua ",
+        "reason": "Spațiu literal înainte de numărul separat în JSX."
+      },
+      {
+        "before": "știm ca dupa cursurile de dimineata și prânz",
+        "after": "știm că după cursurile de dimineață și după prânz",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "Tobogane de apa, jacuzzi, piscine mici si mari, bulbuci fara numar, dar si piscina olimpica",
+        "after": "Tobogane de apă, jacuzzi, piscine mici și mari, bulbuci fără număr, dar și piscină olimpică",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "pofticiosi se delecteaza cu mancare italieneasca si inghetata. La intoarcere ne asteapta cina si",
+        "after": "pofticioși se delectează cu mâncare italienească și înghețată. La întoarcere ne așteaptă cina și",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "Din pacate astazi suntem prea obositi sa mai participam la dans. Se da stingerea mai devreme decat de obicei.",
+        "after": "Din păcate, astăzi suntem prea obosiți să mai participăm la dans. Se dă stingerea mai devreme decât de obicei.",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "Asa se incheie cea de-a treia zi in tabara de ",
+        "after": "Așa se încheie cea de-a treia zi în tabăra de ",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "engleza",
+        "after": "engleză",
+        "reason": "Ortografie, punctuație sau acord.",
+        "match": "literal"
+      }
+    ],
+    "flags": [
+      "„La ora 11.00 toată lumea e în pat” este în contextul stingerii. Ora exactă trebuie confruntată cu originalul înainte de schimbare.",
+      "Linkul „engleză” trimite la un curs IELTS. Relația contextuală cere confirmare, destinația a fost păstrată."
+    ]
+  },
+  {
+    "file": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-4/index.tsx",
+    "edits": [
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 7 Ziua despărțirii. Toată lumea este tristă că tot începutul are și un sfarșit,",
+        "after": "Ziua despărțirii. Copiii și-au promis să păstreze legătura și să se revadă anul viitor.",
+        "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 6 După cursurile de dimineață am început pregătirile pentru petrecerea de bun-rămas. Am confecționat",
+        "after": "După cursurile de dimineață, copiii s-au pregătit pentru petrecerea de bun-rămas și au confecționat măști de carnaval.",
+        "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 5 Ziua a cincea a fost plină de evenimente: am jucat strategic, pe echipe,",
+        "after": "Copiii au jucat paintball pe echipe și au făcut brățările prieteniei și poduri din hârtie.",
+        "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 2 Incepem o zi minunata de vara dupa toamna de ieri. Facem cursurile de",
+        "after": "După cursurile de dimineață, copiii au mers la piscină. La atelierul de colaj au creat opere de artă din flori culese de ei.",
+        "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 4",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 4",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": " – Jurnal de tabara – Ziua 4",
+        "after": " – Jurnal de tabără – Ziua 4",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "British Camps 2015 ziua 4 – Galerie foto completa",
+        "after": "British Camps 2015 – Ziua 4 – Galerie foto completă",
+        "reason": "Diacritice, separator și majusculă în titlul galeriei."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 7",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 7",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 6",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 6",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 5",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 5",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 3",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 3",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 2",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 2",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "Share this...",
+        "after": "Distribuie articolul",
+        "reason": "Localizarea etichetei de distribuire."
+      },
+      {
+        "before": "Linkedin",
+        "after": "LinkedIn",
+        "reason": "Capitalizarea mărcii în eticheta vizibilă."
+      },
+      {
+        "before": "pe terasă sau pe iarbă fiindcă vremea ne permite",
+        "after": "pe terasă sau pe iarbă, fiindcă vremea ne permite",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "Învățăm despre meserii, mijloace de transport sau la grupele mai mari chiar devenim antreprenori și încercăm să „vindem”",
+        "after": "Învățăm despre meserii și mijloace de transport, iar la grupele mai mari chiar devenim antreprenori și încercăm să „vindem”",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "După prânz vremea se strică",
+        "after": "După prânz, vremea se strică",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "Nu ne întristăm prea tare fiindcă",
+        "after": "Nu ne întristăm prea tare, fiindcă",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "tragem cu arcul și pistolul cu bile",
+        "after": "tragem cu arcul și cu pistolul cu bile",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "După cină urmează Photo Contest. Provocările haioase ne pun pe fugă J.",
+        "after": "După cină urmează Photo Contest. Provocările haioase ne pun pe fugă.",
+        "reason": "Eliminat caracterul parazit după propoziție."
+      }
+    ],
+    "flags": []
+  },
+  {
+    "file": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-5/index.tsx",
+    "edits": [
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 7 Ziua despărțirii. Toată lumea este tristă că tot începutul are și un sfarșit,",
+        "after": "Ziua despărțirii. Copiii și-au promis să păstreze legătura și să se revadă anul viitor.",
+        "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 6 După cursurile de dimineață am început pregătirile pentru petrecerea de bun-rămas. Am confecționat",
+        "after": "După cursurile de dimineață, copiii s-au pregătit pentru petrecerea de bun-rămas și au confecționat măști de carnaval.",
+        "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 4 Începem ziua cu soare. Ne energizăm cu un joc muzical, apoi mergem la",
+        "after": "Începem ziua cu soare și un joc muzical, apoi mergem la cursurile de engleză în aer liber.",
+        "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 2 Incepem o zi minunata de vara dupa toamna de ieri. Facem cursurile de",
+        "after": "După cursurile de dimineață, copiii au mers la piscină. La atelierul de colaj au creat opere de artă din flori culese de ei.",
+        "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 5",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 5",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": " – Jurnal de tabara – Ziua 5",
+        "after": " – Jurnal de tabără – Ziua 5",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "British Camps 2015 ziua 5 – Galerie foto completa",
+        "after": "British Camps 2015 – Ziua 5 – Galerie foto completă",
+        "reason": "Diacritice, separator și majusculă în titlul galeriei."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 7",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 7",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 6",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 6",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 4",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 4",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 3",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 3",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 2",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 2",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "Share this...",
+        "after": "Distribuie articolul",
+        "reason": "Localizarea etichetei de distribuire."
+      },
+      {
+        "before": "Linkedin",
+        "after": "LinkedIn",
+        "reason": "Capitalizarea mărcii în eticheta vizibilă."
+      },
+      {
+        "before": "despre atmosfera) unde",
+        "after": "despre atmosferă), unde",
+        "reason": "Ortografie, punctuație sau acord."
+      }
+    ],
+    "flags": [
+      "Activitatea „AVENTURA PARC” apare astfel, iar alte însemnări folosesc „Aventura Park”. Verificați numele oficial în sursa istorică înainte de uniformizare."
+    ]
+  },
+  {
+    "file": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-6/index.tsx",
+    "edits": [
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 7 Ziua despărțirii. Toată lumea este tristă că tot începutul are și un sfarșit,",
+        "after": "Ziua despărțirii. Copiii și-au promis să păstreze legătura și să se revadă anul viitor.",
+        "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 5 Ziua a cincea a fost plină de evenimente: am jucat strategic, pe echipe,",
+        "after": "Copiii au jucat paintball pe echipe și au făcut brățările prieteniei și poduri din hârtie.",
+        "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 4 Începem ziua cu soare. Ne energizăm cu un joc muzical, apoi mergem la",
+        "after": "Începem ziua cu soare și un joc muzical, apoi mergem la cursurile de engleză în aer liber.",
+        "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 2 Incepem o zi minunata de vara dupa toamna de ieri. Facem cursurile de",
+        "after": "După cursurile de dimineață, copiii au mers la piscină. La atelierul de colaj au creat opere de artă din flori culese de ei.",
+        "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 6",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 6",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": " – Jurnal de tabara – Ziua 6",
+        "after": " – Jurnal de tabără – Ziua 6",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "British Camps 2015 ziua 6 – Galerie foto completa",
+        "after": "British Camps 2015 – Ziua 6 – Galerie foto completă",
+        "reason": "Diacritice, separator și majusculă în titlul galeriei."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 7",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 7",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 5",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 5",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 4",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 4",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 3",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 3",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 2",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 2",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "Share this...",
+        "after": "Distribuie articolul",
+        "reason": "Localizarea etichetei de distribuire."
+      },
+      {
+        "before": "Linkedin",
+        "after": "LinkedIn",
+        "reason": "Capitalizarea mărcii în eticheta vizibilă."
+      },
+      {
+        "before": "Din păcate vremea ne-a jucat",
+        "after": "Din păcate, vremea ne-a jucat",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "după ce desigur ne-am pictat",
+        "after": "după ce, desigur, ne-am pictat",
+        "reason": "Ortografie, punctuație sau acord."
+      }
+    ],
+    "flags": []
+  },
+  {
+    "file": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-7/index.tsx",
+    "edits": [
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 6 După cursurile de dimineață am început pregătirile pentru petrecerea de bun-rămas. Am confecționat",
+        "after": "După cursurile de dimineață, copiii s-au pregătit pentru petrecerea de bun-rămas și au confecționat măști de carnaval.",
+        "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 5 Ziua a cincea a fost plină de evenimente: am jucat strategic, pe echipe,",
+        "after": "Copiii au jucat paintball pe echipe și au făcut brățările prieteniei și poduri din hârtie.",
+        "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 4 Începem ziua cu soare. Ne energizăm cu un joc muzical, apoi mergem la",
+        "after": "Începem ziua cu soare și un joc muzical, apoi mergem la cursurile de engleză în aer liber.",
+        "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 2 Incepem o zi minunata de vara dupa toamna de ieri. Facem cursurile de",
+        "after": "După cursurile de dimineață, copiii au mers la piscină. La atelierul de colaj au creat opere de artă din flori culese de ei.",
+        "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 7",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 7",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": " – Jurnal de tabara – Ziua 7",
+        "after": " – Jurnal de tabără – Ziua 7",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "British Camps 2015 ziua 7 – Galerie foto completa",
+        "after": "British Camps 2015 – Ziua 7 – Galerie foto completă",
+        "reason": "Diacritice, separator și majusculă în titlul galeriei."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 6",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 6",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 5",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 5",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 4",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 4",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 3",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 3",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabara – Ziua 2",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 2",
+        "reason": "Diacritice în titlul jurnalului."
+      },
+      {
+        "before": "Share this...",
+        "after": "Distribuie articolul",
+        "reason": "Localizarea etichetei de distribuire."
+      },
+      {
+        "before": "Linkedin",
+        "after": "LinkedIn",
+        "reason": "Capitalizarea mărcii în eticheta vizibilă."
+      },
+      {
+        "before": "orice început are și un sfârșit, sau o continuare",
+        "after": "orice început are și un sfârșit sau o continuare",
+        "reason": "Ortografie, punctuație sau acord."
+      }
+    ],
+    "flags": []
+  },
+  {
+    "file": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-1/index.tsx",
+    "edits": [
+      {
+        "before": "British-Camps-2016-Jurnal-de-tabara-Ziua-1",
+        "after": "British Camps 2016 – Jurnal de tabără – Ziua 1",
+        "reason": "Text alternativ lizibil după înlăturarea formei de nume de fișier."
+      },
+      {
+        "before": "British Camps 2016 ziua 1 – Galerie foto completă",
+        "after": "British Camps 2016 – Ziua 1 – Galerie foto completă",
+        "reason": "Diacritice, separator și majusculă în titlul galeriei."
+      },
+      {
+        "before": "Share this...",
+        "after": "Distribuie articolul",
+        "reason": "Localizarea etichetei de distribuire."
+      },
+      {
+        "before": "Linkedin",
+        "after": "LinkedIn",
+        "reason": "Capitalizarea mărcii în eticheta vizibilă."
+      },
+      {
+        "before": "– Jurnal de tabără – Ziua 1",
+        "after": " – Jurnal de tabără – Ziua 1",
+        "reason": "Spațiu între denumirea taberei și separatorul din titlul împărțit în JSX."
+      },
+      {
+        "before": "ușor somnoroși, dar evident nerăbdători",
+        "after": "ușor somnoroși, dar, evident, nerăbdători",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "pe canapelele Pub-ului",
+        "after": "pe canapelele pubului",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "sau un joc de cărți și cât ai zice pește filetat și afumat în fum de scoarță de copac au ajuns și ceilalți copii.",
+        "after": "sau un joc de cărți și, cât ai zice pește filetat și afumat în fum de scoarță de copac, au ajuns și ceilalți copii.",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "Cu burțile pline am urcat",
+        "after": "Cu burțile pline, am urcat",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "cu dans și cântec, baloane de săpun și lumini.",
+        "after": "cu dans și cântec, cu baloane de săpun și cu lumini.",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "Câteva minute mai târziu am fost repartizați",
+        "after": "Câteva minute mai târziu, am fost repartizați",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "La 23.00 muzica a încetat",
+        "after": "La 23.00, muzica a încetat",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "Noapte bună.",
+        "after": "Noapte bună!",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "british camp 2016   ziua 1",
+        "after": "British Camp 2016 – Ziua 1",
+        "reason": "Majuscule și separator în titlul materialului video."
+      }
+    ],
+    "flags": [
+      "Titlurile cântecelor, inclusiv „Meneaito” și „Andri Popa”, sunt păstrate așa cum sunt redactate în sursă până la verificarea originalului.",
+      "Cardul pentru Ziua 4 din 2016 avea un fragment din corpul Zilei 3. Fișa păstrează o descriere neutră a intrării, până la recuperarea poveștii corecte."
+    ]
+  },
+  {
+    "file": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-2/index.tsx",
+    "edits": [
+      {
+        "before": "British-Camps-2016-Jurnal-de-tabara-Ziua-2",
+        "after": "British Camps 2016 – Jurnal de tabără – Ziua 2",
+        "reason": "Text alternativ lizibil după înlăturarea formei de nume de fișier."
+      },
+      {
+        "before": "Share this...",
+        "after": "Distribuie articolul",
+        "reason": "Localizarea etichetei de distribuire."
+      },
+      {
+        "before": "Linkedin",
+        "after": "LinkedIn",
+        "reason": "Capitalizarea mărcii în eticheta vizibilă."
+      },
+      {
+        "before": "– Jurnal de tabără – Ziua",
+        "after": " – Jurnal de tabără – Ziua ",
+        "reason": "Spații la ambele granițe ale titlului împărțit în JSX."
+      },
+      {
+        "before": "am fost matinali și până a venit ea, eram treji",
+        "after": "am fost matinali și, până a venit ea, eram treji",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "Cereale cu lapte, ouă fierte, șuncă presată, cașcaval și ardei verde pe lângă o cană de ceai fierbinte a fost tot ce am avut nevoie să ne umplem de energie",
+        "after": "Cerealele cu lapte, ouăle fierte, șunca presată, cașcavalul, ardeiul verde și o cană de ceai fierbinte ne-au dat energia necesară",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "În altă grupă, împărțiți în două echipe, am desenat pe o coală cât noi de mare corpul uman",
+        "after": "Într-o altă grupă, împărțiți în două echipe, am desenat corpul uman pe o coală cât noi de mare",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "Apoi trainerul ne-a transpus",
+        "after": "Apoi, trainerul ne-a transpus",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "Am jucat jocul Blind Guess în care",
+        "after": "Am jucat Blind Guess, în care",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "mult-iubiții cartofi prăjiți",
+        "after": "mult iubiții cartofi prăjiți",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "în Jacuzzi. A fost scurt, dar super distractiv.",
+        "after": "în jacuzzi. A fost scurt, dar foarte distractiv.",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "am încercat și zumba unde",
+        "after": "am încercat și zumba, unde",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "Am mâncat cu poftă după atâta acțiune și în pregătire pentru activitatea de seară: BOOTCAMP.",
+        "after": "Am mâncat cu poftă după atâta acțiune, înainte de activitatea de seară: BOOTCAMP.",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "am alergat, am boxat și cel mai important, ne-am distrat",
+        "after": "am alergat, am boxat și, cel mai important, ne-am distrat",
+        "reason": "Ortografie, punctuație sau acord."
+      }
+    ],
+    "flags": [
+      "Cardul pentru Ziua 4 din 2016 avea un fragment din corpul Zilei 3. Fișa păstrează o descriere neutră a intrării, până la recuperarea poveștii corecte."
+    ]
+  },
+  {
+    "file": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-3/index.tsx",
+    "edits": [
+      {
+        "before": "British-Camps-2016-Jurnal-de-tabara-Ziua-3",
+        "after": "British Camps 2016 – Jurnal de tabără – Ziua 3",
+        "reason": "Text alternativ lizibil după înlăturarea formei de nume de fișier."
+      },
+      {
+        "before": "Share this...",
+        "after": "Distribuie articolul",
+        "reason": "Localizarea etichetei de distribuire."
+      },
+      {
+        "before": "Linkedin",
+        "after": "LinkedIn",
+        "reason": "Capitalizarea mărcii în eticheta vizibilă."
+      },
+      {
+        "before": "– Jurnal de tabără – Ziua",
+        "after": " – Jurnal de tabără – Ziua ",
+        "reason": "Spații la ambele granițe ale titlului împărțit în JSX."
+      },
+      {
+        "before": "la orele 23.00, la 8 și jumătate am ajuns semiadormiți la micul dejun. Cu vreo… 3, 4 excepții …..",
+        "after": "la ora 23.00, la 8 și jumătate am ajuns semiadormiți la micul dejun. Cu vreo 3 sau 4 excepții…",
+        "reason": "Acordul orei și eliminarea codului tipografic neafișabil, păstrând cantitățile."
+      },
+      {
+        "before": "Apoi ne-am împărțit în grupe și alături de trainerii noștri am început",
+        "after": "Apoi ne-am împărțit în grupe și, alături de trainerii noștri, am început",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "și-au imaginat o țară nouă, alții au inventat un animal",
+        "after": "și-au imaginat o țară nouă, iar alții au inventat un animal",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "un super-erou",
+        "after": "un supererou",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "o superputere pe care ar vrea ei să o dețină",
+        "after": "o superputere pe care și-ar dori să o aibă",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "Ni s-a făcut instructajul și o demonstrație",
+        "after": "Am primit instrucțiuni și am urmărit o demonstrație",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "am mers pe un cablu echilibrându-ne",
+        "after": "am mers pe un cablu, echilibrându-ne",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "O mare parte din noi am dat năvală să jucăm Capturează steagul și până la urmă s-a transformat într-un joc de Rațele și vânătorii.",
+        "after": "Mulți dintre noi am dat năvală să jucăm „Capturează steagul”, care până la urmă s-a transformat într-un joc de „Rațele și vânătorii”.",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "am zdrăngănit o chitară, tobe și o pianină, unii dintre noi au reușit",
+        "after": "am zdrăngănit o chitară, tobe și o pianină. Unii dintre noi au reușit",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "La hochei am fost mai mult fete",
+        "after": "La hochei am fost mai ales fete",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "Sătui și energizati",
+        "after": "Sătui și energizați",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "o listă cu elemente pe care trebuie să le surprindem în poze fiind nevoiți să alergăm",
+        "after": "o listă cu elemente pe care trebuia să le surprindem în poze, așa că am alergat",
+        "reason": "Ortografie, punctuație sau acord."
+      }
+    ],
+    "flags": [
+      "„Până la 12.00, când s-a dat stingerea” pare să descrie miezul nopții. Ora rămâne cea din sursă până la confirmare.",
+      "Cardul pentru Ziua 4 din 2016 avea un fragment din corpul Zilei 3. Fișa păstrează o descriere neutră a intrării, până la recuperarea poveștii corecte."
+    ]
+  },
+  {
+    "file": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-4/index.tsx",
+    "edits": [
+      {
+        "before": "Share this...",
+        "after": "Distribuie articolul",
+        "reason": "Localizarea etichetei de distribuire."
+      },
+      {
+        "before": "Linkedin",
+        "after": "LinkedIn",
+        "reason": "Capitalizarea mărcii în eticheta vizibilă."
+      },
+      {
+        "before": "– Jurnal de tabără – Ziua",
+        "after": " – Jurnal de tabără – Ziua ",
+        "reason": "Spații la ambele granițe ale titlului împărțit în JSX."
+      },
+      {
+        "before": "la orele 23.00, la 8 și jumătate am ajuns semiadormiți la micul dejun. Cu vreo… 3, 4 excepții …..",
+        "after": "la ora 23.00, la 8 și jumătate am ajuns semiadormiți la micul dejun. Cu vreo 3 sau 4 excepții…",
+        "reason": "Acordul orei și eliminarea codului tipografic neafișabil, păstrând cantitățile."
+      },
+      {
+        "before": "Apoi ne-am împărțit în grupe și alături de trainerii noștri am început",
+        "after": "Apoi ne-am împărțit în grupe și, alături de trainerii noștri, am început",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "și-au imaginat o țară nouă, alții au inventat un animal",
+        "after": "și-au imaginat o țară nouă, iar alții au inventat un animal",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "un super-erou",
+        "after": "un supererou",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "o superputere pe care ar vrea ei să o dețină",
+        "after": "o superputere pe care și-ar dori să o aibă",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "Ni s-a făcut instructajul și o demonstrație",
+        "after": "Am primit instrucțiuni și am urmărit o demonstrație",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "am mers pe un cablu echilibrându-ne",
+        "after": "am mers pe un cablu, echilibrându-ne",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "O mare parte din noi am dat năvală să jucăm Capturează steagul și până la urmă s-a transformat într-un joc de Rațele și vânătorii.",
+        "after": "Mulți dintre noi am dat năvală să jucăm „Capturează steagul”, care până la urmă s-a transformat într-un joc de „Rațele și vânătorii”.",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "am zdrăngănit o chitară, tobe și o pianină, unii dintre noi au reușit",
+        "after": "am zdrăngănit o chitară, tobe și o pianină. Unii dintre noi au reușit",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "La hochei am fost mai mult fete",
+        "after": "La hochei am fost mai ales fete",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "Sătui și energizati",
+        "after": "Sătui și energizați",
+        "reason": "Ortografie, punctuație sau acord."
+      },
+      {
+        "before": "o listă cu elemente pe care trebuie să le surprindem în poze fiind nevoiți să alergăm",
+        "after": "o listă cu elemente pe care trebuia să le surprindem în poze, așa că am alergat",
+        "reason": "Ortografie, punctuație sau acord."
+      }
+    ],
+    "flags": [
+      "Corpul Zilei 4 este identic cu cel al Zilei 3 și declară explicit „ziua a treia”. Textul real pentru Ziua 4 necesită o sursă verificată. Nu schimbați doar numărul zilei în corp."
+    ]
+  }
+]

@@ -1,3 +1,6 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { ArticleIntroduction } from '@/components/ContentPresentation';
+import { Languages as ContentLanguagesIcon } from 'lucide-react';
 import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 
@@ -5,7 +8,7 @@ import ContentPageLayout from '@/components/ContentPageLayout';
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani.jpg"} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={"/media/5ff7ba40d0dbd3049ae1.jpg"} srcSet={`${import.meta.env.BASE_URL}media/8475d9bf2f66a823d811.webp 640w, ${import.meta.env.BASE_URL}media/5ff7ba40d0dbd3049ae1.jpg 1200w`} sizes="100vw" alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -23,18 +26,18 @@ export default function Page() {
           {"Pro Erudio · School of English"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          {"Cursuri de limba engleza pentru copii de 4 - 11 ani"}
+          {"Cursuri de limba engleză pentru copii de 4–11 ani"}
         </h1>
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-blue">
       <section className={"mobile-page-intro"} aria-label={"Cursuri de limba engleza pentru copii de 4 - 11 ani"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani.jpg"} alt={"Cursuri de limba engleza pentru copii de 4 - 11 ani"} decoding={"async"} />
+        <img loading="lazy" src={"/media/5ff7ba40d0dbd3049ae1.jpg"} alt={"Cursuri de limba engleza pentru copii de 4 - 11 ani"} decoding={"async"} />
         <h1>
-          {"Cursuri de limba engleza pentru copii de 4 - 11 ani"}
+          {"Cursuri de limba engleză pentru copii de 4–11 ani"}
         </h1>
-      </section>
+      </section><ArticleIntroduction title={"Cursuri de limba engleza pentru copii de 4 - 11 ani"} label={"Cursuri Pro Erudio"} icon={ContentLanguagesIcon}><p>{"Descoperă cursurile de limba engleză pentru copii de 4–11 ani și alege programul potrivit vârstei și etapei de învățare a copilului."}</p></ArticleIntroduction>
       <div>
         <div itemProp={"mainContentOfPage"}>
           <div data-id={"160"}></div>
@@ -49,7 +52,8 @@ export default function Page() {
                           <div>
                             <div className={"related-content-grid"}>
                               <a href={"/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-for-english/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-for-english/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-for-english/")} />
                                   <h3>
                                     {"Curs de limba engleza – "}<strong>{"JOIN US FOR ENGLISH"}</strong>
                                   </h3>
@@ -58,9 +62,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"4 - 11 ani"}
                                   </span>
-                                  <p>
-                                    {"Această propunere de curs vine în continuarea cursului de limba engleză "}<strong>{"Join Us in Englishland"}</strong>{" și urmărește, pe langa obiectivele enumerate anterior, și dezvoltarea unor abilități mai complexe"}
-                                  </p>
+                                  <p>{"Descoperă cursul care continuă programul Englishland și îi ajută pe copii să își dezvolte comunicarea, citirea și scrierea în engleză."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -70,7 +72,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/")} />
                                   <h3>
                                     {"Curs de limba engleza – "}<strong>{"JOIN US IN ENGLISHLAND"}</strong>
                                   </h3>
@@ -79,9 +82,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"4 - 11 ani"}
                                   </span>
-                                  <p>
-                                    {"Cursul de limba engleză "}<strong>{"JOIN US IN ENGLISHLAND"}</strong>{" se adreseaza copiilor de 4 - 7 ani. Acest curs urmărește să trezească interesul și plăcerea copiilor pentru învățarea limbii engleze și pune accent pe întelegerea mesajului audiat și dezvoltarea abilităților de comunicare verbală."}
-                                  </p>
+                                  <p>{"Un curs introductiv în care copiii descoperă limba engleză prin joc, povești și activități creative."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -104,7 +105,7 @@ export default function Page() {
                               <div>
                                 <div className={"course-share"}>
                                   <span>
-                                    {"Share this..."}
+                                    {"Distribuie"}
                                   </span>
                                   <br />
                                   <ul className={"course-share-links"}>
@@ -179,8 +180,8 @@ export default function Page() {
                                             </g>
                                           </svg>
                                         </span>
-                                        <div title={"Linkedin"}>
-                                          {"Linkedin"}
+                                        <div title={"LinkedIn"}>
+                                          {"LinkedIn"}
                                         </div>
                                       </a>
                                     </li>

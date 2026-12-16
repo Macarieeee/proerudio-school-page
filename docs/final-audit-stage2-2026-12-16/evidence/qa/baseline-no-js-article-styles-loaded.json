@@ -1,0 +1,55 @@
+{
+  "mode": "no-js",
+  "origin": "http://127.0.0.1:4173/",
+  "checked": 2,
+  "passed": 2,
+  "failed": 0,
+  "headingAudit": {
+    "status": "PASS",
+    "levelJumps": 0,
+    "emptyHeadings": 0
+  },
+  "artifact": {
+    "before": "33d1cacc6657f8973fb45503fa4d5c73871d159bdce96b676b277c1ae6ce52ac",
+    "after": "33d1cacc6657f8973fb45503fa4d5c73871d159bdce96b676b277c1ae6ce52ac",
+    "status": "PASS"
+  },
+  "results": [
+    {
+      "route": "/articole-pro-erudio/",
+      "folder": "articole-pro-erudio",
+      "width": 390,
+      "javaScriptEnabled": false,
+      "status": "PASS",
+      "localRequests": 18,
+      "visibleH1": 1,
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "headingJumps": [],
+      "emptyHeadings": [],
+      "contentLength": 1366,
+      "lang": "ro",
+      "failedImages": [],
+      "attemptedExternal": [],
+      "findings": []
+    },
+    {
+      "route": "/articole-pro-erudio/",
+      "folder": "articole-pro-erudio",
+      "width": 1440,
+      "javaScriptEnabled": false,
+      "status": "PASS",
+      "localRequests": 17,
+      "visibleH1": 1,
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "headingJumps": [],
+      "emptyHeadings": [],
+      "contentLength": 1366,
+      "lang": "ro",
+      "failedImages": [],
+      "attemptedExternal": [],
+      "findings": []
+    }
+  ]
+}

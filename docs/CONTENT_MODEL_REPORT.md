@@ -1,0 +1,9 @@
+# A18 — Modelul editorial și ofertele de curs
+
+Paginile React declară explicit introducerile, titlurile cu pictograme și ofertele. `ArticleIntroduction` primește titlul, eticheta opțională, pictograma și textul. `ContentHeading` primește nivelul și pictograma. `CourseDetailsCard` primește secțiuni distincte pentru titlu, fotografie, tarif, detalii și înscriere, iar `CourseComparison` primește oferte și rânduri tipizate. Prețurile standard folosesc tipul comun `CoursePrice`. Prețurile Playday păstrează prezentarea cu două categorii.
+
+`scripts/migrate-content-model.cjs` a aplicat o singură dată regulile de migrare pe sintaxa TSX. A generat 43 de carduri independente, 19 comparații cu 40 de oferte, 127 de introduceri și 829 de titluri în 161 de fișiere. Verifică sintaxa și detectează suprapunerea modificărilor înainte de orice scriere. Rularea imediat după migrare a raportat zero modificări. Regulile de alegere a pictogramelor folosite la import se află în `scripts/content-model-icon-rules.cjs`.
+
+Verificarea comparativă se rulează prin `node scripts/migrate-content-model.cjs --verify-rendered <baselineDist> [dist]`. Pe buildul integrat cu 166 de pagini a comparat titlurile, tarifele, detaliile și condițiile pentru 84 de oferte. Singura diferență a fost cea aprobată pentru Head for Key/Preliminary, unde intervalul de vârstă a trecut de la 12–18 ani la 12–14 ani.
+
+Testele de structură pe același build au confirmat 44 de carduri individuale, 40 de oferte în 19 comparații și 817 pictograme de secțiune pe 161 de pagini. În Chromium la 390 × 844, `ArrowRight` a mutat focalizarea și selecția din comparația Editors’ Club de la „O ședință” la „5 ședințe”, unde panoul a afișat 400 lei. ESLint a trecut pentru cele patru componente modificate. Verificarea TypeScript a versiunii finale intră în verificarea integrată a proiectului.

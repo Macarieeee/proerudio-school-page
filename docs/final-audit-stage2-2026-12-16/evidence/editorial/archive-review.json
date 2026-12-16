@@ -1,0 +1,2971 @@
+{
+  "scope": "Verificare editorială manuală, read-only, a arhivelor inactive. Indicii blocurilor sunt numerotați de la 1 și trimit la root-archive.json.",
+  "method": "Am citit toate blocurile unice, în ordinea modulelor. Blocurile identice au fost deduplicate numai pentru lectură. Exemplele sunt ancorate prin potrivire exactă în blocul original. Propunerile nu includ modificări de date, tarife, identități sau rezultate. Identificatorii de fișiere au fost păstrați.",
+  "modules": 41,
+  "blocks": 2153,
+  "uniqueBlocks": 951,
+  "confirmedCorrectionExamples": 341,
+  "entries": [
+    {
+      "module": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-1/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 34,
+      "distinctBlocksFirstReadHere": 34,
+      "confirmedCorrections": [
+        {
+          "before": "Dupa o calatorie de 4 ore cu microbuzul, am ajuns la destinatie",
+          "after": "După o călătorie de 4 ore cu microbuzul, am ajuns la destinație",
+          "blockIndices": [
+            7
+          ]
+        },
+        {
+          "before": "in ciuda vremii mohorate",
+          "after": "în ciuda vremii mohorâte",
+          "blockIndices": [
+            9
+          ]
+        },
+        {
+          "before": "ploaie mocaneasca de sfarsit",
+          "after": "ploaie mocănească de sfârșit",
+          "blockIndices": [
+            9
+          ]
+        },
+        {
+          "before": "atmosfera calduta si cina copioasa ne-au reincarcat",
+          "after": "atmosfera călduță și cina copioasă ne-au reîncărcat",
+          "blockIndices": [
+            9
+          ]
+        },
+        {
+          "before": "am facut cunostinta",
+          "after": "am făcut cunoștință",
+          "blockIndices": [
+            9
+          ]
+        },
+        {
+          "before": "colegii de grupa",
+          "after": "colegii de grupă",
+          "blockIndices": [
+            9
+          ]
+        },
+        {
+          "before": "Galerie foto completa",
+          "after": "Galerie foto completă",
+          "blockIndices": [
+            12
+          ]
+        },
+        {
+          "before": "Jurnal de tabara",
+          "after": "Jurnal de tabără",
+          "blockIndices": [
+            20,
+            22,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            33,
+            34
+          ]
+        },
+        {
+          "before": "un sfarșit",
+          "after": "un sfârșit",
+          "blockIndices": [
+            22
+          ]
+        },
+        {
+          "before": "Linkedin",
+          "after": "LinkedIn",
+          "blockIndices": [
+            18
+          ]
+        }
+      ],
+      "factualOrSourceFlags": []
+    },
+    {
+      "module": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-2/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 35,
+      "distinctBlocksFirstReadHere": 9,
+      "confirmedCorrections": [
+        {
+          "before": "Incepem o zi minunata de vara dupa toamna de ieri",
+          "after": "Începem o zi minunată de vară după toamna de ieri",
+          "blockIndices": [
+            7
+          ]
+        },
+        {
+          "before": "toti iubitorii de balaceala",
+          "after": "toți iubitorii de bălăceală",
+          "blockIndices": [
+            7
+          ]
+        },
+        {
+          "before": "copiii nostri a fost colaj de natura",
+          "after": "copiii noștri a fost colajul de natură",
+          "blockIndices": [
+            9
+          ]
+        },
+        {
+          "before": "adevarate opere de arta pe hartie",
+          "after": "adevărate opere de artă pe hârtie",
+          "blockIndices": [
+            9
+          ]
+        },
+        {
+          "before": "Bine ati venit in tabara",
+          "after": "Bine ați venit în tabără",
+          "blockIndices": [
+            12
+          ]
+        }
+      ],
+      "factualOrSourceFlags": [
+        {
+          "status": "BLOCKED",
+          "detail": "„conders” este redat ca nume de joc în textul istoric. În alt jurnal din serie apare „rounders”. Denumirea exactă a jocului din această zi trebuie confirmată."
+        }
+      ]
+    },
+    {
+      "module": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-3/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 35,
+      "distinctBlocksFirstReadHere": 7,
+      "confirmedCorrections": [
+        {
+          "before": "Dimineata ploua din nou",
+          "after": "Dimineața plouă din nou",
+          "blockIndices": [
+            8
+          ]
+        },
+        {
+          "before": "nu ne deranjeaza fiindca stim",
+          "after": "nu ne deranjează, fiindcă știm",
+          "blockIndices": [
+            8
+          ]
+        },
+        {
+          "before": "si pranz urmeaza",
+          "after": "și prânz urmează",
+          "blockIndices": [
+            8
+          ]
+        },
+        {
+          "before": "Brasov",
+          "after": "Brașov",
+          "blockIndices": [
+            9
+          ]
+        },
+        {
+          "before": "Distractie maxima",
+          "after": "Distracție maximă",
+          "blockIndices": [
+            10
+          ]
+        },
+        {
+          "before": "cei mai experimentati inotatori",
+          "after": "cei mai experimentați înotători",
+          "blockIndices": [
+            10
+          ]
+        },
+        {
+          "before": "toata luma e in pat",
+          "after": "toată lumea e în pat",
+          "blockIndices": [
+            10
+          ]
+        },
+        {
+          "before": "Somn usor",
+          "after": "Somn ușor",
+          "blockIndices": [
+            12
+          ]
+        }
+      ],
+      "factualOrSourceFlags": []
+    },
+    {
+      "module": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-4/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 33,
+      "distinctBlocksFirstReadHere": 6,
+      "confirmedCorrections": [
+        {
+          "before": "Învătăm",
+          "after": "Învățăm",
+          "blockIndices": [
+            7
+          ]
+        },
+        {
+          "before": "încercam sa “vindem “",
+          "after": "încercăm să „vindem”",
+          "blockIndices": [
+            7
+          ]
+        },
+        {
+          "before": "După pranz",
+          "after": "După prânz",
+          "blockIndices": [
+            8
+          ]
+        },
+        {
+          "before": "Imediat ce vreme ne dă voie",
+          "after": "Imediat ce vremea ne dă voie",
+          "blockIndices": [
+            8
+          ]
+        },
+        {
+          "before": "un profesor roman strambandu-se",
+          "after": "un profesor român strâmbându-se",
+          "blockIndices": [
+            12
+          ]
+        },
+        {
+          "before": "făcand roaba",
+          "after": "făcând roaba",
+          "blockIndices": [
+            12
+          ]
+        }
+      ],
+      "factualOrSourceFlags": []
+    },
+    {
+      "module": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-5/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 30,
+      "distinctBlocksFirstReadHere": 3,
+      "confirmedCorrections": [
+        {
+          "before": "PAINT BALL",
+          "after": "paintball",
+          "blockIndices": [
+            7
+          ]
+        },
+        {
+          "before": "am facut brățările prietenie",
+          "after": "am făcut brățările prieteniei",
+          "blockIndices": [
+            7
+          ]
+        },
+        {
+          "before": "poduri din hartie",
+          "after": "poduri din hârtie",
+          "blockIndices": [
+            7
+          ]
+        },
+        {
+          "before": "videoclip-ul",
+          "after": "videoclipul",
+          "blockIndices": [
+            7
+          ]
+        },
+        {
+          "before": "pentru a-ti face",
+          "after": "pentru a-ți face",
+          "blockIndices": [
+            7
+          ]
+        },
+        {
+          "before": "au cantat, dansat și desenat",
+          "after": "au cântat, au dansat și au desenat",
+          "blockIndices": [
+            7
+          ]
+        }
+      ],
+      "factualOrSourceFlags": []
+    },
+    {
+      "module": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-6/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 32,
+      "distinctBlocksFirstReadHere": 5,
+      "confirmedCorrections": [
+        {
+          "before": "hockey sau crocket pe iarbă",
+          "after": "hochei sau croquet pe iarbă",
+          "blockIndices": [
+            8
+          ]
+        },
+        {
+          "before": "mult-asteptată",
+          "after": "mult așteptată",
+          "blockIndices": [
+            8
+          ]
+        },
+        {
+          "before": "să te plangi",
+          "after": "să te plângi",
+          "blockIndices": [
+            11
+          ]
+        }
+      ],
+      "factualOrSourceFlags": []
+    },
+    {
+      "module": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-7/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 31,
+      "distinctBlocksFirstReadHere": 4,
+      "confirmedCorrections": [
+        {
+          "before": "tot începutul are și un sfarșit",
+          "after": "orice început are și un sfârșit",
+          "blockIndices": [
+            7
+          ]
+        },
+        {
+          "before": "au asteptat rabdatori sosirea autocarul",
+          "after": "au așteptat răbdători sosirea autocarului",
+          "blockIndices": [
+            7
+          ]
+        },
+        {
+          "before": "tabară dragă",
+          "after": "tabără dragă",
+          "blockIndices": [
+            8
+          ]
+        }
+      ],
+      "factualOrSourceFlags": []
+    },
+    {
+      "module": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-1/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 34,
+      "distinctBlocksFirstReadHere": 21,
+      "confirmedCorrections": [
+        {
+          "before": "gata de plecare ușor somnoroși",
+          "after": "gata de plecare, ușor somnoroși",
+          "blockIndices": [
+            7
+          ]
+        },
+        {
+          "before": "să-i salutăm și să primim",
+          "after": "să-i salutăm și să-i primim",
+          "blockIndices": [
+            9
+          ]
+        },
+        {
+          "before": "până nu ne-am zbenguim",
+          "after": "până nu ne-am zbenguit",
+          "blockIndices": [
+            10
+          ]
+        },
+        {
+          "before": "am ras",
+          "after": "am râs",
+          "blockIndices": [
+            10
+          ]
+        },
+        {
+          "before": "să va faceți",
+          "after": "să vă faceți",
+          "blockIndices": [
+            11
+          ]
+        },
+        {
+          "before": "va invităm",
+          "after": "vă invităm",
+          "blockIndices": [
+            11
+          ]
+        }
+      ],
+      "factualOrSourceFlags": [
+        {
+          "status": "BLOCKED",
+          "detail": "Formele numelor melodiilor sunt păstrate ca în jurnal. Nu am presupus o discografie corectă pentru «Meneaito»."
+        }
+      ]
+    },
+    {
+      "module": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-2/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 39,
+      "distinctBlocksFirstReadHere": 12,
+      "confirmedCorrections": [
+        {
+          "before": "a ne prezența",
+          "after": "a ne prezenta",
+          "blockIndices": [
+            9
+          ]
+        },
+        {
+          "before": "În altă grupa",
+          "after": "În altă grupă",
+          "blockIndices": [
+            10
+          ]
+        },
+        {
+          "before": "întinși pe hârtie )",
+          "after": "întinși pe hârtie)",
+          "blockIndices": [
+            10
+          ]
+        },
+        {
+          "before": "super-erou",
+          "after": "supererou",
+          "blockIndices": [
+            11
+          ]
+        },
+        {
+          "before": "în față hotelului",
+          "after": "în fața hotelului",
+          "blockIndices": [
+            12
+          ]
+        },
+        {
+          "before": "dorință de bălăceala",
+          "after": "dorință de bălăceală",
+          "blockIndices": [
+            12
+          ]
+        },
+        {
+          "before": "După amiază",
+          "after": "După-amiază",
+          "blockIndices": [
+            13
+          ]
+        },
+        {
+          "before": "am terminat brățară",
+          "after": "am terminat brățara",
+          "blockIndices": [
+            13
+          ]
+        },
+        {
+          "before": "ce vroiau băieții",
+          "after": "ce voiau băieții",
+          "blockIndices": [
+            13
+          ]
+        }
+      ],
+      "factualOrSourceFlags": []
+    },
+    {
+      "module": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-3/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 40,
+      "distinctBlocksFirstReadHere": 11,
+      "confirmedCorrections": [
+        {
+          "before": "semi-adormiți",
+          "after": "semiadormiți",
+          "blockIndices": [
+            8
+          ]
+        },
+        {
+          "before": "cremvurști",
+          "after": "crenvurști",
+          "blockIndices": [
+            8
+          ]
+        },
+        {
+          "before": "super-putere",
+          "after": "superputere",
+          "blockIndices": [
+            10
+          ]
+        },
+        {
+          "before": "în față clădirii",
+          "after": "în fața clădirii",
+          "blockIndices": [
+            12
+          ]
+        },
+        {
+          "before": "echilibrandu-ne",
+          "after": "echilibrându-ne",
+          "blockIndices": [
+            12
+          ]
+        },
+        {
+          "before": "hokey",
+          "after": "hochei",
+          "blockIndices": [
+            14
+          ]
+        },
+        {
+          "before": "feriți-va",
+          "after": "feriți-vă",
+          "blockIndices": [
+            14
+          ]
+        }
+      ],
+      "factualOrSourceFlags": [
+        {
+          "status": "BLOCKED",
+          "detail": "Orele 23.00, 8 și jumătate și 12.00 sunt păstrate. «12.00» apare ca oră de stingere în relatare; ora exactă nu este normalizată din presupunere."
+        }
+      ]
+    },
+    {
+      "module": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-4/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 40,
+      "distinctBlocksFirstReadHere": 3,
+      "confirmedCorrections": [
+        {
+          "before": "semi-adormiți",
+          "after": "semiadormiți",
+          "blockIndices": [
+            8
+          ]
+        },
+        {
+          "before": "cremvurști",
+          "after": "crenvurști",
+          "blockIndices": [
+            8
+          ]
+        },
+        {
+          "before": "super-putere",
+          "after": "superputere",
+          "blockIndices": [
+            10
+          ]
+        },
+        {
+          "before": "în față clădirii",
+          "after": "în fața clădirii",
+          "blockIndices": [
+            12
+          ]
+        },
+        {
+          "before": "echilibrandu-ne",
+          "after": "echilibrându-ne",
+          "blockIndices": [
+            12
+          ]
+        },
+        {
+          "before": "hokey",
+          "after": "hochei",
+          "blockIndices": [
+            14
+          ]
+        },
+        {
+          "before": "feriți-va",
+          "after": "feriți-vă",
+          "blockIndices": [
+            14
+          ]
+        }
+      ],
+      "factualOrSourceFlags": [
+        {
+          "status": "BLOCKED",
+          "detail": "Corpul narativ repetă Ziua 3, inclusiv «Bună dimineața, ziua a treia a taberei!», sub titlul Ziua 4. Nu se inventează relatarea corectă pentru Ziua 4."
+        }
+      ]
+    },
+    {
+      "module": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-5/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 40,
+      "distinctBlocksFirstReadHere": 11,
+      "confirmedCorrections": [
+        {
+          "before": "o a două porție",
+          "after": "o a doua porție",
+          "blockIndices": [
+            10
+          ]
+        },
+        {
+          "before": "o drona",
+          "after": "o dronă",
+          "blockIndices": [
+            11
+          ]
+        },
+        {
+          "before": "de după amiază",
+          "after": "de după-amiază",
+          "blockIndices": [
+            12
+          ]
+        },
+        {
+          "before": "formație de lupta",
+          "after": "formație de luptă",
+          "blockIndices": [
+            14
+          ]
+        },
+        {
+          "before": "acapella",
+          "after": "a cappella",
+          "blockIndices": [
+            15
+          ]
+        }
+      ],
+      "factualOrSourceFlags": []
+    },
+    {
+      "module": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-6/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 40,
+      "distinctBlocksFirstReadHere": 12,
+      "confirmedCorrections": [
+        {
+          "before": "experiența noastră în tabăra",
+          "after": "experiența noastră în tabără",
+          "blockIndices": [
+            9
+          ]
+        },
+        {
+          "before": "trainerii nostril",
+          "after": "trainerii noștri",
+          "blockIndices": [
+            9
+          ]
+        },
+        {
+          "before": "La masă de prânz",
+          "after": "La masa de prânz",
+          "blockIndices": [
+            10
+          ]
+        },
+        {
+          "before": "de după amiază",
+          "after": "de după-amiază",
+          "blockIndices": [
+            11
+          ]
+        },
+        {
+          "before": "să nu ne pictam",
+          "after": "să nu ne pictăm",
+          "blockIndices": [
+            13
+          ]
+        },
+        {
+          "before": "am stat de vorba",
+          "after": "am stat de vorbă",
+          "blockIndices": [
+            13
+          ]
+        },
+        {
+          "before": "badmington",
+          "after": "badminton",
+          "blockIndices": [
+            15
+          ]
+        },
+        {
+          "before": "focul de tabăra",
+          "after": "focul de tabără",
+          "blockIndices": [
+            16
+          ]
+        },
+        {
+          "before": "lumina și căldură focului",
+          "after": "lumina și căldura focului",
+          "blockIndices": [
+            16
+          ]
+        }
+      ],
+      "factualOrSourceFlags": [
+        {
+          "status": "BLOCKED",
+          "detail": "Marcajul de spațiu & și fragmentul «nbsp;centrului» sunt separate în export. Verifică sursa JSX înainte de repararea entității, fără a altera textul jurnalului."
+        }
+      ]
+    },
+    {
+      "module": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-7/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 38,
+      "distinctBlocksFirstReadHere": 8,
+      "confirmedCorrections": [
+        {
+          "before": "această săptămâna de tabăra",
+          "after": "această săptămână de tabără",
+          "blockIndices": [
+            8
+          ]
+        },
+        {
+          "before": "să stăm de vorba",
+          "after": "să stăm de vorbă",
+          "blockIndices": [
+            11
+          ]
+        },
+        {
+          "before": "pentru festivitate de închidere",
+          "after": "pentru festivitatea de închidere",
+          "blockIndices": [
+            12
+          ]
+        },
+        {
+          "before": "în afară centrului",
+          "after": "în afara centrului",
+          "blockIndices": [
+            12
+          ]
+        },
+        {
+          "before": "nasurile de gemuri",
+          "after": "nasurile de geamuri",
+          "blockIndices": [
+            14
+          ]
+        }
+      ],
+      "factualOrSourceFlags": [
+        {
+          "status": "BLOCKED",
+          "detail": "Marcajul «nbsp;care» poate fi o entitate HTML fragmentată în sursă. Verifică local JSX, fără schimbarea relatării."
+        }
+      ]
+    },
+    {
+      "module": "migration/camp-archive/jurnal-de-tabara-british-camps-2015-seria-1/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 24,
+      "distinctBlocksFirstReadHere": 7,
+      "confirmedCorrections": [
+        {
+          "before": "Jurnal de tabara",
+          "after": "Jurnal de tabără",
+          "blockIndices": [
+            3,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ]
+        }
+      ],
+      "factualOrSourceFlags": []
+    },
+    {
+      "module": "migration/camp-archive/jurnal-de-tabara-british-camps-2015-seria-2/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 24,
+      "distinctBlocksFirstReadHere": 16,
+      "confirmedCorrections": [
+        {
+          "before": "Jurnal de tabara",
+          "after": "Jurnal de tabără",
+          "blockIndices": [
+            3,
+            13
+          ]
+        },
+        {
+          "before": "Locatie :",
+          "after": "Locație:",
+          "blockIndices": [
+            9,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23
+          ]
+        },
+        {
+          "before": "Cheile Gradistei",
+          "after": "Cheile Grădiștei",
+          "blockIndices": [
+            13
+          ]
+        }
+      ],
+      "factualOrSourceFlags": [
+        {
+          "status": "BLOCKED",
+          "detail": "În cardul care deschide Ziua 7, rezumatul începe «Ziua 6» și reia apoi «Ziua 7». Se verifică textul zilei în jurnalul sursă, fără a corecta orbește toate titlurile."
+        }
+      ]
+    },
+    {
+      "module": "migration/camp-archive/jurnal-de-tabara-british-camps-2016/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 24,
+      "distinctBlocksFirstReadHere": 3,
+      "confirmedCorrections": [
+        {
+          "before": "Jurnal de tabara",
+          "after": "Jurnal de tabără",
+          "blockIndices": [
+            3
+          ]
+        }
+      ],
+      "factualOrSourceFlags": []
+    },
+    {
+      "module": "migration/camp-archive/jurnal-de-tabara-english-adventure-camp-2015-ziua-1/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 43,
+      "distinctBlocksFirstReadHere": 29,
+      "confirmedCorrections": [
+        {
+          "before": "Jurnal de tabara",
+          "after": "Jurnal de tabără",
+          "blockIndices": [
+            3,
+            29,
+            34,
+            36,
+            38,
+            40,
+            42
+          ]
+        },
+        {
+          "before": "activitate ce urmă",
+          "after": "activitate ce urma",
+          "blockIndices": [
+            11
+          ]
+        },
+        {
+          "before": "atmosfera de tabăra",
+          "after": "atmosfera de tabără",
+          "blockIndices": [
+            11
+          ]
+        },
+        {
+          "before": "Dintr-o echipa",
+          "after": "Dintr-o echipă",
+          "blockIndices": [
+            12
+          ]
+        },
+        {
+          "before": "o bandana",
+          "after": "o bandană",
+          "blockIndices": [
+            14
+          ]
+        },
+        {
+          "before": "sentimentul de apartenența",
+          "after": "sentimentul de apartenență",
+          "blockIndices": [
+            15
+          ]
+        },
+        {
+          "before": "numele, vârstă, zodia",
+          "after": "numele, vârsta, zodia",
+          "blockIndices": [
+            18
+          ]
+        },
+        {
+          "before": "jumătate de ora",
+          "after": "jumătate de oră",
+          "blockIndices": [
+            18
+          ]
+        },
+        {
+          "before": "nu vor mai există",
+          "after": "nu vor mai exista",
+          "blockIndices": [
+            18
+          ]
+        },
+        {
+          "before": "mutarea din echipa",
+          "after": "mutarea din echipă",
+          "blockIndices": [
+            18
+          ]
+        },
+        {
+          "before": "fiecare camera și împărțit",
+          "after": "fiecare cameră și au împărțit",
+          "blockIndices": [
+            19
+          ]
+        }
+      ],
+      "factualOrSourceFlags": [
+        {
+          "status": "BLOCKED",
+          "detail": "«vernal» este o culoare distinctă în enumerarea originală; formularea nu a fost înlocuită cu altă culoare fără confirmare."
+        }
+      ]
+    },
+    {
+      "module": "migration/camp-archive/jurnal-de-tabara-english-adventure-camp-2015-ziua-2/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 55,
+      "distinctBlocksFirstReadHere": 24,
+      "confirmedCorrections": [
+        {
+          "before": "25 August",
+          "after": "25 august",
+          "blockIndices": [
+            9
+          ]
+        },
+        {
+          "before": "în a două zi de tabăra",
+          "after": "în a doua zi de tabără",
+          "blockIndices": [
+            12
+          ]
+        },
+        {
+          "before": "în față hotelului",
+          "after": "în fața hotelului",
+          "blockIndices": [
+            13
+          ]
+        },
+        {
+          "before": "în față noastră",
+          "after": "în fața noastră",
+          "blockIndices": [
+            13
+          ]
+        },
+        {
+          "before": "A două, prezentată",
+          "after": "A doua, prezentată",
+          "blockIndices": [
+            14
+          ]
+        },
+        {
+          "before": "cea mai cuminte echipa",
+          "after": "cea mai cuminte echipă",
+          "blockIndices": [
+            16
+          ]
+        },
+        {
+          "before": "o pedeapsa",
+          "after": "o pedeapsă",
+          "blockIndices": [
+            16
+          ]
+        },
+        {
+          "before": "Disciplină este",
+          "after": "Disciplina este",
+          "blockIndices": [
+            16
+          ]
+        },
+        {
+          "before": "fiecare echipa să participe",
+          "after": "fiecare echipă să participe",
+          "blockIndices": [
+            21
+          ]
+        },
+        {
+          "before": "cuvânt cheie",
+          "after": "cuvânt-cheie",
+          "blockIndices": [
+            23
+          ]
+        },
+        {
+          "before": "până participa toți copii",
+          "after": "până participă toți copiii",
+          "blockIndices": [
+            23
+          ]
+        },
+        {
+          "before": "supă crema",
+          "after": "supă-cremă",
+          "blockIndices": [
+            25
+          ]
+        },
+        {
+          "before": "în ce grupa",
+          "after": "în ce grupă",
+          "blockIndices": [
+            27
+          ]
+        },
+        {
+          "before": "A urmat cină",
+          "after": "A urmat cina",
+          "blockIndices": [
+            28
+          ]
+        },
+        {
+          "before": "paște cu cașcaval și parmesan și o nectarine",
+          "after": "paste cu cașcaval și parmezan și o nectarină",
+          "blockIndices": [
+            28
+          ]
+        },
+        {
+          "before": "mult-așteptată discotecă",
+          "after": "mult așteptata discotecă",
+          "blockIndices": [
+            28
+          ]
+        }
+      ],
+      "factualOrSourceFlags": []
+    },
+    {
+      "module": "migration/camp-archive/jurnal-de-tabara-english-adventure-camp-2015-ziua-3/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 46,
+      "distinctBlocksFirstReadHere": 13,
+      "confirmedCorrections": [
+        {
+          "before": "mâncători de piciorușe și degetele",
+          "after": "mâncători de piciorușe și degețele",
+          "blockIndices": [
+            11
+          ]
+        },
+        {
+          "before": "din apă că să aibă",
+          "after": "din apă ca să aibă",
+          "blockIndices": [
+            11
+          ]
+        },
+        {
+          "before": "după atâta bălăceala",
+          "after": "după atâta bălăceală",
+          "blockIndices": [
+            11
+          ]
+        },
+        {
+          "before": "cei mai cuminți copiii pe drum înapoi",
+          "after": "cei mai cuminți copii pe drumul înapoi",
+          "blockIndices": [
+            11
+          ]
+        },
+        {
+          "before": "O grupa a învățat",
+          "after": "O grupă a învățat",
+          "blockIndices": [
+            14
+          ]
+        },
+        {
+          "before": "urmând că în celelalte zile",
+          "after": "urmând ca în celelalte zile",
+          "blockIndices": [
+            15
+          ]
+        },
+        {
+          "before": "jurnalul de tabăra",
+          "after": "jurnalul de tabără",
+          "blockIndices": [
+            15
+          ]
+        },
+        {
+          "before": "Altă grupa a discutat",
+          "after": "Altă grupă a discutat",
+          "blockIndices": [
+            16
+          ]
+        },
+        {
+          "before": "treceau bombă",
+          "after": "treceau bomba",
+          "blockIndices": [
+            15
+          ]
+        },
+        {
+          "before": "exploda bombă",
+          "after": "exploda bomba",
+          "blockIndices": [
+            15
+          ]
+        }
+      ],
+      "factualOrSourceFlags": []
+    },
+    {
+      "module": "migration/camp-archive/jurnal-de-tabara-english-adventure-camp-2015-ziua-4/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 48,
+      "distinctBlocksFirstReadHere": 16,
+      "confirmedCorrections": [
+        {
+          "before": "în dimineață zilei a patra de tabăra",
+          "after": "în dimineața zilei a patra de tabără",
+          "blockIndices": [
+            12
+          ]
+        },
+        {
+          "before": "inamicii noștrii",
+          "after": "inamicii noștri",
+          "blockIndices": [
+            17
+          ]
+        },
+        {
+          "before": "O echipa apăra",
+          "after": "O echipă apăra",
+          "blockIndices": [
+            19
+          ]
+        },
+        {
+          "before": "o echipa încerca",
+          "after": "o echipă încerca",
+          "blockIndices": [
+            19
+          ]
+        },
+        {
+          "before": "pentru a câștigă puncte",
+          "after": "pentru a câștiga puncte",
+          "blockIndices": [
+            19
+          ]
+        },
+        {
+          "before": "fiecare echipa a trecut",
+          "after": "fiecare echipă a trecut",
+          "blockIndices": [
+            20
+          ]
+        },
+        {
+          "before": "Fiecare masca",
+          "after": "Fiecare mască",
+          "blockIndices": [
+            23
+          ]
+        },
+        {
+          "before": "hohotele de ras",
+          "after": "hohotele de râs",
+          "blockIndices": [
+            23
+          ]
+        }
+      ],
+      "factualOrSourceFlags": []
+    },
+    {
+      "module": "migration/camp-archive/jurnal-de-tabara-english-adventure-camp-2015-ziua-5/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 47,
+      "distinctBlocksFirstReadHere": 15,
+      "confirmedCorrections": [
+        {
+          "before": "mult așteptată excursie",
+          "after": "mult așteptata excursie",
+          "blockIndices": [
+            14
+          ]
+        },
+        {
+          "before": "o haina mai groasă",
+          "after": "o haină mai groasă",
+          "blockIndices": [
+            14
+          ]
+        },
+        {
+          "before": "le vom vizită",
+          "after": "le vom vizita",
+          "blockIndices": [
+            14
+          ]
+        },
+        {
+          "before": "Siguranță este",
+          "after": "Siguranța este",
+          "blockIndices": [
+            14
+          ]
+        },
+        {
+          "before": "pe măsură răspunsurilor",
+          "after": "pe măsura răspunsurilor",
+          "blockIndices": [
+            17
+          ]
+        },
+        {
+          "before": "pentru că unul din ghizi să",
+          "after": "pentru ca unul dintre ghizi să",
+          "blockIndices": [
+            17
+          ]
+        },
+        {
+          "before": "precum și importantă ei",
+          "after": "precum și importanța ei",
+          "blockIndices": [
+            17
+          ]
+        },
+        {
+          "before": "în itineraiul nostru",
+          "after": "în itinerarul nostru",
+          "blockIndices": [
+            18
+          ]
+        },
+        {
+          "before": "eram deja flamanzi",
+          "after": "eram deja flămânzi",
+          "blockIndices": [
+            19
+          ]
+        },
+        {
+          "before": "o harta a Daciei",
+          "after": "o hartă a Daciei",
+          "blockIndices": [
+            20
+          ]
+        },
+        {
+          "before": "de mare importantă istorică",
+          "after": "de mare importanță istorică",
+          "blockIndices": [
+            20
+          ]
+        },
+        {
+          "before": "Stradă Sforii",
+          "after": "Strada Sforii",
+          "blockIndices": [
+            21
+          ]
+        },
+        {
+          "before": "Piață Sfatului",
+          "after": "Piața Sfatului",
+          "blockIndices": [
+            21
+          ]
+        },
+        {
+          "before": "a stă la coadă",
+          "after": "a sta la coadă",
+          "blockIndices": [
+            22
+          ]
+        },
+        {
+          "before": "rate și gâste sălbatice",
+          "after": "rațe și gâște sălbatice",
+          "blockIndices": [
+            22
+          ]
+        },
+        {
+          "before": "puteam câștigă puncte",
+          "after": "puteam câștiga puncte",
+          "blockIndices": [
+            23
+          ]
+        },
+        {
+          "before": "la deșert o prăjitură",
+          "after": "la desert o prăjitură",
+          "blockIndices": [
+            23
+          ]
+        },
+        {
+          "before": "Că activitate de seară",
+          "after": "Ca activitate de seară",
+          "blockIndices": [
+            23
+          ]
+        },
+        {
+          "before": "seară filmului",
+          "after": "seara filmului",
+          "blockIndices": [
+            23
+          ]
+        }
+      ],
+      "factualOrSourceFlags": [
+        {
+          "status": "BLOCKED",
+          "detail": "Referința la regele Ferdinand și numerotarea romană apar în relatarea istorică; necesită confirmare istorică, nu schimbare de nume sau dată din presupunere."
+        }
+      ]
+    },
+    {
+      "module": "migration/camp-archive/jurnal-de-tabara-english-adventure-camp-2015-ziua-6/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 44,
+      "distinctBlocksFirstReadHere": 11,
+      "confirmedCorrections": [
+        {
+          "before": "până la telecabina",
+          "after": "până la telecabină",
+          "blockIndices": [
+            13
+          ]
+        },
+        {
+          "before": "intimididati",
+          "after": "intimidați",
+          "blockIndices": [
+            13
+          ]
+        },
+        {
+          "before": "mai curajoși că niciodată",
+          "after": "mai curajoși ca niciodată",
+          "blockIndices": [
+            13
+          ]
+        },
+        {
+          "before": "când această urmează",
+          "after": "când aceasta urmează",
+          "blockIndices": [
+            13
+          ]
+        },
+        {
+          "before": "Drumetia a durat între jur de",
+          "after": "Drumeția a durat în jur de",
+          "blockIndices": [
+            13
+          ]
+        },
+        {
+          "before": "de componentă fiecărei echipe",
+          "after": "de componența fiecărei echipe",
+          "blockIndices": [
+            13
+          ]
+        },
+        {
+          "before": "la bun sfârșit aventură",
+          "after": "la bun sfârșit aventura",
+          "blockIndices": [
+            13
+          ]
+        },
+        {
+          "before": "Serviți, va rog",
+          "after": "Serviți, vă rog",
+          "blockIndices": [
+            19
+          ]
+        },
+        {
+          "before": "scenetă ghizilor",
+          "after": "sceneta ghizilor",
+          "blockIndices": [
+            19
+          ]
+        },
+        {
+          "before": "să se stîngă",
+          "after": "să se stingă",
+          "blockIndices": [
+            20
+          ]
+        }
+      ],
+      "factualOrSourceFlags": []
+    },
+    {
+      "module": "migration/camp-archive/jurnal-de-tabara-english-adventure-camp-2015-ziua-7/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 45,
+      "distinctBlocksFirstReadHere": 12,
+      "confirmedCorrections": [
+        {
+          "before": "În dimineață ultimei zile de tabăra",
+          "after": "În dimineața ultimei zile de tabără",
+          "blockIndices": [
+            13
+          ]
+        },
+        {
+          "before": "Obișnuință, e obișnuită",
+          "after": "Obișnuința e obișnuință",
+          "blockIndices": [
+            13
+          ]
+        },
+        {
+          "before": "Această ultima dimineață",
+          "after": "Această ultimă dimineață",
+          "blockIndices": [
+            15
+          ]
+        },
+        {
+          "before": "această săptămâna",
+          "after": "această săptămână",
+          "blockIndices": [
+            16,
+            17
+          ]
+        },
+        {
+          "before": "dovadă energiei",
+          "after": "dovada energiei",
+          "blockIndices": [
+            16
+          ]
+        },
+        {
+          "before": "de echipa nu s-a pierdut",
+          "after": "de echipă nu s-a pierdut",
+          "blockIndices": [
+            17
+          ]
+        },
+        {
+          "before": "Înainte de masă de prânz",
+          "after": "Înainte de masa de prânz",
+          "blockIndices": [
+            17
+          ]
+        },
+        {
+          "before": "cei cei le încalcă",
+          "after": "cei ce le încalcă",
+          "blockIndices": [
+            19
+          ]
+        },
+        {
+          "before": "La revedere, tabăra dragă",
+          "after": "La revedere, tabără dragă",
+          "blockIndices": [
+            21
+          ]
+        }
+      ],
+      "factualOrSourceFlags": []
+    },
+    {
+      "module": "migration/camp-archive/jurnal-de-tabara-english-explorers-camp-2021/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 45,
+      "distinctBlocksFirstReadHere": 37,
+      "confirmedCorrections": [
+        {
+          "before": "A inceput si cea de-a doua serie de tabara",
+          "after": "A început și cea de-a doua serie de tabără",
+          "blockIndices": [
+            7
+          ]
+        },
+        {
+          "before": "Scavanger Hunt",
+          "after": "Scavenger Hunt",
+          "blockIndices": [
+            10
+          ]
+        },
+        {
+          "before": "iar concurenti incurajati",
+          "after": "iar concurenții, încurajați",
+          "blockIndices": [
+            18
+          ]
+        },
+        {
+          "before": "a curpins doua runde",
+          "after": "a cuprins două runde",
+          "blockIndices": [
+            23
+          ]
+        },
+        {
+          "before": "adesea a trebui",
+          "after": "adesea a trebuit",
+          "blockIndices": [
+            27
+          ]
+        },
+        {
+          "before": "ne-au întrecut la un concurs",
+          "after": "ne-am întrecut la un concurs",
+          "blockIndices": [
+            27
+          ]
+        },
+        {
+          "before": "toti membri echipelor",
+          "after": "toți membrii echipelor",
+          "blockIndices": [
+            29
+          ]
+        },
+        {
+          "before": "ca in fime",
+          "after": "ca în filme",
+          "blockIndices": [
+            30
+          ]
+        },
+        {
+          "before": "ora ora 17.00 afost",
+          "after": "ora 17.00 a fost",
+          "blockIndices": [
+            31
+          ]
+        },
+        {
+          "before": "fisa cu intructiuni",
+          "after": "fișă cu instrucțiuni",
+          "blockIndices": [
+            31
+          ]
+        },
+        {
+          "before": "interpretre teatrala",
+          "after": "interpretare teatrală",
+          "blockIndices": [
+            32
+          ]
+        },
+        {
+          "before": "cuburi rubice",
+          "after": "cuburi Rubik",
+          "blockIndices": [
+            32
+          ]
+        },
+        {
+          "before": "spectacolul d etalente",
+          "after": "spectacolul de talente",
+          "blockIndices": [
+            33
+          ]
+        },
+        {
+          "before": "gazdele ne-au suprins",
+          "after": "gazdele ne-au surprins",
+          "blockIndices": [
+            33
+          ]
+        },
+        {
+          "before": "echipa castigatiare",
+          "after": "echipa câștigătoare",
+          "blockIndices": [
+            36
+          ]
+        },
+        {
+          "before": "BearSantuary",
+          "after": "BearSanctuary",
+          "blockIndices": [
+            35
+          ]
+        }
+      ],
+      "factualOrSourceFlags": [
+        {
+          "status": "BLOCKED",
+          "detail": "Aceeași activitate este numită «exatlon» și «triatlon». Termenul și rezultatele nu se schimbă fără confirmare."
+        },
+        {
+          "status": "BLOCKED",
+          "detail": "Fragmentul «nimin 10 punte in tita» este corupt; nu se deduce punctajul, regula sau pragul activității din text."
+        }
+      ]
+    },
+    {
+      "module": "migration/camp-archive/scoala-de-vara-de-limba-engleza-la-dublin/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 62,
+      "distinctBlocksFirstReadHere": 59,
+      "confirmedCorrections": [
+        {
+          "before": "limba engleza prin activități",
+          "after": "limba engleză prin activități",
+          "blockIndices": [
+            7
+          ]
+        },
+        {
+          "before": "activități de aventură si personal calificat",
+          "after": "activități de aventură și personal calificat",
+          "blockIndices": [
+            19
+          ]
+        },
+        {
+          "before": "din partea personala",
+          "after": "din partea personalului",
+          "blockIndices": [
+            19
+          ]
+        },
+        {
+          "before": "fară a pune presiune",
+          "after": "fără a pune presiune",
+          "blockIndices": [
+            21
+          ]
+        },
+        {
+          "before": "engleză si aventură",
+          "after": "engleză și aventură",
+          "blockIndices": [
+            26
+          ]
+        },
+        {
+          "before": "O tabăra este",
+          "after": "O tabără este",
+          "blockIndices": [
+            39
+          ]
+        },
+        {
+          "before": "Dacă va întrebați",
+          "after": "Dacă vă întrebați",
+          "blockIndices": [
+            39
+          ]
+        },
+        {
+          "before": "iată o lista sumară",
+          "after": "iată o listă sumară",
+          "blockIndices": [
+            39
+          ]
+        },
+        {
+          "before": "engleză si vârsta",
+          "after": "engleză și vârsta",
+          "blockIndices": [
+            44
+          ]
+        },
+        {
+          "before": "plasarea in grupe",
+          "after": "plasarea în grupe",
+          "blockIndices": [
+            44
+          ]
+        },
+        {
+          "before": "vei primi în email",
+          "after": "vei primi prin e-mail",
+          "blockIndices": [
+            56
+          ]
+        }
+      ],
+      "factualOrSourceFlags": [
+        {
+          "status": "BLOCKED",
+          "detail": "Eticheta «Irlanda de Nord» este alăturată denumirii Dublin City University. Se cere confirmarea destinației istorice exacte."
+        },
+        {
+          "status": "BLOCKED",
+          "detail": "Afirmațiile «Peste 2000 de participanți», «Peste 14 ani», revenirea anuală, garanția prieteniilor, intervalele și programul 2026 se păstrează ca text de arhivă; verificare necesară înainte de reutilizare."
+        }
+      ]
+    },
+    {
+      "module": "migration/camp-archive/tabara-de-limba-engleza-british-camps-seria-2-ziua-1/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 49,
+      "distinctBlocksFirstReadHere": 21,
+      "confirmedCorrections": [
+        {
+          "before": "Locatie",
+          "after": "Locație",
+          "blockIndices": [
+            9,
+            37,
+            41,
+            43,
+            45,
+            47,
+            49
+          ]
+        },
+        {
+          "before": "au ras împreună",
+          "after": "au râs împreună",
+          "blockIndices": [
+            13
+          ]
+        },
+        {
+          "before": "În a două parte",
+          "after": "În a doua parte",
+          "blockIndices": [
+            13
+          ]
+        },
+        {
+          "before": "minicasuțe",
+          "after": "minicăsuțe",
+          "blockIndices": [
+            17
+          ]
+        },
+        {
+          "before": "Încet, încet",
+          "after": "Încet-încet",
+          "blockIndices": [
+            18
+          ]
+        },
+        {
+          "before": "la deșert o bucată",
+          "after": "la desert o bucată",
+          "blockIndices": [
+            20
+          ]
+        },
+        {
+          "before": "mai pe inserat",
+          "after": "mai pe înserat",
+          "blockIndices": [
+            21
+          ]
+        },
+        {
+          "before": "grupurile de copiii",
+          "after": "grupurile de copii",
+          "blockIndices": [
+            24
+          ]
+        },
+        {
+          "before": "de componentă grupei",
+          "after": "de componența grupei",
+          "blockIndices": [
+            24
+          ]
+        },
+        {
+          "before": "a urmat adevărată discotecă",
+          "after": "a urmat adevărata discotecă",
+          "blockIndices": [
+            24
+          ]
+        },
+        {
+          "before": "capusoarele",
+          "after": "căpușoarele",
+          "blockIndices": [
+            25
+          ]
+        }
+      ],
+      "factualOrSourceFlags": []
+    },
+    {
+      "module": "migration/camp-archive/tabara-de-limba-engleza-british-camps-seria-2-ziua-2/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 51,
+      "distinctBlocksFirstReadHere": 21,
+      "confirmedCorrections": [
+        {
+          "before": "Jurnal de tabara",
+          "after": "Jurnal de tabără",
+          "blockIndices": [
+            9
+          ]
+        },
+        {
+          "before": "Cheile Gradistei",
+          "after": "Cheile Grădiștei",
+          "blockIndices": [
+            11
+          ]
+        },
+        {
+          "before": "a două parte",
+          "after": "a doua parte",
+          "blockIndices": [
+            14
+          ]
+        },
+        {
+          "before": "în această tabăra",
+          "after": "în această tabără",
+          "blockIndices": [
+            16
+          ]
+        },
+        {
+          "before": "câțiva copiii",
+          "after": "câțiva copii",
+          "blockIndices": [
+            17
+          ]
+        },
+        {
+          "before": "în față hotelului",
+          "after": "în fața hotelului",
+          "blockIndices": [
+            18
+          ]
+        },
+        {
+          "before": "o băița scurtă",
+          "after": "o băiță scurtă",
+          "blockIndices": [
+            18
+          ]
+        },
+        {
+          "before": "construcție poduri",
+          "after": "construcție de poduri",
+          "blockIndices": [
+            19
+          ]
+        },
+        {
+          "before": "joc de echipa",
+          "after": "joc de echipă",
+          "blockIndices": [
+            19
+          ]
+        },
+        {
+          "before": "o ședința energică",
+          "after": "o ședință energică",
+          "blockIndices": [
+            22
+          ]
+        },
+        {
+          "before": "genoflexiuni",
+          "after": "genuflexiuni",
+          "blockIndices": [
+            29
+          ]
+        },
+        {
+          "before": "au rezitat",
+          "after": "au rezistat",
+          "blockIndices": [
+            29
+          ]
+        }
+      ],
+      "factualOrSourceFlags": []
+    },
+    {
+      "module": "migration/camp-archive/tabara-de-limba-engleza-british-camps-seria-2-ziua-3/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 52,
+      "distinctBlocksFirstReadHere": 16,
+      "confirmedCorrections": [
+        {
+          "before": "pentru vârstă lor",
+          "after": "pentru vârsta lor",
+          "blockIndices": [
+            18
+          ]
+        },
+        {
+          "before": "într-o zona asigurată",
+          "after": "într-o zonă asigurată",
+          "blockIndices": [
+            20
+          ]
+        },
+        {
+          "before": "La masă de seară",
+          "after": "La masa de seară",
+          "blockIndices": [
+            25
+          ]
+        },
+        {
+          "before": "mereu pe faza",
+          "after": "mereu pe fază",
+          "blockIndices": [
+            26
+          ]
+        },
+        {
+          "before": "dansul.O parte",
+          "after": "dansul. O parte",
+          "blockIndices": [
+            27
+          ]
+        },
+        {
+          "before": "până la 11.00 seară",
+          "after": "până la 11.00 seara",
+          "blockIndices": [
+            27
+          ]
+        }
+      ],
+      "factualOrSourceFlags": []
+    },
+    {
+      "module": "migration/camp-archive/tabara-de-limba-engleza-british-camps-seria-2-ziua-4/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 51,
+      "distinctBlocksFirstReadHere": 15,
+      "confirmedCorrections": [
+        {
+          "before": "o supă crema de legume",
+          "after": "o supă-cremă de legume",
+          "blockIndices": [
+            20
+          ]
+        },
+        {
+          "before": "După amiază",
+          "after": "După-amiază",
+          "blockIndices": [
+            21
+          ]
+        },
+        {
+          "before": "în față hotelului",
+          "after": "în fața hotelului",
+          "blockIndices": [
+            21
+          ]
+        },
+        {
+          "before": "degetelele",
+          "after": "degețelele",
+          "blockIndices": [
+            21
+          ]
+        },
+        {
+          "before": "când muzică este întreruptă",
+          "after": "când muzica este întreruptă",
+          "blockIndices": [
+            25
+          ]
+        }
+      ],
+      "factualOrSourceFlags": []
+    },
+    {
+      "module": "migration/camp-archive/tabara-de-limba-engleza-british-camps-seria-2-ziua-5/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 49,
+      "distinctBlocksFirstReadHere": 10,
+      "confirmedCorrections": [
+        {
+          "before": "s-au indreptat",
+          "after": "s-au îndreptat",
+          "blockIndices": [
+            16
+          ]
+        },
+        {
+          "before": "iar că desert",
+          "after": "iar ca desert",
+          "blockIndices": [
+            19
+          ]
+        },
+        {
+          "before": "hockey pe iarbă",
+          "after": "hochei pe iarbă",
+          "blockIndices": [
+            23
+          ]
+        }
+      ],
+      "factualOrSourceFlags": []
+    },
+    {
+      "module": "migration/camp-archive/tabara-de-limba-engleza-british-camps-seria-2-ziua-6/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 51,
+      "distinctBlocksFirstReadHere": 10,
+      "confirmedCorrections": [
+        {
+          "before": "fără mâini (cu gură)",
+          "after": "fără mâini (cu gura)",
+          "blockIndices": [
+            20
+          ]
+        },
+        {
+          "before": "o camera de filmat",
+          "after": "o cameră de filmat",
+          "blockIndices": [
+            20
+          ]
+        },
+        {
+          "before": "foc de tabăra",
+          "after": "foc de tabără",
+          "blockIndices": [
+            23
+          ]
+        },
+        {
+          "before": "căldură focului",
+          "after": "căldura focului",
+          "blockIndices": [
+            25
+          ]
+        }
+      ],
+      "factualOrSourceFlags": []
+    },
+    {
+      "module": "migration/camp-archive/tabara-de-limba-engleza-british-camps-seria-2-ziua-7/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 49,
+      "distinctBlocksFirstReadHere": 10,
+      "confirmedCorrections": [
+        {
+          "before": "prezența, copii și adulți",
+          "after": "prezență, copii și adulți",
+          "blockIndices": [
+            19
+          ]
+        },
+        {
+          "before": "am făcut întreagă săptămâna",
+          "after": "am făcut întreaga săptămână",
+          "blockIndices": [
+            19
+          ]
+        },
+        {
+          "before": "o ultima întâlnire",
+          "after": "o ultimă întâlnire",
+          "blockIndices": [
+            20
+          ]
+        },
+        {
+          "before": "să păstrăm legătură",
+          "after": "să păstrăm legătura",
+          "blockIndices": [
+            22
+          ]
+        },
+        {
+          "before": "La revedere, tabăra dragă",
+          "after": "La revedere, tabără dragă",
+          "blockIndices": [
+            24
+          ]
+        }
+      ],
+      "factualOrSourceFlags": []
+    },
+    {
+      "module": "migration/camp-archive/tabara-de-limba-engleza-si-aventura-in-romania-moinesti/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 62,
+      "distinctBlocksFirstReadHere": 1,
+      "commonCopyReviewedWith": "migration/camp-archive/scoala-de-vara-de-limba-engleza-la-dublin/index.tsx",
+      "confirmedCorrections": [
+        {
+          "before": "limba engleza prin activități",
+          "after": "limba engleză prin activități",
+          "blockIndices": [
+            7
+          ]
+        },
+        {
+          "before": "activități de aventură si personal calificat",
+          "after": "activități de aventură și personal calificat",
+          "blockIndices": [
+            19
+          ]
+        },
+        {
+          "before": "din partea personala",
+          "after": "din partea personalului",
+          "blockIndices": [
+            19
+          ]
+        },
+        {
+          "before": "fară a pune presiune",
+          "after": "fără a pune presiune",
+          "blockIndices": [
+            21
+          ]
+        },
+        {
+          "before": "engleză si aventură",
+          "after": "engleză și aventură",
+          "blockIndices": [
+            26
+          ]
+        },
+        {
+          "before": "O tabăra este",
+          "after": "O tabără este",
+          "blockIndices": [
+            39
+          ]
+        },
+        {
+          "before": "Dacă va întrebați",
+          "after": "Dacă vă întrebați",
+          "blockIndices": [
+            39
+          ]
+        },
+        {
+          "before": "iată o lista sumară",
+          "after": "iată o listă sumară",
+          "blockIndices": [
+            39
+          ]
+        },
+        {
+          "before": "engleză si vârsta",
+          "after": "engleză și vârsta",
+          "blockIndices": [
+            44
+          ]
+        },
+        {
+          "before": "plasarea in grupe",
+          "after": "plasarea în grupe",
+          "blockIndices": [
+            44
+          ]
+        },
+        {
+          "before": "vei primi în email",
+          "after": "vei primi prin e-mail",
+          "blockIndices": [
+            56
+          ]
+        }
+      ],
+      "factualOrSourceFlags": [
+        {
+          "status": "BLOCKED",
+          "detail": "Eticheta «Irlanda de Nord» este alăturată denumirii Dublin City University. Se cere confirmarea destinației istorice exacte."
+        },
+        {
+          "status": "BLOCKED",
+          "detail": "Afirmațiile «Peste 2000 de participanți», «Peste 14 ani», revenirea anuală, garanția prieteniilor, intervalele și programul 2026 se păstrează ca text de arhivă; verificare necesară înainte de reutilizare."
+        },
+        {
+          "status": "BLOCKED",
+          "detail": "Conținutul promoțional este comun celorlalte versiuni arhivate. Mențiunea «vara 2026» nu confirmă anul acestei rute istorice. În special, ruta Poiana Mărului 2025 poate conține text reutilizat pentru 2026; nu armonizăm datele fără confirmare."
+        }
+      ]
+    },
+    {
+      "module": "migration/camp-archive/tabara-de-limba-engleza-si-aventura-in-romania-moinesti-2026/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 62,
+      "distinctBlocksFirstReadHere": 0,
+      "commonCopyReviewedWith": "migration/camp-archive/scoala-de-vara-de-limba-engleza-la-dublin/index.tsx",
+      "confirmedCorrections": [
+        {
+          "before": "limba engleza prin activități",
+          "after": "limba engleză prin activități",
+          "blockIndices": [
+            7
+          ]
+        },
+        {
+          "before": "activități de aventură si personal calificat",
+          "after": "activități de aventură și personal calificat",
+          "blockIndices": [
+            19
+          ]
+        },
+        {
+          "before": "din partea personala",
+          "after": "din partea personalului",
+          "blockIndices": [
+            19
+          ]
+        },
+        {
+          "before": "fară a pune presiune",
+          "after": "fără a pune presiune",
+          "blockIndices": [
+            21
+          ]
+        },
+        {
+          "before": "engleză si aventură",
+          "after": "engleză și aventură",
+          "blockIndices": [
+            26
+          ]
+        },
+        {
+          "before": "O tabăra este",
+          "after": "O tabără este",
+          "blockIndices": [
+            39
+          ]
+        },
+        {
+          "before": "Dacă va întrebați",
+          "after": "Dacă vă întrebați",
+          "blockIndices": [
+            39
+          ]
+        },
+        {
+          "before": "iată o lista sumară",
+          "after": "iată o listă sumară",
+          "blockIndices": [
+            39
+          ]
+        },
+        {
+          "before": "engleză si vârsta",
+          "after": "engleză și vârsta",
+          "blockIndices": [
+            44
+          ]
+        },
+        {
+          "before": "plasarea in grupe",
+          "after": "plasarea în grupe",
+          "blockIndices": [
+            44
+          ]
+        },
+        {
+          "before": "vei primi în email",
+          "after": "vei primi prin e-mail",
+          "blockIndices": [
+            56
+          ]
+        }
+      ],
+      "factualOrSourceFlags": [
+        {
+          "status": "BLOCKED",
+          "detail": "Eticheta «Irlanda de Nord» este alăturată denumirii Dublin City University. Se cere confirmarea destinației istorice exacte."
+        },
+        {
+          "status": "BLOCKED",
+          "detail": "Afirmațiile «Peste 2000 de participanți», «Peste 14 ani», revenirea anuală, garanția prieteniilor, intervalele și programul 2026 se păstrează ca text de arhivă; verificare necesară înainte de reutilizare."
+        },
+        {
+          "status": "BLOCKED",
+          "detail": "Conținutul promoțional este comun celorlalte versiuni arhivate. Mențiunea «vara 2026» nu confirmă anul acestei rute istorice. În special, ruta Poiana Mărului 2025 poate conține text reutilizat pentru 2026; nu armonizăm datele fără confirmare."
+        }
+      ]
+    },
+    {
+      "module": "migration/camp-archive/tabara-de-limba-engleza-si-aventura-in-romania-poiana-marului-2025/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 62,
+      "distinctBlocksFirstReadHere": 1,
+      "commonCopyReviewedWith": "migration/camp-archive/scoala-de-vara-de-limba-engleza-la-dublin/index.tsx",
+      "confirmedCorrections": [
+        {
+          "before": "limba engleza prin activități",
+          "after": "limba engleză prin activități",
+          "blockIndices": [
+            7
+          ]
+        },
+        {
+          "before": "activități de aventură si personal calificat",
+          "after": "activități de aventură și personal calificat",
+          "blockIndices": [
+            19
+          ]
+        },
+        {
+          "before": "din partea personala",
+          "after": "din partea personalului",
+          "blockIndices": [
+            19
+          ]
+        },
+        {
+          "before": "fară a pune presiune",
+          "after": "fără a pune presiune",
+          "blockIndices": [
+            21
+          ]
+        },
+        {
+          "before": "engleză si aventură",
+          "after": "engleză și aventură",
+          "blockIndices": [
+            26
+          ]
+        },
+        {
+          "before": "O tabăra este",
+          "after": "O tabără este",
+          "blockIndices": [
+            39
+          ]
+        },
+        {
+          "before": "Dacă va întrebați",
+          "after": "Dacă vă întrebați",
+          "blockIndices": [
+            39
+          ]
+        },
+        {
+          "before": "iată o lista sumară",
+          "after": "iată o listă sumară",
+          "blockIndices": [
+            39
+          ]
+        },
+        {
+          "before": "engleză si vârsta",
+          "after": "engleză și vârsta",
+          "blockIndices": [
+            44
+          ]
+        },
+        {
+          "before": "plasarea in grupe",
+          "after": "plasarea în grupe",
+          "blockIndices": [
+            44
+          ]
+        },
+        {
+          "before": "vei primi în email",
+          "after": "vei primi prin e-mail",
+          "blockIndices": [
+            56
+          ]
+        }
+      ],
+      "factualOrSourceFlags": [
+        {
+          "status": "BLOCKED",
+          "detail": "Eticheta «Irlanda de Nord» este alăturată denumirii Dublin City University. Se cere confirmarea destinației istorice exacte."
+        },
+        {
+          "status": "BLOCKED",
+          "detail": "Afirmațiile «Peste 2000 de participanți», «Peste 14 ani», revenirea anuală, garanția prieteniilor, intervalele și programul 2026 se păstrează ca text de arhivă; verificare necesară înainte de reutilizare."
+        },
+        {
+          "status": "BLOCKED",
+          "detail": "Conținutul promoțional este comun celorlalte versiuni arhivate. Mențiunea «vara 2026» nu confirmă anul acestei rute istorice. În special, ruta Poiana Mărului 2025 poate conține text reutilizat pentru 2026; nu armonizăm datele fără confirmare."
+        }
+      ]
+    },
+    {
+      "module": "migration/camp-archive/tabara-de-limba-engleza-si-aventura-in-romania-poiana-marului-2026/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 62,
+      "distinctBlocksFirstReadHere": 0,
+      "commonCopyReviewedWith": "migration/camp-archive/scoala-de-vara-de-limba-engleza-la-dublin/index.tsx",
+      "confirmedCorrections": [
+        {
+          "before": "limba engleza prin activități",
+          "after": "limba engleză prin activități",
+          "blockIndices": [
+            7
+          ]
+        },
+        {
+          "before": "activități de aventură si personal calificat",
+          "after": "activități de aventură și personal calificat",
+          "blockIndices": [
+            19
+          ]
+        },
+        {
+          "before": "din partea personala",
+          "after": "din partea personalului",
+          "blockIndices": [
+            19
+          ]
+        },
+        {
+          "before": "fară a pune presiune",
+          "after": "fără a pune presiune",
+          "blockIndices": [
+            21
+          ]
+        },
+        {
+          "before": "engleză si aventură",
+          "after": "engleză și aventură",
+          "blockIndices": [
+            26
+          ]
+        },
+        {
+          "before": "O tabăra este",
+          "after": "O tabără este",
+          "blockIndices": [
+            39
+          ]
+        },
+        {
+          "before": "Dacă va întrebați",
+          "after": "Dacă vă întrebați",
+          "blockIndices": [
+            39
+          ]
+        },
+        {
+          "before": "iată o lista sumară",
+          "after": "iată o listă sumară",
+          "blockIndices": [
+            39
+          ]
+        },
+        {
+          "before": "engleză si vârsta",
+          "after": "engleză și vârsta",
+          "blockIndices": [
+            44
+          ]
+        },
+        {
+          "before": "plasarea in grupe",
+          "after": "plasarea în grupe",
+          "blockIndices": [
+            44
+          ]
+        },
+        {
+          "before": "vei primi în email",
+          "after": "vei primi prin e-mail",
+          "blockIndices": [
+            56
+          ]
+        }
+      ],
+      "factualOrSourceFlags": [
+        {
+          "status": "BLOCKED",
+          "detail": "Eticheta «Irlanda de Nord» este alăturată denumirii Dublin City University. Se cere confirmarea destinației istorice exacte."
+        },
+        {
+          "status": "BLOCKED",
+          "detail": "Afirmațiile «Peste 2000 de participanți», «Peste 14 ani», revenirea anuală, garanția prieteniilor, intervalele și programul 2026 se păstrează ca text de arhivă; verificare necesară înainte de reutilizare."
+        },
+        {
+          "status": "BLOCKED",
+          "detail": "Conținutul promoțional este comun celorlalte versiuni arhivate. Mențiunea «vara 2026» nu confirmă anul acestei rute istorice. În special, ruta Poiana Mărului 2025 poate conține text reutilizat pentru 2026; nu armonizăm datele fără confirmare."
+        }
+      ]
+    },
+    {
+      "module": "migration/camp-archive/tabara-in-anglia-2018/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 408,
+      "distinctBlocksFirstReadHere": 393,
+      "confirmedCorrections": [
+        {
+          "before": "bine pusa la punct",
+          "after": "bine pusă la punct",
+          "blockIndices": [
+            8
+          ]
+        },
+        {
+          "before": "din cauza aglomerație",
+          "after": "din cauza aglomerației",
+          "blockIndices": [
+            8
+          ]
+        },
+        {
+          "before": "primele lăude",
+          "after": "primele laude",
+          "blockIndices": [
+            8
+          ]
+        },
+        {
+          "before": "liba engleza",
+          "after": "limba engleză",
+          "blockIndices": [
+            8
+          ]
+        },
+        {
+          "before": "superviserii",
+          "after": "supervizorii",
+          "blockIndices": [
+            68,
+            180
+          ]
+        },
+        {
+          "before": "superviseri",
+          "after": "supervizori",
+          "blockIndices": [
+            68,
+            180,
+            183,
+            325
+          ]
+        },
+        {
+          "before": "cafetería",
+          "after": "cafeteria",
+          "blockIndices": [
+            182
+          ]
+        },
+        {
+          "before": "vrem să afla mai multe",
+          "after": "vrem să aflăm mai multe",
+          "blockIndices": [
+            182
+          ]
+        },
+        {
+          "before": "despre musica si festivaluri",
+          "after": "despre muzică și festivaluri",
+          "blockIndices": [
+            252
+          ]
+        },
+        {
+          "before": "un oras port",
+          "after": "un oraș-port",
+          "blockIndices": [
+            252
+          ]
+        },
+        {
+          "before": "celor fin Emiratele",
+          "after": "celor din Emiratele",
+          "blockIndices": [
+            252
+          ]
+        },
+        {
+          "before": "100m inaltime",
+          "after": "100 m înălțime",
+          "blockIndices": [
+            252
+          ]
+        },
+        {
+          "before": "să ne decaltam",
+          "after": "să ne descălțăm",
+          "blockIndices": [
+            252
+          ]
+        },
+        {
+          "before": "meciul de basketball",
+          "after": "meciul de baschet",
+          "blockIndices": [
+            320
+          ]
+        },
+        {
+          "before": "Pana la check in",
+          "after": "Până la check-in",
+          "blockIndices": [
+            325
+          ]
+        },
+        {
+          "before": "M-am bucurat foarte mult sa au legat",
+          "after": "M-am bucurat foarte mult că s-au legat",
+          "blockIndices": [
+            326
+          ]
+        },
+        {
+          "before": "Load more",
+          "after": "Vezi mai mult",
+          "blockIndices": [
+            66
+          ]
+        }
+      ],
+      "factualOrSourceFlags": [
+        {
+          "status": "BLOCKED",
+          "detail": "Afirmația «aici s-a născut … Jane Austen» din relatarea Winchester trebuie confirmată istoric înainte de reutilizare."
+        },
+        {
+          "status": "BLOCKED",
+          "detail": "Identitatea, construcția și sponsorizarea turnului din Portsmouth sunt relatate ca impresie («Din câte am înțeles»), nu ca informație contemporană verificată."
+        },
+        {
+          "status": "BLOCKED",
+          "detail": "Transportul, orele, prețul de o liră și întâmplările sunt păstrate. «James’ Park» este o denumire incompletă care poate fi verificată înainte de republicare."
+        },
+        {
+          "status": "BLOCKED",
+          "detail": "Etichetele IMG-… sunt identificatori de fotografii, nu descrieri alternative. Nu am atribuit conținut vizual sau identități fișierelor prin presupunere."
+        }
+      ]
+    },
+    {
+      "module": "migration/camp-archive/tabara-in-marea-britanie-grosvenor-hall-activity-centre/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 62,
+      "distinctBlocksFirstReadHere": 1,
+      "commonCopyReviewedWith": "migration/camp-archive/scoala-de-vara-de-limba-engleza-la-dublin/index.tsx",
+      "confirmedCorrections": [
+        {
+          "before": "limba engleza prin activități",
+          "after": "limba engleză prin activități",
+          "blockIndices": [
+            7
+          ]
+        },
+        {
+          "before": "activități de aventură si personal calificat",
+          "after": "activități de aventură și personal calificat",
+          "blockIndices": [
+            19
+          ]
+        },
+        {
+          "before": "din partea personala",
+          "after": "din partea personalului",
+          "blockIndices": [
+            19
+          ]
+        },
+        {
+          "before": "fară a pune presiune",
+          "after": "fără a pune presiune",
+          "blockIndices": [
+            21
+          ]
+        },
+        {
+          "before": "engleză si aventură",
+          "after": "engleză și aventură",
+          "blockIndices": [
+            26
+          ]
+        },
+        {
+          "before": "O tabăra este",
+          "after": "O tabără este",
+          "blockIndices": [
+            39
+          ]
+        },
+        {
+          "before": "Dacă va întrebați",
+          "after": "Dacă vă întrebați",
+          "blockIndices": [
+            39
+          ]
+        },
+        {
+          "before": "iată o lista sumară",
+          "after": "iată o listă sumară",
+          "blockIndices": [
+            39
+          ]
+        },
+        {
+          "before": "engleză si vârsta",
+          "after": "engleză și vârsta",
+          "blockIndices": [
+            44
+          ]
+        },
+        {
+          "before": "plasarea in grupe",
+          "after": "plasarea în grupe",
+          "blockIndices": [
+            44
+          ]
+        },
+        {
+          "before": "vei primi în email",
+          "after": "vei primi prin e-mail",
+          "blockIndices": [
+            56
+          ]
+        },
+        {
+          "before": "Tabara in Marea Britanie",
+          "after": "Tabără în Marea Britanie",
+          "blockIndices": [
+            3
+          ]
+        }
+      ],
+      "factualOrSourceFlags": [
+        {
+          "status": "BLOCKED",
+          "detail": "Eticheta «Irlanda de Nord» este alăturată denumirii Dublin City University. Se cere confirmarea destinației istorice exacte."
+        },
+        {
+          "status": "BLOCKED",
+          "detail": "Afirmațiile «Peste 2000 de participanți», «Peste 14 ani», revenirea anuală, garanția prieteniilor, intervalele și programul 2026 se păstrează ca text de arhivă; verificare necesară înainte de reutilizare."
+        },
+        {
+          "status": "BLOCKED",
+          "detail": "Conținutul promoțional este comun celorlalte versiuni arhivate. Mențiunea «vara 2026» nu confirmă anul acestei rute istorice. În special, ruta Poiana Mărului 2025 poate conține text reutilizat pentru 2026; nu armonizăm datele fără confirmare."
+        }
+      ]
+    },
+    {
+      "module": "migration/inactive-pages/8-motive-sa-mi-trimit-copilul-in-tabara/index.tsx",
+      "status": "FAIL",
+      "blocksReviewed": 75,
+      "distinctBlocksFirstReadHere": 64,
+      "confirmedCorrections": [
+        {
+          "before": "Dacă va întrebați",
+          "after": "Dacă vă întrebați",
+          "blockIndices": [
+            12
+          ]
+        },
+        {
+          "before": "participării la tabăra",
+          "after": "participării la tabără",
+          "blockIndices": [
+            12
+          ]
+        },
+        {
+          "before": "o lista sumară",
+          "after": "o listă sumară",
+          "blockIndices": [
+            12
+          ]
+        },
+        {
+          "before": "În tabăra copiii",
+          "after": "În tabără, copiii",
+          "blockIndices": [
+            14
+          ]
+        },
+        {
+          "before": "anturajul lui obișnuit",
+          "after": "anturajul lor obișnuit",
+          "blockIndices": [
+            15
+          ]
+        },
+        {
+          "before": "o săptămâna de tabăra",
+          "after": "o săptămână de tabără",
+          "blockIndices": [
+            29,
+            53
+          ]
+        },
+        {
+          "before": "mintea și sufletului",
+          "after": "mintea și sufletul",
+          "blockIndices": [
+            31
+          ]
+        },
+        {
+          "before": "Alt efect ale acestei expuneri",
+          "after": "Alt efect al acestei expuneri",
+          "blockIndices": [
+            35
+          ]
+        },
+        {
+          "before": "soluții la orice problema",
+          "after": "soluții la orice problemă",
+          "blockIndices": [
+            37
+          ]
+        },
+        {
+          "before": "în față unui ecran",
+          "after": "în fața unui ecran",
+          "blockIndices": [
+            42
+          ]
+        },
+        {
+          "before": "cu copii de vârstă lor",
+          "after": "cu copii de vârsta lor",
+          "blockIndices": [
+            42
+          ]
+        },
+        {
+          "before": "deci o ocazia",
+          "after": "deci o ocazie",
+          "blockIndices": [
+            46
+          ]
+        },
+        {
+          "before": "săptămâna din viață lor",
+          "after": "săptămână din viața lor",
+          "blockIndices": [
+            48
+          ]
+        },
+        {
+          "before": "se vor remarcă prin inițiativa",
+          "after": "se vor remarca prin inițiativă",
+          "blockIndices": [
+            51
+          ]
+        },
+        {
+          "before": "se vor simți că o echipa",
+          "after": "se vor simți ca o echipă",
+          "blockIndices": [
+            51
+          ]
+        },
+        {
+          "before": "non-verbale",
+          "after": "nonverbale",
+          "blockIndices": [
+            53
+          ]
+        },
+        {
+          "before": "un indicator cheie a inteligenței",
+          "after": "un indicator-cheie al inteligenței",
+          "blockIndices": [
+            53
+          ]
+        },
+        {
+          "before": "va invităm",
+          "after": "vă invităm",
+          "blockIndices": [
+            54
+          ]
+        }
+      ],
+      "factualOrSourceFlags": [
+        {
+          "status": "BLOCKED",
+          "detail": "Relatarea păstrează CTA pentru vara 2016, deși metadatele indică 18 noiembrie 2025. Nu se transformă într-o ofertă actuală."
+        },
+        {
+          "status": "BLOCKED",
+          "detail": "Afirmația privind studiul din 2014 nu are o trimitere bibliografică în blocul revizuit. Nu se extinde și nu se transformă în afirmație comercială fără sursă."
+        }
+      ]
+    },
+    {
+      "module": "migration/inactive-pages/join-us-in-englishland-2/index.tsx",
+      "status": "PASS",
+      "blocksReviewed": 0,
+      "distinctBlocksFirstReadHere": 0,
+      "evidence": "Nu are blocuri editoriale. Modulul este un alias React; sursa a fost verificată separat.",
+      "confirmedCorrections": [],
+      "factualOrSourceFlags": []
+    }
+  ]
+}

@@ -1,3 +1,6 @@
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { Sparkles as ContentSparklesIcon, Sun as ContentSunIcon, Info as ContentInfoIcon } from 'lucide-react';
 import { getPageImage } from "@/lib/page-images";
 import EventWelcome from '@/components/EventWelcome';
 import PlaydayDetails from '@/components/PlaydayDetails';
@@ -7,7 +10,7 @@ import ContentPageLayout from '@/components/ContentPageLayout';
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/playday@proerudio2.jpg"} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={"/media/ecca8632b3f02108a2ff.webp"} srcSet={`${import.meta.env.BASE_URL}media/997a3a0721a21c7bcbaa.webp 640w, ${import.meta.env.BASE_URL}media/ecca8632b3f02108a2ff.webp 1200w`} sizes="100vw" alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -30,12 +33,11 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content event-page event-theme-blue min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content event-page event-theme-blue min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
 <span id="yiv7796420128yui_3_16_0_1_1436972026828_3132" aria-hidden="true" />
 <span id="yiv7796420128yui_3_16_0_1_1436972026828_3132" aria-hidden="true" />
 <span id="yiv7796420128yui_3_16_0_1_1436972026828_3132" aria-hidden="true" />
-<section className={"mobile-page-intro"} aria-label={"Playday @ Pro Erudio"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/playday@proerudio2.jpg"} alt={"Playday @ Pro Erudio"} decoding={"async"} />
+<section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"Playday @ Pro Erudio"}>
         <h1>
           {"Playday @ Pro Erudio"}
         </h1>
@@ -51,35 +53,29 @@ export default function Page() {
 <section className="event-section" id="event-content">
 
 <p>
-                                {"Este vacanță, dumneavoastră sunteți încă la serviciu și aveți impresia că timpul nu va permite să vă ocupați suficient de copilul dumneavoastră? Căutați să-i ocupați timpul cu altceva decât televizor și tabletă, dar nu știți cum să procedați? Atunci este posibil să vă ajutăm să rezolvați, chiar dacă doar parțial, această problemă."}
+                                {"Este vacanță, dumneavoastră sunteți încă la serviciu și aveți impresia că timpul nu vă permite să vă ocupați suficient de copilul dumneavoastră? Căutați să-i ocupați timpul cu altceva decât televizor și tabletă, dar nu știți cum să procedați? Atunci este posibil să vă ajutăm să rezolvați, chiar dacă doar parțial, această problemă."}
                               </p>
 </section>
 
 <section className="event-section">
-<h2></h2>
+
 </section>
 
 <section className="event-section">
-<h2>
+<ContentHeading as="h2" icon={ContentSparklesIcon}>
                                         {"De ce Play Day?"}
-                                      </h2>
+                                      </ContentHeading>
 <p>
-                                        {"Este esențial pentru copii să învețe să interacționeze cu oameni diferiți și să se integreze natural într-un grup pentru a-și dezvolta încrederea în sine și abilitățile sociale. De asemenea, este important să le permitem să se exprime și să se exteriorizeze, să graviteze către anumite activități și anumite persoane conform propriilor alegeri, fară influența adultului."}
+                                        {"Este esențial pentru copii să învețe să interacționeze cu oameni diferiți și să se integreze natural într-un grup pentru a-și dezvolta încrederea în sine și abilitățile sociale. De asemenea, este important să le permitem să se exprime și să se exteriorizeze, să graviteze către anumite activități și anumite persoane conform propriilor alegeri, fără influența adultului."}
                                       </p>
+<p>{"Dacă sunteți de acord cu noi, atunci vă invităm cu mare drag la Playday @ Pro Erudio, o sesiune de 4 ore de joacă, cântec și distracție, parțial structurată și integral supravegheată."}</p>
 <p>
-                                        {"Dacă sunteți de acord cu noi, atunci vă invităm cu mare drag la "}
-                                        <span>
-                                          {"Playday @ Pro Erudio"}
-                                        </span>
-                                        {"\n, o sesiune de 4 ore de joacă, cântec și distracție, parțial structurată și integral supravegheată."}
-                                      </p>
-<p>
-                                        {"Vom pune la dispoziția micuților zone de joacă: activități de desenat și colorat, jocuri de masă (boardgames), jocuri de carti, puzzle-uri, jocuri de construcție, păpuși și animale de pluș, o zonă „linistita” dedicată cititului pentru pasionații de lectură etc. Vom împărți timpul în intervale libere în care copiii pot explora zonele de joacă și se pot juca în voie cu prietenii lor și intervale structurate în care ne strângem cu toții pentru activități comune ( jocuri de mișcare, cântece și dansuri, jocuri pe echipe etc)"}
+                                        {"Vom pune la dispoziția micuților zone de joacă: activități de desenat și colorat, jocuri de masă (board games), jocuri de cărți, puzzle-uri, jocuri de construcție, păpuși și animale de pluș, o zonă „liniștită” dedicată cititului pentru pasionații de lectură etc. Vom împărți timpul în intervale libere în care copiii pot explora zonele de joacă și se pot juca în voie cu prietenii lor și intervale structurate în care ne strângem cu toții pentru activități comune ( jocuri de mișcare, cântece și dansuri, jocuri pe echipe etc)"}
                                       </p>
 </section>
 
 <section className="event-section">
-<h5>
+<ContentHeading as="h3" data-heading-style="h5" icon={ContentSunIcon}>
                                         <a href={"/playday-la-pro-erudio/"} target={"_blank"}>
                                           <span>
                                             {"“Playday – prima sesiune” "}
@@ -88,10 +84,10 @@ export default function Page() {
                                             </span>
                                           </span>
                                         </a>
-                                      </h5>
+                                      </ContentHeading>
 <figure>
                                       <a href={"/playday-la-pro-erudio/"} target={"_blank"}>
-                                        <img decoding={"async"} alt={""} title={"prima-sesiune-playday"} src={getPageImage("/playday-la-pro-erudio/") || "https://www.proerudio.ro/wp-content/uploads/2016/01/prima-sesiune-playday.jpg"} />
+                                        <img loading="lazy" decoding={"async"} alt={""} title={"prima-sesiune-playday"} src={getPageImage("/playday-la-pro-erudio/") || "/media/5326764c28446e963b47.webp"} />
                                       </a>
                                     </figure>
 <p>
@@ -100,13 +96,13 @@ export default function Page() {
                                         </span>
                                       </p>
 <p>
-                                        {"Este vară, dumneavoastră sunteți încă la serviciu și aveți impresia că timpul nu va permite să vă ocupați suficient de copilul dumneavoastră? Căutați să-i ocupați timpul cu altceva decât televizor și tabletă…"}
+                                        {"Este vară, dumneavoastră sunteți încă la serviciu și aveți impresia că timpul nu vă permite să vă ocupați suficient de copilul dumneavoastră? Căutați să-i ocupați timpul cu altceva decât televizor și tabletă…"}
                                         <br />
                                         <span>
                                           <span>
                                             <span>
                                               <a href={"/playday-la-pro-erudio/"}>
-                                                {"citeste mai multe…"}
+                                                {"citește mai multe…"}
                                               </a>
                                             </span>
                                           </span>
@@ -149,9 +145,9 @@ export default function Page() {
 </section>
 
 <section className="event-section">
-<h4>
+<ContentHeading as="h3" data-heading-style="h4" icon={ContentInfoIcon}>
                                         {"Detalii organizatorice:"}
-                                      </h4>
+                                      </ContentHeading>
 <span>
                                       <span></span>
                                     </span>
@@ -164,7 +160,7 @@ export default function Page() {
 
 <div className={"course-share"}>
                                             <span>
-                                              {"Share this..."}
+                                              {"Distribuie"}
                                             </span>
                                             <br />
                                             <ul className={"course-share-links"}>
@@ -239,8 +235,8 @@ export default function Page() {
                                                       </g>
                                                     </svg>
                                                   </span>
-                                                  <div title={"Linkedin"}>
-                                                    {"Linkedin"}
+                                                  <div title={"LinkedIn"}>
+                                                    {"LinkedIn"}
                                                   </div>
                                                 </a>
                                               </li>

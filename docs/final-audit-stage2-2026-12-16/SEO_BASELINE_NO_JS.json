@@ -1,0 +1,358 @@
+{
+  "browser": "Chromium",
+  "waitUntil": "load",
+  "javaScriptEnabled": false,
+  "externalRequests": "blocked",
+  "results": [
+    {
+      "path": "/",
+      "width": 390,
+      "status": 200,
+      "folder": "home",
+      "h1": [
+        "Cursuri de limba engleză pentru copii și adolescenți"
+      ],
+      "headingJumps": [
+        "h1 > h3 2011"
+      ],
+      "text": 7040,
+      "links": 23,
+      "stylesheets": 2
+    },
+    {
+      "path": "/contact/",
+      "width": 390,
+      "status": 200,
+      "folder": "contact",
+      "h1": [
+        "Contact"
+      ],
+      "headingJumps": [],
+      "text": 2391,
+      "links": 12,
+      "stylesheets": 4
+    },
+    {
+      "path": "/echipa-pro-erudio/",
+      "width": 390,
+      "status": 200,
+      "folder": "echipa-pro-erudio",
+      "h1": [
+        "Echipa Pro Erudio"
+      ],
+      "headingJumps": [],
+      "text": 7337,
+      "links": 35,
+      "stylesheets": 3
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-si-adolescenti/",
+      "width": 390,
+      "status": 200,
+      "folder": "cursuri-de-limba-engleza-pentru-copii-si-adolescenti",
+      "h1": [
+        "Engleză pentru copii și adolescenți – cursuri"
+      ],
+      "headingJumps": [],
+      "text": 6895,
+      "links": 14,
+      "stylesheets": 3
+    },
+    {
+      "path": "/cursuri-de-vara/",
+      "width": 390,
+      "status": 200,
+      "folder": "cursuri-de-vara",
+      "h1": [
+        "Cursuri de vară"
+      ],
+      "headingJumps": [
+        "h2 > h4 MAKE THE MOST OF YOUR SUMMER"
+      ],
+      "text": 3565,
+      "links": 19,
+      "stylesheets": 3
+    },
+    {
+      "path": "/inscriere-cursuri-pro-erudio/",
+      "width": 390,
+      "status": 200,
+      "folder": "inscriere-cursuri-pro-erudio",
+      "h1": [
+        "Înscriere cursuri Pro Erudio"
+      ],
+      "headingJumps": [
+        "h1 > h3 Înscriere la cursuri"
+      ],
+      "text": 3563,
+      "links": 12,
+      "stylesheets": 3
+    },
+    {
+      "path": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+      "width": 390,
+      "status": 200,
+      "folder": "inscriere-cursuri-pentru-copii-si-adolescenti",
+      "h1": [
+        "Înscriere cursuri de vară"
+      ],
+      "headingJumps": [],
+      "text": 2332,
+      "links": 6,
+      "stylesheets": 3
+    },
+    {
+      "path": "/articole-pro-erudio/",
+      "width": 390,
+      "status": 200,
+      "folder": "articole-pro-erudio",
+      "h1": [
+        "Articole Pro Erudio"
+      ],
+      "headingJumps": [],
+      "text": 1980,
+      "links": 7,
+      "stylesheets": 3
+    },
+    {
+      "path": "/file-de-poveste/",
+      "width": 390,
+      "status": 200,
+      "folder": "galerii-foto",
+      "h1": [
+        "File de poveste"
+      ],
+      "headingJumps": [],
+      "text": 6710,
+      "links": 16,
+      "stylesheets": 4
+    },
+    {
+      "path": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+      "width": 390,
+      "status": 200,
+      "folder": "examen-cambridge-english-de-ce-sa-il-sustii",
+      "h1": [
+        "Examen Cambridge English – De ce să îl susții?"
+      ],
+      "headingJumps": [],
+      "text": 9134,
+      "links": 19,
+      "stylesheets": 4
+    },
+    {
+      "path": "/regulament-de-ordine-interioara/",
+      "width": 390,
+      "status": 200,
+      "folder": "regulament-de-ordine-interioara",
+      "h1": [
+        "REGULAMENT DE FUNCȚIONARE"
+      ],
+      "headingJumps": [],
+      "text": 11341,
+      "links": 6,
+      "stylesheets": 3
+    },
+    {
+      "path": "/structura-anului-scolar-2026-2027/",
+      "width": 390,
+      "status": 200,
+      "folder": "structura-anului-scolar-2026-2027",
+      "h1": [
+        "Structura anului școlar 2026-2027"
+      ],
+      "headingJumps": [],
+      "text": 5504,
+      "links": 14,
+      "stylesheets": 3
+    },
+    {
+      "path": "/evenimente/halloween-party/",
+      "width": 390,
+      "status": 200,
+      "folder": "halloween-party",
+      "h1": [
+        "Halloween Party"
+      ],
+      "headingJumps": [],
+      "text": 3158,
+      "links": 18,
+      "stylesheets": 2
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "folder": "home",
+      "h1": [
+        "Cursuri de limba engleză pentru copii și adolescenți"
+      ],
+      "headingJumps": [
+        "h1 > h3 2011"
+      ],
+      "text": 7040,
+      "links": 23,
+      "stylesheets": 2
+    },
+    {
+      "path": "/contact/",
+      "width": 1440,
+      "status": 200,
+      "folder": "contact",
+      "h1": [
+        "Contact"
+      ],
+      "headingJumps": [],
+      "text": 2391,
+      "links": 12,
+      "stylesheets": 4
+    },
+    {
+      "path": "/echipa-pro-erudio/",
+      "width": 1440,
+      "status": 200,
+      "folder": "echipa-pro-erudio",
+      "h1": [
+        "Echipa Pro Erudio"
+      ],
+      "headingJumps": [],
+      "text": 7337,
+      "links": 35,
+      "stylesheets": 3
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-si-adolescenti/",
+      "width": 1440,
+      "status": 200,
+      "folder": "cursuri-de-limba-engleza-pentru-copii-si-adolescenti",
+      "h1": [
+        "Engleză pentru copii și adolescenți – cursuri"
+      ],
+      "headingJumps": [],
+      "text": 6895,
+      "links": 14,
+      "stylesheets": 3
+    },
+    {
+      "path": "/cursuri-de-vara/",
+      "width": 1440,
+      "status": 200,
+      "folder": "cursuri-de-vara",
+      "h1": [
+        "Cursuri de vară"
+      ],
+      "headingJumps": [
+        "h2 > h4 MAKE THE MOST OF YOUR SUMMER"
+      ],
+      "text": 3565,
+      "links": 19,
+      "stylesheets": 3
+    },
+    {
+      "path": "/inscriere-cursuri-pro-erudio/",
+      "width": 1440,
+      "status": 200,
+      "folder": "inscriere-cursuri-pro-erudio",
+      "h1": [
+        "Înscriere cursuri Pro Erudio"
+      ],
+      "headingJumps": [
+        "h1 > h3 Înscriere la cursuri"
+      ],
+      "text": 3563,
+      "links": 12,
+      "stylesheets": 3
+    },
+    {
+      "path": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+      "width": 1440,
+      "status": 200,
+      "folder": "inscriere-cursuri-pentru-copii-si-adolescenti",
+      "h1": [
+        "Înscriere cursuri de vară"
+      ],
+      "headingJumps": [],
+      "text": 2332,
+      "links": 6,
+      "stylesheets": 3
+    },
+    {
+      "path": "/articole-pro-erudio/",
+      "width": 1440,
+      "status": 200,
+      "folder": "articole-pro-erudio",
+      "h1": [
+        "Articole Pro Erudio"
+      ],
+      "headingJumps": [],
+      "text": 1980,
+      "links": 7,
+      "stylesheets": 3
+    },
+    {
+      "path": "/file-de-poveste/",
+      "width": 1440,
+      "status": 200,
+      "folder": "galerii-foto",
+      "h1": [
+        "File de poveste"
+      ],
+      "headingJumps": [],
+      "text": 6710,
+      "links": 16,
+      "stylesheets": 4
+    },
+    {
+      "path": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+      "width": 1440,
+      "status": 200,
+      "folder": "examen-cambridge-english-de-ce-sa-il-sustii",
+      "h1": [
+        "Examen Cambridge English – De ce să îl susții?"
+      ],
+      "headingJumps": [],
+      "text": 9134,
+      "links": 19,
+      "stylesheets": 4
+    },
+    {
+      "path": "/regulament-de-ordine-interioara/",
+      "width": 1440,
+      "status": 200,
+      "folder": "regulament-de-ordine-interioara",
+      "h1": [
+        "REGULAMENT DE FUNCȚIONARE"
+      ],
+      "headingJumps": [],
+      "text": 11341,
+      "links": 6,
+      "stylesheets": 3
+    },
+    {
+      "path": "/structura-anului-scolar-2026-2027/",
+      "width": 1440,
+      "status": 200,
+      "folder": "structura-anului-scolar-2026-2027",
+      "h1": [
+        "Structura anului școlar 2026-2027"
+      ],
+      "headingJumps": [],
+      "text": 5504,
+      "links": 14,
+      "stylesheets": 3
+    },
+    {
+      "path": "/evenimente/halloween-party/",
+      "width": 1440,
+      "status": 200,
+      "folder": "halloween-party",
+      "h1": [
+        "Halloween Party"
+      ],
+      "headingJumps": [],
+      "text": 3158,
+      "links": 18,
+      "stylesheets": 2
+    }
+  ]
+}

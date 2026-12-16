@@ -1,11 +1,16 @@
-import teacherBanner from '@/assets/2.jpg';
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import teacherBanner640w from '@/assets/optimized/de65556dc03f9a-640w.webp';
+import teacherBanner1280w from '@/assets/optimized/de65556dc03f9a-1280w.webp';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { Languages as ContentLanguagesIcon, GraduationCap as ContentGraduationCapIcon, BriefcaseBusiness as ContentBriefcaseBusinessIcon, UsersRound as ContentUsersRoundIcon, BookOpen as ContentBookOpenIcon } from 'lucide-react';
+import teacherBanner from '@/assets/optimized/de65556dc03f9a-1920w.webp';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
+      <ResponsivePhoto variant="hero" srcSet={`${teacherBanner640w} 640w, ${teacherBanner1280w} 1280w, ${teacherBanner} 1920w`} sizes="100vw" src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -15,7 +20,7 @@ export default function Page() {
           </svg>
           {"Pagina principală"}
         </a>
-        <p className={"mb-4 flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.2em] text-background/75"}>
+        {" "}<p className={"mb-4 flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.2em] text-background/75"}>
           <svg xmlns={"http://www.w3.org/2000/svg"} width={"24"} height={"24"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"} className={"lucide lucide-book-open h-4 w-4"}>
             <path d={"M12 7v14"}></path>
             <path d={"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"}></path>
@@ -23,16 +28,16 @@ export default function Page() {
           {"Pro Erudio · School of English"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          {"Adelinda Selaru"}
+          {"Adelinda Șelaru"}
         </h1>
       </div>
     </section>
   }>
-    <article className={"page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
-      <section className={"mobile-page-intro"} aria-label={"Adelinda Selaru"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/adelindaselaru1.jpg"} alt={"Adelinda Selaru"} decoding={"async"} />
+    <article className="page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
+      <section className={"mobile-page-intro"} aria-label={"Adelinda Șelaru"}>
+        <img loading="lazy" src={"/media/650d545df400653c3ff3.webp"} alt={"Adelinda Șelaru"} decoding={"async"} />
         <h1>
-          {"Adelinda Selaru"}
+          {"Adelinda Șelaru"}
         </h1>
       </section>
       <div>
@@ -49,17 +54,17 @@ export default function Page() {
                           <div>
                             <div>
                               <h2>
-                                <img decoding={"async"} alt={"adelindaselaru1"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/adelindaselaru1-226x300.jpg 226w, https://www.proerudio.ro/wp-content/uploads/2016/01/adelindaselaru1-110x146.jpg 110w, https://www.proerudio.ro/wp-content/uploads/2016/01/adelindaselaru1-38x50.jpg 38w, https://www.proerudio.ro/wp-content/uploads/2016/01/adelindaselaru1-56x75.jpg 56w, https://www.proerudio.ro/wp-content/uploads/2016/01/adelindaselaru1.jpg 425w"} sizes={"(max-width:767px) 226px, 226px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/adelindaselaru1-226x300.jpg"} className={"original-intro-image"} />
+                                <img loading="lazy" decoding={"async"} alt={"adelindaselaru1"} srcSet={"/media/9a0480534ff8a9741b0c.webp 226w, /media/bdf1a7cca87296701f08.webp 110w, /media/661a2e665bb4e63d7288.webp 38w, /media/c070289acbde2c290ca9.webp 56w, /media/650d545df400653c3ff3.webp 425w"} sizes={"(max-width:767px) 226px, 226px"} src={"/media/9a0480534ff8a9741b0c.webp"} className={"original-intro-image"} />
                                 {"Adelinda Șelaru"}
                               </h2>
-                              <h6>
+                              <ContentHeading as="p" data-heading-style="h6" icon={ContentLanguagesIcon}>
                                 <span>
                                   {"PROFESOR LIMBA ENGLEZĂ"}
                                 </span>
-                              </h6>
-                              <h3>
+                              </ContentHeading>
+                              <ContentHeading as="h3" icon={ContentGraduationCapIcon}>
                                 {"Formare profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   {"Licențiată"}
@@ -76,25 +81,25 @@ export default function Page() {
                                   {"Gradul didactic II (2011) obținut cu media 9,12."}
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentBriefcaseBusinessIcon}>
                                 {"Experiență"}
                                 {" profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   {"Profesor titular de limba engleză la Școala Gimnazială “Avram Iancu”, București, 2011 – prezent"}
                                 </li>
                                 <li>
-                                  {"Școala Gimnazială Nr.194, București, 2007-2011"}
+                                  {"Școala Gimnazială nr. 194, București, 2007-2011"}
                                 </li>
                                 <li>
                                   {"Profesor de limba engleză la Liceul de Muzică"}
                                   {" și Arte Plastice din Tg-Jiu, 2006-2007"}
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentUsersRoundIcon}>
                                 {"Participare la cursuri și conferințe (ultimii 4 ani)"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   {"Absolventă a programului de formare privind utilizarea de tehnici inovative de predare cu tema ” Theories, Methods and Applications in English As a Second Language Acquisition” ( October 17- December 19, 2013 )"}
@@ -105,26 +110,26 @@ export default function Page() {
                                   {" în societatea cunoașterii” – 2012"}
                                 </li>
                                 <li>
-                                  {"Absolventă a programului de formare continua “Dezvoltarea profesională continuă pe component instruirii diferențiate a elevilor” din cadrul proiectului POSDRU ID 62536 – 2012"}
+                                  {"Absolventă a programului de formare continuă “Dezvoltarea profesională continuă pe componenta instruirii diferențiate a elevilor” din cadrul proiectului POSDRU ID 62536 – 2012"}
                                 </li>
                                 <li>
-                                  {"Participare la proiectul international “Global English” 2010-2011"}
+                                  {"Participare la proiectul internațional “Global English” 2010-2011"}
                                 </li>
                                 <li>
                                   {"Participare la Seminarul organizat de Fischer International cu titlul ” Effective Reading and Vocabulary Strategies Using Video” – 2010"}
                                 </li>
                                 <li>
-                                  {"Participare in comitetul tehnic la Simpozionul International “Educația Ecologică"}
+                                  {"Participare în comitetul tehnic la Simpozionul Internațional “Educația Ecologică"}
                                   {" în Context European ” desfășurat în cadrul proiectului Comenius ” Action: Save The Planet”"}
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentBookOpenIcon}>
                                 {"Alte activități"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
-                                  {"Coordonator grup tabăra educațională de limbă engleză"}
-                                  {" în România British Camps (Cheile Gradistei), iulie 2014"}
+                                  {"Coordonator grup de tabără educațională de limbă engleză"}
+                                  {" în România British Camps (Cheile Grădiștei), iulie 2014"}
                                 </li>
                                 <li>
                                   {"Organizator și evaluator al Olimpiadei Creativității pe sector ” Story Writing Competition”"}

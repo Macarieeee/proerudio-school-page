@@ -1,3 +1,7 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { getPageImage as getContentPageImage } from '@/lib/page-images';
+import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
+import { Sprout as ContentSproutIcon, UsersRound as ContentUsersRoundIcon, Info as ContentInfoIcon } from 'lucide-react';
 import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
@@ -6,7 +10,7 @@ import image0 from "@/assets/about-classroom.jpg";
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-dezvoltare-personala-copii-Curs-pentru-dezvoltarea-INTELIGENTEI-EMOTIONALE-la-copii.jpg"} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={"/media/0331433f2de481ad0580.webp"} srcSet={`${import.meta.env.BASE_URL}media/dfde3224393575f41a85.webp 640w, ${import.meta.env.BASE_URL}media/0331433f2de481ad0580.webp 870w`} sizes="100vw" alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -16,7 +20,7 @@ export default function Page() {
           </svg>
           {"Pagina principală"}
         </a>
-        <p className={"mb-4 flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.2em] text-background/75"}>
+        {" "}<p className={"mb-4 flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.2em] text-background/75"}>
           <svg xmlns={"http://www.w3.org/2000/svg"} width={"24"} height={"24"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"} className={"lucide lucide-book-open h-4 w-4"}>
             <path d={"M12 7v14"}></path>
             <path d={"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"}></path>
@@ -24,16 +28,16 @@ export default function Page() {
           {"Pro Erudio · School of English"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          {"Curs pentru dezvoltarea INTELIGENTEI EMOTIONALE la copii"}
+          {"Curs pentru dezvoltarea INTELIGENȚEI EMOȚIONALE la copii"}
         </h1>
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
-      <section className={"mobile-page-intro"} aria-label={"Curs pentru dezvoltarea INTELIGENTEI EMOTIONALE la copii"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-dezvoltare-personala-copii-Curs-pentru-dezvoltarea-INTELIGENTEI-EMOTIONALE-la-copii.jpg"} alt={"Curs pentru dezvoltarea INTELIGENTEI EMOTIONALE la copii"} decoding={"async"} />
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-purple">
+<aside role="note" className="mb-6 rounded-xl border p-4">Arhivă: informațiile de mai jos descriu o ofertă anterioară și nu confirmă disponibilitatea actuală.</aside>
+      <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"Curs pentru dezvoltarea INTELIGENȚEI EMOȚIONALE la copii"}>
         <h1>
-          {"Curs pentru dezvoltarea INTELIGENTEI EMOTIONALE la copii"}
+          {"Curs pentru dezvoltarea INTELIGENȚEI EMOȚIONALE la copii"}
         </h1>
       </section>
       <div>
@@ -50,15 +54,15 @@ export default function Page() {
                           <div>
                             <figure className={"original-intro-image"}>
                               <div>
-                                <img decoding={"async"} alt={"Dezvoltarea inteligentei emotionale"} title={"Cursuri-de-dezvoltare-personala-copii-Curs-pentru-dezvoltarea-INTELIGENTEI-EMOTIONALE-la-copii"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-dezvoltare-personala-copii-Curs-pentru-dezvoltarea-INTELIGENTEI-EMOTIONALE-la-copii.jpg 870w, https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-dezvoltare-personala-copii-Curs-pentru-dezvoltarea-INTELIGENTEI-EMOTIONALE-la-copii-300x157.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-dezvoltare-personala-copii-Curs-pentru-dezvoltarea-INTELIGENTEI-EMOTIONALE-la-copii-768x401.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-dezvoltare-personala-copii-Curs-pentru-dezvoltarea-INTELIGENTEI-EMOTIONALE-la-copii-260x136.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-dezvoltare-personala-copii-Curs-pentru-dezvoltarea-INTELIGENTEI-EMOTIONALE-la-copii-50x26.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-dezvoltare-personala-copii-Curs-pentru-dezvoltarea-INTELIGENTEI-EMOTIONALE-la-copii-144x75.jpg 144w"} sizes={"(max-width:767px) 480px, (max-width:870px) 100vw, 870px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-dezvoltare-personala-copii-Curs-pentru-dezvoltarea-INTELIGENTEI-EMOTIONALE-la-copii.jpg"} />
+                                <img loading="lazy" decoding={"async"} alt={"Dezvoltarea inteligenței emoționale"} title={"Cursuri-de-dezvoltare-personala-copii-Curs-pentru-dezvoltarea-INTELIGENȚEI-EMOȚIONALE-la-copii"} srcSet={"/media/0331433f2de481ad0580.webp 870w, /media/adadf92fb6b0c7a7d0f8.webp 300w, /media/71358ad18b6a07f03ae1.webp 768w, /media/a05bcb534c87ae1aec69.webp 260w, /media/14d7d6fba1487047fe87.webp 50w, /media/93ec8366d4cc333d05cd.webp 144w"} sizes={"(max-width:767px) 480px, (max-width:870px) 100vw, 870px"} src={"/media/0331433f2de481ad0580.webp"} />
                               </div>
                             </figure>
                           </div>
                           <div>
                             <div>
-                              <h2>
-                                {"Dezvoltarea inteligentei emotionale"}
-                              </h2>
+                              <ContentHeading as="h2" icon={ContentSproutIcon}>
+                                {"Dezvoltarea inteligenței emoționale"}
+                              </ContentHeading>
                             </div>
                           </div>
                           <div>
@@ -68,71 +72,60 @@ export default function Page() {
                           </div>
                           <div>
                             <div>
-                              <h5>
+                              <ContentHeading as="p" data-heading-style="h5" icon={ContentUsersRoundIcon}>
                                 <span>
                                   {"Cursuri pentru copii de 4"}
                                   {"– 9 ani."}
                                 </span>
-                              </h5>
+                              </ContentHeading>
+                              <ArticleIntroduction title={"Curs pentru dezvoltarea INTELIGENȚEI EMOȚIONALE la copii"} label={"Dezvoltare și încredere"} icon={ContentSproutIcon}><p>{"„Cei care au conștiință de sine dau dovadă de o anumită subtilitate în viața afectivă… Sunt oameni independenți, cu o minte sănătoasă, care au simțul măsurii și o concepție pozitivă despre viața. Atunci când sunt într-o dispoziție proastă, ei nu se frământă prea mult și sunt capabili să scape repede de ea. Cunoașterea emoțiilor înseamnă să poți să le identifici. Stăpânirea lor este capacitatea de a le adapta în funcție de fiecare situație, de a putea amâna satisfacerea dorințelor, de a reprima impulsurile. Ei au capacitatea de a organiza grupuri, de a negocia soluții și de a percepe sentimentele, motivațiile și preocuparile celorlalți. Această înțelegere permite o mai mare intimitate și apariția unui sentiment de simpatie. Această aptitudine o întâlnim la consilierii buni sau la psihoterapeuți, la marii romancieri, la liderii înnăscuți, la actorii buni și la vânzătorii eficienți”, spunea Daniel Goleman, în cartea sa „Inteligența emoțională”."}</p></ArticleIntroduction>
+
                               <p>
-                                {"“Cei care au constiinta de sine dau dovada de o anumita subtilitate in viata afectiva… Sunt oameni independenti, cu o minte sănătoasă, care au simtul masurii si o conceptie pozitiva despre viata. Atunci cand sunt intr-o dispozitie proasta, ei nu se framanta prea mult si sunt capabili sa scape repede de ea. Cunoasterea emotiilor inseamna sa poti sa le identifici. Stapanirea lor este capacitatea de a le adapta in functie de fiecare situatie, de a putea amana satisfacerea dorintelor, de a reprima impulsurile. Ei au capacitatea de a organiza grupuri de a negocia solutii si a percepe sentimentele, motivatiile si preocuparile celorlalti. Aceasta intelegere permite o mai mare intimitate si aparitia unui sentiment de simpatie. Aceasta aptitudine o intalnim la consilierii buni sau la psihoterapeuti, la marii romancieri, la liderii innascuti, la actorii buni si la vanzatorii eficienti”, spunea"}
+                                {"Cu alte cuvinte, inteligența emoțională și continuarea ei – inteligența socială – sunt acea abilitate a omului de a se adapta cu succes mediului, de a influența viața celor din jur, de a se integra cu ușurință în grupul de prieteni și acasă, deoarece cu toții suntem interconectați… și fiecare interacțiune umană este un fel de dans emoțional al sentimentelor. Vestea bună este, așa cum foarte bine observă și Daniel Goleman în studiile sale, că "}
                                 <strong>
-                                  {"Daniel Goleman"}
+                                  {"inteligența emoțională se poate dezvolta începând de la orice vârstă"}
                                 </strong>
-                                {", in cartea sa “Inteligenta emotionala”."}
+                                {", chiar și de la una foarte fragedă. În plus, s-a dovedit că potențialul nostru de a face față situațiilor de viață, de a ne controla impulsurile și emoțiile negative este "}
+                                <strong>
+                                  {"de patru ori mai important decât coeficientul de inteligență"}
+                                </strong>
+                                {" atunci când trebuie să facem față cu succes momentelor dificile pe care le întâlnim în calea noastră: despărțiri, examene, mutări, schimbări majore în general etc."}
                               </p>
-                              <p>
-                                {"Cu alte cuvinte, inteligenta emotionala si continuarea ei – inteligenta sociala – este acea abilitate a omului de a se adapta cu succes mediului, de a influenta viata celor din jur, de a se integra cu usurinta in grupul de prieteni si acasa, deoarece cu totii suntem interconectati… si fiecare interactiune umana este un fel de dans emotional al sentimentelor. Vestea buna este, asa cum foarte bine observa si Daniel Goleman in studiile sale, ca "}
-                                <strong>
-                                  {"inteligenta emotionala se poate dezvolta incepand de la orice varsta"}
-                                </strong>
-                                {", chiar si de la una foarte frageda. In plus, s-a dovedit ca potentialul nostru de a face fata situatiilor de viata, de a ne controla impulsurile si emotiile negative, este "}
-                                <strong>
-                                  {"de patru ori mai important decat coeficientul de inteligenta"}
-                                </strong>
-                                {" atunci cand trebuie sa facem fata cu succes momentelor dificile pe care le intalnim in calea noastra: despartiri, examene, mutari, schimbari majore in general etc."}
-                              </p>
-                              <p>
-                                {"Cursul de dezvoltare a inteligentei emotionale la copii le ofera acestora posibilitatea de a se cunoaste mai bine pe sine, de a-si descoperi resursele personale si de a le valorifica in interactiunea cu ceilalti, astfel incat aceasta sa fie productiva pentru fiecare. Pentru micutii care se afla la varsta descoperirilor, un astfel de grup le deschide drumul pentru creionarea unei personalitati adaptate cerintelor sistemului social."}
-                                <strong>
-                                  {"Succesul este asigurat de interactiunea la nivel non-verbal, de prezentarea eficienta a propriei persoane, de modelarea interactiunilor sociale si de luarea in calcul a nevoilor celorlalti si actionarea in consecinta"}
-                                </strong>
-                                {". Indiferent de varsta, personalitatea si talentul copilului, cursul este gandit in asa fel incat copiii sa se simta bine, sa se distreze si sa plece incantati de la ore si cu un bagaj de informatii utile."}
-                              </p>
+                              <p>{"Cursul de dezvoltare a inteligenței emoționale la copii le oferă acestora posibilitatea de a se cunoaște mai bine, de a-și descoperi resursele personale și de a le valorifica în interacțiunea cu ceilalți, astfel încât aceasta să fie productivă pentru fiecare. Pentru micuții care se află la vârsta descoperirilor, un astfel de grup le deschide drumul pentru creionarea unei personalități adaptate cerințelor sistemului social. Succesul este asigurat de interacțiunea la nivel nonverbal, de prezentarea eficientă a propriei persoane, de modelarea interacțiunilor sociale și de luarea în calcul a nevoilor celorlalți și acționarea în consecință. Indiferent de vârsta, personalitatea și talentul copilului, cursul este gândit în așa fel încât copiii să se simtă bine, să se distreze și să plece încântați de la ore și cu un bagaj de informații utile."}</p>
                               <p>
                                 {"Totul va decurge ca un "}
                                 <strong>
                                   {"joc"}
                                 </strong>
-                                {" (conform particularitatilor de varsta). Jocul ofera simultan si libertate si rigoare, dezvoltand increderea in sine, creand posibilitatea de a-ti descoperi si folosi cele mai bune abilitati, fiind cel mai bun stimulent pentru capacitatea de expresie a copilului. Jocul are "}
+                                {" (conform particularităților de vârstă). Jocul oferă simultan libertate și rigoare, dezvoltând încrederea în sine, creând posibilitatea de a-ți descoperi și folosi cele mai bune abilități, fiind cel mai bun stimulent pentru capacitatea de expresie a copilului. Jocul are "}
                                 <strong>
                                   {"scop educativ"}
                                 </strong>
-                                {" si chiar terapeutic, asigura o baza de intelegere cu sine si cu ceilalti, dezvoltand adaptabilitatea la diverse situatii sociale, influenteaza pozitiv procesul de invatare, dezvoltand psihicul si socialul printr-o metoda placuta si vesela."}
+                                {" și chiar terapeutic, asigură o bază de înțelegere cu sine și cu ceilalți, dezvoltând adaptabilitatea la diverse situații sociale, influențează pozitiv procesul de învățare, dezvoltând psihicul și socialul printr-o metodă plăcută și veselă."}
                               </p>
                               <p>
                                 <strong>
-                                  {"Metode de interventie:"}
+                                  {"Metode de intervenție:"}
                                 </strong>
-                                {" povestile, colajul, jocuri structurate, interactiuni specifice, experimentarea unor situatii posibile, dialogul tematic, jocul de rol, activitati pentru dezvoltarea motricitatii, expunerea, autoanaliza, brainstorming-ul, lucrul cu metafora, etc."}
+                                {" poveștile, colajul, jocuri structurate, interacțiuni specifice, experimentarea unor situații posibile, dialogul tematic, jocul de rol, activități pentru dezvoltarea motricității, expunerea, autoanaliza, brainstormingul, lucrul cu metafora etc."}
                               </p>
                               <p>
-                                {"Inteligenta emotionala inseamna faptul de "}
+                                {"Inteligența emoțională înseamnă faptul de "}
                                 <strong>
-                                  {"a fi constient"}
+                                  {"a fi conștient"}
                                 </strong>
-                                {" de senzatii corporale (tensiune, destindere, prospetime, caldura, culoare, zgomote, contactul pielii etc.) si sentimente (frica, bucurie, furie, tristete), de a le exprima, de a le identifica, de a le comunica, de a controla si de a amana impulsurile pentru un beneficiu, de a recunoaste ce depinde de sine si ce apartine celuilalt, de a integra nevoile sale in comportamente coerente, adaptandu-le realitatii exterioare, si, in sfarsit, de a observa si a ghici sentimentele si nevoile celorlalti (intuitie) pentru a dezvolta relatii mai armonioase in recunoasterea reciproca."}
+                                {" de senzații corporale (tensiune, destindere, prospețime, căldură, culoare, zgomote, contactul pielii etc.) și sentimente (frică, bucurie, furie, tristețe), de a le exprima, de a le identifica, de a le comunica, de a controla și de a amâna impulsurile pentru un beneficiu, de a recunoaște ce depinde de sine și ce aparține celuilalt, de a integra nevoile sale în comportamente coerente, adaptându-le realității exterioare, și, în sfârșit, de a observa și a ghici sentimentele și nevoile celorlalți (intuiție) pentru a dezvolta relații mai armonioase în recunoașterea reciprocă."}
                               </p>
                               <p>
-                                {"Pentru a putea dezvolta aceasta inteligenta, sunt importante doua etape: simpatia si empatia. Prima etapa, "}
+                                {"Pentru a putea dezvolta această inteligență, sunt importante două etape: simpatia și empatia. Prima etapă, "}
                                 <strong>
                                   {"simpatia"}
                                 </strong>
-                                {", este capacitatea de a ne identifica atat cu experienta, cat si cu emotia pe care le traieste persoana din fata noastra, ca si cum am fi acea persoana: a plange, a rade, a-i simti frica. Dar niciodata nu trebuie sa uitam acest “ca si cum”. A doua etapa este "}
+                                {", este capacitatea de a ne identifica atât cu experiența, cât și cu emoția pe care le trăiește persoana din fața noastră, ca și cum am fi acea persoană: a plânge, a râde, a-i simți frica. Dar niciodată nu trebuie să uităm acest „ca și cum”. A doua etapă este "}
                                 <strong>
                                   {"empatia"}
                                 </strong>
-                                {" propriu-zisa, care este capacitatea de a te detasa de celalalt, de a nu ne identifica pentru a evita amestecul emotiei noastre cu a celuilalt sau a problemei noastre cu a celuilalt si pentru a fi astfel si mai capabili de a-l ghici, a-l intelege si de a-l ajuta pe celalalt."}
+                                {" propriu-zisă, care este capacitatea de a ne detașa de celălalt, de a nu ne identifica pentru a evita amestecul emoției noastre cu a celuilalt sau a problemei noastre cu a celuilalt și pentru a fi astfel și mai capabili de a-l ghici, a-l înțelege și de a-l ajuta pe celălalt."}
                               </p>
                               <p>
                                 <strong>
@@ -140,17 +133,17 @@ export default function Page() {
                                 </strong>
                                 {":"}
                                 <br />
-                                {"\n– dobandirea de abilitati de interpretare corecta a limbajului verbal si non-verbal in relatia cu celalalt"}
+                                {"\n– dobândirea de abilități de interpretare corectă a limbajului verbal și nonverbal în relația cu celălalt"}
                                 <br />
-                                {"\n– cunoasterea si controlul propriului corpului, ale propriilor emotii si stari de spirit etc"}
+                                {"\n– cunoașterea și controlul propriului corp, al propriilor emoții și stări de spirit etc."}
                                 <br />
-                                {"\n– imbunatatirea spiritului de observatie, al ascultarii active si al capacitatii de concentrare"}
+                                {"\n– îmbunătățirea spiritului de observație, a ascultării active și a capacității de concentrare"}
                                 <br />
-                                {"\n– dezvoltarea creativitatii si a spontaneitatii, a vitezei de reactie, fara blocaje, cu dezinvoltura"}
+                                {"\n– dezvoltarea creativității și a spontaneității, a vitezei de reacție, fără blocaje, cu dezinvoltură"}
                                 <br />
-                                {"\n– dezvoltarea interesului fata de tot ceea ce ne inconjoara – arta de a fi flexibili si empatici"}
+                                {"\n– dezvoltarea interesului față de tot ceea ce ne înconjoară – arta de a fi flexibili și empatici"}
                                 <br />
-                                {"\n– dezvoltarea capacitatii de a-si exprima punctul de vedere in fata altora"}
+                                {"\n– dezvoltarea capacității de a-și exprima punctul de vedere în fața altora"}
                               </p>
                             </div>
                           </div>
@@ -160,9 +153,9 @@ export default function Page() {
                                 <div>
                                   <div>
                                     <div>
-                                      <h4>
+                                      <ContentHeading as="h3" data-heading-style="h4" icon={ContentInfoIcon}>
                                         {"Detalii organizatorice:"}
-                                      </h4>
+                                      </ContentHeading>
                                     </div>
                                   </div>
                                   <div>
@@ -179,36 +172,24 @@ export default function Page() {
                             <div>
                               <div>
                                 <div>
-                                  <CourseDetailsCard>
-                                    <div className={"course-details-header"}>
-                                      <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
-                                        <img decoding={"async"} alt={"Dezvoltarea inteligentei emotionale"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/dezv-emotionala-brut.jpg"} />
-                                      </div>
-                                      <h2>
-                                        {"Curs dezvoltare emotionala"}
-                                      </h2>
-                                      <div className={"course-price"}>
-                                        <sup>
-                                          {"Lei"}
-                                        </sup>
-                                        <span>
-                                          {"250"}
-                                        </span>
-                                        <sup>
-                                          {"Modul"}
-                                        </sup>
-                                      </div>
-                                      <hr />
-                                      <p>
+                                  <CourseDetailsCard
+  heading={<><h2>
+                                        {"Curs dezvoltare emoțională"}
+                                      </h2></>}
+  category={<><p>
                                         <big>
-                                          {"CURS DE DEZVOLTARE PERSONALA"}
+                                          {"CURS DE DEZVOLTARE PERSONALĂ"}
                                         </big>
-                                      </p>
-                                    </div>
-                                    <div className={"course-details-facts"}>
+                                      </p></>}
+  image={{ src: getContentPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligentei-emotionale-la-copii/") }}
+  fallbackPhoto={<div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
+                                        <img loading="lazy" decoding={"async"} alt={"Dezvoltarea inteligenței emoționale"} src={"/media/86be823c4b83598bb35e.webp"} />
+                                      </div>}
+  tariff={{ kind: 'standard', price: {"amount":"250","currency":"Lei","unit":"modul"} }}
+  facts={<>
                                       <span>
                                         <p></p>
-                                        <ul>
+                                        <ul className="course-facts-list">
                                           <li className={"course-fact"}>
                                             <span className={"course-fact-icon"}>
                                               <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
@@ -217,7 +198,7 @@ export default function Page() {
                                               </svg>
                                             </span>
                                             <strong>
-                                              {"Durata curs:"}
+                                              {"Durata unei ședințe:"}
                                             </strong>
                                             {"60 de minute"}
                                           </li>
@@ -232,7 +213,7 @@ export default function Page() {
                                             <strong>
                                               {"Durata: "}
                                             </strong>
-                                            {"12 sedinte de curs/modul"}
+                                            {"12 ședințe de curs/modul"}
                                           </li>
 
                                           <li className={"course-fact"}>
@@ -243,9 +224,9 @@ export default function Page() {
                                               </svg>
                                             </span>
                                             <strong>
-                                              {"Participanti / grupa: "}
+                                              {"Participanți pe grupă: "}
                                             </strong>
-                                            {"5-10 copii"}
+                                            {"5–10 copii"}
                                           </li>
 
                                           <li className={"course-fact"}>
@@ -256,31 +237,31 @@ export default function Page() {
                                               </svg>
                                             </span>
                                             <strong>
-                                              {"Varsta: "}
+                                              {"Vârsta: "}
                                             </strong>
-                                            {"4 - 9 ani"}
+                                            {"4–9 ani"}
                                           </li>
                                         </ul>
                                         <p></p>
                                       </span>
-                                    </div>
-                                    <div className={"course-details-footer"}>
-                                      <a href={"/inscriere-cursuri-pentru-copii-si-adolescenti/"} title={"Inscrie-te la acest curs"} className={"course-enroll-button"}>
+                                    </>}
+  action={<>
+                                      <a href={"/inscriere-cursuri-pentru-copii-si-adolescenti/"} title={"Înscrie-te la acest curs"} className={"course-enroll-button"}>
                                         <span>
-                                          {"Inscrie-te la acest curs"}
+                                          {"Înscrie-te la acest curs"}
                                         </span>
                                       </a>
-                                    </div>
-                                  </CourseDetailsCard>
+                                    </>}
+/>
                                   <div>
                                     <div>
                                       <p>
                                         <strong>
-                                          {"Cursul va fi sustinut de doamna Loreta Negruta-Neculai"}
+                                          {"Cursul va fi susținut de doamna Loreta Negruta-Neculai"}
                                         </strong>
                                       </p>
                                       <p>
-                                        {"Este bine sa constientizam importanta pe care o alocam inteligentei emotionale si sociale si modului prin care ne putem antrena pentru a o dezvolta cat mai repede si eficient. Investind in inteligenta emotionala, putem creste calitatea vietii la cote pe care nici macar nu am indraznit sa le imaginam."}
+                                        {"Este bine să conștientizăm importanța pe care o alocăm inteligenței emoționale și sociale și modului în care ne putem antrena pentru a o dezvolta cât mai repede și eficient. Investind în inteligența emoțională, putem crește calitatea vieții la cote pe care nici măcar nu am îndrăznit să le imaginăm."}
                                       </p>
                                     </div>
                                   </div>
@@ -290,18 +271,16 @@ export default function Page() {
                             <div>
                               <div>
                                 <div>
-                                  <div id={"wpcf7-f184-p296-o1"} lang={"en-US"} dir={"ltr"} data-wpcf7-id={"184"}>
+                                  <div>
                                     <div>
                                       <p role={"status"} aria-live={"polite"} aria-atomic={"true"}></p>
                                       <ul></ul>
                                     </div>
                                     <div>
                                       <p>
-                                        {"Pentru a completa formularul, accesează pagina originală."}
+                                        {"Pentru informații despre înscriere, contactează secretariatul Pro Erudio."}
                                       </p>
-                                      <a href={"https://www.proerudio.ro/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligentei-emotionale-la-copii/"} data-original-form={"true"} target={"_blank"} rel={"noopener noreferrer"}>
-                                        {"Deschide formularul"}
-                                      </a>
+                                      <p className="text-sm text-muted-foreground">Oferta prezentată este arhivată. Pentru programele disponibile, consultă <a href="/contact/">secretariatul</a>.</p>
                                     </div>
                                   </div>
                                 </div>
@@ -332,12 +311,12 @@ export default function Page() {
                                         <div>
                                           <div className={"course-share"}>
                                             <span>
-                                              {"Share this..."}
+                                              {"Distribuie"}
                                             </span>
                                             <br />
                                             <ul className={"course-share-links"}>
                                               <li>
-                                                <a data-site={"facebook"} href={"https://www.facebook.com/sharer.php?t=Curs pentru dezvoltarea INTELIGENTEI EMOTIONALE la copii&u=https://www.proerudio.ro/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligentei-emotionale-la-copii/"} target={"_blank"} rel={"noopener noreferrer"}>
+                                                <a data-site={"facebook"} href={"https://www.facebook.com/sharer.php?t=Curs pentru dezvoltarea INTELIGENȚEI EMOȚIONALE la copii&u=https://www.proerudio.ro/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligenței-emoționale-la-copii/"} target={"_blank"} rel={"noopener noreferrer"}>
                                                   <span>
                                                     <svg xmlns={"http://www.w3.org/2000/svg"} fill={"#fff"} preserveAspectRatio={"xMidYMid meet"} viewBox={"0 0 40 40"}>
                                                       <g>
@@ -356,7 +335,7 @@ export default function Page() {
                                                 </a>
                                               </li>
                                               <li>
-                                                <a data-site={"pinterest"} href={"https://pinterest.com/pin/create/button/?description=Curs pentru dezvoltarea INTELIGENTEI EMOTIONALE la copii&media=&url=https://www.proerudio.ro/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligentei-emotionale-la-copii/"} target={"_blank"} rel={"noopener noreferrer"}>
+                                                <a data-site={"pinterest"} href={"https://pinterest.com/pin/create/button/?description=Curs pentru dezvoltarea INTELIGENȚEI EMOȚIONALE la copii&media=&url=https://www.proerudio.ro/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligenței-emoționale-la-copii/"} target={"_blank"} rel={"noopener noreferrer"}>
                                                   <span>
                                                     <svg xmlns={"http://www.w3.org/2000/svg"} fill={"#fff"} preserveAspectRatio={"xMidYMid meet"} viewBox={"0 0 40 40"}>
                                                       <g>
@@ -375,7 +354,7 @@ export default function Page() {
                                                 </a>
                                               </li>
                                               <li>
-                                                <a data-site={"twitter"} href={"https://twitter.com/intent/tweet?text=Curs pentru dezvoltarea INTELIGENTEI EMOTIONALE la copii&url=https://www.proerudio.ro/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligentei-emotionale-la-copii/&via="} target={"_blank"} rel={"noopener noreferrer"}>
+                                                <a data-site={"twitter"} href={"https://twitter.com/intent/tweet?text=Curs pentru dezvoltarea INTELIGENȚEI EMOȚIONALE la copii&url=https://www.proerudio.ro/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligenței-emoționale-la-copii/&via="} target={"_blank"} rel={"noopener noreferrer"}>
                                                   <span>
                                                     <svg viewBox={"0 0 25 25"} fill={"none"} xmlns={"http://www.w3.org/2000/svg"}>
                                                       <path d={"M14.4821 11.6218L21.0389 4H19.4852L13.7919 10.6179L9.24467 4H4L10.8763 14.0074L4 22H5.55385L11.5661 15.0113L16.3683 22H21.613L14.4821 11.6218ZM6.11371 5.16972H8.50031L19.4859 20.8835H17.0993L6.11371 5.16972Z"} fill={"white"}></path>
@@ -392,7 +371,7 @@ export default function Page() {
                                                 </a>
                                               </li>
                                               <li>
-                                                <a data-site={"linkedin"} href={"https://www.linkedin.com/shareArticle?title=Curs pentru dezvoltarea INTELIGENTEI EMOTIONALE la copii&url=https://www.proerudio.ro/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligentei-emotionale-la-copii/"} target={"_blank"} rel={"noopener noreferrer"}>
+                                                <a data-site={"linkedin"} href={"https://www.linkedin.com/shareArticle?title=Curs pentru dezvoltarea INTELIGENȚEI EMOȚIONALE la copii&url=https://www.proerudio.ro/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligenței-emoționale-la-copii/"} target={"_blank"} rel={"noopener noreferrer"}>
                                                   <span>
                                                     <svg xmlns={"http://www.w3.org/2000/svg"} fill={"#fff"} preserveAspectRatio={"xMidYMid meet"} viewBox={"0 0 40 40"}>
                                                       <g>
@@ -407,8 +386,8 @@ export default function Page() {
                                                       </g>
                                                     </svg>
                                                   </span>
-                                                  <div title={"Linkedin"}>
-                                                    {"Linkedin"}
+                                                  <div title={"LinkedIn"}>
+                                                    {"LinkedIn"}
                                                   </div>
                                                 </a>
                                               </li>
@@ -432,10 +411,10 @@ export default function Page() {
                         <div>
                           <div>
                             <div>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentUsersRoundIcon}>
                                 {"Alte cursuri"}
                                 {" pentru copii:"}
-                              </h3>
+                              </ContentHeading>
                             </div>
                           </div>
                           <div>
@@ -449,7 +428,8 @@ export default function Page() {
                           <div>
                             <div className={"related-content-grid"} id={"card-grid-0"}>
                               <a href={"/alte-cursuri-pentru-copii/cursuri-de-limba-germana-pentru-copii-si-adolescenti/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/cursuri-de-limba-germana-pentru-copii-si-adolescenti/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/alte-cursuri-pentru-copii/cursuri-de-limba-germana-pentru-copii-si-adolescenti/")} />
                                   <h3>
                                     {"Cursuri de limba germană pentru copii și adolescenți"}
                                   </h3>
@@ -459,7 +439,7 @@ export default function Page() {
                                     {"Cursuri Pro Erudio"}
                                   </span>
                                   <p>
-                                    {"Cursuri de limba germană Wieso nicht? pentru copii și adolescenți de 5 - 17 ani, niveluri Pre-A1–B1, la sediu și online. Grupe de maximum 9 participanți."}
+                                    {"Cursuri de limba germană Wieso nicht? pentru copii și adolescenți de 5–17 ani, niveluri Pre A1–B1, la sediu și online. Grupe de maximum 9 participanți."}
                                   </p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
@@ -470,7 +450,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/alte-cursuri-pentru-copii/cursuri-de-limba-spaniola-pentru-copii/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/cursuri-de-limba-spaniola-pentru-copii/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/alte-cursuri-pentru-copii/cursuri-de-limba-spaniola-pentru-copii/")} />
                                   <h3>
                                     {"Cursuri de limba spaniolă pentru copii"}
                                   </h3>
@@ -479,9 +460,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"Cursuri de limba spaniolă pentru copii cu profesori nativi spanioli. Spaniola nu este numai limba telenovelelor, dar și a exprimarii pasiunii, limba iubirii"}
-                                  </p>
+                                  <p>{"Descoperă motive pentru a învăța spaniola și află cum sunt organizate cursurile pentru copii la Pro Erudio."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -491,7 +470,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-teatru-pentru-copii/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-teatru-pentru-copii/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-teatru-pentru-copii/")} />
                                   <h3>
                                     {"Cursuri de teatru pentru copii – Cursuri actorie Pro Erudio"}
                                   </h3>
@@ -500,9 +480,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"Teatru pentru copii - Cursuri in care dezvoltam expresivitatea copiilor prin exercitii de respiratie, mimica, controlarea expresiilor de mirare, fericire"}
-                                  </p>
+                                  <p>{"Cursuri de teatru pentru copii, cu jocuri de improvizație, dicție, pantomimă și exerciții de expresivitate."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -512,7 +490,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-sah-pentru-copii/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-sah-pentru-copii/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-sah-pentru-copii/")} />
                                   <h3>
                                     {"Cursuri de șah pentru copii"}
                                   </h3>
@@ -521,9 +500,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"Cursuri de șah pentru copii. Practicand jocul de sah, copilul dezvolta notiuni de strategie, planificare, competitie, anticipare, amenintare, autocontrol."}
-                                  </p>
+                                  <p>{"Descoperă cursurile de șah și cum jocul îi ajută pe copii să exerseze strategia, anticiparea și autocontrolul."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -533,7 +510,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/creioane-si-culori/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/creioane-si-culori/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/creioane-si-culori/")} />
                                   <h3>
                                     {"Creioane și culori"}
                                   </h3>
@@ -543,7 +521,7 @@ export default function Page() {
                                     {"Cursuri Pro Erudio"}
                                   </span>
                                   <p>
-                                    {"Creioane și culori (pentru copii de 5-7 si 8 - 10 ani) Prezentare generală Desenul este"}
+                                    {"Creioane și culori (pentru copii de 5–7 și 8–10 ani)"}
                                   </p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
@@ -554,7 +532,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/planeta-animalelor/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/planeta-animalelor/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/planeta-animalelor/")} />
                                   <h3>
                                     {"Planeta animalelor"}
                                   </h3>
@@ -563,9 +542,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"Planeta animalelor (pentru copii de 5-7 și 8 - 10 ani) Prezentare generală Lumea animalelor"}
-                                  </p>
+                                  <p>{"Copiii explorează lumea animalelor și își dezvoltă curiozitatea și abilitățile de colaborare prin activități de grup."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -575,18 +552,17 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/alte-cursuri-pentru-copii/proiectul-arta/clubul-iubeste-arta/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/clubul-iubeste-arta/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/clubul-iubeste-arta/")} />
                                   <h3>
-                                    {"Clubul Iubeste ARTA"}
+                                    {"Clubul Iubește ARTA"}
                                   </h3>
                                 </div>
                                 <div className={"related-content-body"}>
                                   <span className={"related-content-badge"}>
                                     {"Cursuri Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"De ce arta? Arta are o multitudine de forme și toate ajută la dezvoltarea copiilor: dansul, muzica, teatrul și nu în ultimul rând, artele plastice."}
-                                  </p>
+                                  <p>{"Citește despre clubul în care copiii descoperă arta, experimentează tehnici de lucru și își prezintă proiectele proprii."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -596,7 +572,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/alte-cursuri-pentru-copii/proiectul-arta/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/")} />
                                   <h3>
                                     {"Proiectul ARTA"}
                                   </h3>
@@ -605,9 +582,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"Proiectul ARTA COLABORARE De această dată, nu arta în sine este cea care dezvoltă abilitățile"}
-                                  </p>
+                                  <p>{"Descoperă activitățile Proiectului ARTA, unde copiii lucrează cu materiale și tehnici creative și învață să colaboreze."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -617,7 +592,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/alte-cursuri-pentru-copii/proiectul-arta/cutiuta-magica/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/cutiuta-magica/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/cutiuta-magica/")} />
                                   <h3>
                                     {"Cutiuța magică"}
                                   </h3>
@@ -626,9 +602,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"Este un curs proiectat să încurajeze imaginația copiilor. Ce poți crea din hârtie, lipici, sfoară și câteva culori? O câmpie cu flori, desigur! Sau niște fluturași!"}
-                                  </p>
+                                  <p>{"Un curs în care copiii își folosesc imaginația și creează obiecte din hârtie, lipici, sfoară și alte materiale."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -638,7 +612,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/alte-cursuri-pentru-copii/proiectul-arta/pictaaam/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/pictaaam/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/pictaaam/")} />
                                   <h3>
                                     {"Pictăăăm"}
                                   </h3>
@@ -647,9 +622,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"Când ne gândim la pictură ne gândim la marii artiști ai trecutului și prezentului, la tablouri care se vând cu milioane de dolari, la picturi murale și mulți ani de exercițiu pentru a dobândi abilitățile și cunoștințele necesare pentru a stăpâni această formă de artă… sau nu?"}
-                                  </p>
+                                  <p>{"Află cum cursul Pictăăăm îi invită pe copii să exploreze pictura, să folosească materiale diferite și să își exprime ideile artistic."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -659,18 +632,17 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/parler-francais-cest-cool/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/parler-francais-cest-cool/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/parler-francais-cest-cool/")} />
                                   <h3>
-                                    {"Parler français, c\\’est cool!"}
+                                    {"Parler français, c’est cool!"}
                                   </h3>
                                 </div>
                                 <div className={"related-content-body"}>
                                   <span className={"related-content-badge"}>
                                     {"Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"Parler français, c’est cool! Cursuri pentru copii de peste 10 ani “Limba lui Molière”"}
-                                  </p>
+                                  <p>{"Descoperă cursul de franceză pentru copii, cu activități pentru comunicare și explorarea culturii francofone."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi detaliile"}
                                     <span aria-hidden={"true"}>

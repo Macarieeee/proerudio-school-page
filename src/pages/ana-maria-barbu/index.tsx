@@ -1,11 +1,16 @@
-import teacherBanner from '@/assets/2.jpg';
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import teacherBanner640w from '@/assets/optimized/de65556dc03f9a-640w.webp';
+import teacherBanner1280w from '@/assets/optimized/de65556dc03f9a-1280w.webp';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { Languages as ContentLanguagesIcon, GraduationCap as ContentGraduationCapIcon, BriefcaseBusiness as ContentBriefcaseBusinessIcon, UsersRound as ContentUsersRoundIcon } from 'lucide-react';
+import teacherBanner from '@/assets/optimized/de65556dc03f9a-1920w.webp';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
+      <ResponsivePhoto variant="hero" srcSet={`${teacherBanner640w} 640w, ${teacherBanner1280w} 1280w, ${teacherBanner} 1920w`} sizes="100vw" src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -15,7 +20,7 @@ export default function Page() {
           </svg>
           {"Pagina principală"}
         </a>
-        <p className={"mb-4 flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.2em] text-background/75"}>
+        {" "}<p className={"mb-4 flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.2em] text-background/75"}>
           <svg xmlns={"http://www.w3.org/2000/svg"} width={"24"} height={"24"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"} className={"lucide lucide-book-open h-4 w-4"}>
             <path d={"M12 7v14"}></path>
             <path d={"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"}></path>
@@ -28,9 +33,9 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
       <section className={"mobile-page-intro"} aria-label={"Ana-Maria Barbu"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/anamaria.jpg"} alt={"Ana-Maria Barbu"} decoding={"async"} />
+        <img loading="lazy" src={"/media/574bbd716ac7ac5a6345.webp"} alt={"Ana-Maria Barbu"} decoding={"async"} />
         <h1>
           {"Ana-Maria Barbu"}
         </h1>
@@ -49,59 +54,59 @@ export default function Page() {
                           <div>
                             <div>
                               <h2>
-                                <img decoding={"async"} alt={"anamaria"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/anamaria-226x300.jpg 226w, https://www.proerudio.ro/wp-content/uploads/2016/01/anamaria-110x146.jpg 110w, https://www.proerudio.ro/wp-content/uploads/2016/01/anamaria-38x50.jpg 38w, https://www.proerudio.ro/wp-content/uploads/2016/01/anamaria-56x75.jpg 56w, https://www.proerudio.ro/wp-content/uploads/2016/01/anamaria.jpg 425w"} sizes={"(max-width:767px) 226px, 226px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/anamaria-226x300.jpg"} className={"original-intro-image"} />
+                                <img loading="lazy" decoding={"async"} alt={"anamaria"} srcSet={"/media/1bd1ba88a00fb3d26bcc.webp 226w, /media/784f1ea21cf2efcf45d9.webp 110w, /media/f0b0a19af245f6c28d15.webp 38w, /media/565c8355d15517169b6f.webp 56w, /media/574bbd716ac7ac5a6345.webp 425w"} sizes={"(max-width:767px) 226px, 226px"} src={"/media/1bd1ba88a00fb3d26bcc.webp"} className={"original-intro-image"} />
                                 {"Ana-Maria Barbu"}
                               </h2>
-                              <h6>
+                              <ContentHeading as="p" data-heading-style="h6" icon={ContentLanguagesIcon}>
                                 <span>
                                   {"PROFESOR LIMBA ENGLEZĂ"}
                                 </span>
-                              </h6>
-                              <h3>
+                              </ContentHeading>
+                              <ContentHeading as="h3" icon={ContentGraduationCapIcon}>
                                 {"Formare profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   {"Licențiată"}
                                   {" în filologie, Facultatea de Limbi Străine, specializarea: limba engleză-limba spaniolă; Universitatea din București, 2007"}
                                 </li>
                                 <li>
-                                  {"Absolventă Program de Masterat “Managementul Resurselor Umane”, 2009"}
+                                  {"Absolventă a Programului de Masterat “Managementul Resurselor Umane”, 2009"}
                                 </li>
                                 <li>
                                   {"Gradul Definitiv în învățământ, Universitatea din București, 2009"}
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentBriefcaseBusinessIcon}>
                                 {"Experiență"}
                                 {" profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
-                                  {"Profesor limba engleză, Școala Centrală, 2008 – prezent"}
+                                  {"Profesor de limba engleză, Școala Centrală, 2008 – prezent"}
                                 </li>
                                 <li>
-                                  {"Profesor limba engleză, cursuri de pregătire pentru testul TOEFL, ECDL, 2010-2013"}
+                                  {"Profesor de limba engleză, cursuri de pregătire pentru testul TOEFL, ECDL, 2010-2013"}
                                 </li>
                                 <li>
-                                  {"Profesor limba engleză, cursuri de engleză generală pentru adulți, Centrul de Limbi Străine “Britanica”"}
+                                  {"Profesor de limba engleză, cursuri de engleză generală pentru adulți, Centrul de Limbi Străine “Britanica”"}
                                 </li>
                                 <li>
                                   {"Trainer curs POSDRU “Comunicare în limba engleză”-adulți"}
                                 </li>
                                 <li>
-                                  {"Profesor limba engleză, cursurile de engleză pentru copii, Centrul de Limbi Străine “Britanica”"}
+                                  {"Profesor de limba engleză, cursurile de engleză pentru copii, Centrul de Limbi Străine “Britanica”"}
                                 </li>
                                 <li>
-                                  {"Profesor limba engleză, Colegiul National “Sf Sava”, 2007-2008"}
+                                  {"Profesor de limba engleză, Colegiul Național “Sf Sava”, 2007-2008"}
                                 </li>
                                 <li>
-                                  {"Profesor limba engleză, Colegiul National “Matei Basarab”, 2006-2007"}
+                                  {"Profesor de limba engleză, Colegiul Național “Matei Basarab”, 2006-2007"}
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentUsersRoundIcon}>
                                 {"Participare la cursuri și conferințe (ultimii 4 ani)"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   {"The 2014 National Conference for English Language Teachers, Fischer International"}
@@ -125,7 +130,7 @@ export default function Page() {
                                   {"“Cambridge Day”, Sitka, Cambridge University Press, Cambridge English Language Assessment"}
                                 </li>
                                 <li>
-                                  {"Teacher Development Seminar, Sitka- Centrul de carte straina, Cambridge University Press, Cambridge English Language Assessment"}
+                                  {"Teacher Development Seminar, Sitka- Centrul de carte străină, Cambridge University Press, Cambridge English Language Assessment"}
                                 </li>
                                 <li>
                                   {"The 2013 National Conference for English Language Teachers, Fischer International"}

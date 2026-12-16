@@ -1,0 +1,2162 @@
+[
+  {
+    "key": "home-mobile-1",
+    "route": "/",
+    "device": "mobile",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:13:01.101Z",
+    "freeMemory": 5886660608,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.98,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 2024.3588,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 54,
+      "first-contentful-paint": 1724.3588,
+      "server-response-time": 8.350000000000001
+    },
+    "requests": 32,
+    "bytes": 219810,
+    "warnings": [],
+    "cpuUsePercent": 23.5,
+    "ended": "2026-12-16T13:13:17.017Z"
+  },
+  {
+    "key": "home-desktop-1",
+    "route": "/",
+    "device": "desktop",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:13:17.548Z",
+    "freeMemory": 5816320000,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 696.3682749999999,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "first-contentful-paint": 480.91617499999995,
+      "server-response-time": 3.034
+    },
+    "requests": 34,
+    "bytes": 414931,
+    "warnings": [],
+    "cpuUsePercent": 13.2,
+    "ended": "2026-12-16T13:13:31.817Z"
+  },
+  {
+    "key": "contact-mobile-1",
+    "route": "/contact/",
+    "device": "mobile",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:13:32.346Z",
+    "freeMemory": 5743857664,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.97,
+      "accessibility": 0.99,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 2173.7016000000003,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 20,
+      "first-contentful-paint": 1893.9384999999997,
+      "server-response-time": 1.963
+    },
+    "requests": 28,
+    "bytes": 206132,
+    "warnings": [],
+    "cpuUsePercent": 14.8,
+    "ended": "2026-12-16T13:13:45.857Z"
+  },
+  {
+    "key": "contact-desktop-1",
+    "route": "/contact/",
+    "device": "desktop",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:13:46.387Z",
+    "freeMemory": 5737447424,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 0.99,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 605.5083,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "first-contentful-paint": 458.463175,
+      "server-response-time": 2.554
+    },
+    "requests": 31,
+    "bytes": 251559,
+    "warnings": [],
+    "cpuUsePercent": 16.2,
+    "ended": "2026-12-16T13:14:00.221Z"
+  },
+  {
+    "key": "annual-mobile-1",
+    "route": "/inscriere-cursuri-pro-erudio/",
+    "device": "mobile",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:14:00.762Z",
+    "freeMemory": 5722705920,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.9,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 3160.3597500000005,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 113.8719500000002,
+      "first-contentful-paint": 2120.11585,
+      "server-response-time": 3.344
+    },
+    "requests": 25,
+    "bytes": 325150,
+    "warnings": [],
+    "cpuUsePercent": 26.1,
+    "ended": "2026-12-16T13:14:15.903Z"
+  },
+  {
+    "key": "annual-desktop-1",
+    "route": "/inscriere-cursuri-pro-erudio/",
+    "device": "desktop",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:14:16.426Z",
+    "freeMemory": 5547167744,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 764.1869000000002,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "first-contentful-paint": 458.109025,
+      "server-response-time": 3.332
+    },
+    "requests": 32,
+    "bytes": 443559,
+    "warnings": [],
+    "cpuUsePercent": 12.8,
+    "ended": "2026-12-16T13:14:30.926Z"
+  },
+  {
+    "key": "summer-mobile-1",
+    "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+    "device": "mobile",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:14:31.456Z",
+    "freeMemory": 5675192320,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.9,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 3464.3810000000003,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 25.5,
+      "first-contentful-paint": 1997.1285999999996,
+      "server-response-time": 2.322
+    },
+    "requests": 27,
+    "bytes": 498963,
+    "warnings": [],
+    "cpuUsePercent": 12.7,
+    "ended": "2026-12-16T13:14:43.944Z"
+  },
+  {
+    "key": "summer-desktop-1",
+    "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+    "device": "desktop",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:14:44.469Z",
+    "freeMemory": 5685395456,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 750.9818,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "first-contentful-paint": 456.21815000000004,
+      "server-response-time": 3.1100000000000003
+    },
+    "requests": 27,
+    "bytes": 467355,
+    "warnings": [],
+    "cpuUsePercent": 15.8,
+    "ended": "2026-12-16T13:14:57.714Z"
+  },
+  {
+    "key": "englishland-mobile-1",
+    "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+    "device": "mobile",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:14:58.257Z",
+    "freeMemory": 5654413312,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.93,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 2843.2357,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 29.5,
+      "first-contentful-paint": 2183.2208250000003,
+      "server-response-time": 2.989
+    },
+    "requests": 33,
+    "bytes": 295759,
+    "warnings": [],
+    "cpuUsePercent": 16.1,
+    "ended": "2026-12-16T13:15:12.965Z"
+  },
+  {
+    "key": "englishland-desktop-1",
+    "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+    "device": "desktop",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:15:13.492Z",
+    "freeMemory": 5576761344,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 814.704725,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "first-contentful-paint": 461.071775,
+      "server-response-time": 1.9769999999999999
+    },
+    "requests": 42,
+    "bytes": 624437,
+    "warnings": [],
+    "cpuUsePercent": 17.3,
+    "ended": "2026-12-16T13:15:27.753Z"
+  },
+  {
+    "key": "mock-mobile-1",
+    "route": "/cambridge-mock-tests/",
+    "device": "mobile",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:15:28.282Z",
+    "freeMemory": 5686267904,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.99,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 1912.554125,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 11,
+      "first-contentful-paint": 1708.8433,
+      "server-response-time": 1.647
+    },
+    "requests": 19,
+    "bytes": 220713,
+    "warnings": [],
+    "cpuUsePercent": 12.1,
+    "ended": "2026-12-16T13:15:41.424Z"
+  },
+  {
+    "key": "mock-desktop-1",
+    "route": "/cambridge-mock-tests/",
+    "device": "desktop",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:15:41.962Z",
+    "freeMemory": 5673410560,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 598.1594,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "first-contentful-paint": 430.9396,
+      "server-response-time": 2.243
+    },
+    "requests": 24,
+    "bytes": 290622,
+    "warnings": [],
+    "cpuUsePercent": 12,
+    "ended": "2026-12-16T13:15:55.307Z"
+  },
+  {
+    "key": "gallery-mobile-1",
+    "route": "/file-de-poveste/",
+    "device": "mobile",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:15:55.849Z",
+    "freeMemory": 5674901504,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.92,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 3237.1956,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 23.5,
+      "first-contentful-paint": 1824.74725,
+      "server-response-time": 2.436
+    },
+    "requests": 31,
+    "bytes": 589188,
+    "warnings": [],
+    "cpuUsePercent": 14.7,
+    "ended": "2026-12-16T13:16:11.833Z"
+  },
+  {
+    "key": "gallery-desktop-1",
+    "route": "/file-de-poveste/",
+    "device": "desktop",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:16:12.363Z",
+    "freeMemory": 5635686400,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 721.7262499999999,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "first-contentful-paint": 436.53575,
+      "server-response-time": 2.526
+    },
+    "requests": 36,
+    "bytes": 490214,
+    "warnings": [],
+    "cpuUsePercent": 16.1,
+    "ended": "2026-12-16T13:16:28.466Z"
+  },
+  {
+    "key": "article-mobile-1",
+    "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+    "device": "mobile",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:16:28.994Z",
+    "freeMemory": 5590523904,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.97,
+      "accessibility": 0.99,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 1980.5049000000001,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 129,
+      "first-contentful-paint": 1755.3366,
+      "server-response-time": 5.148
+    },
+    "requests": 20,
+    "bytes": 212490,
+    "warnings": [],
+    "cpuUsePercent": 17.9,
+    "ended": "2026-12-16T13:16:43.594Z"
+  },
+  {
+    "key": "article-desktop-1",
+    "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+    "device": "desktop",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:16:44.150Z",
+    "freeMemory": 5606395904,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 0.99,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 614.7665,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "first-contentful-paint": 470.4599,
+      "server-response-time": 3.19
+    },
+    "requests": 23,
+    "bytes": 274487,
+    "warnings": [],
+    "cpuUsePercent": 12.1,
+    "ended": "2026-12-16T13:16:58.602Z"
+  },
+  {
+    "key": "summerDirectory-mobile-1",
+    "route": "/cursuri-de-vara/",
+    "device": "mobile",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:16:59.136Z",
+    "freeMemory": 5622173696,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.95,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 2630.3761750000003,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 21,
+      "first-contentful-paint": 1883.3401250000002,
+      "server-response-time": 3.2890000000000006
+    },
+    "requests": 21,
+    "bytes": 349979,
+    "warnings": [],
+    "cpuUsePercent": 13.4,
+    "ended": "2026-12-16T13:17:15.871Z"
+  },
+  {
+    "key": "summerDirectory-desktop-1",
+    "route": "/cursuri-de-vara/",
+    "device": "desktop",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:17:17.569Z",
+    "freeMemory": 5641494528,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 695.683175,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "first-contentful-paint": 429.45545000000004,
+      "server-response-time": 2.087
+    },
+    "requests": 29,
+    "bytes": 481074,
+    "warnings": [],
+    "cpuUsePercent": 14.7,
+    "ended": "2026-12-16T13:17:34.832Z"
+  },
+  {
+    "key": "home-mobile-2",
+    "route": "/",
+    "device": "mobile",
+    "repeat": 2,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:17:35.364Z",
+    "freeMemory": 5516324864,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.98,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 2017.0951,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 29.999999999999773,
+      "first-contentful-paint": 1717.0951,
+      "server-response-time": 2.822
+    },
+    "requests": 32,
+    "bytes": 219810,
+    "warnings": [],
+    "cpuUsePercent": 12.1,
+    "ended": "2026-12-16T13:17:49.109Z"
+  },
+  {
+    "key": "home-desktop-2",
+    "route": "/",
+    "device": "desktop",
+    "repeat": 2,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:17:49.631Z",
+    "freeMemory": 5532139520,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 739.4068500000001,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "first-contentful-paint": 503.01959999999997,
+      "server-response-time": 2.8470000000000004
+    },
+    "requests": 34,
+    "bytes": 414931,
+    "warnings": [],
+    "cpuUsePercent": 11.6,
+    "ended": "2026-12-16T13:18:03.552Z"
+  },
+  {
+    "key": "contact-mobile-2",
+    "route": "/contact/",
+    "device": "mobile",
+    "repeat": 2,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:18:04.146Z",
+    "freeMemory": 5486870528,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.96,
+      "accessibility": 0.99,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 2472.92725,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 13,
+      "first-contentful-paint": 1956.95635,
+      "server-response-time": 2.0170000000000003
+    },
+    "requests": 28,
+    "bytes": 206132,
+    "warnings": [],
+    "cpuUsePercent": 12.8,
+    "ended": "2026-12-16T13:18:17.554Z"
+  },
+  {
+    "key": "contact-desktop-2",
+    "route": "/contact/",
+    "device": "desktop",
+    "repeat": 2,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:18:18.090Z",
+    "freeMemory": 5521018880,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 0.99,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 633.5429,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "first-contentful-paint": 461.900025,
+      "server-response-time": 2.4010000000000002
+    },
+    "requests": 31,
+    "bytes": 251559,
+    "warnings": [],
+    "cpuUsePercent": 15.4,
+    "ended": "2026-12-16T13:18:31.860Z"
+  },
+  {
+    "key": "annual-mobile-2",
+    "route": "/inscriere-cursuri-pro-erudio/",
+    "device": "mobile",
+    "repeat": 2,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:18:32.390Z",
+    "freeMemory": 5521670144,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.91,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 3129.42425,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 81,
+      "first-contentful-paint": 2103.9545500000004,
+      "server-response-time": 2.126
+    },
+    "requests": 25,
+    "bytes": 325150,
+    "warnings": [],
+    "cpuUsePercent": 15.2,
+    "ended": "2026-12-16T13:18:46.532Z"
+  },
+  {
+    "key": "annual-desktop-2",
+    "route": "/inscriere-cursuri-pro-erudio/",
+    "device": "desktop",
+    "repeat": 2,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:18:47.056Z",
+    "freeMemory": 5555580928,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 749.5923,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "first-contentful-paint": 457.512175,
+      "server-response-time": 1.7750000000000001
+    },
+    "requests": 32,
+    "bytes": 443559,
+    "warnings": [],
+    "cpuUsePercent": 11.1,
+    "ended": "2026-12-16T13:19:01.357Z"
+  },
+  {
+    "key": "summer-mobile-2",
+    "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+    "device": "mobile",
+    "repeat": 2,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:19:01.880Z",
+    "freeMemory": 5569511424,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.9,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 3404.5579,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 35,
+      "first-contentful-paint": 2055.7134,
+      "server-response-time": 1.9260000000000002
+    },
+    "requests": 27,
+    "bytes": 498963,
+    "warnings": [],
+    "cpuUsePercent": 17,
+    "ended": "2026-12-16T13:19:15.232Z"
+  },
+  {
+    "key": "summer-desktop-2",
+    "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+    "device": "desktop",
+    "repeat": 2,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:19:15.765Z",
+    "freeMemory": 5493698560,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 749.4481000000001,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "first-contentful-paint": 457.034175,
+      "server-response-time": 1.944
+    },
+    "requests": 27,
+    "bytes": 467355,
+    "warnings": [],
+    "cpuUsePercent": 20.3,
+    "ended": "2026-12-16T13:19:29.149Z"
+  },
+  {
+    "key": "englishland-mobile-2",
+    "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+    "device": "mobile",
+    "repeat": 2,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:19:29.681Z",
+    "freeMemory": 5425610752,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.96,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 2529.4427499999997,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 25.5,
+      "first-contentful-paint": 1875.06565,
+      "server-response-time": 2.318
+    },
+    "requests": 33,
+    "bytes": 295759,
+    "warnings": [],
+    "cpuUsePercent": 24.9,
+    "ended": "2026-12-16T13:19:44.291Z"
+  },
+  {
+    "key": "englishland-desktop-2",
+    "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+    "device": "desktop",
+    "repeat": 2,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:19:44.847Z",
+    "freeMemory": 5536608256,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.99,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 835.9483499999999,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "first-contentful-paint": 486.2562,
+      "server-response-time": 2.7310000000000003
+    },
+    "requests": 42,
+    "bytes": 624437,
+    "warnings": [],
+    "cpuUsePercent": 25.3,
+    "ended": "2026-12-16T13:19:59.960Z"
+  },
+  {
+    "key": "mock-mobile-2",
+    "route": "/cambridge-mock-tests/",
+    "device": "mobile",
+    "repeat": 2,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:20:00.489Z",
+    "freeMemory": 5460631552,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.97,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 1922.0663749999999,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 166,
+      "first-contentful-paint": 1715.2531,
+      "server-response-time": 8.056000000000001
+    },
+    "requests": 19,
+    "bytes": 220713,
+    "warnings": [],
+    "cpuUsePercent": 34.4,
+    "ended": "2026-12-16T13:20:16.182Z"
+  },
+  {
+    "key": "mock-desktop-2",
+    "route": "/cambridge-mock-tests/",
+    "device": "desktop",
+    "repeat": 2,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:20:16.717Z",
+    "freeMemory": 5263941632,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 613.65525,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "first-contentful-paint": 432.29314999999997,
+      "server-response-time": 2.3850000000000002
+    },
+    "requests": 24,
+    "bytes": 290622,
+    "warnings": [],
+    "cpuUsePercent": 21.3,
+    "ended": "2026-12-16T13:20:30.233Z"
+  },
+  {
+    "key": "gallery-mobile-2",
+    "route": "/file-de-poveste/",
+    "device": "mobile",
+    "repeat": 2,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:20:30.784Z",
+    "freeMemory": 5398151168,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.9,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 3370.2342499999995,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 13,
+      "first-contentful-paint": 1884.5405500000002,
+      "server-response-time": 2.197
+    },
+    "requests": 31,
+    "bytes": 589188,
+    "warnings": [],
+    "cpuUsePercent": 16.9,
+    "ended": "2026-12-16T13:20:46.108Z"
+  },
+  {
+    "key": "gallery-desktop-2",
+    "route": "/file-de-poveste/",
+    "device": "desktop",
+    "repeat": 2,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:20:46.632Z",
+    "freeMemory": 5343268864,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 740.0334,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "first-contentful-paint": 466.02505,
+      "server-response-time": 2.27
+    },
+    "requests": 36,
+    "bytes": 490214,
+    "warnings": [],
+    "cpuUsePercent": 18,
+    "ended": "2026-12-16T13:21:02.214Z"
+  },
+  {
+    "key": "article-mobile-2",
+    "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+    "device": "mobile",
+    "repeat": 2,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:21:02.738Z",
+    "freeMemory": 5355634688,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.94,
+      "accessibility": 0.99,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 2775.1567499999996,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 90.5,
+      "first-contentful-paint": 2031.29405,
+      "server-response-time": 2.376
+    },
+    "requests": 20,
+    "bytes": 212490,
+    "warnings": [],
+    "cpuUsePercent": 16.4,
+    "ended": "2026-12-16T13:21:16.661Z"
+  },
+  {
+    "key": "article-desktop-2",
+    "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+    "device": "desktop",
+    "repeat": 2,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:21:17.194Z",
+    "freeMemory": 5349781504,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 0.99,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 605.7587500000001,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "first-contentful-paint": 485.05525,
+      "server-response-time": 4.243
+    },
+    "requests": 23,
+    "bytes": 274487,
+    "warnings": [],
+    "cpuUsePercent": 42.7,
+    "ended": "2026-12-16T13:21:34.800Z"
+  },
+  {
+    "key": "summerDirectory-mobile-2",
+    "route": "/cursuri-de-vara/",
+    "device": "mobile",
+    "repeat": 2,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:21:35.952Z",
+    "freeMemory": 4074307584,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.96,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 2580.198625,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 24,
+      "first-contentful-paint": 1908.1418749999998,
+      "server-response-time": 4.551
+    },
+    "requests": 21,
+    "bytes": 349979,
+    "warnings": [],
+    "cpuUsePercent": 67.4,
+    "ended": "2026-12-16T13:22:01.002Z"
+  },
+  {
+    "key": "summerDirectory-desktop-2",
+    "route": "/cursuri-de-vara/",
+    "device": "desktop",
+    "repeat": 2,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:22:02.075Z",
+    "freeMemory": 4762079232,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 777.2292500000001,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 2,
+      "first-contentful-paint": 463.03755,
+      "server-response-time": 3.651
+    },
+    "requests": 29,
+    "bytes": 481074,
+    "warnings": [],
+    "cpuUsePercent": 73.5,
+    "ended": "2026-12-16T13:22:27.080Z"
+  },
+  {
+    "key": "home-mobile-3",
+    "route": "/",
+    "device": "mobile",
+    "repeat": 3,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:22:28.164Z",
+    "freeMemory": 3776372736,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.94,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 2281.8354000000004,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 205.69410000000016,
+      "first-contentful-paint": 1922.0295,
+      "server-response-time": 3.4559999999999995
+    },
+    "requests": 32,
+    "bytes": 219810,
+    "warnings": [],
+    "cpuUsePercent": 82,
+    "ended": "2026-12-16T13:22:49.939Z"
+  },
+  {
+    "key": "home-desktop-3",
+    "route": "/",
+    "device": "desktop",
+    "repeat": 3,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:22:51.454Z",
+    "freeMemory": 2506608640,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 780.5583999999999,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "first-contentful-paint": 530.0744,
+      "server-response-time": 6.206
+    },
+    "requests": 34,
+    "bytes": 414931,
+    "warnings": [],
+    "cpuUsePercent": 48.1,
+    "ended": "2026-12-16T13:23:06.368Z"
+  },
+  {
+    "key": "contact-mobile-3",
+    "route": "/contact/",
+    "device": "mobile",
+    "repeat": 3,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:23:06.911Z",
+    "freeMemory": 2745761792,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.91,
+      "accessibility": 0.99,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 2930.374,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 152,
+      "first-contentful-paint": 2295.8617999999997,
+      "server-response-time": 1.7049999999999998
+    },
+    "requests": 28,
+    "bytes": 206132,
+    "warnings": [],
+    "cpuUsePercent": 14.9,
+    "ended": "2026-12-16T13:23:20.030Z"
+  },
+  {
+    "key": "contact-desktop-3",
+    "route": "/contact/",
+    "device": "desktop",
+    "repeat": 3,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:23:20.563Z",
+    "freeMemory": 3361271808,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 0.99,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 562.28475,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "first-contentful-paint": 437.07085,
+      "server-response-time": 2.8499999999999996
+    },
+    "requests": 31,
+    "bytes": 251559,
+    "warnings": [],
+    "cpuUsePercent": 15.2,
+    "ended": "2026-12-16T13:23:33.894Z"
+  },
+  {
+    "key": "annual-mobile-3",
+    "route": "/inscriere-cursuri-pro-erudio/",
+    "device": "mobile",
+    "repeat": 3,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:23:34.431Z",
+    "freeMemory": 3319631872,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.92,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 3033.5225,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 62,
+      "first-contentful-paint": 2049.2135,
+      "server-response-time": 3.6420000000000003
+    },
+    "requests": 25,
+    "bytes": 325150,
+    "warnings": [],
+    "cpuUsePercent": 27.4,
+    "ended": "2026-12-16T13:23:49.307Z"
+  },
+  {
+    "key": "annual-desktop-3",
+    "route": "/inscriere-cursuri-pro-erudio/",
+    "device": "desktop",
+    "repeat": 3,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:23:49.850Z",
+    "freeMemory": 3155865600,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 762.9084999999999,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "first-contentful-paint": 488.03595,
+      "server-response-time": 2.315
+    },
+    "requests": 32,
+    "bytes": 443559,
+    "warnings": [],
+    "cpuUsePercent": 23,
+    "ended": "2026-12-16T13:24:04.546Z"
+  },
+  {
+    "key": "summer-mobile-3",
+    "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+    "device": "mobile",
+    "repeat": 3,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:24:05.090Z",
+    "freeMemory": 3055706112,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.9,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 3389.8965749999998,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 23.5,
+      "first-contentful-paint": 2040.07995,
+      "server-response-time": 2.459
+    },
+    "requests": 27,
+    "bytes": 498963,
+    "warnings": [],
+    "cpuUsePercent": 24,
+    "ended": "2026-12-16T13:24:18.018Z"
+  },
+  {
+    "key": "summer-desktop-3",
+    "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+    "device": "desktop",
+    "repeat": 3,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:24:18.573Z",
+    "freeMemory": 3045445632,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 749.7864999999999,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "first-contentful-paint": 465.12637499999994,
+      "server-response-time": 12.459
+    },
+    "requests": 27,
+    "bytes": 467355,
+    "warnings": [],
+    "cpuUsePercent": 22.9,
+    "ended": "2026-12-16T13:24:32.175Z"
+  },
+  {
+    "key": "englishland-mobile-3",
+    "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+    "device": "mobile",
+    "repeat": 3,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:24:32.721Z",
+    "freeMemory": 2902024192,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.97,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 2202.3441000000003,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 136.1720499999999,
+      "first-contentful-paint": 1730.2294000000002,
+      "server-response-time": 8.663
+    },
+    "requests": 33,
+    "bytes": 295759,
+    "warnings": [],
+    "cpuUsePercent": 45.4,
+    "ended": "2026-12-16T13:24:47.719Z"
+  },
+  {
+    "key": "englishland-desktop-3",
+    "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+    "device": "desktop",
+    "repeat": 3,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:24:48.275Z",
+    "freeMemory": 3003129856,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.99,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 839.3927000000001,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "first-contentful-paint": 484.22440000000006,
+      "server-response-time": 2.615
+    },
+    "requests": 42,
+    "bytes": 624437,
+    "warnings": [],
+    "cpuUsePercent": 26.2,
+    "ended": "2026-12-16T13:25:03.216Z"
+  },
+  {
+    "key": "mock-mobile-3",
+    "route": "/cambridge-mock-tests/",
+    "device": "mobile",
+    "repeat": 3,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:25:03.784Z",
+    "freeMemory": 3080986624,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.99,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 1917.335,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 53.5,
+      "first-contentful-paint": 1717.468,
+      "server-response-time": 2.944
+    },
+    "requests": 19,
+    "bytes": 220713,
+    "warnings": [],
+    "cpuUsePercent": 72,
+    "ended": "2026-12-16T13:25:24.439Z"
+  },
+  {
+    "key": "mock-desktop-3",
+    "route": "/cambridge-mock-tests/",
+    "device": "desktop",
+    "repeat": 3,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:25:25.543Z",
+    "freeMemory": 2703785984,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 669.2924999999999,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "first-contentful-paint": 470.67549999999994,
+      "server-response-time": 6.809999999999999
+    },
+    "requests": 24,
+    "bytes": 290622,
+    "warnings": [],
+    "cpuUsePercent": 94.5,
+    "ended": "2026-12-16T13:25:47.818Z"
+  },
+  {
+    "key": "gallery-mobile-3",
+    "route": "/file-de-poveste/",
+    "device": "mobile",
+    "repeat": 3,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:25:49.005Z",
+    "freeMemory": 2589581312,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.9,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 2963.772,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 209,
+      "first-contentful-paint": 1780.848,
+      "server-response-time": 4.387999999999998
+    },
+    "requests": 31,
+    "bytes": 589188,
+    "warnings": [],
+    "cpuUsePercent": 91.1,
+    "ended": "2026-12-16T13:26:17.849Z"
+  },
+  {
+    "key": "gallery-desktop-3",
+    "route": "/file-de-poveste/",
+    "device": "desktop",
+    "repeat": 3,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:26:18.396Z",
+    "freeMemory": 2610778112,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 745.772,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "first-contentful-paint": 458.76320000000004,
+      "server-response-time": 5.647
+    },
+    "requests": 36,
+    "bytes": 490214,
+    "warnings": [],
+    "cpuUsePercent": 73,
+    "ended": "2026-12-16T13:26:43.649Z"
+  },
+  {
+    "key": "article-mobile-3",
+    "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+    "device": "mobile",
+    "repeat": 3,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:26:44.714Z",
+    "freeMemory": 1754591232,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.89,
+      "accessibility": 0.99,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 2018.99895,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 384,
+      "first-contentful-paint": 1789.9993,
+      "server-response-time": 5.863
+    },
+    "requests": 20,
+    "bytes": 212490,
+    "warnings": [],
+    "cpuUsePercent": 78.3,
+    "ended": "2026-12-16T13:27:08.627Z"
+  },
+  {
+    "key": "article-desktop-3",
+    "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+    "device": "desktop",
+    "repeat": 3,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:27:10.197Z",
+    "freeMemory": 1705742336,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 0.99,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 600.8992500000002,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "first-contentful-paint": 496.63955,
+      "server-response-time": 4.586
+    },
+    "requests": 23,
+    "bytes": 274487,
+    "warnings": [],
+    "cpuUsePercent": 64.1,
+    "ended": "2026-12-16T13:27:31.270Z"
+  },
+  {
+    "key": "summerDirectory-mobile-3",
+    "route": "/cursuri-de-vara/",
+    "device": "mobile",
+    "repeat": 3,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:27:31.823Z",
+    "freeMemory": 1893502976,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.96,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 2476.8323750000004,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 103,
+      "first-contentful-paint": 1776.2659,
+      "server-response-time": 5.804
+    },
+    "requests": 21,
+    "bytes": 349979,
+    "warnings": [],
+    "cpuUsePercent": 68.6,
+    "ended": "2026-12-16T13:27:57.689Z"
+  },
+  {
+    "key": "summerDirectory-desktop-3",
+    "route": "/cursuri-de-vara/",
+    "device": "desktop",
+    "repeat": 3,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:27:58.834Z",
+    "freeMemory": 806580224,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.99,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 763.2249999999999,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 13.5,
+      "first-contentful-paint": 481.65000000000003,
+      "server-response-time": 4.621999999999998
+    },
+    "requests": 29,
+    "bytes": 481074,
+    "warnings": [],
+    "cpuUsePercent": 71.9,
+    "ended": "2026-12-16T13:28:26.166Z"
+  },
+  {
+    "key": "team-mobile-1",
+    "route": "/echipa-pro-erudio/",
+    "device": "mobile",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:28:27.327Z",
+    "freeMemory": 1809281024,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.91,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 2092.9023,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 303,
+      "first-contentful-paint": 1792.9022999999997,
+      "server-response-time": 5.037
+    },
+    "requests": 21,
+    "bytes": 237061,
+    "warnings": [],
+    "cpuUsePercent": 73,
+    "ended": "2026-12-16T13:28:54.134Z"
+  },
+  {
+    "key": "team-desktop-1",
+    "route": "/echipa-pro-erudio/",
+    "device": "desktop",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:28:55.417Z",
+    "freeMemory": 2178981888,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 695.65725,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 12.03144999999995,
+      "first-contentful-paint": 498.09435,
+      "server-response-time": 6.2780000000000005
+    },
+    "requests": 27,
+    "bytes": 300807,
+    "warnings": [],
+    "cpuUsePercent": 91,
+    "ended": "2026-12-16T13:29:28.497Z"
+  },
+  {
+    "key": "profile-mobile-1",
+    "route": "/cine-suntem/roxana-popescu/",
+    "device": "mobile",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:29:29.631Z",
+    "freeMemory": 1271042048,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.95,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 2441.82225,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 143.5,
+      "first-contentful-paint": 1793.8815,
+      "server-response-time": 7.919
+    },
+    "requests": 22,
+    "bytes": 287472,
+    "warnings": [],
+    "cpuUsePercent": 88.6,
+    "ended": "2026-12-16T13:29:54.545Z"
+  },
+  {
+    "key": "profile-desktop-1",
+    "route": "/cine-suntem/roxana-popescu/",
+    "device": "desktop",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:29:56.057Z",
+    "freeMemory": 1698910208,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 816.7330999999999,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 9,
+      "first-contentful-paint": 480.09965,
+      "server-response-time": 4.0040000000000004
+    },
+    "requests": 25,
+    "bytes": 488036,
+    "warnings": [],
+    "cpuUsePercent": 64.8,
+    "ended": "2026-12-16T13:30:12.840Z"
+  },
+  {
+    "key": "calendar-mobile-1",
+    "route": "/structura-anului-scolar-2026-2027/",
+    "device": "mobile",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:30:13.384Z",
+    "freeMemory": 2816819200,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.94,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 2741.388225,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 80.5,
+      "first-contentful-paint": 1912.705875,
+      "server-response-time": 4.308
+    },
+    "requests": 20,
+    "bytes": 395250,
+    "warnings": [],
+    "cpuUsePercent": 40.2,
+    "ended": "2026-12-16T13:30:30.769Z"
+  },
+  {
+    "key": "calendar-desktop-1",
+    "route": "/structura-anului-scolar-2026-2027/",
+    "device": "desktop",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:30:31.328Z",
+    "freeMemory": 2646147072,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.99,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 882.2772,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 7,
+      "first-contentful-paint": 470.9158,
+      "server-response-time": 7.529999999999999
+    },
+    "requests": 23,
+    "bytes": 589088,
+    "warnings": [],
+    "cpuUsePercent": 63.4,
+    "ended": "2026-12-16T13:30:51.361Z"
+  },
+  {
+    "key": "legal-mobile-1",
+    "route": "/regulament-de-ordine-interioara/",
+    "device": "mobile",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:30:52.438Z",
+    "freeMemory": 2201751552,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.97,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 1948.0684,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 121.5,
+      "first-contentful-paint": 1798.0684,
+      "server-response-time": 8.574
+    },
+    "requests": 19,
+    "bytes": 186632,
+    "warnings": [],
+    "cpuUsePercent": 61,
+    "ended": "2026-12-16T13:31:11.711Z"
+  },
+  {
+    "key": "legal-desktop-1",
+    "route": "/regulament-de-ordine-interioara/",
+    "device": "desktop",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:31:13.227Z",
+    "freeMemory": 1612009472,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 582.97855,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "first-contentful-paint": 464.4857,
+      "server-response-time": 3.607
+    },
+    "requests": 22,
+    "bytes": 232059,
+    "warnings": [],
+    "cpuUsePercent": 56.3,
+    "ended": "2026-12-16T13:31:32.235Z"
+  },
+  {
+    "key": "event-mobile-1",
+    "route": "/evenimente/atelierul-lui-mos-craciun/",
+    "device": "mobile",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:31:33.332Z",
+    "freeMemory": 1485955072,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.92,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 3020.118375,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 131.99999999999977,
+      "first-contentful-paint": 1775.2947,
+      "server-response-time": 6.456
+    },
+    "requests": 35,
+    "bytes": 593413,
+    "warnings": [],
+    "cpuUsePercent": 52.7,
+    "ended": "2026-12-16T13:31:52.033Z"
+  },
+  {
+    "key": "event-desktop-1",
+    "route": "/evenimente/atelierul-lui-mos-craciun/",
+    "device": "desktop",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:31:53.091Z",
+    "freeMemory": 2406670336,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.99,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 863.3152,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 2.5,
+      "first-contentful-paint": 523.0172,
+      "server-response-time": 5.419
+    },
+    "requests": 36,
+    "bytes": 462794,
+    "warnings": [],
+    "cpuUsePercent": 65.3,
+    "ended": "2026-12-16T13:32:13.614Z"
+  },
+  {
+    "key": "album-mobile-1",
+    "route": "/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/",
+    "device": "mobile",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:32:14.776Z",
+    "freeMemory": 1713311744,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.95,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 2474.0107499999995,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 129.49999999999977,
+      "first-contentful-paint": 1770.4085999999998,
+      "server-response-time": 5.631
+    },
+    "requests": 36,
+    "bytes": 442992,
+    "warnings": [],
+    "cpuUsePercent": 45.5,
+    "ended": "2026-12-16T13:32:36.292Z"
+  },
+  {
+    "key": "album-desktop-1",
+    "route": "/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/",
+    "device": "desktop",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:32:36.820Z",
+    "freeMemory": 2785697792,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 801.07565,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "first-contentful-paint": 455.60385,
+      "server-response-time": 4.428000000000001
+    },
+    "requests": 43,
+    "bytes": 638481,
+    "warnings": [],
+    "cpuUsePercent": 42.3,
+    "ended": "2026-12-16T13:32:58.845Z"
+  },
+  {
+    "key": "editorialDirectory-mobile-1",
+    "route": "/articole-pro-erudio/",
+    "device": "mobile",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:32:59.397Z",
+    "freeMemory": 2781749248,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.97,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 2455.8293750000003,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 49.5,
+      "first-contentful-paint": 1737.2635,
+      "server-response-time": 3.8440000000000003
+    },
+    "requests": 24,
+    "bytes": 350255,
+    "warnings": [],
+    "cpuUsePercent": 31,
+    "ended": "2026-12-16T13:33:12.853Z"
+  },
+  {
+    "key": "editorialDirectory-desktop-1",
+    "route": "/articole-pro-erudio/",
+    "device": "desktop",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:33:13.395Z",
+    "freeMemory": 2787151872,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 611.306575,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "first-contentful-paint": 443.87104999999997,
+      "server-response-time": 3.3469999999999995
+    },
+    "requests": 24,
+    "bytes": 305326,
+    "warnings": [],
+    "cpuUsePercent": 32.1,
+    "ended": "2026-12-16T13:33:29.105Z"
+  },
+  {
+    "key": "organization-mobile-1",
+    "route": "/cine-suntem/",
+    "device": "mobile",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:33:29.651Z",
+    "freeMemory": 2845782016,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.95,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 2613.741425,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 68,
+      "first-contentful-paint": 1926.7438750000001,
+      "server-response-time": 4.236
+    },
+    "requests": 29,
+    "bytes": 309799,
+    "warnings": [],
+    "cpuUsePercent": 37.1,
+    "ended": "2026-12-16T13:33:49.009Z"
+  },
+  {
+    "key": "organization-desktop-1",
+    "route": "/cine-suntem/",
+    "device": "desktop",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:33:49.572Z",
+    "freeMemory": 2848124928,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 0.98,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 724.095,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "first-contentful-paint": 457.157,
+      "server-response-time": 3.743
+    },
+    "requests": 37,
+    "bytes": 334184,
+    "warnings": [],
+    "cpuUsePercent": 36.2,
+    "ended": "2026-12-16T13:34:09.553Z"
+  },
+  {
+    "key": "summerCourse-mobile-1",
+    "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/",
+    "device": "mobile",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:34:10.099Z",
+    "freeMemory": 2854670336,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.91,
+      "accessibility": 0.94,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 3035.0614999999993,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 154.5,
+      "first-contentful-paint": 2031.0358749999998,
+      "server-response-time": 7.129
+    },
+    "requests": 25,
+    "bytes": 381131,
+    "warnings": [],
+    "cpuUsePercent": 40,
+    "ended": "2026-12-16T13:34:29.415Z"
+  },
+  {
+    "key": "summerCourse-desktop-1",
+    "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/",
+    "device": "desktop",
+    "repeat": 1,
+    "fingerprint": "df6ac773198d29122c4367d31298c5fbd28fe08387f643a89d8092936898759b",
+    "started": "2026-12-16T13:34:30.494Z",
+    "freeMemory": 2381684736,
+    "status": "PASS",
+    "lighthouse": "12.8.2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "scores": {
+      "performance": 0.99,
+      "accessibility": 0.94,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "largest-contentful-paint": 855.7386999999999,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "first-contentful-paint": 517.542725,
+      "server-response-time": 4.723
+    },
+    "requests": 33,
+    "bytes": 633193,
+    "warnings": [],
+    "cpuUsePercent": 69.7,
+    "ended": "2026-12-16T13:34:59.484Z"
+  }
+]

@@ -1,11 +1,16 @@
-import teacherBanner from '@/assets/2.jpg';
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import teacherBanner640w from '@/assets/optimized/de65556dc03f9a-640w.webp';
+import teacherBanner1280w from '@/assets/optimized/de65556dc03f9a-1280w.webp';
+import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
+import { GraduationCap as ContentGraduationCapIcon, BookOpen as ContentBookOpenIcon, UsersRound as ContentUsersRoundIcon } from 'lucide-react';
+import teacherBanner from '@/assets/optimized/de65556dc03f9a-1920w.webp';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
+      <ResponsivePhoto variant="hero" srcSet={`${teacherBanner640w} 640w, ${teacherBanner1280w} 1280w, ${teacherBanner} 1920w`} sizes="100vw" src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -28,7 +33,7 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
       <div>
         <div itemProp={"mainContentOfPage"}>
           <div data-id={"10090"}></div>
@@ -43,16 +48,16 @@ export default function Page() {
                           <div>
                             <div>
                               <section className={"team-profile-header"}>
-                                <img decoding={"async"} src={"https://www.proerudio.ro/wp-content/uploads/2017/07/Sorina-Dumitru.jpg"} alt={"Sorina Dumitru"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2017/07/Sorina-Dumitru.jpg 226w, https://www.proerudio.ro/wp-content/uploads/2017/07/Sorina-Dumitru-110x146.jpg 110w, https://www.proerudio.ro/wp-content/uploads/2017/07/Sorina-Dumitru-38x50.jpg 38w, https://www.proerudio.ro/wp-content/uploads/2017/07/Sorina-Dumitru-57x75.jpg 57w"} sizes={"180px"} />
+                                <img loading="lazy" decoding={"async"} src={"/media/48b773f716d8a6eadf21.webp"} alt={"Sorina Dumitru"} srcSet={"/media/48b773f716d8a6eadf21.webp 226w, /media/6beb92027dbcbe1b89df.jpg 110w, /media/29017c49154d90c72bda.webp 38w, /media/45841f62b83ad769e7e8.webp 57w"} sizes={"180px"} />
                                 <div>
                                   <h2>
                                     {"Sorina Dumitru"}
                                   </h2>
-                                  <h6>
+                                  <p data-heading-style="h6">
                                     <span>
                                       {"PROFESOR DE LIMBA ENGLEZĂ/FRANCEZĂ/SPANIOLĂ"}
                                     </span>
-                                  </h6>
+                                  </p>
                                   <a href={"/echipa-pro-erudio/"}>
                                     {"← Înapoi la echipă"}
                                   </a>
@@ -77,9 +82,9 @@ export default function Page() {
                         <div>
                           <div>
                             <div>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentGraduationCapIcon}>
                                 {"Formare profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   <span>
@@ -97,9 +102,9 @@ export default function Page() {
                                   </span>
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentBookOpenIcon}>
                                 {"Activitate profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   <span>
@@ -108,13 +113,13 @@ export default function Page() {
                                 </li>
                                 <li>
                                   <span>
-                                    {"Analist Media: realizarea de analize de conținut cantitative și calitative în urma evaluării imaginii în mass-media, studii destinate unor companii multinaționale și instituții internaționale și care se bazează pe analizarea materialelor de presă scrise în limba franceză, spaniolă și engleză, 2009 – 2018"}
+                                    {"Analist media: realizarea de analize de conținut cantitative și calitative în urma evaluării imaginii în mass-media, studii destinate unor companii multinaționale și instituții internaționale și care se bazează pe analizarea materialelor de presă scrise în limba franceză, spaniolă și engleză, 2009 – 2018"}
                                   </span>
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentGraduationCapIcon}>
                                 {"Participare la cursuri de dezvoltare profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   <span>
@@ -205,11 +210,11 @@ export default function Page() {
                                   </span>
                                 </li>
                               </ul>
-                              <p>
+                              <ArticleIntroduction title={"Sorina Dumitru"} label={"Profesorii Pro Erudio"} icon={ContentUsersRoundIcon}><p>
                                 <span>
-                                  {"Pasionată de limbi și literaturi străine și de activitatea de predare, a pregătit, de-a lungul timpului, numeroși elevi și studenți în vederea promovării unor examene importante. Îi plac, de asemenea, muzica, pictura/desenul, călătoriile montane, hand-made-ul, participând chiar la diferite ateliere de arte plastice."}
+                                  {"Pasionată de limbi și literaturi străine și de activitatea de predare, a pregătit, de-a lungul timpului, numeroși elevi și studenți în vederea promovării unor examene importante. Îi plac, de asemenea, muzica, pictura/desenul, călătoriile montane, lucrul manual, participând chiar la diferite ateliere de arte plastice."}
                                 </span>
-                              </p>
+                              </p></ArticleIntroduction>
                             </div>
                           </div>
                         </div>

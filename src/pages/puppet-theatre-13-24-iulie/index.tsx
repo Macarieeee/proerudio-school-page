@@ -1,3 +1,7 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import ConsentEmbed from '@/components/ConsentEmbed';
+import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
+import { Theater as ContentTheaterIcon, Camera as ContentCameraIcon } from 'lucide-react';
 import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 
@@ -5,7 +9,7 @@ import ContentPageLayout from '@/components/ContentPageLayout';
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/puppet-theatre.jpg"} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={"/media/d7bd4e2639e5972a66a7.webp"} srcSet={`${import.meta.env.BASE_URL}media/7f61766b89420c9b50f4.webp 640w, ${import.meta.env.BASE_URL}media/d7bd4e2639e5972a66a7.webp 1200w`} sizes="100vw" alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/articole-pro-erudio/"}>
@@ -45,9 +49,10 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-purple">
+<aside role="note" className="mb-6 rounded-xl border p-4">Arhivă: informațiile de mai jos descriu o ofertă anterioară și nu confirmă disponibilitatea actuală.</aside>
       <section className={"mobile-page-intro"} aria-label={"Curs de vară de limba engleză PUPPET THEATRE (4 - 6 ani)"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/puppet-theatre.jpg"} alt={"Curs de vară de limba engleză PUPPET THEATRE (4 - 6 ani)"} decoding={"async"} />
+        <img loading="lazy" src={"/media/d7bd4e2639e5972a66a7.webp"} alt={"Curs de vară de limba engleză PUPPET THEATRE (4 - 6 ani)"} decoding={"async"} />
         <h1>
           {"Curs de vară de limba engleză "}<strong>{"PUPPET THEATRE"}</strong>{" (4 - 6 ani)"}
         </h1>
@@ -66,7 +71,7 @@ export default function Page() {
                 <div>
                   <div>
                     <div>
-                      <img alt={""} decoding={"async"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/puppet-theatre.jpg 1200w, https://www.proerudio.ro/wp-content/uploads/2016/01/puppet-theatre-300x120.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2016/01/puppet-theatre-768x307.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2016/01/puppet-theatre-1024x410.jpg 1024w, https://www.proerudio.ro/wp-content/uploads/2016/01/puppet-theatre-260x104.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2016/01/puppet-theatre-50x20.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/puppet-theatre-150x60.jpg 150w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/puppet-theatre.jpg"} className={"original-intro-image"} />
+                      <img loading="lazy" alt={""} decoding={"async"} srcSet={"/media/d7bd4e2639e5972a66a7.webp 1200w, /media/3ebb7b056471d9a5b9b1.webp 300w, /media/be374abbf3860eaee485.webp 768w, /media/ab5eb97e7e28691b92ec.webp 1024w, /media/df730a9c04f57d4fdb6b.webp 260w, /media/146eb0a5d7d007edd471.webp 50w, /media/b12bd09cdea0690085c2.webp 150w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"/media/d7bd4e2639e5972a66a7.webp"} className={"original-intro-image"} />
                     </div>
                   </div>
                 </div>
@@ -85,24 +90,25 @@ export default function Page() {
                           <div>
                             <div>
                               <div>
-                                <h2>
+                                <ContentHeading as="h2" icon={ContentTheaterIcon}>
                                   <span>
                                     <strong>{"PUPPET THEATRE"}</strong>{" "}
                                     <span>
                                       {"– seria 13 – 24 iulie (4 - 6 ani) "}
                                     </span>
                                   </span>
-                                </h2>
+                                </ContentHeading>
                               </div>
                             </div>
                             <div>
                               <div>
-                                <div data-href={"http://www.proerudio.ro/puppet-theatre-13-24-iulie/"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"true"}></div>
+                                <div data-href={"/puppet-theatre-13-24-iulie/"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"true"}></div>
                               </div>
                             </div>
                             <div>
                               <div>
-                                <p>
+                                <ArticleIntroduction title={"Curs de vară de limba engleză PUPPET THEATRE (4 - 6 ani)"} label={"Teatru și expresivitate"} icon={ContentTheaterIcon}><p>În această serie Puppet Theatre, copiii au exersat engleza interpretând povești cu marionete.</p></ArticleIntroduction>
+<p>
                                   {"Vara este momentul cel mai potrivit să încercăm ceva nou. Atunci de ce să nu încercăm să învățăm "}
                                   <a href={"/cursuri-de-weekend-in-limba-engleza/curs-in-limba-engleza-speak-up/"} target={"_blank"}>
                                     {"engleză"}
@@ -110,7 +116,7 @@ export default function Page() {
                                   {" într-un mod inedit, memorând replici după ce am asimilat vocabularul minimal ce ne permite înțelegerea textului? De ce să nu spunem și să facem ceva în același timp? Suntem pregătiți să manevrăm personajele în decorul potrivit pentru a construi o poveste, dar și să fim atenți la indicațiile doamnei profesoare și la ordinea replicilor. Suntem copii mari, evident…"}
                                 </p>
                                 <p>
-                                  {"Iar dacă nu ne credeți, vă invităm să ne urmariți punând în scenă “Jessica and the Princess”."}
+                                  {"Iar dacă nu ne credeți, vă invităm să ne urmăriți punând în scenă “Jessica and the Princess”."}
                                 </p>
                               </div>
                             </div>
@@ -125,7 +131,7 @@ export default function Page() {
                             <div>
                               <div>
                                 <div>
-                                  <iframe loading={"lazy"} title={"PUPPET THEATRE – seria 13 – 24 iulie (4 - 6 ani)"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} referrerPolicy={"strict-origin-when-cross-origin"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/wHn5qo2aR-I?feature=oembed"}></iframe>
+                                  <ConsentEmbed loading={"lazy"} title={"PUPPET THEATRE – seria 13 – 24 iulie (4 - 6 ani)"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} referrerPolicy={"strict-origin-when-cross-origin"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/wHn5qo2aR-I?feature=oembed"}></ConsentEmbed>
                                 </div>
                               </div>
                             </div>
@@ -140,7 +146,7 @@ export default function Page() {
                             <div>
                               <div>
                                 <p>
-                                  {"Dar să nu credeti ca este singurul lucru despre care am învățat. După ce am luat la rând obiectele de îmbrăcăminte și am învățat și despre meseriile asociate, am trecut la alimente și am pus în scenă “"}
+                                  {"Dar să nu credeți că este singurul lucru despre care am învățat. După ce am luat la rând obiectele de îmbrăcăminte și am învățat și despre meseriile asociate, am trecut la alimente și am pus în scenă “"}
                                   <a href={"https://en.wikipedia.org/wiki/Hide-and-seek"} target={"_blank"}>
                                     {"Hide and Seek"}
                                   </a>
@@ -153,15 +159,13 @@ export default function Page() {
                             </div>
                             <div>
                               <div>
-                                <h2>
-                                  <strong>{"Puppet Theatre"}</strong>{"(seria 13-24 iulie) – Galerie foto completa"}
-                                </h2>
+                                <ContentHeading as="h2" icon={ContentCameraIcon}>
+                                  <strong>{"Puppet Theatre"}</strong>{"(seria 13-24 iulie) – Galerie foto completă"}
+                                </ContentHeading>
                                 <p></p>
-                                <p>
-                                  <a href={"https://www.proerudio.ro/puppet-theatre-13-24-iulie/"} data-original-form={"true"} target={"_blank"} rel={"noopener noreferrer"}>
-                                    {"Vezi galeria foto pe site-ul original"}
-                                  </a>
-                                </p>
+
+                                  <p className="text-sm text-muted-foreground">Oferta prezentată este arhivată. Pentru programele disponibile, consultă <a href="/contact/">secretariatul</a>.</p>
+
                                 <p></p>
                               </div>
                             </div>
@@ -189,7 +193,7 @@ export default function Page() {
                                 <div>
                                   <div className={"course-share"}>
                                     <span>
-                                      {"Share this..."}
+                                      {"Distribuie"}
                                     </span>
                                     <br />
                                     <ul className={"course-share-links"}>
@@ -264,8 +268,8 @@ export default function Page() {
                                               </g>
                                             </svg>
                                           </span>
-                                          <div title={"Linkedin"}>
-                                            {"Linkedin"}
+                                          <div title={"LinkedIn"}>
+                                            {"LinkedIn"}
                                           </div>
                                         </a>
                                       </li>
@@ -292,7 +296,8 @@ export default function Page() {
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
         <a className={"related-content-card"} href={"/storytime-13-24-iulie/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/storytime-13-24-iulie/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/storytime-13-24-iulie/")} />
             <h3>
               {"Curs de vara de limba engleza "}<strong>{"STORYTIME"}</strong>{" – (8 - 10 ani)"}
             </h3>
@@ -301,9 +306,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              <strong>{"Storytime"}</strong>{" – seria 13-24 iulie (8 - 10 ani) Poveștile sunt o mare parte din viața noastră, fie că e vorba de"}
-            </p>
+            <p>{"Arhivă Storytime pentru copii de 8–10 ani: povești în engleză, jocuri de vocabular, teatru și o galerie foto."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -313,7 +316,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/storytime-6-8-ani-galerie-foto/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/storytime-6-8-ani-galerie-foto/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/storytime-6-8-ani-galerie-foto/")} />
             <h3>
               {"Curs de vara de limba engleza "}<strong>{"STORYTIME"}</strong>{" (6 - 8 ani)"}
             </h3>
@@ -322,9 +326,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Curs de vară de limba engleză "}<strong>{"Storytime"}</strong>{" (6-8) ani Am citit, ascultat și vizionat povești în limba engleză, am interpretat"}
-            </p>
+            <p>{"Descoperă imagini cu copiii de 6–8 ani de la Storytime, unde au citit povești, au interpretat roluri și s-au jucat în engleză."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -334,7 +336,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/halloween-party-2016/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/halloween-party-2016/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/halloween-party-2016/")} />
             <h3>
               {"Halloween Party 2016"}
             </h3>
@@ -343,9 +346,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"În atmosfera mai mohorâtă de inceput de toamna, o petrecere tematică de Halloween este alegerea perfectă pentru o dupa-amiaza de sambata. Sarbatoarea de Halloween"}
-            </p>
+            <p>{"Revino în atmosfera petrecerii tematice de Halloween din 2016 prin fotografii și impresii de la eveniment."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -355,7 +356,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/christmas-is-coming/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/christmas-is-coming/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/christmas-is-coming/")} />
             <h3>
               {"Christmas is coming…"}
             </h3>
@@ -364,9 +366,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Christmas is coming… Vine Crăciunul și ca în fiecare an, ne pregătim intens pentru sărbătoarea cea mai iubită de copii."}
-            </p>
+            <p>{"Arhivă de Crăciun cu pregătirile copiilor pentru sărbătoare, de la brad și decorațiuni la activitățile de grup."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -376,7 +376,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/playday-la-pro-erudio/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/playday-la-pro-erudio/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/playday-la-pro-erudio/")} />
             <h3>
               {"Playday la Pro Erudio"}
             </h3>
@@ -385,9 +386,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Playday – Prima sesiune Prima sesiune Playday a fost o petrecere în toată regula, după spusele copiilor participanți. Chiar dacă"}
-            </p>
+            <p>{"Retrăiește în fotografii prima sesiune Playday, cu activități, jocuri și momente de petrecere pentru copii."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -397,7 +396,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/storytime-5-6-ani-galerie-foto/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/storytime-5-6-ani-galerie-foto/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/storytime-5-6-ani-galerie-foto/")} />
             <h3>
               <strong>{"Storytime"}</strong>{" (5 - 6 ani) – Galerie foto"}
             </h3>
@@ -406,9 +406,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Curs de vară de limba engleză – "}<strong>{"Storytime"}</strong>{" (5 - 6 ani) Am fost un grup plin de energie și"}
-            </p>
+            <p>{"Imagini de la cursul Storytime, unde copiii de 5–6 ani au ascultat povești și au învățat engleza prin joc."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>

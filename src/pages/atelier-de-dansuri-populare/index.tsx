@@ -1,13 +1,18 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import heroImage640w from '@/assets/optimized/04ec606182244e-640w.webp';
+import heroImage1280w from '@/assets/optimized/04ec606182244e-1280w.webp';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { Music as ContentMusicIcon, BookOpen as ContentBookOpenIcon, Wallet as ContentWalletIcon } from 'lucide-react';
 import { getPageImage } from "@/lib/page-images";
 import EventWelcome from '@/components/EventWelcome';
-import heroImage from '@/assets/atelier-de-dansuri-populare.jpg';
+import heroImage from '@/assets/optimized/04ec606182244e-1920w.webp';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={heroImage} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" srcSet={`${heroImage640w} 640w, ${heroImage1280w} 1280w, ${heroImage} 1920w`} sizes="100vw" src={heroImage} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/articole-pro-erudio/"}>
@@ -47,9 +52,9 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content event-page event-theme-blue min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content event-page event-theme-blue min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-purple">
 <section className={"mobile-page-intro"} aria-label={"Atelierul de dansuri populare"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2026/01/dansuri-24-ian-Orizont.jpg"} alt={"Atelierul de dansuri populare"} decoding={"async"} />
+        <img loading="lazy" src={"/media/4a72e6822eae5cc905aa.webp"} alt={"Atelierul de dansuri populare"} decoding={"async"} />
         <h1>
           {"Atelierul de dansuri populare"}
         </h1>
@@ -61,17 +66,17 @@ export default function Page() {
 </section>
 
 <section className="event-section">
-<h2 id="event-details">Detalii despre atelier</h2>
+<ContentHeading as="h2" icon={ContentMusicIcon} id="event-details">Detalii despre atelier</ContentHeading>
 <dl className="event-facts">
           <div><dt>Când</dt><dd>24 ianuarie 2026</dd></div>
           <div><dt>Unde</dt><dd>Pro Erudio Orizont · <a href="https://maps.app.goo.gl/naCZdCYF6gEhfKmQ7">Vezi pe hartă</a></dd></div>
-          <div><dt>Pentru cine</dt><dd>Copii de 5 - 12 ani, în grupe de vârste apropiate</dd></div>
-          <div><dt>Ora</dt><dd>Anunțată prin email în data de 22 ianuarie</dd></div>
+          <div><dt>Pentru cine</dt><dd>Copii de 5–12 ani, în grupe de vârste apropiate</dd></div>
+          <div><dt>Ora</dt><dd>Anunțată prin e-mail la 22 ianuarie</dd></div>
         </dl>
 </section>
 
 <section className="event-section">
-<h2 id="event-activities">Ce facem la atelier?</h2>
+<ContentHeading as="h2" icon={ContentBookOpenIcon} id="event-activities">Ce facem la atelier?</ContentHeading>
 <ul className="event-activity-list">
           <li>Învățăm dansuri populare românești prin demonstrații și explicații pas cu pas.</li>
           <li>Ne prindem în cerc și dansăm sincron, ținându-ne de mâini.</li>
@@ -82,8 +87,8 @@ export default function Page() {
 </section>
 
 <section className="content-callout event-ticket" aria-labelledby="event-registration">
-        <h2 id="event-registration">Costuri și înscriere</h2>
-        <ul><li>Gratuit pentru cursanții Pro Erudio.</li><li>50 lei pentru copiii din exterior.</li></ul>
+        <ContentHeading as="h2" icon={ContentWalletIcon} id="event-registration">Costuri și înscriere</ContentHeading>
+        <ul><li>Gratuit pentru cursanții Pro Erudio.</li><li>50 de lei pentru copiii din exterior.</li></ul>
         <p>Înscrierea este obligatorie, iar locurile sunt limitate. Trimite numele și vârsta copilului la <a href="mailto:proerudio@gmail.com">proerudio@gmail.com</a>.</p>
         <p><strong>Termen limită:</strong> 21 ianuarie 2026.</p>
       </section>
@@ -95,7 +100,8 @@ export default function Page() {
       <div id={":r0:"} className={"related-content-grid"}>
 
         <a className={"related-content-card"} href={"/evenimente/atelierul-lui-mos-craciun/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/evenimente/atelierul-lui-mos-craciun/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/evenimente/atelierul-lui-mos-craciun/")} />
             <h3>
               {"Atelierul lui Moș Crăciun"}
             </h3>
@@ -104,9 +110,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Sezonul sărbătorilor se apropie cu pași grăbiți. Așa cum v-am obișnuit, luna decembrie este luna cadourilor și la Pro Erudio. Astfel, îi invităm pe copilași sâmbătă, 9"}
-            </p>
+            <p>{"Prezentarea atelierului de creație Atelierul lui Moș Crăciun, organizat la Pro Erudio în decembrie 2017, cu activități pe grupe de vârstă."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -116,7 +120,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/ziua-certificatelor-cambridge/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/ziua-certificatelor-cambridge/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/ziua-certificatelor-cambridge/")} />
             <h3>
               {"ZIUA CERTIFICATELOR CAMBRIDGE!"}
             </h3>
@@ -125,9 +130,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"ZIUA CERTIFICATELOR CAMBRIDGE! Fiecare examen Cambridge reprezintă mult mai mult decât un rezultat. În spatele fiecărui certificat se află luni de învățare, exercițiu,"}
-            </p>
+            <p>{"Citește despre festivitatea din cadrul căreia Pro Erudio recunoaște efortul cursanților și le înmânează certificatele Cambridge English."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -137,7 +140,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2026-2027/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2026-2027/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar-2026-2027/")} />
             <h3>
               {"Structura anului școlar 2026-2027"}
             </h3>
@@ -146,9 +150,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2026-2027 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro Erudio"}
-            </p>
+            <p>{"Consultă structura anului școlar 2026–2027 la Pro Erudio: module, vacanțe, zile libere, teste de progres și evenimente."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -158,7 +160,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/copilul-asculta-doar-daca-tipi-mit-sau-realitate/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/copilul-asculta-doar-daca-tipi-mit-sau-realitate/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/copilul-asculta-doar-daca-tipi-mit-sau-realitate/")} />
             <h3>
               {"Copilul ascultă doar dacă țipi. Mit sau realitate?"}
             </h3>
@@ -167,9 +170,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"O tabăra este un mod ideal de a experimenta activități noi (inclusiv exersarea limbii engleze cu trainer nativ),de a se distra și a-și face prieteni noi."}
-            </p>
+            <p>{"Un articol despre momentele în care părinții ridică vocea și despre alternative pentru comunicarea cu copiii."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -178,8 +179,9 @@ export default function Page() {
             </span>
           </div>
         </a>
-        <a className={"related-content-card"} href={"/8-motive-sa-mi-trimit-copilul-in-tabara/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/8-motive-sa-mi-trimit-copilul-in-tabara/")}")`}}>
+        <a className={"related-content-card"} href={"/8-motive-sa-mi-trimit-copilul-tabara/"}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/8-motive-sa-mi-trimit-copilul-tabara/")} />
             <h3>
               {"8 motive să-mi trimit copilul în tabără"}
             </h3>
@@ -188,9 +190,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"O tabăra este un mod ideal de a experimenta activități noi (inclusiv exersarea limbii engleze cu trainer nativ),de a se distra și a-și face prieteni noi."}
-            </p>
+            <p>{"Descoperă cum activitățile de tabără le oferă copiilor ocazia să devină mai autonomi, să își facă prieteni și să încerce lucruri noi."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>

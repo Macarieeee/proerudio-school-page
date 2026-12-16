@@ -14,13 +14,13 @@
   color: var(--friendly-navy);
 }
 .friendly-home main { overflow: clip; }
-.friendly-home h1, .friendly-home h2, .friendly-home h3 {
+.friendly-home h1, .friendly-home h2, .friendly-home h3, .friendly-stats dd {
   font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
   letter-spacing: -.035em;
 }
 .friendly-home .container { max-width: 1336px; padding-inline: clamp(20px, 4vw, 56px); }
 .friendly-home .site-header { border-bottom-color: #dce5ed; background: rgb(255 253 245 / 97%); }
-.friendly-home .site-header > div:first-child { background: var(--friendly-mint); color: var(--friendly-navy); }
+.friendly-home .site-header > .school-header-contact { background: var(--friendly-mint); color: var(--friendly-navy); }
 .friendly-home .site-header a[href$='/pro-erudio/'] { color: var(--friendly-blue); font-weight: 700; }
 .friendly-home :is(a, button):focus-visible { outline: 3px solid var(--friendly-blue); outline-offset: 5px; }
 .friendly-home .site-header a.bg-primary { border-radius: 100px; background: var(--friendly-green); }
@@ -61,9 +61,9 @@
 .friendly-stats .container > div { background: none; box-shadow: none; padding: 24px 0; border-top: 1px solid #d6e1d7; border-bottom: 1px solid #d6e1d7; border-radius: 0; }
 .friendly-stats .grid { gap: 24px; }
 .friendly-stats .grid > div { position: relative; padding-inline: 8px; }
-.friendly-stats h3 { color: var(--friendly-blue); font-size: clamp(2.4rem, 4vw, 3.5rem); }
-.friendly-stats .grid > div:nth-child(even) h3 { color: var(--friendly-green); }
-.friendly-stats p { color: #476279; max-width: 22ch; margin-inline: auto; font-size: .9rem; }
+.friendly-stats dd { color: var(--friendly-blue); font-size: clamp(2.4rem, 4vw, 3.5rem); }
+.friendly-stats .grid > div:nth-child(even) dd { color: var(--friendly-green); }
+.friendly-stats dt { color: #476279; max-width: 22ch; margin-inline: auto; font-size: .9rem; }
 .friendly-part { position: relative; }
 .friendly-part > section { padding-block: 84px; background: transparent; }
 .friendly-part h2 { font-size: clamp(2rem, 3.4vw, 3.25rem); color: var(--friendly-navy); line-height: 1.1; max-width: 24ch; margin: 0 auto 20px; text-wrap: balance; }

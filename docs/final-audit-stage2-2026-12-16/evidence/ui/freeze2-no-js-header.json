@@ -1,0 +1,114 @@
+[
+  {
+    "width": 320,
+    "measured": 153,
+    "fallback": 153,
+    "delta": 0,
+    "heroTop": 153
+  },
+  {
+    "width": 360,
+    "measured": 153,
+    "fallback": 153,
+    "delta": 0,
+    "heroTop": 153
+  },
+  {
+    "width": 374,
+    "measured": 153,
+    "fallback": 153,
+    "delta": 0,
+    "heroTop": 153
+  },
+  {
+    "width": 375,
+    "measured": 129,
+    "fallback": 129,
+    "delta": 0,
+    "heroTop": 129
+  },
+  {
+    "width": 390,
+    "measured": 129,
+    "fallback": 129,
+    "delta": 0,
+    "heroTop": 129
+  },
+  {
+    "width": 430,
+    "measured": 129,
+    "fallback": 129,
+    "delta": 0,
+    "heroTop": 129
+  },
+  {
+    "width": 639,
+    "measured": 129,
+    "fallback": 129,
+    "delta": 0,
+    "heroTop": 129
+  },
+  {
+    "width": 640,
+    "measured": 137,
+    "fallback": 137,
+    "delta": 0,
+    "heroTop": 137
+  },
+  {
+    "width": 643,
+    "measured": 137,
+    "fallback": 137,
+    "delta": 0,
+    "heroTop": 137
+  },
+  {
+    "width": 644,
+    "measured": 109,
+    "fallback": 109,
+    "delta": 0,
+    "heroTop": 109
+  },
+  {
+    "width": 768,
+    "measured": 109,
+    "fallback": 109,
+    "delta": 0,
+    "heroTop": 109
+  },
+  {
+    "width": 1024,
+    "measured": 109,
+    "fallback": 109,
+    "delta": 0,
+    "heroTop": 109
+  },
+  {
+    "width": 1280,
+    "measured": 109,
+    "fallback": 109,
+    "delta": 0,
+    "heroTop": 109
+  },
+  {
+    "width": 1440,
+    "measured": 109,
+    "fallback": 109,
+    "delta": 0,
+    "heroTop": 109
+  },
+  {
+    "width": 1920,
+    "measured": 109,
+    "fallback": 109,
+    "delta": 0,
+    "heroTop": 109
+  },
+  {
+    "width": 2560,
+    "measured": 109,
+    "fallback": 109,
+    "delta": 0,
+    "heroTop": 109
+  }
+]

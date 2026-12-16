@@ -1,11 +1,16 @@
-import teacherBanner from '@/assets/2.jpg';
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import teacherBanner640w from '@/assets/optimized/de65556dc03f9a-640w.webp';
+import teacherBanner1280w from '@/assets/optimized/de65556dc03f9a-1280w.webp';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { GraduationCap as ContentGraduationCapIcon, BriefcaseBusiness as ContentBriefcaseBusinessIcon, BookOpen as ContentBookOpenIcon } from 'lucide-react';
+import teacherBanner from '@/assets/optimized/de65556dc03f9a-1920w.webp';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
+      <ResponsivePhoto variant="hero" srcSet={`${teacherBanner640w} 640w, ${teacherBanner1280w} 1280w, ${teacherBanner} 1920w`} sizes="100vw" src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -28,7 +33,7 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
       <div>
         <div itemProp={"mainContentOfPage"}>
           <div data-id={"51"}></div>
@@ -44,19 +49,19 @@ export default function Page() {
                             <div>
                               <section className={"team-profile-header"}>
                                 <div className="roxana-profile-portrait">
-                                  <img decoding={"async"} src={"https://www.proerudio.ro/wp-content/uploads/2026/09/roxana.jpg"} alt={"Roxana Popescu"} title={"roxana"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2026/09/roxana.jpg 2060w, https://www.proerudio.ro/wp-content/uploads/2026/09/roxana-284x300.jpg 284w, https://www.proerudio.ro/wp-content/uploads/2026/09/roxana-968x1024.jpg 968w, https://www.proerudio.ro/wp-content/uploads/2026/09/roxana-768x812.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2026/09/roxana-1452x1536.jpg 1452w, https://www.proerudio.ro/wp-content/uploads/2026/09/roxana-1936x2048.jpg 1936w, https://www.proerudio.ro/wp-content/uploads/2026/09/roxana-71x75.jpg 71w, https://www.proerudio.ro/wp-content/uploads/2026/09/roxana-594x628.jpg 594w, https://www.proerudio.ro/wp-content/uploads/2026/09/roxana-480x508.jpg 480w"} sizes={"180px"} />
+                                  <img loading="lazy" decoding={"async"} src={"/media/223afb40ead62d9ad82f.webp"} alt={"Roxana Popescu"} title={"roxana"} srcSet={"/media/223afb40ead62d9ad82f.webp 2060w, /media/d48d1534f495e78acb4c.webp 284w, /media/3f30ff91c41d57bd8ed3.webp 968w, /media/0654b3b16db4d3805e11.webp 768w, /media/613735a8343dd2982b25.webp 1452w, /media/be70c6e41eb43f53fb2c.webp 1936w, /media/fa42b217846b3ebab310.webp 71w, /media/7e1591bcbc2a74f68a4e.webp 594w, /media/a95f833e28c96656761c.webp 480w"} sizes={"180px"} />
                                 </div>
                                 <div>
                                   <h2>
                                     {"Roxana Popescu"}
                                   </h2>
-                                  <h6>
+                                  <p className="team-profile-role">
                                     <span>
                                       {"PROFESOR DE LIMBA ENGLEZĂ"}
                                       <br />
                                       {"DIRECTOR OF STUDIES"}
                                     </span>
-                                  </h6>
+                                  </p>
                                   <a href={"/echipa-pro-erudio/"}>
                                     {"← Înapoi la echipă"}
                                   </a>
@@ -81,9 +86,9 @@ export default function Page() {
                         <div>
                           <div>
                             <div>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentGraduationCapIcon}>
                                 {"Formare profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   <span>
@@ -136,29 +141,29 @@ export default function Page() {
                                   </span>
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentBriefcaseBusinessIcon}>
                                 {"Experiență"}
                                 {" profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   {"De-a lungul timpului, pe lângă"}
                                   {" postul de profesor titular de limba engleză de la Colegiul Național “Spiru Haret”, a avut o mulțime de colaborări cu diferite centre de limbi străine, școli și grădinițe particulare cum ar fi Shakespeare School, Kids Club, Planeta Copiilor, ABC Training etc."}
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentGraduationCapIcon}>
                                 {"Participare la cursuri de dezvoltare profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   {"The 19th Annual Fischer International Conference for English Language Teachers, 4-5 septembrie 2026"}
                                 </li>
                                 <li>
                                   {"Conferința National Geographic Learning Day –"}
-                                  {"“Metode moderne și perspective globale în predarea limbii engleze”, martie 2019;"}
+                                  {"„Metode moderne și perspective globale în predarea limbii engleze”, martie 2019;"}
                                 </li>
                                 <li>
-                                  {"Conferinta Uniscan si EEC "}
+                                  {"Conferința Uniscan și EEC "}
                                   <em>
                                     {"Re-Imagining English Language Teaching: Involve, Evolve, Inspire"}
                                   </em>
@@ -171,10 +176,10 @@ export default function Page() {
                                   {"Workshops – Teaching Preparatory Grade Students, Uniscan Grup International, 2013"}
                                 </li>
                                 <li>
-                                  {"Cambridge Day, organizat de Sitka- Centrul de Carte Străină, 2013"}
+                                  {"Cambridge Day, organizat de Sitka – Centrul de Carte Străină, 2013"}
                                 </li>
                                 <li>
-                                  {"Teacher Development Seminar, Sitka- Centrul de carte străină, 2013"}
+                                  {"Teacher Development Seminar, Sitka – Centrul de carte străină, 2013"}
                                 </li>
                                 <li>
                                   {"The 2013 National Conference for English Language Teachers, Fischer International"}
@@ -249,9 +254,9 @@ export default function Page() {
                                   {" etc."}
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentBookOpenIcon}>
                                 {"Alte activități"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   {"coordonator grup tabăra educațională de limba engleză"}
@@ -263,7 +268,7 @@ export default function Page() {
                                 </li>
                                 <li>
                                   {"coordonator grup tabăra educațională de limba engleză"}
-                                  {" în România British Camps (Cheile Gradiștei), iulie 2013 si 2014"}
+                                  {" în România British Camps (Cheile Gradiștei), iulie 2013 și 2014"}
                                 </li>
                                 <li>
                                   {"coordonator grup tabăra educațională de limba engleză"}
@@ -276,7 +281,7 @@ export default function Page() {
                                   {"activități în cadrul proiectelor (“School Inside Community and Community Inside School”, “Primăvara școlilor”)"}
                                 </li>
                                 <li>
-                                  {"evaluator la numeroase concursul locale și naționale ( “Made for Europe”, “Magic Words”, olimpiade școlare)"}
+                                  {"evaluator la numeroase concursuri locale și naționale ( “Made for Europe”, “Magic Words”, olimpiade școlare)"}
                                 </li>
                                 <li>
                                   {"coordonator Parteneriat educațional național “Orașul nostru ieri, azi, în viitor”, concursul de eseuri pe tema “What is the Meaning of Tolerance in the Modern World?”, eveniment organizat de Ambasada Statelor Unite ale Americii, inițiator activitate de voluntariat “Un mediu mai curat, o viață"}
@@ -286,7 +291,7 @@ export default function Page() {
                                   {"teacher trainer, Shakespeare School of Languages, ABC Training"}
                                 </li>
                                 <li>
-                                  {"coordonator grup lotul olimpic limba engleză (2004 si 2007)"}
+                                  {"coordonator grup lotul olimpic limba engleză (2004 și 2007)"}
                                 </li>
                               </ul>
                             </div>

@@ -1,0 +1,426 @@
+{
+  "method": "AUDIT_METHOD.md, etapa 2. Cazurile TAP de tip container nu sunt numărate. Valorile nule nu primesc punctaj local.",
+  "scope": "C13, C15, C16, C17, C18. Coordonatorul consolidează sursele QA și PHP pentru C15/C16.",
+  "criteria": [
+    {
+      "id": "C13.1",
+      "criterion": "Validare și contract API",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 1,
+        "denominator": 1,
+        "evidence": [
+          "backend/baseline-php.tap"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 1,
+        "denominator": 1,
+        "evidence": [
+          "backend/final-php.tap"
+        ]
+      }
+    },
+    {
+      "id": "C13.2",
+      "criterion": "Persistență privată, concurență și replay",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 1,
+        "denominator": 1,
+        "evidence": [
+          "backend/baseline-php.tap"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 1,
+        "denominator": 1,
+        "evidence": [
+          "backend/final-php.tap"
+        ]
+      }
+    },
+    {
+      "id": "C13.3",
+      "criterion": "Predare simulată cu retry și cron realist cu retenție",
+      "baseline": {
+        "status": "FAIL",
+        "numerator": 1,
+        "denominator": 2,
+        "evidence": [
+          "backend/baseline-php.tap",
+          "backend/cron-baseline.tap"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 2,
+        "denominator": 2,
+        "evidence": [
+          "backend/final-php.tap",
+          "backend/cron-final.tap"
+        ]
+      }
+    },
+    {
+      "id": "C13.4",
+      "criterion": "Erori JSON și indisponibilitate fără confirmare falsă",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 4,
+        "denominator": 4,
+        "evidence": [
+          "backend/availability-baseline-complete.tap"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 4,
+        "denominator": 4,
+        "evidence": [
+          "backend/availability-final.tap"
+        ]
+      }
+    },
+    {
+      "id": "C15.1",
+      "criterion": "Flux anual, eroare client, 422 real și 201 cu persistență",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 1,
+        "denominator": 1,
+        "evidence": [
+          "backend/browser-baseline-complete.tap"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 1,
+        "denominator": 1,
+        "evidence": [
+          "backend/browser-freeze2.tap"
+        ]
+      }
+    },
+    {
+      "id": "C15.2",
+      "criterion": "Flux vară, eroare client, 422 real și 201 cu persistență",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 1,
+        "denominator": 1,
+        "evidence": [
+          "backend/browser-baseline-complete.tap"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 1,
+        "denominator": 1,
+        "evidence": [
+          "backend/browser-freeze2.tap"
+        ]
+      }
+    },
+    {
+      "id": "C15.3",
+      "criterion": "Retry, dublă trimitere și erori pe ambele formulare; expirarea timerului",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 3,
+        "denominator": 3,
+        "evidence": [
+          "qa/baseline-chromium.json",
+          "qa/baseline-stage2-flows.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 3,
+        "denominator": 3,
+        "evidence": [
+          "qa/final-regression-chromium.json",
+          "qa/final-stage2-flows-chromium.json"
+        ]
+      }
+    },
+    {
+      "id": "C15.4",
+      "criterion": "Conversie locală unică pe fiecare formular și zero tracking înainte de acord",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 3,
+        "denominator": 3,
+        "evidence": [
+          "qa/baseline-chromium.json",
+          "scripts/qa-browser.cjs — registrationFlow (annual/summer) și consentFlow"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 3,
+        "denominator": 3,
+        "evidence": [
+          "qa/final-regression-chromium.json"
+        ]
+      }
+    },
+    {
+      "id": "C16.1",
+      "criterion": "Minimizarea și separarea marketingului în ambele formulare",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 2,
+        "denominator": 2,
+        "evidence": [
+          "backend/browser-baseline-complete.tap",
+          "src/components/CourseRegistrationForm.tsx: formular comun"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 2,
+        "denominator": 2,
+        "evidence": [
+          "src/components/CourseRegistrationForm.tsx",
+          "backend/registration/service.php",
+          "backend/final-php.tap"
+        ]
+      }
+    },
+    {
+      "id": "C16.2",
+      "criterion": "Refuz/retragere/cross-tab/stocare blocată",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 4,
+        "denominator": 4,
+        "evidence": [
+          "qa/baseline-chromium.json",
+          "backend/browser-baseline-complete.tap"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 4,
+        "denominator": 4,
+        "evidence": [
+          "qa/final-regression-chromium.json",
+          "backend/browser-freeze2.tap"
+        ]
+      }
+    },
+    {
+      "id": "C16.3",
+      "criterion": "Retenție și respingere stocare publică; payload eliminat după predare",
+      "baseline": {
+        "status": "FAIL",
+        "numerator": 1,
+        "denominator": 2,
+        "evidence": [
+          "backend/cron-baseline.tap",
+          "backend/baseline-php.tap"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 2,
+        "denominator": 2,
+        "evidence": [
+          "backend/cron-final.tap",
+          "backend/final-php.tap",
+          "backend/availability-final.tap"
+        ]
+      }
+    },
+    {
+      "id": "C16.4",
+      "criterion": "Aprobarea operatorului pentru documente, temei și retenție",
+      "baseline": {
+        "status": "BLOCKED",
+        "numerator": null,
+        "denominator": null,
+        "reason": "Așteaptă aprobarea documentelor și durata de retenție a operatorului.",
+        "limitations": "Așteaptă aprobarea documentelor și durata de retenție a operatorului."
+      },
+      "final": {
+        "status": "BLOCKED",
+        "numerator": null,
+        "denominator": null,
+        "reason": "Așteaptă aprobarea documentelor și durata de retenție a operatorului.",
+        "limitations": "Așteaptă aprobarea documentelor și durata de retenție a operatorului."
+      }
+    },
+    {
+      "id": "C17.1",
+      "criterion": "Artefact SSG/PHP complet și cerințe documentate",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 1,
+        "denominator": 1,
+        "evidence": [
+          "backend/artifact-baseline.json",
+          "docs/DEPLOYMENT_GUIDE.md"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 1,
+        "denominator": 1,
+        "evidence": [
+          "backend/artifact-final.json",
+          "CPANEL_DEPLOYMENT_GUIDE.md"
+        ]
+      }
+    },
+    {
+      "id": "C17.2",
+      "criterion": "Apache echivalent, statusuri și headere servite de Apache",
+      "baseline": {
+        "status": "BLOCKED",
+        "numerator": null,
+        "denominator": null,
+        "reason": "Apache/Docker/distribuție WSL lipsesc din mediul disponibil.",
+        "limitations": "Apache/Docker/distribuție WSL lipsesc din mediul disponibil."
+      },
+      "final": {
+        "status": "BLOCKED",
+        "numerator": null,
+        "denominator": null,
+        "reason": "Apache/Docker/distribuție WSL lipsesc din mediul disponibil.",
+        "limitations": "Apache/Docker/distribuție WSL lipsesc din mediul disponibil."
+      }
+    },
+    {
+      "id": "C17.3",
+      "criterion": "PHP/SQLite și cron din directorul de lucru al contului",
+      "baseline": {
+        "status": "FAIL",
+        "numerator": 0,
+        "denominator": 1,
+        "evidence": [
+          "backend/cron-baseline.tap"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 1,
+        "denominator": 1,
+        "evidence": [
+          "backend/cron-final.tap"
+        ]
+      }
+    },
+    {
+      "id": "C17.4",
+      "criterion": "Hosting, HTTPS și livrarea în inbox",
+      "baseline": {
+        "status": "BLOCKED",
+        "numerator": null,
+        "denominator": null,
+        "reason": "Necesită acces autorizat la hosting și email configurat.",
+        "limitations": "Necesită acces autorizat la hosting și email configurat."
+      },
+      "final": {
+        "status": "BLOCKED",
+        "numerator": null,
+        "denominator": null,
+        "reason": "Necesită acces autorizat la hosting și email configurat.",
+        "limitations": "Necesită acces autorizat la hosting și email configurat."
+      }
+    },
+    {
+      "id": "C18.1",
+      "criterion": "Build și teste reproductibile, cu documentație de instalare",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 1,
+        "denominator": 1,
+        "evidence": [
+          "baseline/build.log",
+          "README.md",
+          "docs/DEPLOYMENT_GUIDE.md"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 1,
+        "denominator": 1,
+        "evidence": [
+          "build-freeze2.log",
+          "lint-freeze2.log",
+          "typecheck-freeze2.log",
+          "CPANEL_DEPLOYMENT_GUIDE.md"
+        ]
+      }
+    },
+    {
+      "id": "C18.2",
+      "criterion": "Catalog și contracte explicite pentru formulare, fără parsarea paginilor în backend",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 1,
+        "denominator": 1,
+        "evidence": [
+          "backend/artifact-baseline.json",
+          "backend/baseline-php.tap"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 1,
+        "denominator": 1,
+        "evidence": [
+          "backend/artifact-final.json",
+          "backend/final-php.tap",
+          "backend/forms-freeze2.json"
+        ]
+      }
+    },
+    {
+      "id": "C18.3",
+      "criterion": "Backup consistent; rollback și restaurare păstrând cererea nouă",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 1,
+        "denominator": 1,
+        "evidence": [
+          "backend/rollback-baseline.tap"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 1,
+        "denominator": 1,
+        "evidence": [
+          "backend/rollback-final.tap"
+        ]
+      }
+    },
+    {
+      "id": "C18.4",
+      "criterion": "Limitele stocării, monitorizare și reconciliere operațională documentate",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 1,
+        "denominator": 1,
+        "evidence": [
+          "docs/FORMS_IMPLEMENTATION_REPORT.md",
+          "docs/DEPLOYMENT_GUIDE.md"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 1,
+        "denominator": 1,
+        "evidence": [
+          "CPANEL_DEPLOYMENT_GUIDE.md",
+          "ROLLBACK_GUIDE.md",
+          "FINAL_BACKEND_REPORT.md"
+        ]
+      }
+    }
+  ]
+}

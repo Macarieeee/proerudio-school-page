@@ -1,0 +1,666 @@
+{
+  "/": {
+    "title": "Cursuri de engleză pentru copii și adolescenți",
+    "description": "Descoperă cursurile de engleză și activitățile de vară pentru copii și adolescenți la Pro Erudio, în București."
+  },
+  "/echipa-pro-erudio/": {
+    "title": "Echipa Pro Erudio",
+    "description": "Cunoaște profesorii Pro Erudio, povestea școlii și abordarea ei în predarea limbilor străine pentru copii și adolescenți."
+  },
+  "/cine-suntem/roxana-popescu/": {
+    "title": "Roxana Popescu",
+    "description": "Citește despre formarea în filologie a Roxanei Popescu și despre activitatea ei didactică la Pro Erudio."
+  },
+  "/cine-suntem/elena-marin/": {
+    "title": "Elena Marin",
+    "description": "Profilul Elenei Marin prezintă formarea în jurnalism și comunicare, activitatea didactică și proiectele sale educaționale."
+  },
+  "/speranta-atasiei-2/": {
+    "title": "Speranța Atasiei",
+    "description": "Află mai multe despre studiile în limbi străine, formarea psihopedagogică și experiența didactică a Speranței Atasiei."
+  },
+  "/cine-suntem/ioana-marin/": {
+    "title": "Ioana Marin",
+    "description": "Descoperă parcursul Ioanei Marin, de la studiile cu profil intensiv de engleză la experiența ei în educație."
+  },
+  "/cine-suntem/paula-vasii/": {
+    "title": "Paula Văsii",
+    "description": "Paula Văsii predă limba engleză și germană. Descoperă formarea sa profesională și cursurile de dezvoltare pe care le-a urmat."
+  },
+  "/simona-luncasu/": {
+    "title": "Simona Luncașu",
+    "description": "Profilul Simonei Luncașu prezintă formarea, certificarea de limba engleză și experiența ei ca profesor."
+  },
+  "/cristina-raluca-oprea/": {
+    "title": "Cristina Raluca Oprea",
+    "description": "Descoperă parcursul Cristinei Raluca Oprea în predarea limbii engleze și formarea sa în dans sportiv."
+  },
+  "/corina-gugulus/": {
+    "title": "Corina Guguluș",
+    "description": "Află mai multe despre formarea profesională, bursa de studii și experiența didactică a Corinei Guguluș."
+  },
+  "/adelina-gheorghe/": {
+    "title": "Adelina Gheorghe",
+    "description": "Profilul Adelinei Gheorghe prezintă activitatea de secretariat, evidența plăților și comunicarea cu părinții."
+  },
+  "/alexandra-florina-matei/": {
+    "title": "Alexandra Florina Matei",
+    "description": "Află mai multe despre formarea și experiența Alexandrei Florina Matei în predarea limbii engleze, jurnalism și proiecte educaționale."
+  },
+  "/cine-suntem/sorina-dumitru/": {
+    "title": "Sorina Dumitru",
+    "description": "Descoperă formarea în filologie a Sorinei Dumitru și activitatea ei în predarea limbilor străine și pregătirea pentru examene."
+  },
+  "/andra-vasile/": {
+    "title": "Andra Vasile",
+    "description": "Profilul Andrei Vasile, cu studii postuniversitare în lingvistica limbii engleze și experiență didactică."
+  },
+  "/dilan-yalcin/": {
+    "title": "Dilan Yalçin",
+    "description": "Citește despre studiile lui Dilan Yalçin în predarea limbii engleze ca limbă străină și despre experiența sa profesională."
+  },
+  "/maria-mirabela-chirculete/": {
+    "title": "Maria-Mirabela Chirculete",
+    "description": "Descoperă formarea universitară în limbi străine și experiența didactică a Mariei-Mirabela Chirculete."
+  },
+  "/test-de-plasare/": {
+    "title": "Test de plasare la limba engleză",
+    "description": "Alege testul de engleză potrivit vârstei tale pentru a-ți evalua vocabularul, gramatica și exprimarea scrisă."
+  },
+  "/inscriere-cursuri-pro-erudio/": {
+    "title": "Înscriere la cursurile Pro Erudio",
+    "description": "Trimite o solicitare pentru cursul dorit. Consultă formularul și pașii pentru confirmarea grupei de către secretariat."
+  },
+  "/inscriere-cursuri-pentru-copii-si-adolescenti/": {
+    "title": "Înscriere la cursurile de vară pentru copii și adolescenți",
+    "description": "Alege cursul de vară care îl interesează pe copilul tău și trimite o solicitare de înscriere la Pro Erudio."
+  },
+  "/fa-o-fapta-buna/": {
+    "title": "Fă o faptă bună",
+    "description": "Descoperă inițiativa Pro Erudio care sprijină accesul la educație al copiilor care întâmpină dificultăți financiare."
+  },
+  "/da-valoare-diplomelor-tale/": {
+    "title": "Dă valoare diplomelor tale",
+    "description": "Află condițiile programului pentru cursanții care au urmat mai mulți ani de cursuri și cum pot cere verificarea diplomelor în privat."
+  },
+  "/file-de-poveste/": {
+    "title": "File de poveste – galerii foto",
+    "description": "Descoperă imagini de la cursurile de engleză și de la atelierele de artă, teatru și dezvoltare personală Pro Erudio."
+  },
+  "/articole-pro-erudio/": {
+    "title": "Articole Pro Erudio",
+    "description": "Citește articole despre învățarea limbilor străine, examenele Cambridge English, educație și activități pentru copii."
+  },
+  "/cursuri-de-limba-engleza-pentru-copii-si-adolescenti/": {
+    "title": "Engleză pentru copii și adolescenți – cursurile școlii",
+    "description": "Explorează cursurile de limba engleză pentru copii și adolescenți, de la învățarea prin joc la conversație și pregătirea pentru examene."
+  },
+  "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/": {
+    "title": "Join Us in Englishland – engleză prin joc",
+    "description": "Un curs introductiv în care copiii descoperă limba engleză prin joc, povești și activități creative."
+  },
+  "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-for-english/": {
+    "title": "Join Us for English – curs de limba engleză",
+    "description": "Descoperă cursul care continuă programul Englishland și îi ajută pe copii să își dezvolte comunicarea, citirea și scrierea în engleză."
+  },
+  "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/": {
+    "title": "Head for Key/Preliminary – pregătire Cambridge English",
+    "description": "Pregătire pentru A2 Key for Schools și B1 Preliminary for Schools. Află cum exersează cursanții competențele și formatul examenului."
+  },
+  "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-fce-cae-cpe/": {
+    "title": "Head for FCE/CAE/CPE – pregătire Cambridge English",
+    "description": "Explorează programul de pregătire pentru examenele Cambridge English B2 First, C1 Advanced și C2 Proficiency."
+  },
+  "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ielts/": {
+    "title": "Head for IELTS – curs de pregătire",
+    "description": "Află cum programul Head for IELTS îi ajută pe cursanți să își organizeze pregătirea pentru probele IELTS în funcție de obiectiv."
+  },
+  "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-pentru-tineri-head-for-toefl/": {
+    "title": "Head for TOEFL – curs de pregătire",
+    "description": "Descoperă cursul de engleză pentru tinerii care vor să își consolideze competențele și să se pregătească pentru examenul TOEFL."
+  },
+  "/modul-optional-de-pregatire-pentru-examenele-cambridge-english/": {
+    "title": "Modul opțional de pregătire Cambridge English",
+    "description": "Află ce presupune modulul opțional de pregătire pentru examenele Cambridge English și cum poți cere detalii despre înscriere."
+  },
+  "/cambridge-mock-tests/": {
+    "title": "Cambridge Mock Tests – simulări digitale",
+    "description": "Exersează pentru Cambridge English cu simulări digitale pentru B1 Preliminary, B2 First și C1 Advanced."
+  },
+  "/cursuri-de-weekend-in-limba-engleza/cursuri-interactive-de-conversatie-cu-profesori-internationali/": {
+    "title": "Conversație în engleză cu profesori internaționali",
+    "description": "Citește despre cursurile interactive cu profesori internaționali, în care cursanții exersează engleza prin conversație."
+  },
+  "/alte-cursuri-pentru-copii/": {
+    "title": "Alte cursuri pentru copii",
+    "description": "Descoperă activități pentru copii dincolo de cursurile de engleză, inclusiv limbi străine, dans, arte și dezvoltare personală."
+  },
+  "/alte-cursuri-pentru-copii/cursuri-de-limba-germana-pentru-copii-si-adolescenti/": {
+    "title": "Cursuri de germană pentru copii și adolescenți",
+    "description": "Cunoaște cursurile de germană la Pro Erudio, unde poveștile, cântecele și exercițiile îi ajută pe copii să descopere limba."
+  },
+  "/parler-francais-cest-cool/": {
+    "title": "Parler français, c’est cool! – curs de franceză",
+    "description": "Descoperă cursul de franceză pentru copii, cu activități pentru comunicare și explorarea culturii francofone."
+  },
+  "/descopera-magia-dansului/": {
+    "title": "Descoperă magia dansului! – curs pentru copii",
+    "description": "Curs de dans la sediul Pro Erudio Orizont pentru copii, cu jocuri ritmice, exerciții de coordonare și coregrafii."
+  },
+  "/cursuri-de-limba-japoneza-pentru-copii/": {
+    "title": "Haide să învățăm limba japoneză!",
+    "description": "Descoperă cursul de japoneză pentru copii și felul în care învățarea unei limbi îi apropie de cultura Japoniei."
+  },
+  "/cursuri-de-vara/": {
+    "title": "Cursuri de vară pentru copii și adolescenți",
+    "description": "Explorează cursurile de vară Pro Erudio, cu activități în limbi străine, jocuri, proiecte creative și dezvoltare personală."
+  },
+  "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-4-7-ani/": {
+    "title": "Storytime! – engleză prin povești pentru copii de 4–7 ani",
+    "description": "La Storytime!, copiii de 4–7 ani descoperă engleza prin povești, dialoguri, cântece și jocuri de rol."
+  },
+  "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-8-11-ani/": {
+    "title": "Storytime! – engleză prin povești pentru copii de 8–11 ani",
+    "description": "Copiii de 8–11 ani citesc și ascultă povești, interpretează roluri și exersează comunicarea în engleză."
+  },
+  "/animal-kingdom/": {
+    "title": "Animal Kingdom – curs de engleză despre animale",
+    "description": "Animal Kingdom este un curs de engleză pentru copii, cu jocuri, prezentări și provocări despre animale și habitatele lor."
+  },
+  "/english-summer-courses/": {
+    "title": "English Summer Courses – cursuri de vară în engleză",
+    "description": "Află cum cursurile de engleză din vacanță îi ajută pe copii să exerseze limba și să se pregătească pentru anul școlar următor."
+  },
+  "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words/": {
+    "title": "A World of Words – comunicare în limba engleză",
+    "description": "Un curs de vară în care copiii își dezvoltă exprimarea verbală și învață să comunice mai clar în limba engleză."
+  },
+  "/summer-fun-with-my-favourite-teacher/": {
+    "title": "Summer Fun with My Favourite Teacher",
+    "description": "Descoperă programul de vară în care copiii continuă să exerseze engleza alături de profesorul preferat."
+  },
+  "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-through-songs-copii-9-12-ani/": {
+    "title": "English through Songs – engleză prin cântece",
+    "description": "La English through Songs, copiii folosesc cântecele pentru a exersa vocabularul, pronunția și înțelegerea limbii engleze."
+  },
+  "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/be-dramatic-copii-9-12-ani/": {
+    "title": "Be DRAMAtic! – engleză prin teatru",
+    "description": "La Be DRAMAtic!, copiii adaptează texte pentru scenă, improvizează și exersează pronunția și intonația în engleză."
+  },
+  "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words-2/": {
+    "title": "A World of Words 2 – comunicare verbală și nonverbală",
+    "description": "Explorează cursul de vară despre transmiterea mesajelor, exprimarea intențiilor și comunicarea verbală și nonverbală în engleză."
+  },
+  "/cursuri-de-vara/editors-club/": {
+    "title": "Editors’ Club – fotografie și video în engleză",
+    "description": "Descoperă Editors’ Club, cursul în care copiii explorează fotografia, compoziția vizuală și realizarea de materiale video."
+  },
+  "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-summer-boost/": {
+    "title": "English Summer Boost – pregătire Cambridge de vară",
+    "description": "Află cum poți folosi vacanța pentru a exersa engleza și a te pregăti pentru examenele Cambridge English."
+  },
+  "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-over-a-glass-of-lemonade-copii-13-18-ani/": {
+    "title": "Find Your Voice – conversație în engleză",
+    "description": "Curs de vară în care adolescenții exersează comunicarea spontană, argumentarea și susținerea ideilor în limba engleză."
+  },
+  "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/cinematics-copii-13-18-ani/": {
+    "title": "Cinematics – curs de engleză prin film",
+    "description": "Explorează lumea filmului în limba engleză la cursul Cinematics: istoria cinematografiei, genuri de film și discuții despre adaptări."
+  },
+  "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-5-8-ani/": {
+    "title": "Sprechen Sie Deutsch? – germană pentru copii",
+    "description": "Copiii descoperă limba germană prin cântece, jocuri, desen și alte activități adaptate celor aflați la început."
+  },
+  "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-9-13-ani/": {
+    "title": "Sprechen und Schreiben Sie Deutsch? – curs de vară",
+    "description": "Exersează expresii de zi cu zi, vorbirea și scrierea în limba germană în cadrul unui curs intensiv de vară."
+  },
+  "/apprendre-en-samusant/": {
+    "title": "Apprendre en s’amusant – franceză prin joacă",
+    "description": "Descoperă cursul intensiv de vară care îi ajută pe copii să învețe și să exerseze limba franceză într-un cadru prietenos."
+  },
+  "/cursuri-de-vara/alte-cursuri-de-vara/hola-spaniola/": {
+    "title": "Hola, spaniolă! – curs intensiv de vară",
+    "description": "Descoperă cursul intensiv pentru copii care vor să folosească vacanța ca să învețe și să exerseze limba spaniolă."
+  },
+  "/cursuri-de-vara/alte-cursuri-de-vara/japonia-cool/": {
+    "title": "Japonia Cool – limba și cultura japoneză",
+    "description": "Japonia Cool este un curs de vară despre limba și cultura japoneză, cu dialoguri, ateliere de origami și activități tematice."
+  },
+  "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/happy-confident-me/": {
+    "title": "Happy Confident Me – dezvoltare personală în engleză",
+    "description": "Un curs de vară în care copiii explorează încrederea în sine, empatia și lucrul în echipă prin activități în limba engleză."
+  },
+  "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-de-dezvoltare-emotionala-cu-psiholog/": {
+    "title": "Emoțiile contează – curs de dezvoltare emoțională",
+    "description": "Află cum cursul de dezvoltare emoțională cu psiholog îi sprijină pe copii să își înțeleagă emoțiile și relațiile cu ceilalți."
+  },
+  "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/": {
+    "title": "Arts and Crafts – curs de vară creativ",
+    "description": "Copiii pasionați de lucrul manual încearcă materiale și tehnici noi și își dezvoltă creativitatea prin proiecte practice."
+  },
+  "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/calatorie-in-pasi-de-dans/": {
+    "title": "Călătorie în jurul lumii în pași de dans",
+    "description": "Copiii descoperă lumi și tradiții diferite prin dans, muzică și activități de vară la Pro Erudio."
+  },
+  "/evenimente/": {
+    "title": "Evenimente Pro Erudio",
+    "description": "Descoperă evenimentele Pro Erudio: ateliere, Cambridge Day, Halloween Party, simulări Cambridge English și activități Playday."
+  },
+  "/atelier-de-dansuri-de-craciun/": {
+    "title": "Atelierul de dansuri de Crăciun",
+    "description": "Citește despre atelierul de sărbători pentru copii, cu cântece de Crăciun, coregrafii, dans și jocuri."
+  },
+  "/atelier-de-dansuri-populare/": {
+    "title": "Atelierul de dansuri populare pentru copii",
+    "description": "Descoperă atelierul de dansuri tradiționale românești, cu demonstrații, exerciții de mișcare și o horă a prieteniei."
+  },
+  "/evenimente/halloween-party/": {
+    "title": "Halloween Party la Pro Erudio",
+    "description": "Află ce presupune petrecerea de Halloween a școlii, cu jocuri, muzică, costume și provocări pentru copii."
+  },
+  "/evenimente/bring-a-friend-week/": {
+    "title": "Bring a Friend Week",
+    "description": "Citește despre săptămâna în care cursanții pot invita un prieten la lecție pentru a-i arăta cum se învață la Pro Erudio."
+  },
+  "/evenimente/atelierul-lui-mos-craciun/": {
+    "title": "Atelierul lui Moș Crăciun – ediția 2017",
+    "description": "Prezentarea atelierului de creație Atelierul lui Moș Crăciun, organizat la Pro Erudio în decembrie 2017, cu activități pe grupe de vârstă."
+  },
+  "/evenimente/simulare-cambridge-english-exams/": {
+    "title": "Simulare pentru examenele Cambridge English",
+    "description": "Descoperă cum o simulare Cambridge English îi ajută pe cursanți să se familiarizeze cu formatul examenului și să își evalueze pregătirea."
+  },
+  "/mos-nicolae-vine-cu-surprize-la-pro-erudio/": {
+    "title": "Moș Nicolae vine cu surprize la Pro Erudio",
+    "description": "Cadourile de Moș Nicolae se întâlnesc cu bucuria conversației în limba engleză, într-o activitate de sărbătoare pentru cursanți."
+  },
+  "/evenimente/playday-pro-erudio/": {
+    "title": "Playday la Pro Erudio – program și participare",
+    "description": "Află cum sunt organizate activitățile Playday, în care copiii se joacă, învață și petrec timp împreună în vacanță."
+  },
+  "/contact/": {
+    "title": "Contact Pro Erudio – sedii și secretariat",
+    "description": "Găsește numerele de telefon, programul secretariatului și adresele sediilor Coșbuc și Orizont din București."
+  },
+  "/cine-suntem/": {
+    "title": "Cine suntem – școala Pro Erudio",
+    "description": "Vezi cum predăm limbile străine la Pro Erudio și cum îi ajutăm pe copii să se exprime cu mai multă încredere."
+  },
+  "/examen-cambridge-english-de-ce-sa-il-sustii/": {
+    "title": "Examenul Cambridge English: de ce să îl susții?",
+    "description": "Află ce evaluează examenele Cambridge English, cum alegi nivelul potrivit și la ce poate fi util un certificat."
+  },
+  "/8-motive-sa-mi-trimit-copilul-tabara/": {
+    "title": "8 motive să-mi trimit copilul în tabără",
+    "description": "Descoperă cum activitățile de tabără le oferă copiilor ocazia să devină mai autonomi, să își facă prieteni și să încerce lucruri noi."
+  },
+  "/expresii-din-limbi-straine-folosite-in-viata-de-zi-cu-zi/": {
+    "title": "Expresii din limbi străine folosite în viața de zi cu zi",
+    "description": "Află sensul unor expresii împrumutate din limbi străine și descoperă în ce contexte le poți folosi."
+  },
+  "/copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite/": {
+    "title": "Copii fericiți versus copii de succes",
+    "description": "Un articol despre echilibrul dintre performanță și fericire în copilărie, cu reflecții despre așteptările părinților."
+  },
+  "/structura-anului-scolar-2026-2027/": {
+    "title": "Structura anului școlar 2026–2027",
+    "description": "Consultă structura anului școlar 2026–2027 la Pro Erudio: module, vacanțe, zile libere, teste de progres și evenimente."
+  },
+  "/cursuri-de-weekend-in-limba-engleza/curs-de-limba-engleza-style-up/": {
+    "title": "Style Up! – curs de creație în engleză",
+    "description": "Îmbină tehnici, materiale și resurse creative cu exersarea limbii engleze, în cadrul unui curs de creație prin proiecte."
+  },
+  "/cursuri-de-weekend-in-limba-engleza/curs-de-limba-engleza-act-out/": {
+    "title": "Act Out! – engleză prin cântece și poezii",
+    "description": "Copiii descoperă primele cuvinte în engleză prin poezii, cântece și activități de interpretare."
+  },
+  "/cursuri-de-weekend-in-limba-engleza/curs-in-limba-engleza-speak-up/": {
+    "title": "Speak Up! – vorbire în public în engleză",
+    "description": "Află cum cursanții învață să își organizeze ideile și să se exprime liber și convingător în fața unui public."
+  },
+  "/alte-cursuri-pentru-copii/cursuri-de-limba-spaniola-pentru-copii/": {
+    "title": "Cursuri de spaniolă pentru copii",
+    "description": "Descoperă motive pentru a învăța spaniola și află cum sunt organizate cursurile pentru copii la Pro Erudio."
+  },
+  "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-teatru-pentru-copii/": {
+    "title": "Cursuri de teatru pentru copii",
+    "description": "Cursuri de teatru pentru copii, cu jocuri de improvizație, dicție, pantomimă și exerciții de expresivitate."
+  },
+  "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-sah-pentru-copii/": {
+    "title": "Cursuri de șah pentru copii",
+    "description": "Descoperă cursurile de șah și cum jocul îi ajută pe copii să exerseze strategia, anticiparea și autocontrolul."
+  },
+  "/parinti-informati-copii-motivati-galerie-foto/": {
+    "title": "Părinți informați, copii motivați – galerie foto",
+    "description": "Vezi imagini de la atelierul pentru părinți organizat de Pro Erudio împreună cu Train Your Mind."
+  },
+  "/storytime-5-6-ani-galerie-foto/": {
+    "title": "Storytime 5–6 ani – galerie foto",
+    "description": "Imagini de la cursul Storytime, unde copiii de 5–6 ani au ascultat povești și au învățat engleza prin joc."
+  },
+  "/playday-la-pro-erudio/": {
+    "title": "Playday – prima sesiune în imagini",
+    "description": "Retrăiește în fotografii prima sesiune Playday, cu activități, jocuri și momente de petrecere pentru copii."
+  },
+  "/storytime-13-24-iulie/": {
+    "title": "Storytime 8–10 ani – seria din iulie",
+    "description": "Arhivă Storytime pentru copii de 8–10 ani: povești în engleză, jocuri de vocabular, teatru și o galerie foto."
+  },
+  "/jurnalul-unui-pusti/": {
+    "title": "Jurnalul unui puști – întâlnirea grupului de teatru",
+    "description": "Citește povestea întâlnirii copiilor din grupul de teatru Pro Erudio cu autorul seriei Jurnalul unui puști."
+  },
+  "/distractie-la-caldurica/": {
+    "title": "Distracție la căldurică – galerie foto",
+    "description": "Arhiva foto a întâlnirii Distracție la căldurică, cu activități și jocuri pentru copii într-o zi de iarnă."
+  },
+  "/halloween-party-2015/": {
+    "title": "Halloween Party 2015 – galerie foto",
+    "description": "Privește imagini de la petrecerea de Halloween din 2015: costume, dovleci, fantome și jocuri pentru copii."
+  },
+  "/cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1/": {
+    "title": "Cinematics – prima sesiune de vară",
+    "description": "Citește despre prima sesiune Cinematics, dedicată începuturilor filmului, primelor proiecții și discuțiilor în limba engleză."
+  },
+  "/puppet-theatre-13-24-iulie/": {
+    "title": "Puppet Theatre 4–6 ani – seria din iulie",
+    "description": "Arhivă Puppet Theatre: copiii de 4–6 ani au exersat engleza prin jocuri, cântece și reprezentații cu marionete."
+  },
+  "/storytime-6-8-ani-galerie-foto/": {
+    "title": "Storytime 6–8 ani – galerie foto",
+    "description": "Descoperă imagini cu copiii de 6–8 ani de la Storytime, unde au citit povești, au interpretat roluri și s-au jucat în engleză."
+  },
+  "/christmas-is-coming/": {
+    "title": "Christmas Is Coming – pregătiri de sărbători",
+    "description": "Arhivă de Crăciun cu pregătirile copiilor pentru sărbătoare, de la brad și decorațiuni la activitățile de grup."
+  },
+  "/halloween-party-2016/": {
+    "title": "Halloween Party 2016 – galerie foto",
+    "description": "Revino în atmosfera petrecerii tematice de Halloween din 2016 prin fotografii și impresii de la eveniment."
+  },
+  "/petreceri-halloween-2017/": {
+    "title": "Petreceri Halloween 2017 – galerie foto",
+    "description": "Descoperă imagini și momente de la cele patru petreceri de Halloween organizate de Pro Erudio în 2017."
+  },
+  "/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/": {
+    "title": "Atelierele lui Moș Crăciun – galerie foto 2017",
+    "description": "Galerie foto de la atelierele lui Moș Crăciun din decembrie 2017, cu globuri pictate și activități de sărbători."
+  },
+  "/conversatie-cu-profesor-nativ-englez-cadoul-meu-de-mos-nicolae/": {
+    "title": "Cadoul de Moș Nicolae – conversație în engleză",
+    "description": "Citește povestea primei conversații cu un profesor nativ de engleză, primită în dar de Moș Nicolae."
+  },
+  "/copilul-asculta-doar-daca-tipi-mit-sau-realitate/": {
+    "title": "Copilul ascultă doar dacă țipi. Mit sau realitate?",
+    "description": "Un articol despre momentele în care părinții ridică vocea și despre alternative pentru comunicarea cu copiii."
+  },
+  "/structura-anului-scolar/": {
+    "title": "Structura anului școlar 2025–2026",
+    "description": "Arhiva calendarului Pro Erudio pentru 2025–2026, cu module, vacanțe, zile libere și activități ale școlii."
+  },
+  "/structura-anului-scolar-2024-2025/": {
+    "title": "Structura anului școlar 2024–2025",
+    "description": "Consultă arhiva anului școlar 2024–2025 la Pro Erudio, cu perioadele de curs, vacanțele și activitățile planificate."
+  },
+  "/structura-anului-scolar-2023-2024/": {
+    "title": "Structura anului școlar 2023–2024",
+    "description": "Arhivă pentru anul școlar 2023–2024 la Pro Erudio: perioade de curs, vacanțe, teste de progres și evenimente."
+  },
+  "/ateliere-de-dezvoltare-emotionala-pentru-copii-2/": {
+    "title": "Ateliere de dezvoltare emoțională cu psiholog",
+    "description": "Descoperă atelierele care îi ajută pe copii să își identifice emoțiile și să exerseze moduri de a le gestiona."
+  },
+  "/alte-cursuri-pentru-copii/proiectul-arta/pictaaam/": {
+    "title": "Pictăăăm – curs de pictură pentru copii",
+    "description": "Află cum cursul Pictăăăm îi invită pe copii să exploreze pictura, să folosească materiale diferite și să își exprime ideile artistic."
+  },
+  "/alte-cursuri-pentru-copii/proiectul-arta/cutiuta-magica/": {
+    "title": "Cutiuța magică – lucru manual pentru copii",
+    "description": "Un curs în care copiii își folosesc imaginația și creează obiecte din hârtie, lipici, sfoară și alte materiale."
+  },
+  "/alte-cursuri-pentru-copii/proiectul-arta/": {
+    "title": "Proiectul ARTA – creativitate pentru copii",
+    "description": "Descoperă activitățile Proiectului ARTA, unde copiii lucrează cu materiale și tehnici creative și învață să colaboreze."
+  },
+  "/alte-cursuri-pentru-copii/proiectul-arta/clubul-iubeste-arta/": {
+    "title": "Clubul iubește ARTA",
+    "description": "Citește despre clubul în care copiii descoperă arta, experimentează tehnici de lucru și își prezintă proiectele proprii."
+  },
+  "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/planeta-animalelor/": {
+    "title": "Planeta animalelor – curs de dezvoltare personală",
+    "description": "Copiii explorează lumea animalelor și își dezvoltă curiozitatea și abilitățile de colaborare prin activități de grup."
+  },
+  "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/o-lume-de-poveste/": {
+    "title": "O lume de poveste – dezvoltare prin lectură",
+    "description": "Află cum poveștile le oferă copiilor ocazii să își exerseze imaginația, exprimarea și înțelegerea emoțiilor."
+  },
+  "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/creioane-si-culori/": {
+    "title": "Creioane și culori – curs de desen pentru copii",
+    "description": "Descoperă cursul de desen și pictură în care copiii învață tehnici de lucru și își exprimă ideile și emoțiile prin imagini."
+  },
+  "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/puppet-theatre-copii-4-6-ani/": {
+    "title": "Puppet Theatre – curs de engleză prin marionete",
+    "description": "Copiii inventează dialoguri și interpretează roluri cu marionete, exersând limba engleză prin povești și joc."
+  },
+  "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-1-copii-8-11-ani/": {
+    "title": "Deutsch durch Geschichten 1 – germană prin povești",
+    "description": "Curs de vară de limba germană prin povești, cântece, jocuri și interpretare pe roluri, pentru înțelegerea textelor și exersarea vocabularului."
+  },
+  "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-2-copii-8-11-ani/": {
+    "title": "Deutsch durch Geschichten 2 – lectură în germană",
+    "description": "Curs de vară pentru copii care au deja cunoștințe de germană și vor să își dezvolte vocabularul și înțelegerea prin povești."
+  },
+  "/cursuri-de-vara/cursuri-de-vara-in-limba-romana-si-engleza/the-earth-is-alive-copii-6-10-ani/": {
+    "title": "The Earth Is Alive – curs bilingv despre natură",
+    "description": "Explorează istoria Pământului și apariția vieții într-un curs pentru copii, cu activități despre natură în română și engleză."
+  },
+  "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/british-games-cursuri-intensive-de-vara/": {
+    "title": "British Games – jocuri britanice în engleză",
+    "description": "Învață jocuri populare din Marea Britanie și exersează limba engleză prin activități în echipă și jocuri de mișcare."
+  },
+  "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/dig-into-reading/": {
+    "title": "Dig into Reading – club de lectură în engleză",
+    "description": "Descoperă clubul de lectură de vară, cu texte, discuții și activități pentru copiii care vor să citească în limba engleză."
+  },
+  "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/head-for-exams-copii-13-18-ani/": {
+    "title": "Head for Exams – pregătire intensivă de vară",
+    "description": "Un curs de vară pentru adolescenți care vor să își consolideze engleza și să se pregătească pentru un examen de limbă."
+  },
+  "/summer-school-perfect-fit/": {
+    "title": "Summer School Perfect Fit",
+    "description": "Descoperă programul de vară în care copiii își exersează engleza și învață alături de colegi prin activități de grup."
+  },
+  "/love-gaming-learn-english/": {
+    "title": "Love Gaming? Learn English! – engleză pentru pasionații de jocuri",
+    "description": "Un curs de vară pentru copii pasionați de jocuri video, în care experiențele din joc devin subiecte de conversație în engleză."
+  },
+  "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/": {
+    "title": "Cursuri de vară în limba engleză",
+    "description": "Explorează cursurile de engleză din vacanță, cu jocuri și povești pentru începători și proiecte pentru cursanții mai avansați."
+  },
+  "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/": {
+    "title": "Cursuri de vară în limba germană",
+    "description": "Alege un curs de vară din oferta de limba germană, cu activități de vocabular, lectură, conversație și joc."
+  },
+  "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/": {
+    "title": "Cursuri de vară de dezvoltare personală",
+    "description": "Explorează activitățile de dezvoltare personală din vacanță, cu jocuri de grup, ateliere creative și cursuri de educație emoțională."
+  },
+  "/be-your-own-kind-of-beautiful/": {
+    "title": "Be Your Own Kind of Beautiful! – dezvoltare personală",
+    "description": "Un curs care îi invită pe copii să reflecteze la percepția frumuseții, la felul în care se văd și la încrederea în sine."
+  },
+  "/tomorrows-leaders/": {
+    "title": "Tomorrow’s Leaders – inițiativă și lucru în echipă",
+    "description": "Află cum programul Tomorrow’s Leaders îi ajută pe copii să își exerseze inițiativa, comunicarea și lucrul în echipă."
+  },
+  "/ziua-certificatelor-cambridge/": {
+    "title": "Ziua certificatelor Cambridge",
+    "description": "Citește despre festivitatea din cadrul căreia Pro Erudio recunoaște efortul cursanților și le înmânează certificatele Cambridge English."
+  },
+  "/cine-suntem/adelinda-selaru/": {
+    "title": "Adelinda Șelaru",
+    "description": "Profil de arhivă: află mai multe despre formarea Adelindei Șelaru în limba engleză și română și despre activitatea ei didactică."
+  },
+  "/cine-suntem/ioana-zabava/": {
+    "title": "Ioana Zăbavă",
+    "description": "Profil de arhivă cu studiile Ioanei Zăbavă în germană, engleză și istorie și experiența predării limbilor străine."
+  },
+  "/cine-suntem/monica-arsenie/": {
+    "title": "Monica Arsenie",
+    "description": "Citește profilul de arhivă al Monicăi Arsenie, cu studii de filologie română și engleză și formare psihopedagogică."
+  },
+  "/cine-suntem/adelina-chirieci/": {
+    "title": "Adelina Chirieci",
+    "description": "Profil de arhivă al Adelinei Chirieci, cu studii în jurnalism, limbi străine și experiență în educație."
+  },
+  "/cine-suntem/alexandru-lica/": {
+    "title": "Alexandru Lica",
+    "description": "Află mai multe despre formarea lui Alexandru Lica în artele circului, atelierele urmate și parcursul său profesional."
+  },
+  "/cine-suntem/ana-maria-barbu/": {
+    "title": "Ana-Maria Barbu",
+    "description": "Profil de arhivă cu formarea Anei-Maria Barbu în limbile engleză și spaniolă și experiența ei în predare."
+  },
+  "/cine-suntem/aura-taranu/": {
+    "title": "Aura Țăranu",
+    "description": "Descoperă profilul de arhivă al Aurei Țăranu, cu studii de limbi moderne aplicate, cursuri Cambridge și activitate didactică."
+  },
+  "/cine-suntem/ionela-alina-croitoru/": {
+    "title": "Ionela-Alina Croitoru",
+    "description": "Profilul Ionelei-Alina Croitoru prezintă studiile în filologie română și engleză și parcursul ei profesional."
+  },
+  "/cine-suntem/luis-fernandez/": {
+    "title": "Luis Fernandez",
+    "description": "Citește despre formarea lui Luis Fernandez în filologie și în predarea limbii spaniole pentru vorbitori de alte limbi."
+  },
+  "/cine-suntem/loreta-neculai/": {
+    "title": "Loreta Neculai",
+    "description": "Descoperă parcursul Loretei Neculai în teatru, pedagogie teatrală și studiile de consiliere și educație a familiei."
+  },
+  "/cine-suntem/titica-iasmina/": {
+    "title": "Iasmina-Valeria Titică",
+    "description": "Descoperă profilul profesional al Iasminei-Valeria Titică și rolul său în echipa pentru cursurile de engleză și franceză."
+  },
+  "/cine-suntem/hunter-wilson/": {
+    "title": "Hunter Wilson",
+    "description": "Profil de arhivă al lui Hunter Wilson, cu formare în lingvistică și experiență în predarea limbii engleze copiilor și adulților."
+  },
+  "/cine-suntem/catalina-irimia/": {
+    "title": "Cătălina Irimia",
+    "description": "Profil de arhivă cu formarea universitară, experiența și activitatea educațională a Cătălinei Irimia."
+  },
+  "/cine-suntem/miguel-angel-villaescusa/": {
+    "title": "Miguel Angel Villaescusa",
+    "description": "Citește despre studiile în traducere și interpretare ale lui Miguel Angel Villaescusa și despre parcursul său profesional."
+  },
+  "/jocul-modul-perfect-de-a-pune-bazele-unei-educatii-solide/": {
+    "title": "Jocul – modul de a pune bazele unei educații solide",
+    "description": "Află de ce jocul are un rol important în educația copiilor și cum le susține curiozitatea și învățarea."
+  },
+  "/structura-anului-scolar-2021-2022/": {
+    "title": "Structura anului școlar 2021–2022",
+    "description": "Arhivă a calendarului Pro Erudio pentru 2021–2022, cu semestrele, vacanțele și activitățile din acel an școlar."
+  },
+  "/structura-anului-scolar-2020-2021/": {
+    "title": "Structura anului școlar 2020–2021",
+    "description": "Arhivă pentru anul școlar 2020–2021 la Pro Erudio: semestre, vacanțe, zile libere, teste și simulări Cambridge."
+  },
+  "/structura-anului-scolar-2018-2019/": {
+    "title": "Structura anului școlar 2018–2019",
+    "description": "Vezi calendarul arhivat al Pro Erudio pentru 2018–2019, cu perioadele de curs, vacanțele și principalele activități."
+  },
+  "/cine-suntem/georgeta-nedelcu/": {
+    "title": "Georgeta Nedelcu",
+    "description": "Profilul Georgetei Nedelcu prezintă formarea în teatru, activitatea scenică și experiența în lucrul cu copiii."
+  },
+  "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/": {
+    "title": "Engleză pentru copii și adolescenți de 12–19 ani",
+    "description": "Descoperă programele de engleză pentru vârstele de 12–19 ani, de la comunicare la pregătirea pentru examene internaționale."
+  },
+  "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligentei-emotionale-la-copii/": {
+    "title": "Curs de inteligență emoțională pentru copii",
+    "description": "Citește despre un program care îi ajută pe copii să își recunoască emoțiile și să exerseze comunicarea și autonomia."
+  },
+  "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/its-funny-and-you-know-it/": {
+    "title": "It’s Funny and You Know It! – curs de engleză despre umor",
+    "description": "Curs de engleză cu jocuri de cuvinte, comedie și activități despre umorul în film și literatură. Pagina include programul istoric."
+  },
+  "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/successful-writers-copii-9-12-ani/": {
+    "title": "Successful Writers – curs de scriere în engleză",
+    "description": "Copiii citesc și interpretează texte literare, apoi își exersează scrierea în limba engleză pornind de la exemple."
+  },
+  "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/planeta-animalelor/": {
+    "title": "Planeta animalelor – curs de vară",
+    "description": "Descoperă ediția de vară a cursului Planeta animalelor, cu joacă și activități prin care copiii explorează lumea viețuitoarelor."
+  },
+  "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/creioane-si-culori/": {
+    "title": "Creioane și culori – curs de vară",
+    "description": "Ediția de vară a cursului Creioane și culori le oferă copiilor ocazia să exerseze desenul și să experimenteze cu materiale și culori."
+  },
+  "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog-3/": {
+    "title": "Dezvoltarea inteligenței sociale – curs cu psiholog",
+    "description": "Descoperă cursul de vară despre inteligența socială, relațiile dintre copii și gestionarea situațiilor din viața de zi cu zi."
+  },
+  "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog-2/": {
+    "title": "Dezvoltare emoțională cu psiholog – 7–11 ani",
+    "description": "Curs de dezvoltare emoțională pentru copii de 7–11 ani, cu jocuri de rol, activități creative și exerciții de gestionare a emoțiilor."
+  },
+  "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog/": {
+    "title": "Dezvoltare emoțională cu psiholog – 4–7 ani",
+    "description": "Activități de vară care îi ajută pe copiii de 4–7 ani să își recunoască și să își exprime sentimentele prin joacă."
+  },
+  "/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta/": {
+    "title": "10 motive să înveți o limbă străină la orice vârstă",
+    "description": "Descoperă zece motive pentru a învăța o limbă străină, de la comunicarea în contexte noi la perspective culturale și personale."
+  },
+  "/cursuri-de-pregatire-pentru-examene/": {
+    "title": "Cursuri de pregătire pentru examene",
+    "description": "Explorează cursurile de pregătire pentru examenele de limba engleză și alege programul potrivit nivelului și obiectivelor cursantului."
+  },
+  "/cine-suntem/anamaria-mihai/": {
+    "title": "Anamaria Mihai – profil de psiholog",
+    "description": "Citește profilul Anamariei Mihai, cu informații despre formarea profesională, practica în psihologie și lucrul cu copiii."
+  },
+  "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/": {
+    "title": "Cursuri de engleză pentru copii de 4–11 ani",
+    "description": "Compară Join Us in Englishland și Join Us for English pentru a alege cursul potrivit etapei de învățare a copilului tău."
+  },
+  "/de-ce-limba-engleza/": {
+    "title": "De ce limba engleză?",
+    "description": "Citește despre rolul limbii engleze în accesul la informație, comunicare și oportunități de învățare într-o lume conectată."
+  },
+  "/structura-anului-scolar-2017-2018/": {
+    "title": "Structura anului școlar 2017–2018",
+    "description": "Arhivă a calendarului Pro Erudio pentru 2017–2018, cu perioadele de curs, vacanțele și activitățile din acel an."
+  },
+  "/structura-anului-scolar-2016-2017/": {
+    "title": "Structura anului școlar 2016–2017",
+    "description": "Consultă calendarul arhivat al Pro Erudio pentru 2016–2017, cu reperele semestrelor, vacanțelor și zilelor libere."
+  },
+  "/structura-anului-scolar-2015-2016/": {
+    "title": "Structura anului școlar 2015–2016",
+    "description": "Citește arhiva pentru 2015–2016, care prezintă calendarul școlar și principalele repere ale cursurilor Pro Erudio."
+  },
+  "/cum-sa-i-cultiv-copilului-meu-dragul-de-lectura/": {
+    "title": "Cum să-i cultiv copilului meu dragul de lectură?",
+    "description": "Idei pentru a cultiva plăcerea lecturii la copii în vacanță, de la alegerea cărților la activități de familie și vizite la bibliotecă."
+  },
+  "/declaratie-de-consimtamant/": {
+    "title": "Declarație de consimțământ",
+    "description": "Consultă declarația Pro Erudio privind participarea minorilor la cursuri, prelucrarea datelor personale și retragerea consimțământului."
+  },
+  "/regulament-de-ordine-interioara/": {
+    "title": "Regulamentul de ordine interioară Pro Erudio",
+    "description": "Consultă regulile centrului privind punctualitatea, prezența, conduita, comunicarea cu părinții și politica de plată."
+  },
+  "/niveluri-limba-engleza-a1-a2-b1-b2-c1-c2/": {
+    "title": "Nivelurile de limba engleză A1–C2",
+    "description": "Află ce înseamnă nivelurile CEFR de la A1 la C2, ce abilități presupun și cum îți poți evalua cunoștințele de engleză."
+  },
+  "/termeni-si-conditii-de-utilizare/": {
+    "title": "Termeni și condiții de utilizare",
+    "description": "Consultă termenii și condițiile de utilizare a site-ului Pro Erudio și responsabilitățile descrise pentru utilizatori."
+  }
+}

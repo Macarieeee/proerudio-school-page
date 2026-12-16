@@ -1,0 +1,2264 @@
+{
+  "status": "FAIL",
+  "routes": 166,
+  "affectedRoutes": 106,
+  "levelJumps": 162,
+  "cases": [
+    {
+      "route": "/",
+      "folder": "home",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 1,
+            "text": "Cursuri de limba engleză pentru copii și adolescenți"
+          },
+          "to": {
+            "level": 3,
+            "text": "2011"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta/",
+      "folder": "10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 1,
+            "text": "10 motive pentru a invata o limba straina indiferent de varsta"
+          },
+          "to": {
+            "level": 4,
+            "text": "Ne străduim să învățăm o limbă străină dintr-o multitudine de motive:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/adelina-gheorghe/",
+      "folder": "adelina-gheorghe",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Adelina Gheorghe"
+          },
+          "to": {
+            "level": 6,
+            "text": "Asistent Manager"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/alexandra-florina-matei/",
+      "folder": "alexandra-florina-matei",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Alexandra Florina Matei"
+          },
+          "to": {
+            "level": 6,
+            "text": "PROFESOR DE LIMBA ENGLEZĂ"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/alte-cursuri-pentru-copii/",
+      "folder": "alte-cursuri-pentru-copii",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Alte cursuri pentru copii"
+          },
+          "to": {
+            "level": 4,
+            "text": "Ateliere de dezvoltare emoțională cu psiholog pentru copii"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/creioane-si-culori/",
+      "folder": "creioane-si-culori",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 1,
+            "text": "Creioane și culori"
+          },
+          "to": {
+            "level": 5,
+            "text": "(pentru copii de 5-7 si 8 - 10 ani)"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Creioane și culori"
+          },
+          "to": {
+            "level": 4,
+            "text": "Cursul este structurat în trei părți pentru o înțelegere mai bună a tehnicilor învățate și crearea unui set de abilități:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-de-dezvoltare-emotionala-cu-psiholog/",
+      "folder": "curs-de-dezvoltare-emotionala-cu-psiholog",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Modulul 1 – Autocunoaștere și dezvoltare emoțională(6 ședințe)"
+          },
+          "to": {
+            "level": 4,
+            "text": "Activitatea 1 – Cine sunt eu? Cine ești tu?"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Modulul 2 – Comunicare și dezvoltare socială(6 ședințe)"
+          },
+          "to": {
+            "level": 4,
+            "text": "Activitatea 1 – Inițierea conversației și integrarea în grup"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligentei-emotionale-la-copii/",
+      "folder": "curs-pentru-dezvoltarea-inteligentei-emotionale-la-copii",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Dezvoltarea inteligentei emotionale"
+          },
+          "to": {
+            "level": 5,
+            "text": "Cursuri pentru copii de 4– 9 ani."
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Curs pentru dezvoltarea INTELIGENTEI EMOTIONALE la copii"
+          },
+          "to": {
+            "level": 4,
+            "text": "Detalii organizatorice:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-sah-pentru-copii/",
+      "folder": "cursuri-de-sah-pentru-copii",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Cursuri de șah pentru copii – Inițiere în jocul de șah"
+          },
+          "to": {
+            "level": 5,
+            "text": "Cursuri pentru copii de 5 - 9ani."
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Cursuri de șah pentru copii"
+          },
+          "to": {
+            "level": 5,
+            "text": ""
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Cursuri de șah pentru copii – Structura primului modul"
+          },
+          "to": {
+            "level": 5,
+            "text": ""
+          }
+        }
+      ]
+    },
+    {
+      "route": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-teatru-pentru-copii/",
+      "folder": "cursuri-de-teatru-pentru-copii",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Cursuri de teatru pentru copii – Cursuri Pro Erudio"
+          },
+          "to": {
+            "level": 5,
+            "text": "Cursuri de dezvoltare personală prin teatru (copii de 4 - 9 ani)"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Cursuri de teatru pentru copii – obiective"
+          },
+          "to": {
+            "level": 5,
+            "text": ""
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Cursuri de teatru pentru copii – descrierea cursului:"
+          },
+          "to": {
+            "level": 4,
+            "text": ""
+          }
+        },
+        {
+          "from": {
+            "level": 3,
+            "text": "9-15 ani"
+          },
+          "to": {
+            "level": 5,
+            "text": "2) și altul “Teatru de improvizație” pentru copii de peste 10 ani."
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Cursuri de teatru pentru copii – descrierea cursului:"
+          },
+          "to": {
+            "level": 4,
+            "text": "Detalii organizatorice:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/o-lume-de-poveste/",
+      "folder": "o-lume-de-poveste",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Magia poveștilor"
+          },
+          "to": {
+            "level": 4,
+            "text": "(pentru copii de 4 - 5 ani)"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Povești în jurul lumii"
+          },
+          "to": {
+            "level": 4,
+            "text": "(pentru copii de 6 - 8 ani)"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/planeta-animalelor/",
+      "folder": "planeta-animalelor",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 1,
+            "text": "Planeta animalelor"
+          },
+          "to": {
+            "level": 4,
+            "text": "(pentru copii de 5-7 și 8 - 10 ani)"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/alte-cursuri-pentru-copii/cursuri-de-limba-spaniola-pentru-copii/",
+      "folder": "cursuri-de-limba-spaniola-pentru-copii",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Cursuri de limba spaniolă pentru copii:¿Hablas español?"
+          },
+          "to": {
+            "level": 5,
+            "text": "Cursuri de weekend pentru copii."
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Cursuri de limba spaniolă pentru copii"
+          },
+          "to": {
+            "level": 5,
+            "text": "În primul rând, sunt motivele legate de cifre:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/alte-cursuri-pentru-copii/proiectul-arta/clubul-iubeste-arta/",
+      "folder": "clubul-iubeste-arta",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Clubul Iubește ARTA pe scurt …"
+          },
+          "to": {
+            "level": 4,
+            "text": "OFERTĂ: Dacă participați la 4 evenimente, al cincilea eveniment devine gratuit"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/alte-cursuri-pentru-copii/proiectul-arta/pictaaam/",
+      "folder": "pictaaam",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Pictăăăm"
+          },
+          "to": {
+            "level": 4,
+            "text": "În urmă participării la curs, copiii:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/andra-vasile/",
+      "folder": "andra-vasile",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Andra Vasile"
+          },
+          "to": {
+            "level": 6,
+            "text": "PROFESOR DE LIMBA ENGLEZĂ ȘI LIMBA GERMANĂ"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/animal-kingdom/",
+      "folder": "animal-kingdom",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 1,
+            "text": "Animal Kingdom"
+          },
+          "to": {
+            "level": 3,
+            "text": "Curs de vară de limba engleză"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Animal Kingdom"
+          },
+          "to": {
+            "level": 4,
+            "text": "Program vară 2027:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/apprendre-en-samusant/",
+      "folder": "apprendre-en-samusant",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Apprendre en s’amusant"
+          },
+          "to": {
+            "level": 4,
+            "text": "Program vară 2027:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/",
+      "folder": "atelierele-lui-mos-craciun-9-si-10-decembrie-2017",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Atelierele lui Moș Crăciun (9 și 10 decembrie 2017)"
+          },
+          "to": {
+            "level": 4,
+            "text": "Mulțumim"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/be-your-own-kind-of-beautiful/",
+      "folder": "be-your-own-kind-of-beautiful",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Be your own kind of beautiful! Be yourself!"
+          },
+          "to": {
+            "level": 4,
+            "text": "Program vară 2027:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/adelina-chirieci/",
+      "folder": "adelina-chirieci",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Adelina Chirieci"
+          },
+          "to": {
+            "level": 6,
+            "text": "PROFESOR DE LIMBA ENGLEZĂ"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/adelinda-selaru/",
+      "folder": "adelinda-selaru",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Adelinda Șelaru"
+          },
+          "to": {
+            "level": 6,
+            "text": "PROFESOR LIMBA ENGLEZĂ"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/alexandru-lica/",
+      "folder": "alexandru-lica",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Alexandru Lică"
+          },
+          "to": {
+            "level": 6,
+            "text": "INSTRUCTOR JONGLERIE"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/ana-maria-barbu/",
+      "folder": "ana-maria-barbu",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Ana-Maria Barbu"
+          },
+          "to": {
+            "level": 6,
+            "text": "PROFESOR LIMBA ENGLEZĂ"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/anamaria-mihai/",
+      "folder": "anamaria-mihai",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 1,
+            "text": "Anamaria Mihai"
+          },
+          "to": {
+            "level": 6,
+            "text": "PSIHOLOG"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/aura-taranu/",
+      "folder": "aura-taranu",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Aura Țăranu"
+          },
+          "to": {
+            "level": 6,
+            "text": "PROFESOR LIMBA ENGLEZĂ"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/catalina-irimia/",
+      "folder": "catalina-irimia",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Cătălina Irimia"
+          },
+          "to": {
+            "level": 6,
+            "text": "PROFESOR DE LIMBA ENGLEZĂ"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/elena-marin/",
+      "folder": "elena-marin",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Elena Marin"
+          },
+          "to": {
+            "level": 6,
+            "text": "TRAINER LIMBA ENGLEZĂ"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/georgeta-nedelcu/",
+      "folder": "georgeta-nedelcu",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Georgeta Nedelcu"
+          },
+          "to": {
+            "level": 6,
+            "text": "PROFESOR ACTORIE"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/hunter-wilson/",
+      "folder": "hunter-wilson",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 1,
+            "text": "Hunter Wilson"
+          },
+          "to": {
+            "level": 6,
+            "text": "TRAINER DE LIMBA ENGLEZĂ (vorbitor nativ)"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/ioana-marin/",
+      "folder": "ioana-marin",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Ioana Marin"
+          },
+          "to": {
+            "level": 6,
+            "text": "TRAINER LIMBA ENGLEZĂ"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/ioana-zabava/",
+      "folder": "ioana-zabava",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Ioana Zăbavă"
+          },
+          "to": {
+            "level": 6,
+            "text": "PROFESOR DE LIMBĂ GERMANĂ ȘI ENGLEZĂ"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/ionela-alina-croitoru/",
+      "folder": "ionela-alina-croitoru",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Ionela-Alina Croitoru"
+          },
+          "to": {
+            "level": 6,
+            "text": "PROFESOR DE LIMBA ENGLEZĂ"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/loreta-neculai/",
+      "folder": "loreta-neculai",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Loreta Neculai"
+          },
+          "to": {
+            "level": 6,
+            "text": "PROFESOR TEATRU"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/luis-fernandez/",
+      "folder": "luis-fernandez",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Luis Fernandez"
+          },
+          "to": {
+            "level": 6,
+            "text": "PROFESOR LIMBA SPANIOLĂ"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/miguel-angel-villaescusa/",
+      "folder": "miguel-angel-villaescusa",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Echipa Pro Erudio"
+          },
+          "to": {
+            "level": 4,
+            "text": "Roxana Popescu"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/monica-arsenie/",
+      "folder": "monica-arsenie",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Monica Arsenie"
+          },
+          "to": {
+            "level": 6,
+            "text": "PROFESOR LIMBA ENGLEZĂ"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/paula-vasii/",
+      "folder": "paula-vasii",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Paula Văsii"
+          },
+          "to": {
+            "level": 6,
+            "text": "PROFESOR DE LIMBA ENGLEZĂ/GERMANĂ"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/roxana-popescu/",
+      "folder": "roxana-popescu",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Roxana Popescu"
+          },
+          "to": {
+            "level": 6,
+            "text": "PROFESOR DE LIMBA ENGLEZĂDIRECTOR OF STUDIES"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/sorina-dumitru/",
+      "folder": "sorina-dumitru",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Sorina Dumitru"
+          },
+          "to": {
+            "level": 6,
+            "text": "PROFESOR DE LIMBA ENGLEZĂ/FRANCEZĂ/SPANIOLĂ"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/titica-iasmina/",
+      "folder": "titica-iasmina",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Iasmina-Valeria Titică"
+          },
+          "to": {
+            "level": 6,
+            "text": "Profesor de limba engleză/franceză"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite/",
+      "folder": "copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Copii fericiți versus copii de succes – secretele unei copilării fericite"
+          },
+          "to": {
+            "level": 4,
+            "text": "Iată aici câteva dintre cele mai importante nevoi ale copiilor:"
+          }
+        },
+        {
+          "from": {
+            "level": 3,
+            "text": "1. Mese regulate și echilibrate"
+          },
+          "to": {
+            "level": 5,
+            "text": "Știu ce gândiți! Este prea simplu să asigure fericirea!"
+          }
+        },
+        {
+          "from": {
+            "level": 3,
+            "text": "3. Joacă liberă"
+          },
+          "to": {
+            "level": 5,
+            "text": "Joaca nestructurată a devenit o raritate în zilele noastre."
+          }
+        },
+        {
+          "from": {
+            "level": 3,
+            "text": "4. Acceptarea emoțiilor"
+          },
+          "to": {
+            "level": 5,
+            "text": "Copiii țipă când sunt nervoși."
+          }
+        },
+        {
+          "from": {
+            "level": 3,
+            "text": "5. Posibilitatea alegerii"
+          },
+          "to": {
+            "level": 5,
+            "text": "La începutul vieții, copiii au foarte puțin control asupra propriei lor vieți."
+          }
+        },
+        {
+          "from": {
+            "level": 3,
+            "text": "6. Ascultați-i"
+          },
+          "to": {
+            "level": 5,
+            "text": "Copiii sunt intuitivi."
+          }
+        },
+        {
+          "from": {
+            "level": 3,
+            "text": "7. Oferiți-le dragoste necondiționată"
+          },
+          "to": {
+            "level": 5,
+            "text": "Copiii greșesc mereu."
+          }
+        }
+      ]
+    },
+    {
+      "route": "/corina-gugulus/",
+      "folder": "corina-gugulus",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Corina Guguluș"
+          },
+          "to": {
+            "level": 6,
+            "text": "PROFESOR DE LIMBA ENGLEZĂ"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cristina-raluca-oprea/",
+      "folder": "cristina-raluca-oprea",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Cristina Raluca Oprea"
+          },
+          "to": {
+            "level": 6,
+            "text": "TRAINER DE LIMBA GERMANĂ/ENGLEZĂ ANTRENOR DE DANS"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cum-sa-i-cultiv-copilului-meu-dragul-de-lectura/",
+      "folder": "cum-sa-i-cultiv-copilului-meu-dragul-de-lectura",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Cum sa-i cultiv copilului meu dragul de lectura"
+          },
+          "to": {
+            "level": 4,
+            "text": "Iată câteva idei pentru a vă ajuta propriii copii să iubească lectura:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ielts/",
+      "folder": "curs-de-limba-engleza-head-for-ielts",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Este IELTS potrivit pentru tine?"
+          },
+          "to": {
+            "level": 4,
+            "text": "Detalii organizatorice:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/",
+      "folder": "curs-de-limba-engleza-head-for-ketpet",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Momente de la cursurile Head For Key/Preliminary"
+          },
+          "to": {
+            "level": 4,
+            "text": "Detalii organizatorice:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-pentru-tineri-head-for-toefl/",
+      "folder": "curs-de-limba-engleza-pentru-tineri-head-for-toefl",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "TOEFL sau IELTS?"
+          },
+          "to": {
+            "level": 4,
+            "text": "Detalii organizatorice:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-for-english/",
+      "folder": "curs-de-limba-engleza-join-us-for-english",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Momente de la cursurile Join Us for English"
+          },
+          "to": {
+            "level": 4,
+            "text": "Detalii organizatorice:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+      "folder": "curs-de-limba-engleza-join-us-in-englishland",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Materiale care aduc învățarea la viață"
+          },
+          "to": {
+            "level": 4,
+            "text": "Câteva imagini de la cursurile de limba engleză JOIN US IN ENGLISHLAND:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1/",
+      "folder": "cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Cursuri de vară în limba engleză Cinematics– Sesiunea 1"
+          },
+          "to": {
+            "level": 4,
+            "text": "5, 4, 3, 2, 1 START! Începe incursiunea în lumea filmului."
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/",
+      "folder": "cursuri-de-vara",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Cursuri de vară Pro Erudio"
+          },
+          "to": {
+            "level": 4,
+            "text": "MAKE THE MOST OF YOUR SUMMER"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/alte-cursuri-de-vara/hola-spaniola/",
+      "folder": "hola-spaniola",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 3,
+            "text": "Disponibil la sediu și online!"
+          },
+          "to": {
+            "level": 5,
+            "text": "Cursuri pentru copii de 9 - 14 ani"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Hola Spaniola!"
+          },
+          "to": {
+            "level": 4,
+            "text": "Detalii organizatorice:"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Hola Spaniola!"
+          },
+          "to": {
+            "level": 4,
+            "text": "Program vară 2027:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/creioane-si-culori/",
+      "folder": "creioane-si-culori-10604",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 1,
+            "text": "Creioane și culori"
+          },
+          "to": {
+            "level": 5,
+            "text": "(pentru copii de 5-7 si 8 - 10 ani)"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Creioane și culori"
+          },
+          "to": {
+            "level": 4,
+            "text": "Cursul este structurat în trei părți pentru o înțelegere mai bună a tehnicilor învățate și crearea unui set de abilități:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog-2/",
+      "folder": "curs-de-dezvoltare-personala-cu-psiholog-2",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Curs de dezvoltare personalăcu psiholog"
+          },
+          "to": {
+            "level": 5,
+            "text": "Dezvoltare emoțională pentru copii de 7 - 11 ani"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Curs de dezvoltare personală cu psiholog"
+          },
+          "to": {
+            "level": 4,
+            "text": "Structura cursului de dezvoltare a intelgenței emoționale:"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Curs de dezvoltare personală cu psiholog"
+          },
+          "to": {
+            "level": 4,
+            "text": "Program vară 2018:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog-3/",
+      "folder": "curs-de-dezvoltare-personala-cu-psiholog-3",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Curs de dezvoltare personalăcu psiholog"
+          },
+          "to": {
+            "level": 5,
+            "text": "Dezvoltarea inteligenței sociale la copii de 11 - 15 ani"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Curs de dezvoltare personală cu psiholog"
+          },
+          "to": {
+            "level": 4,
+            "text": "Tematică :"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "curs de dezvoltare personală cu psiholog"
+          },
+          "to": {
+            "level": 4,
+            "text": "Program vară 2018:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog/",
+      "folder": "curs-de-dezvoltare-personala-cu-psiholog",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Curs de dezvoltare personalăcu psiholog"
+          },
+          "to": {
+            "level": 5,
+            "text": "Dezvoltare emoțională pentru copii de 4 - 7 ani"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Curs de dezvoltare personală cu psiholog"
+          },
+          "to": {
+            "level": 4,
+            "text": "Ce ne propunem:"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "curs de dezvoltare personală cu psiholog"
+          },
+          "to": {
+            "level": 4,
+            "text": "Program vară 2018:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/planeta-animalelor/",
+      "folder": "planeta-animalelor-10618",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 1,
+            "text": "Planeta animalelor"
+          },
+          "to": {
+            "level": 4,
+            "text": "(pentru copii de 5-7 și 8 - 10 ani)"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words-2/",
+      "folder": "a-world-of-words-2",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "A WORLD OF WORDS"
+          },
+          "to": {
+            "level": 4,
+            "text": "Curs de vară de limba engleză"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "A World of Words"
+          },
+          "to": {
+            "level": 4,
+            "text": "Program vară 2027:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words/",
+      "folder": "a-world-of-words",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 1,
+            "text": "A World Of Words"
+          },
+          "to": {
+            "level": 4,
+            "text": "Curs de vară de limba engleză"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "A World of Words"
+          },
+          "to": {
+            "level": 4,
+            "text": "Program vară 2027:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/",
+      "folder": "arts-and-crafts",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 1,
+            "text": "Arts and Crafts"
+          },
+          "to": {
+            "level": 4,
+            "text": "Curs de vară – limba engleză"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Arts and crafts"
+          },
+          "to": {
+            "level": 4,
+            "text": "Program vară 2027:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/be-dramatic-copii-9-12-ani/",
+      "folder": "be-dramatic-copii-9-12-ani",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Cursuri intensive de varăBe DRAMAtic!"
+          },
+          "to": {
+            "level": 5,
+            "text": "Engleză pentru copii de 9 - 12 ani (nivel elementar – mediu)"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Be DRAMAtic!"
+          },
+          "to": {
+            "level": 4,
+            "text": "Program vară 2027:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/british-games-cursuri-intensive-de-vara/",
+      "folder": "british-games-cursuri-intensive-de-vara",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Cursuri intensive de varăBritish Games"
+          },
+          "to": {
+            "level": 5,
+            "text": "Limba engleză prin jocuri pentru copii de 9 - 11 ani ( nivel elementar)"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "British Games – cursuri intensive de vară"
+          },
+          "to": {
+            "level": 4,
+            "text": "Iată și o serie de jocuri dintre cele pe care le vom « explora » în cadrul cursului :"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/calatorie-in-pasi-de-dans/",
+      "folder": "calatorie-in-pasi-de-dans",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Călătorie în jurul lumii în pași de dans!"
+          },
+          "to": {
+            "level": 4,
+            "text": "Program vară 2027:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/cinematics-copii-13-18-ani/",
+      "folder": "cinematics-copii-13-18-ani",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 3,
+            "text": "Disponibil la sediu și online!"
+          },
+          "to": {
+            "level": 5,
+            "text": "Cursuri pentru copii de 13 - 18 ani"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Cinematics – Copii 13 - 18 ani"
+          },
+          "to": {
+            "level": 5,
+            "text": "Obiectivele cursului:"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Cinematics"
+          },
+          "to": {
+            "level": 4,
+            "text": "Program vară 2027:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/dig-into-reading/",
+      "folder": "dig-into-reading",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 3,
+            "text": "Disponibil la sediu și online!"
+          },
+          "to": {
+            "level": 5,
+            "text": "Cluburi de lectură în limba engleză – pentru copii de 9 - 13 ani (nivel mediu)"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-over-a-glass-of-lemonade-copii-13-18-ani/",
+      "folder": "english-over-a-glass-of-lemonade-copii-13-18-ani",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 3,
+            "text": "Disponibil la sediu și online!"
+          },
+          "to": {
+            "level": 5,
+            "text": "Cursuri pentru copii de 13 - 18 ani"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Find Your Voice – Copii 13 - 18 ani"
+          },
+          "to": {
+            "level": 5,
+            "text": "Dintre temele abordate amintim:"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Find Your Voice"
+          },
+          "to": {
+            "level": 4,
+            "text": "Program vară 2027:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-summer-boost/",
+      "folder": "english-summer-boost",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "ENGLISH SUMMER BOOST"
+          },
+          "to": {
+            "level": 4,
+            "text": "Program vară 2027:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-through-songs-copii-9-12-ani/",
+      "folder": "english-through-songs-copii-9-12-ani",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 3,
+            "text": "Disponibil la sediu și online!"
+          },
+          "to": {
+            "level": 5,
+            "text": "Engleză pentru copii de 9 - 12 ani (nivel elementar – mediu)"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "English through Songs"
+          },
+          "to": {
+            "level": 4,
+            "text": "Program vară 2027:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/happy-confident-me/",
+      "folder": "happy-confident-me",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 1,
+            "text": "Happy Confident Me"
+          },
+          "to": {
+            "level": 4,
+            "text": "Curs de vară de dezvoltare personală prin limba engleză"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "HAPPY CONFIDENT ME"
+          },
+          "to": {
+            "level": 4,
+            "text": "Program vară 2027:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/head-for-exams-copii-13-18-ani/",
+      "folder": "head-for-exams-copii-13-18-ani",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Cursuri de vară de limba engleza Head for Exams"
+          },
+          "to": {
+            "level": 5,
+            "text": "Cursuri pentru copii de 13 - 18 ani"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Head for Exams – Copii 13 - 18 ani"
+          },
+          "to": {
+            "level": 4,
+            "text": "Câteva imagini de la cursurile de vară:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/its-funny-and-you-know-it/",
+      "folder": "its-funny-and-you-know-it",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Cursuri intensive de varăIt’s Funny and You Know It!"
+          },
+          "to": {
+            "level": 5,
+            "text": "Limba engleză pentru copii haioși de 12 - 16 ani ( nivel cel puțin mediu)"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "It’s Funny and You Know It"
+          },
+          "to": {
+            "level": 4,
+            "text": "Teme abordate:"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "It’s funny and you know it!"
+          },
+          "to": {
+            "level": 4,
+            "text": "Program vară 2019:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/puppet-theatre-copii-4-6-ani/",
+      "folder": "puppet-theatre-copii-4-6-ani",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Cursuri intensive de varăPuppet Theatre"
+          },
+          "to": {
+            "level": 5,
+            "text": "Engleză pentru copii de 6 - 8 ani (nivel începător)"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Puppet Theatre – Copii 6 - 8 ani"
+          },
+          "to": {
+            "level": 4,
+            "text": "CursPuppet Theatre 2015"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-8-11-ani/",
+      "folder": "storytime-copii-8-11-ani",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Storytime!"
+          },
+          "to": {
+            "level": 4,
+            "text": "Program vară 2027:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/successful-writers-copii-9-12-ani/",
+      "folder": "successful-writers-copii-9-12-ani",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Cursuri intensive de vară Successful Writers"
+          },
+          "to": {
+            "level": 5,
+            "text": "Limba engleză prin redactări – pentru copii de 11 - 15 ani (nivel mediu și mediu superior)"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Successful Writers – Copii 9 - 12 ani"
+          },
+          "to": {
+            "level": 4,
+            "text": "Câteva imagini de la cursurile de vară:"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Successful Writers"
+          },
+          "to": {
+            "level": 4,
+            "text": "Program vară 2019:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-1-copii-8-11-ani/",
+      "folder": "deutsch-durch-geschichten-1-copii-8-11-ani",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 3,
+            "text": "Disponibil la sediu și online!"
+          },
+          "to": {
+            "level": 5,
+            "text": "Limba germană prin povești pentru copii de 6 - 9 ani (nivel începator)"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Deutsch durch Geschichten – Copii 6 - 9 ani"
+          },
+          "to": {
+            "level": 4,
+            "text": "Detalii organizatorice:"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Deutsch durch Geschichten 1"
+          },
+          "to": {
+            "level": 4,
+            "text": "Program vară 2027:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-2-copii-8-11-ani/",
+      "folder": "deutsch-durch-geschichten-2-copii-8-11-ani",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Curs de vară de limba germanăDeutsch durch Geschichten"
+          },
+          "to": {
+            "level": 5,
+            "text": "Limba germană prin povești pentru copii de 9 - 11 ani (nivel elementar)"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Deutsch durch Geschichten – Copii 9 - 11 ani"
+          },
+          "to": {
+            "level": 4,
+            "text": "Detalii organizatorice:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-5-8-ani/",
+      "folder": "sprechen-sie-deutsch-copii-5-8-ani",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Curs de vară de limba germanăSprechen Sie Deutsch?"
+          },
+          "to": {
+            "level": 5,
+            "text": "Cursuri pentru copii de 5 - 8 ani"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Sprechen Sie Deutsch? – Copii 5 - 8 ani"
+          },
+          "to": {
+            "level": 4,
+            "text": "Exemple de teme abordate în timpul cursului:"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Sprechen Sie Deutsch?"
+          },
+          "to": {
+            "level": 4,
+            "text": "Program vară 2027:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-9-13-ani/",
+      "folder": "sprechen-sie-deutsch-copii-9-13-ani",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Curs de vară de limba germanăSprechen und Schreiben Sie Deutsch?"
+          },
+          "to": {
+            "level": 5,
+            "text": "Cursuri pentru copii de 9 - 13 ani"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Sprechen und Schreiben Sie Deutsch?"
+          },
+          "to": {
+            "level": 4,
+            "text": "Program vară 2027:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-romana-si-engleza/the-earth-is-alive-copii-6-10-ani/",
+      "folder": "the-earth-is-alive-copii-6-10-ani",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Cursuri intensive de varăThe Earth Is Alive"
+          },
+          "to": {
+            "level": 5,
+            "text": "Cursuri bilingve (română-engleză) pentru copii de 9 - 12 ani"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/editors-club/",
+      "folder": "editors-club",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 1,
+            "text": "Editors’ Club"
+          },
+          "to": {
+            "level": 4,
+            "text": "Curs de vară – limba engleză"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-weekend-in-limba-engleza/curs-de-limba-engleza-act-out/",
+      "folder": "curs-de-limba-engleza-act-out",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Curs în limba englezăACT OUT!"
+          },
+          "to": {
+            "level": 5,
+            "text": "Cursuri de weekend pentru copii."
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Curs în limba engleză Act Out!"
+          },
+          "to": {
+            "level": 5,
+            "text": "Varianta pentru 10 - 12 ani"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-weekend-in-limba-engleza/curs-de-limba-engleza-style-up/",
+      "folder": "curs-de-limba-engleza-style-up",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Curs de creație în limba englezăSTYLE UP!"
+          },
+          "to": {
+            "level": 5,
+            "text": "Cursuri de weekend pentru copii."
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Curs de creație în limba engleză Style Up!"
+          },
+          "to": {
+            "level": 5,
+            "text": "De ce v-ați înscrie copiii la cursul de creație Style Up!?"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "STYLE UP!"
+          },
+          "to": {
+            "level": 4,
+            "text": "IMPORTANT:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-weekend-in-limba-engleza/curs-in-limba-engleza-speak-up/",
+      "folder": "curs-in-limba-engleza-speak-up",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Curs în limba englezăSPEAK UP!"
+          },
+          "to": {
+            "level": 5,
+            "text": "Cursuri de weekend pentru copii."
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Curs în limba engleză Speak Up!"
+          },
+          "to": {
+            "level": 4,
+            "text": "Detalii organizatorice:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-weekend-in-limba-engleza/cursuri-interactive-de-conversatie-cu-profesori-internationali/",
+      "folder": "cursuri-interactive-de-conversatie-cu-profesori-internationali",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 1,
+            "text": "Cursuri interactive cu profesori internaționali"
+          },
+          "to": {
+            "level": 4,
+            "text": "Pentru copii cu nivel minim elementar de limba engleză."
+          }
+        }
+      ]
+    },
+    {
+      "route": "/da-valoare-diplomelor-tale/",
+      "folder": "da-valoare-diplomelor-tale",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 1,
+            "text": "Dă valoare diplomelor tale"
+          },
+          "to": {
+            "level": 3,
+            "text": "Așa cum te-am obișnuit, vara îți răsplătim pasiunea pentru limba engleză și consecvența cu care înveți alături de noi."
+          }
+        }
+      ]
+    },
+    {
+      "route": "/descopera-magia-dansului/",
+      "folder": "descopera-magia-dansului",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Descoperă Magia Dansului!"
+          },
+          "to": {
+            "level": 4,
+            "text": "Program vară 2027:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/dilan-yalcin/",
+      "folder": "dilan-yalcin",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Dilan Yalçin"
+          },
+          "to": {
+            "level": 6,
+            "text": "PROFESOR DE LIMBA ENGLEZĂ"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/english-summer-courses/",
+      "folder": "english-summer-courses",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 1,
+            "text": "English Summer Courses"
+          },
+          "to": {
+            "level": 3,
+            "text": "Disponibil la sediu și online!"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/evenimente/",
+      "folder": "evenimente",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 1,
+            "text": "Evenimente"
+          },
+          "to": {
+            "level": 3,
+            "text": "Atelierul lui Moș Crăciun"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/evenimente/playday-pro-erudio/",
+      "folder": "playday-pro-erudio",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "De ce Play Day?"
+          },
+          "to": {
+            "level": 5,
+            "text": "“Playday – prima sesiune” 2015"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/evenimente/simulare-cambridge-english-exams/",
+      "folder": "simulare-cambridge-english-exams",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Ce trebuie să fac pentru a participa la simulare?"
+          },
+          "to": {
+            "level": 4,
+            "text": "Mă înscriu la simulare în următoarele perioade:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/inscriere-cursuri-pro-erudio/",
+      "folder": "inscriere-cursuri-pro-erudio",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 1,
+            "text": "Înscriere cursuri Pro Erudio"
+          },
+          "to": {
+            "level": 3,
+            "text": "Înscriere la cursuri"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/love-gaming-learn-english/",
+      "folder": "love-gaming-learn-english",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "LOVE GAMING? Learn English!"
+          },
+          "to": {
+            "level": 4,
+            "text": "Atunci acest curs este perfect pentru tine!"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/maria-mirabela-chirculete/",
+      "folder": "maria-mirabela-chirculete",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Maria-Mirabela Chirculete"
+          },
+          "to": {
+            "level": 6,
+            "text": "PROFESOR DE LIMBA ENGLEZĂ ȘI LIMBA JAPONEZĂ"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/modul-optional-de-pregatire-pentru-examenele-cambridge-english/",
+      "folder": "modul-optional-de-pregatire-pentru-examenele-cambridge-english",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 1,
+            "text": "Modul opțional de pregătire pentru examenele Cambridge English"
+          },
+          "to": {
+            "level": 3,
+            "text": "Modulele de pregătire pentru examene sunt special dedicate copiilor care vor susține examenele Cambridge English la sfârșitul anului scolar."
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Modul opțional de pregătire pentru examenele Cambridge English"
+          },
+          "to": {
+            "level": 4,
+            "text": "Orarul cursurilor și profesorii care le vor susține se vor stabili în urma finalizarii înscrierilor. Înscrierile pentru oricare dintre cele două variante se fac imediat după primirea Raportului de evaluare în urma susținerii simulării."
+          }
+        }
+      ]
+    },
+    {
+      "route": "/parler-francais-cest-cool/",
+      "folder": "parler-francais-cest-cool",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Parler français, c’est cool!"
+          },
+          "to": {
+            "level": 5,
+            "text": "Pentru copii și adolescenți de 11 - 17 ani (nivel A1- B1)"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/petreceri-halloween-2017/",
+      "folder": "petreceri-halloween-2017",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Petreceri Halloween 2017"
+          },
+          "to": {
+            "level": 4,
+            "text": "În Festivity Hall a avut loc petrecerea cu invitați copii între 4 și 7 ani în intervalul 17.00 – 18.20, iar în același interval copiii de 8 ani s-au distrat în Great Minds Room."
+          }
+        }
+      ]
+    },
+    {
+      "route": "/simona-luncasu/",
+      "folder": "simona-luncasu",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Simona Luncașu"
+          },
+          "to": {
+            "level": 6,
+            "text": "PROFESOR DE LIMBA ENGLEZĂ"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/speranta-atasiei-2/",
+      "folder": "speranta-atasiei-2",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Speranța Atasiei"
+          },
+          "to": {
+            "level": 6,
+            "text": "PROFESOR DE LIMBA ENGLEZĂ"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/structura-anului-scolar-2015-2016/",
+      "folder": "structura-anului-scolar-2015-2016",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 1,
+            "text": "Structura anului scolar 2015-2016"
+          },
+          "to": {
+            "level": 4,
+            "text": "A)Învățământul de stat"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/structura-anului-scolar-2020-2021/",
+      "folder": "structura-anului-scolar-2020-2021",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Structura anului școlar 2020-2021"
+          },
+          "to": {
+            "level": 4,
+            "text": "Anul școlar 2020-2021 la Pro Erudio cuprinde 34 de săptămâni de cursuridistribuite astfel:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/structura-anului-scolar-2021-2022/",
+      "folder": "structura-anului-scolar-2021-2022",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Structura anului școlar 2021-2022"
+          },
+          "to": {
+            "level": 4,
+            "text": "Anul școlar 2021-2022 la Pro Erudio cuprinde 33 de săptămâni de cursuridistribuite astfel:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/structura-anului-scolar-2023-2024/",
+      "folder": "structura-anului-scolar-2023-2024",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Structura anului școlar 2023-2024"
+          },
+          "to": {
+            "level": 4,
+            "text": "Anul școlar 2023-2024 la Pro Erudio cuprinde 35 de săptămâni de cursuri distribuite în cinci module, după cum urmează:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/summer-school-perfect-fit/",
+      "folder": "summer-school-perfect-fit",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 2,
+            "text": "Cursuri de vară Summer School PERFECT FIT"
+          },
+          "to": {
+            "level": 5,
+            "text": "Engleză pentru copii de 6 - 11 ani"
+          }
+        },
+        {
+          "from": {
+            "level": 2,
+            "text": "Școală de vară PERFECT FIT"
+          },
+          "to": {
+            "level": 4,
+            "text": "Program vară 2021:"
+          }
+        }
+      ]
+    },
+    {
+      "route": "/tomorrows-leaders/",
+      "folder": "tomorrows-leaders",
+      "headingJumps": [
+        {
+          "from": {
+            "level": 1,
+            "text": "Tomorrow’s Leaders"
+          },
+          "to": {
+            "level": 3,
+            "text": "Curs intensiv de vară – limba engleză în context"
+          }
+        }
+      ]
+    }
+  ]
+}

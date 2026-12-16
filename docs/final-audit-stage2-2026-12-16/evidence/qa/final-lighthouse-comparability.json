@@ -1,0 +1,44 @@
+{
+  "status": "FAIL",
+  "baselineCpuPercent": {
+    "min": 12.2,
+    "median": 20.1,
+    "max": 36.4
+  },
+  "firstFinalCpuPercent": {
+    "min": 11.1,
+    "median": 25.700000000000003,
+    "max": 94.5
+  },
+  "officialCpuPercent": {
+    "min": 15.6,
+    "median": 48.9,
+    "max": 100
+  },
+  "officialRunsAboveBaselineMax": 48,
+  "repeats": 72,
+  "cause": "Variable host CPU load",
+  "causalDelta": null,
+  "observedPrimaryTargetMisses": [
+    {
+      "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+      "device": "mobile",
+      "lcp": 2902.2695000000003
+    },
+    {
+      "route": "/file-de-poveste/",
+      "device": "mobile",
+      "lcp": 3021.4099499999998
+    },
+    {
+      "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+      "device": "mobile",
+      "tbt": 225
+    },
+    {
+      "route": "/cursuri-de-vara/",
+      "device": "mobile",
+      "lcp": 2604.66975
+    }
+  ]
+}

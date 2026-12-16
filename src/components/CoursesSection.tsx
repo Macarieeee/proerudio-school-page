@@ -1,3 +1,4 @@
+import { approvedCourseFacts } from '@/data/approved-course-facts';
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Award, BookOpen, TrendingUp, Users } from "lucide-react";
@@ -25,7 +26,7 @@ const CoursesSection = ({ englishlandHref }: { englishlandHref?: string }) => {
     {
       icon: TrendingUp,
       title: "Head For Key/Preliminary",
-      level: "12 - 14 ani",
+      level: approvedCourseFacts.keyPreliminary.ageLabel,
       description:
         "Pregătirea pentru examene oferă un scop concret învățării și crește motivația copiilor prin obiective clare, exerciții aplicate și feedback constant.",
       features: ["Pregătire Cambridge", "Strategii de examen", "Simulări și feedback"],

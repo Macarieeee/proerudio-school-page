@@ -1,11 +1,16 @@
-import teacherBanner from '@/assets/2.jpg';
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import teacherBanner640w from '@/assets/optimized/de65556dc03f9a-640w.webp';
+import teacherBanner1280w from '@/assets/optimized/de65556dc03f9a-1280w.webp';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { GraduationCap as ContentGraduationCapIcon, BriefcaseBusiness as ContentBriefcaseBusinessIcon } from 'lucide-react';
+import teacherBanner from '@/assets/optimized/de65556dc03f9a-1920w.webp';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
+      <ResponsivePhoto variant="hero" srcSet={`${teacherBanner640w} 640w, ${teacherBanner1280w} 1280w, ${teacherBanner} 1920w`} sizes="100vw" src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -28,7 +33,7 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
       <div>
         <div itemProp={"mainContentOfPage"}>
           <div data-id={"10196"}></div>
@@ -43,16 +48,16 @@ export default function Page() {
                           <div>
                             <div>
                               <section className={"team-profile-header"}>
-                                <img decoding={"async"} alt={"Speranța Atasiei"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2017/09/Speranta-Atasiei.jpg 226w, https://www.proerudio.ro/wp-content/uploads/2017/09/Speranta-Atasiei-110x146.jpg 110w, https://www.proerudio.ro/wp-content/uploads/2017/09/Speranta-Atasiei-38x50.jpg 38w, https://www.proerudio.ro/wp-content/uploads/2017/09/Speranta-Atasiei-57x75.jpg 57w"} sizes={"180px"} src={"https://www.proerudio.ro/wp-content/uploads/2017/09/Speranta-Atasiei.jpg"} />
+                                <img loading="lazy" decoding={"async"} alt={"Speranța Atasiei"} srcSet={"/media/c870ab50c47e6d282f6a.jpg 226w, /media/34c4aa46e43ff889626b.webp 110w, /media/a546a414f4ff6e604d1a.webp 38w, /media/4e7bdcb7a14936485472.webp 57w"} sizes={"180px"} src={"/media/c870ab50c47e6d282f6a.jpg"} />
                                 <div>
                                   <h2>
                                     {"Speranța Atasiei"}
                                   </h2>
-                                  <h6>
+                                  <p data-heading-style="h6">
                                     <span>
                                       {"PROFESOR DE LIMBA ENGLEZĂ"}
                                     </span>
-                                  </h6>
+                                  </p>
                                   <a href={"/echipa-pro-erudio/"}>
                                     {"← Înapoi la echipă"}
                                   </a>
@@ -77,9 +82,9 @@ export default function Page() {
                         <div>
                           <div>
                             <div>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentGraduationCapIcon}>
                                 {"Formare profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   <span>
@@ -98,17 +103,17 @@ export default function Page() {
                                     {" a"}
                                     {" Cursului"}
                                     {" postuniversitar"}
-                                    {" psiho-pedagogic (Modulul"}
+                                    {" psihopedagogic (Modulul"}
                                     {" 1),"}
                                     {" Universitatea"}
                                     {" București, 2016"}
                                   </span>
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentBriefcaseBusinessIcon}>
                                 {"Experiență"}
                                 {" profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   <span>
@@ -121,7 +126,7 @@ export default function Page() {
                                     {" și"}
                                     {" adulți"}
                                     {"–"}
-                                    {"Internațional"}
+                                    {" International"}
                                     {" House,"}
                                     {" București"}
                                   </span>
@@ -156,9 +161,9 @@ export default function Page() {
                                   </span>
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentGraduationCapIcon}>
                                 {"Participare la cursuri de dezvoltare profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   {"Key and Preliminary Exam Updates 2020- EEC- 24th November 2019"}
@@ -195,7 +200,7 @@ export default function Page() {
                                   {" August 2022"}
                                 </li>
                                 <li>
-                                  {"Conferinta Copilul tau, campion la viata- Cum crestem stima de sine a copiilor si tinerilor, acasa si la scoala- Shakespeare School- 16"}
+                                  {"Conferința „Copilul tău, campion la viață” – Cum creștem stima de sine a copiilor și tinerilor, acasă și la școală- Shakespeare School- 16"}
                                   <sup>
                                     {"th"}
                                   </sup>
@@ -242,7 +247,7 @@ export default function Page() {
                                 <li>
                                   <span>
                                     {"Cursul"}
-                                    {"“AMI Children’s House Assistants”"}
+                                    {" „AMI Children’s House Assistants” "}
                                     {"pentru"}
                                     {" asistenți"}
                                     {" Montessori, 2017"}
@@ -251,7 +256,7 @@ export default function Page() {
                                 <li>
                                   <span>
                                     {"Seminarul"}
-                                    {"“Convergent versus Divergent Thinking”,"}
+                                    {" „Convergent versus Divergent Thinking”,"}
                                     {" organizat"}
                                     {" de Shakespeare School, 2016"}
                                   </span>
@@ -259,7 +264,7 @@ export default function Page() {
                                 <li>
                                   <span>
                                     {"Cursul"}
-                                    {"“Preparing Students for Cambridge YLE Exams”,"}
+                                    {" „Preparing Students for Cambridge YLE Exams”,"}
                                     {" organizat"}
                                     {" de British Council, 2011"}
                                   </span>
@@ -280,13 +285,13 @@ export default function Page() {
                                   {"3 martie 2021"}
                                 </li>
                                 <li>
-                                  {"The 2021 Annual Conference for English Language Teachers, Fischer International, 2 si 3 septembrie 2022"}
+                                  {"The 2021 Annual Conference for English Language Teachers, Fischer International, 2 și 3 septembrie 2022"}
                                 </li>
                                 <li>
                                   <em>
                                     {"Back to School with Cambridge for Secondary Teachers"}
                                   </em>
-                                  {", Cambridge University Press and Assessement, 31 august 2022"}
+                                  {", Cambridge University Press and Assessment, 31 august 2022"}
                                 </li>
                                 <li>
                                   {"EdYouFest, 19-21 august 2024"}
@@ -295,11 +300,11 @@ export default function Page() {
                                   <em>
                                     {"YLE Exam Preparation Made Fun"}
                                   </em>
-                                  {" si "}
+                                  {" și "}
                                   <em>
                                     {"Reaching Higher"}
                                   </em>
-                                  {", 5 septembrie 2024, seminarii organizate de Carturesti si Macmillan Educational"}
+                                  {", 5 septembrie 2024, seminarii organizate de Cărturești și Macmillan Educational"}
                                 </li>
                               </ul>
                             </div>

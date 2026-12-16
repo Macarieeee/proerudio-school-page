@@ -1,3 +1,6 @@
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
+import { UsersRound as ContentUsersRoundIcon, GraduationCap as ContentGraduationCapIcon } from 'lucide-react';
 import TeamGrid from "@/components/TeamGrid";
 import ContentPageLayout from '@/components/ContentPageLayout';
 import image0 from "@/assets/about-classroom.jpg";
@@ -5,7 +8,7 @@ import image0 from "@/assets/about-classroom.jpg";
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/cine-suntem.jpg"} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={"/media/561e3af0ca702cd62104.webp"} srcSet={`${import.meta.env.BASE_URL}media/d2431b7980ca535a81dd.webp 640w, ${import.meta.env.BASE_URL}media/561e3af0ca702cd62104.webp 850w`} sizes="100vw" alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -28,9 +31,9 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
       <section className={"mobile-page-intro"} aria-label={"Cine suntem"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/cine-suntem.jpg"} alt={"Cine suntem"} decoding={"async"} />
+        <img loading="lazy" src={"/media/561e3af0ca702cd62104.webp"} alt={"Cine suntem"} decoding={"async"} />
         <h1>
           {"Cine suntem"}
         </h1>
@@ -49,15 +52,15 @@ export default function Page() {
                           <div>
                             <figure className={"original-intro-image"}>
                               <div>
-                                <img decoding={"async"} alt={"cine-suntem"} title={"cine-suntem"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/cine-suntem.jpg 850w, https://www.proerudio.ro/wp-content/uploads/2016/01/cine-suntem-300x142.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2016/01/cine-suntem-768x364.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2016/01/cine-suntem-260x123.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2016/01/cine-suntem-50x24.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/cine-suntem-150x71.jpg 150w"} sizes={"(max-width:767px) 480px, (max-width:850px) 100vw, 850px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/cine-suntem.jpg"} />
+                                <img loading="lazy" decoding={"async"} alt={"cine-suntem"} title={"cine-suntem"} srcSet={"/media/561e3af0ca702cd62104.webp 850w, /media/693a2f93f0d4824c72c5.webp 300w, /media/ad9ee3a68d21bd41d198.webp 768w, /media/69cf9b05b85095e96681.webp 260w, /media/824de10cf960664f5afe.webp 50w, /media/2d4472dc8f016bf3d42a.webp 150w"} sizes={"(max-width:767px) 480px, (max-width:850px) 100vw, 850px"} src={"/media/561e3af0ca702cd62104.webp"} />
                               </div>
                             </figure>
                           </div>
                           <div>
                             <div>
-                              <h2>
+                              <ContentHeading as="h2" icon={ContentUsersRoundIcon}>
                                 {"Cine suntem?"}
-                              </h2>
+                              </ContentHeading>
                             </div>
                           </div>
                           <div>
@@ -67,18 +70,18 @@ export default function Page() {
                           </div>
                           <div>
                             <div>
-                              <p data-introduction-full>
+                              <ArticleIntroduction title={"Cine suntem"} label={"Profesorii Pro Erudio"} icon={ContentUsersRoundIcon}><p data-introduction-full>
                                 {"Suntem o echipă de profesori pasionați de meseria noastră, cu experiență în lucrul cu copii și adolescenți, atât în învățământul public, cât și în cel privat."}
                                 <br /><br />
                                 {"Predăm limbile străine cu entuziasm, răbdare și atenție la progresul fiecărui elev. La cursurile noastre, copiii și adolescenții sunt încurajați să pună întrebări, să exerseze și să vorbească fără teama de a greși. Astfel, își dezvoltă treptat încrederea de a folosi limba străină în situații de zi cu zi."}
-                              </p>
+                              </p></ArticleIntroduction>
                             </div>
                           </div>
                           <div>
                             <div>
-                              <h2>
+                              <ContentHeading as="h2" icon={ContentGraduationCapIcon}>
                                 {"Echipa Pro Erudio"}
-                              </h2>
+                              </ContentHeading>
                             </div>
                           </div>
                           <div>
@@ -97,7 +100,7 @@ export default function Page() {
                             </div>
                             <div>
                               <div>
-                                
+
                               </div>
                             </div>
                           </div>
@@ -106,7 +109,7 @@ export default function Page() {
                               <p>
                                 <a href={"/cursuri-de-limba-engleza-pentru-copii-si-adolescenti/"} target={"_blank"}>
                                   <b>
-                                    {"Click aici pentru descrierea cursurilor."}
+                                    {"Vezi descrierea cursurilor."}
                                   </b>
                                 </a>
                               </p>
@@ -121,7 +124,7 @@ export default function Page() {
                                       <div>
                                         <div className={"course-share"}>
                                           <span>
-                                            {"Share this..."}
+                                            {"Distribuie"}
                                           </span>
                                           <br />
                                           <ul className={"course-share-links"}>
@@ -196,8 +199,8 @@ export default function Page() {
                                                     </g>
                                                   </svg>
                                                 </span>
-                                                <div title={"Linkedin"}>
-                                                  {"Linkedin"}
+                                                <div title={"LinkedIn"}>
+                                                  {"LinkedIn"}
                                                 </div>
                                               </a>
                                             </li>

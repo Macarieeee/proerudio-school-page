@@ -1,11 +1,11 @@
-import '@/styles/friendly-site.css';
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { ArticleIntroduction } from '@/components/ContentPresentation';
+import { Tent as ContentTentIcon } from 'lucide-react';
+import '@/styles/camp-benefits.css';
 import MobilePageIntro from '@/components/MobilePageIntro';
-import DetailLayout from '@/components/DetailLayout';
-import ExpandableCardGrid from '@/components/ExpandableCardGrid';
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
+import ContentPageLayout from '@/components/ContentPageLayout';
 import { Button } from "@/components/ui/button";
-import { ArrowLeft, ArrowRight } from "lucide-react";
+import { ArrowLeft, ArrowRight, Compass, Sparkles, ShieldCheck, UsersRound, Palette, Leaf, Camera, Flag } from "lucide-react";
 import { Link } from "react-router-dom";
 import campImage from "@/assets/summer-camp-romania.jpg";
 
@@ -58,7 +58,7 @@ const reasons = [
   {
     title: "Investiție în amintiri plăcute",
     lead: "Copiii se întorc adesea după una dintre cele mai frumoase săptămâni ale lor.",
-    text: ["Plecă acasă cu prieteni noi, multe experiențe și mai multă încredere în propriile forțe. Amintirile taberei rămân alături de ei peste ani și devin parte din povestea copilăriei lor."],
+    text: ["Pleacă acasă cu prieteni noi, multe experiențe și mai multă încredere în propriile forțe. Amintirile taberei rămân alături de ei peste ani și devin parte din povestea copilăriei lor."],
   },
   {
     title: "Exersarea abilităților de lider",
@@ -70,66 +70,56 @@ const reasons = [
   },
 ];
 
+const reasonIcons = [Compass, Sparkles, ShieldCheck, UsersRound, Palette, Leaf, Camera, Flag];
+
 const CampBenefitsArticle = () => (
-  <div className="friendly-home friendly-course friendly-site min-h-screen">
-    <Header />
-    <main className="pt-[var(--site-header-height,88px)]">
-      <section className="desktop-page-hero relative isolate min-h-[560px] overflow-hidden">
-        <img src={campImage} alt="Copii într-o tabără de vară" className="absolute inset-0 h-full w-full object-cover" />
+  <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
+      <section className="desktop-page-hero page-hero relative isolate overflow-hidden">
+        <ResponsivePhoto variant="hero" src={campImage} alt="Copii într-o tabără de vară" className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-r from-foreground/95 via-foreground/75 to-foreground/25" />
-        <div className="container relative mx-auto flex min-h-[560px] items-center px-4 py-20">
+        <div className="container relative mx-auto max-w-6xl px-4 py-20">
           <div className="max-w-3xl text-background">
             <Link to="/" className="mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80 hover:text-background">
               <ArrowLeft className="h-4 w-4" /> Înapoi la pagina principală
             </Link>
             <p className="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-background/75">Educație • Tabere pentru copii</p>
-            <h1 className="mb-6 text-4xl font-bold leading-tight md:text-6xl"><span className="text-primary">8 motive</span> să-mi trimit copilul într-o tabără</h1>
+            <h1 className="mb-6 text-4xl font-bold leading-tight md:text-6xl"><strong>8 motive</strong> să-mi trimit copilul într-o tabără</h1>
             <p className="max-w-2xl text-lg leading-relaxed text-background/90 md:text-xl">Vara este o oportunitate de creștere: experiențe noi, mai multă autonomie, prietenii și amintiri care rămân.</p>
           </div>
         </div>
       </section>
 
+  }>
+    <article className="page-content camp-benefits min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-green">
       <MobilePageIntro slug="8-motive-sa-mi-trimit-copilul-in-tabara" title="8 motive să-mi trimit copilul într-o tabără" />
-      <DetailLayout>
-      <article>
-        <section className="detail-page-body py-16 md:py-20">
-          <div className="container mx-auto max-w-4xl px-4">
-            <p className="text-xl leading-9 text-foreground md:text-2xl md:leading-10">Când planificăm cu grijă educația și activitățile extracurriculare ale copiilor, merită să ne amintim că <strong className="text-primary">verile sunt o oportunitate, nu timp pierdut</strong>. O tabără este un mod ideal de a încerca activități noi — inclusiv exersarea limbii engleze —, de a deveni mai responsabil și, mai ales, de a se distra și a-și face prieteni.</p>
+        <section>
+          <div>
+            <ArticleIntroduction title={"8 motive să-mi trimit copilul în tabără"} label={"Tabere și experiențe"} icon={ContentTentIcon}><p className="text-xl leading-9 text-foreground md:text-2xl md:leading-10">Când planificăm cu grijă educația și activitățile extracurriculare ale copiilor, merită să ne amintim că <strong className="text-primary">verile sunt o oportunitate, nu timp pierdut</strong>. O tabără este un mod ideal de a încerca activități noi — inclusiv exersarea limbii engleze —, de a deveni mai responsabil și, mai ales, de a se distra și a-și face prieteni.</p></ArticleIntroduction>
           </div>
         </section>
 
-        <section className="bg-muted/35 py-16 md:py-24">
-          <div className="container mx-auto px-4">
-            <div className="mx-auto mb-14 max-w-2xl text-center">
-              <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-primary">Beneficiile taberei</p>
-              <h2 className="text-3xl font-bold text-foreground md:text-5xl">Mai mult decât o vacanță</h2>
-            </div>
-            <ExpandableCardGrid className="mx-auto grid max-w-6xl gap-6 lg:grid-cols-2">
-              {reasons.map((reason, index) => (
-                <section key={reason.title} className="rounded-2xl border bg-card p-6 shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg md:p-8">
-                  <div className="mb-6 flex items-start gap-4">
-                    <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-primary text-2xl font-bold text-primary-foreground shadow-md">{index + 1}</div>
-                    <div className="flex min-h-14 items-center"><h3 className="text-2xl font-bold text-card-foreground">{reason.title}</h3></div>
-                  </div>
-                  <p className="mb-4 text-lg font-semibold leading-relaxed text-foreground">{reason.lead}</p>
-                  <div className="space-y-4 leading-7 text-muted-foreground">{reason.text.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div>
-                </section>
-              ))}
-            </ExpandableCardGrid>
-          </div>
-        </section>
+        <div className="course-overview camp-reasons">
+          {reasons.map((reason, index) => {
+            const Icon = reasonIcons[index];
+            return <section key={reason.title} className="camp-reason" aria-labelledby={`camp-reason-${index}`}>
+              <div className="camp-reason-symbol" aria-hidden="true"><Icon strokeWidth={1.6} /></div>
+              <div className="camp-reason-copy">
+                <h2 id={`camp-reason-${index}`}><span className="camp-reason-number">{index + 1}.</span> {reason.title}</h2>
+                <p className="camp-reason-lead">{reason.lead}</p>
+                {reason.text.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
+              </div>
+            </section>;
+          })}
+        </div>
 
-        <section className="bg-primary py-16 text-primary-foreground">
-          <div className="container mx-auto flex max-w-5xl flex-col items-start justify-between gap-8 px-4 md:flex-row md:items-center">
+        <section className="course-overview camp-benefits-cta">
+          <div className="flex flex-col items-start gap-6">
             <div className="max-w-2xl"><p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] opacity-80">O vară de neuitat</p><h2 className="text-3xl font-bold md:text-4xl">Descoperă taberele Pro Erudio</h2><p className="mt-4 text-lg leading-relaxed opacity-90">Engleză, aventură, natură și prietenii într-un program construit pentru copii.</p></div>
             <Button asChild size="lg" variant="secondary" className="shrink-0 px-7"><a href="https://tabere.proerudio.ro" target="_blank" rel="noopener noreferrer">Vezi programele <ArrowRight className="ml-2 h-4 w-4" /></a></Button>
           </div>
         </section>
-      </article>
-      </DetailLayout>
-    </main>
-    <Footer />
-  </div>
+    </article>
+  </ContentPageLayout>
 );
 
 export default CampBenefitsArticle;

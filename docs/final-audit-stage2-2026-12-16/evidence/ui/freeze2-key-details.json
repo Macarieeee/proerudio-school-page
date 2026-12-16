@@ -1,0 +1,406 @@
+[
+  {
+    "route": "/ziua-certificatelor-cambridge/",
+    "width": 360,
+    "status": 200,
+    "h1": [
+      "ZIUA CERTIFICATELOR CAMBRIDGE!"
+    ],
+    "horizontalOverflow": 0,
+    "submitEnabled": [],
+    "heroImage": [
+      {
+        "source": "http://127.0.0.1:4173/media/responsive-v1/480/cabddd656cc1725b9fe3.webp",
+        "width": 360
+      }
+    ],
+    "heroLinks": [
+      "Toate evenimentele"
+    ],
+    "heroBg": "none",
+    "reasons": 0,
+    "examGroups": 0,
+    "certificates": [],
+    "cta": null
+  },
+  {
+    "route": "/ziua-certificatelor-cambridge/",
+    "width": 1440,
+    "status": 200,
+    "h1": [
+      "ZIUA CERTIFICATELOR CAMBRIDGE!"
+    ],
+    "horizontalOverflow": 0,
+    "submitEnabled": [],
+    "heroImage": [
+      {
+        "source": "",
+        "width": 0
+      }
+    ],
+    "heroLinks": [
+      "Toate evenimentele"
+    ],
+    "heroBg": "none",
+    "reasons": 0,
+    "examGroups": 0,
+    "certificates": [],
+    "cta": null
+  },
+  {
+    "route": "/structura-anului-scolar-2026-2027/",
+    "width": 360,
+    "status": 200,
+    "h1": [
+      "Structura anului școlar 2026-2027"
+    ],
+    "horizontalOverflow": 0,
+    "submitEnabled": [],
+    "heroImage": [
+      {
+        "source": "http://127.0.0.1:4173/media/responsive-v1/1440/f7fe61e5256ecd6b52ae.webp",
+        "width": 360
+      }
+    ],
+    "heroLinks": [
+      "Toate articolele"
+    ],
+    "heroBg": "none",
+    "reasons": 0,
+    "examGroups": 0,
+    "certificates": [],
+    "cta": null
+  },
+  {
+    "route": "/structura-anului-scolar-2026-2027/",
+    "width": 1440,
+    "status": 200,
+    "h1": [
+      "Structura anului școlar 2026-2027"
+    ],
+    "horizontalOverflow": 0,
+    "submitEnabled": [],
+    "heroImage": [
+      {
+        "source": "http://127.0.0.1:4173/media/responsive-v1/1440/f7fe61e5256ecd6b52ae.webp",
+        "width": 1440
+      }
+    ],
+    "heroLinks": [
+      "Toate articolele"
+    ],
+    "heroBg": "none",
+    "reasons": 0,
+    "examGroups": 0,
+    "certificates": [],
+    "cta": null
+  },
+  {
+    "route": "/corina-gugulus/",
+    "width": 360,
+    "status": 200,
+    "h1": [
+      "Corina Guguluș"
+    ],
+    "horizontalOverflow": 0,
+    "submitEnabled": [],
+    "heroImage": [
+      {
+        "source": "http://127.0.0.1:4173/media/responsive-v1/1440/e44579c894c1dae91320.webp",
+        "width": 360
+      }
+    ],
+    "heroLinks": [
+      "Pagina principală"
+    ],
+    "heroBg": "none",
+    "reasons": 0,
+    "examGroups": 0,
+    "certificates": [],
+    "cta": null
+  },
+  {
+    "route": "/corina-gugulus/",
+    "width": 1440,
+    "status": 200,
+    "h1": [
+      "Corina Guguluș"
+    ],
+    "horizontalOverflow": 0,
+    "submitEnabled": [],
+    "heroImage": [
+      {
+        "source": "http://127.0.0.1:4173/media/responsive-v1/1440/e44579c894c1dae91320.webp",
+        "width": 1440
+      }
+    ],
+    "heroLinks": [
+      "Pagina principală"
+    ],
+    "heroBg": "none",
+    "reasons": 0,
+    "examGroups": 0,
+    "certificates": [],
+    "cta": null
+  },
+  {
+    "route": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligentei-emotionale-la-copii/",
+    "width": 360,
+    "status": 200,
+    "h1": [
+      "Curs pentru dezvoltarea INTELIGENȚEI EMOȚIONALE la copii"
+    ],
+    "horizontalOverflow": 0,
+    "submitEnabled": [],
+    "heroImage": [
+      {
+        "source": "http://127.0.0.1:4173/media/responsive-v1/870/0331433f2de481ad0580.webp",
+        "width": 360
+      }
+    ],
+    "heroLinks": [
+      "Pagina principală"
+    ],
+    "heroBg": "none",
+    "reasons": 0,
+    "examGroups": 0,
+    "certificates": [],
+    "cta": null
+  },
+  {
+    "route": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligentei-emotionale-la-copii/",
+    "width": 1440,
+    "status": 200,
+    "h1": [
+      "Curs pentru dezvoltarea INTELIGENȚEI EMOȚIONALE la copii"
+    ],
+    "horizontalOverflow": 0,
+    "submitEnabled": [],
+    "heroImage": [
+      {
+        "source": "http://127.0.0.1:4173/media/responsive-v1/870/0331433f2de481ad0580.webp",
+        "width": 1440
+      }
+    ],
+    "heroLinks": [
+      "Pagina principală"
+    ],
+    "heroBg": "none",
+    "reasons": 0,
+    "examGroups": 0,
+    "certificates": [],
+    "cta": null
+  },
+  {
+    "route": "/inscriere-cursuri-pro-erudio/",
+    "width": 360,
+    "status": 200,
+    "h1": [
+      "Înscriere la cursurile Pro Erudio"
+    ],
+    "horizontalOverflow": 0,
+    "submitEnabled": [
+      true
+    ],
+    "heroImage": [
+      {
+        "source": "http://127.0.0.1:4173/media/responsive-v1/1440/b5c3527c72832abfd3a6.webp",
+        "width": 360
+      }
+    ],
+    "heroLinks": [
+      "Pagina principală"
+    ],
+    "heroBg": "none",
+    "reasons": 0,
+    "examGroups": 0,
+    "certificates": [],
+    "cta": null
+  },
+  {
+    "route": "/inscriere-cursuri-pro-erudio/",
+    "width": 1440,
+    "status": 200,
+    "h1": [
+      "Înscriere la cursurile Pro Erudio"
+    ],
+    "horizontalOverflow": 0,
+    "submitEnabled": [
+      true
+    ],
+    "heroImage": [
+      {
+        "source": "http://127.0.0.1:4173/media/responsive-v1/1440/b5c3527c72832abfd3a6.webp",
+        "width": 1440
+      }
+    ],
+    "heroLinks": [
+      "Pagina principală"
+    ],
+    "heroBg": "none",
+    "reasons": 0,
+    "examGroups": 0,
+    "certificates": [],
+    "cta": null
+  },
+  {
+    "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+    "width": 360,
+    "status": 200,
+    "h1": [
+      "Înscriere cursuri de vară"
+    ],
+    "horizontalOverflow": 0,
+    "submitEnabled": [
+      false
+    ],
+    "heroImage": [
+      {
+        "source": "http://127.0.0.1:4173/media/responsive-v1/1440/e54b3b5490a5d0fc3d4a.webp",
+        "width": 360
+      }
+    ],
+    "heroLinks": [
+      "Pagina principală"
+    ],
+    "heroBg": "none",
+    "reasons": 0,
+    "examGroups": 0,
+    "certificates": [],
+    "cta": null
+  },
+  {
+    "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+    "width": 1440,
+    "status": 200,
+    "h1": [
+      "Înscriere cursuri de vară"
+    ],
+    "horizontalOverflow": 0,
+    "submitEnabled": [
+      true
+    ],
+    "heroImage": [
+      {
+        "source": "http://127.0.0.1:4173/media/responsive-v1/1440/e54b3b5490a5d0fc3d4a.webp",
+        "width": 1440
+      }
+    ],
+    "heroLinks": [
+      "Pagina principală"
+    ],
+    "heroBg": "none",
+    "reasons": 0,
+    "examGroups": 0,
+    "certificates": [],
+    "cta": null
+  },
+  {
+    "route": "/8-motive-sa-mi-trimit-copilul-tabara/",
+    "width": 360,
+    "status": 200,
+    "h1": [
+      "8 motive să-mi trimit copilul într-o tabără"
+    ],
+    "horizontalOverflow": 0,
+    "submitEnabled": [],
+    "heroImage": [
+      {
+        "source": "http://127.0.0.1:4173/media/responsive-v1/1200/dc40fdb6c2bf9bd07504.webp",
+        "width": 360
+      }
+    ],
+    "heroLinks": [
+      "Înapoi la pagina principală"
+    ],
+    "heroBg": "none",
+    "reasons": 8,
+    "examGroups": 0,
+    "certificates": [],
+    "cta": {
+      "text": "rgb(36, 75, 55)",
+      "opacity": "1",
+      "background": "rgb(237, 243, 233)",
+      "buttonText": "rgb(255, 255, 255)",
+      "buttonBackground": "rgb(36, 83, 58)"
+    }
+  },
+  {
+    "route": "/8-motive-sa-mi-trimit-copilul-tabara/",
+    "width": 1440,
+    "status": 200,
+    "h1": [
+      "8 motive să-mi trimit copilul într-o tabără"
+    ],
+    "horizontalOverflow": 0,
+    "submitEnabled": [],
+    "heroImage": [
+      {
+        "source": "http://127.0.0.1:4173/media/responsive-v1/1200/dc40fdb6c2bf9bd07504.webp",
+        "width": 1440
+      }
+    ],
+    "heroLinks": [
+      "Înapoi la pagina principală"
+    ],
+    "heroBg": "none",
+    "reasons": 8,
+    "examGroups": 0,
+    "certificates": [],
+    "cta": {
+      "text": "rgb(36, 75, 55)",
+      "opacity": "1",
+      "background": "rgb(237, 243, 233)",
+      "buttonText": "rgb(255, 255, 255)",
+      "buttonBackground": "rgb(36, 83, 58)"
+    }
+  },
+  {
+    "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/",
+    "width": 360,
+    "status": 200,
+    "h1": [
+      "Cursuri de limba engleză pentru copii de 4–11 ani"
+    ],
+    "horizontalOverflow": 0,
+    "submitEnabled": [],
+    "heroImage": [
+      {
+        "source": "http://127.0.0.1:4173/media/responsive-v1/1200/5ff7ba40d0dbd3049ae1.webp",
+        "width": 360
+      }
+    ],
+    "heroLinks": [
+      "Pagina principală"
+    ],
+    "heroBg": "none",
+    "reasons": 0,
+    "examGroups": 0,
+    "certificates": [],
+    "cta": null
+  },
+  {
+    "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/",
+    "width": 1440,
+    "status": 200,
+    "h1": [
+      "Cursuri de limba engleză pentru copii de 4–11 ani"
+    ],
+    "horizontalOverflow": 0,
+    "submitEnabled": [],
+    "heroImage": [
+      {
+        "source": "http://127.0.0.1:4173/media/responsive-v1/1200/5ff7ba40d0dbd3049ae1.webp",
+        "width": 1440
+      }
+    ],
+    "heroLinks": [
+      "Pagina principală"
+    ],
+    "heroBg": "none",
+    "reasons": 0,
+    "examGroups": 0,
+    "certificates": [],
+    "cta": null
+  }
+]

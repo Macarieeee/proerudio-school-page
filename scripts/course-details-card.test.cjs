@@ -11,7 +11,7 @@ for (const page of pages) {
     assert(card.querySelector('.course-details-heading :is(h2, h3)'), `${page.path}: missing course title`);
     assert(!card.querySelector('.course-details-header .course-price'), `${page.path}: price belongs with enrollment`);
     assert(card.querySelector('.course-details-footer :is(.course-price, .playday-prices)'), `${page.path}: missing price`);
-    assert(card.querySelector('.course-details-footer a.course-enroll-button[href]'), `${page.path}: missing enrollment action`);
+    assert(card.querySelector('.course-details-action a[href]'), `${page.path}: missing enrollment action`);
     assert(!card.querySelector('.course-details-facts ul:not(.course-facts-list)'), `${page.path}: generic article bullets would overlap fact icons`);
     checked++;
   }

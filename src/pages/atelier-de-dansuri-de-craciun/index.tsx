@@ -1,3 +1,5 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { ContentHeading } from '@/components/ContentPresentation';
 import { getPageImage } from "@/lib/page-images";
 import EventWelcome from '@/components/EventWelcome';
 import ContentPageLayout from '@/components/ContentPageLayout';
@@ -6,7 +8,7 @@ import ContentPageLayout from '@/components/ContentPageLayout';
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={"https://www.proerudio.ro/wp-content/uploads/2026/01/Atelier-dansuri-Pro-Erudio-gratuit.jpg"} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={"/media/6aca9bfad25129c9731f.webp"} srcSet={`${import.meta.env.BASE_URL}media/055044822be044695d88.webp 640w, ${import.meta.env.BASE_URL}media/85dfe62aec8ddca77950.webp 1280w, ${import.meta.env.BASE_URL}media/6aca9bfad25129c9731f.webp 1920w`} sizes="100vw" alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/articole-pro-erudio/"}>
@@ -24,7 +26,7 @@ export default function Page() {
           {"Resurse Pro Erudio"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          {"Atelierul de dansuri de Craciun"}
+          {"Atelierul de dansuri de Crăciun"}
         </h1>
         <p className={"mt-6 flex items-center gap-2 text-sm text-background/80"}>
           <svg xmlns={"http://www.w3.org/2000/svg"} width={"24"} height={"24"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"} className={"lucide lucide-calendar-days h-4 w-4"}>
@@ -46,18 +48,18 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content event-page event-theme-winter min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
-<section className={"mobile-page-intro"} aria-label={"Atelierul de dansuri de Craciun"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2026/01/Atelier-dansuri-Pro-Erudio-gratuit.jpg"} alt={"Atelierul de dansuri de Craciun"} decoding={"async"} />
+    <article className="page-content event-page event-theme-winter min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-purple">
+<section className={"mobile-page-intro"} aria-label={"Atelierul de dansuri de Crăciun"}>
+        <img loading="lazy" src={"/media/6aca9bfad25129c9731f.webp"} alt={"Atelierul de dansuri de Crăciun"} decoding={"async"} />
         <h1>
-          {"Atelierul de dansuri de Craciun"}
+          {"Atelierul de dansuri de Crăciun"}
         </h1>
       </section>
 
 <EventWelcome event="atelier-de-dansuri-de-craciun" />
 <section className="event-section" id="event-content">
 
-<p>Ho-ho-ho! <strong>Duminică, 7 decembrie 2026</strong>, spiridușii cu vârste cuprinse între <strong>5 și 11 ani</strong>, înscriși la cursurile noastre, sunt invitați la un <strong>super atelier GRATUIT</strong> la <strong><a href="https://maps.app.goo.gl/naCZdCYF6gEhfKmQ7" target="_blank" rel="noopener noreferrer">Sediul Pro Erudio Orizont</a></strong>, unde, timp de <strong>45 de minute,</strong> vor tropăi și țopăi pe ritmurile celor mai îndrăgite cântece de Crăciun, ca să aibă energie tot sezonul sărbătorilor!</p>
+<p>Ho-ho-ho! <strong>Duminică, 7 decembrie 2026</strong>, spiridușii cu vârste cuprinse între <strong>5 și 11 ani</strong>, înscriși la cursurile noastre, sunt invitați la un <strong>superatelier GRATUIT</strong> la <strong><a href="https://maps.app.goo.gl/naCZdCYF6gEhfKmQ7" target="_blank" rel="noopener noreferrer">Sediul Pro Erudio Orizont</a></strong>, unde, timp de <strong>45 de minute,</strong> vor tropăi și țopăi pe ritmurile celor mai îndrăgite cântece de Crăciun, ca să aibă energie tot sezonul sărbătorilor!</p>
 </section>
 
 <section className="event-section">
@@ -65,7 +67,7 @@ export default function Page() {
 </section>
 
 <section className="event-section">
-<h3 id="event-activities">🕺 Ce facem la atelier?</h3>
+<ContentHeading as="h2" data-heading-style="h3" id="event-activities">🕺 Ce facem la atelier?</ContentHeading>
 <p>
           🎵 Învățăm <strong>coregrafii</strong> pe cântece de Crăciun, care te fac să dansezi chiar dacă nu vrei.<br />
           🎄 Ne încălzim cu <strong>mișcări atât de haioase</strong>, încât și Moșul ar vrea să facă stretching dacă nu ar fi atât de ocupat.<br />
@@ -76,7 +78,7 @@ export default function Page() {
 <p>Vino cu poftă de joacă, energie și un pic de <strong>magie de Crăciun în vestimentație</strong>… restul îl aducem noi! ✨</p>
 <p>Te așteptăm cu drag!</p>
 <p>Echipa Pro Erudio 🎄🎅✨</p>
-<p className="event-memory-link"><a href="https://www.facebook.com/media/set/?set=a.1449648989945795&amp;type=3" target="_blank" rel="noopener noreferrer">Click aici</a> pentru a vizualiza albumul din 7 decembrie 2025.</p>
+<p className="event-memory-link"><a href="https://www.facebook.com/media/set/?set=a.1449648989945795&amp;type=3" target="_blank" rel="noopener noreferrer">Vezi albumul din 7 decembrie 2025</a>.</p>
 </section>
 </article>
     <section className={"mt-14 border-t pt-10"}>
@@ -86,7 +88,8 @@ export default function Page() {
       <div id={":r0:"} className={"related-content-grid"}>
 
         <a className={"related-content-card"} href={"/evenimente/atelierul-lui-mos-craciun/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/evenimente/atelierul-lui-mos-craciun/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/evenimente/atelierul-lui-mos-craciun/")} />
             <h3>
               {"Atelierul lui Moș Crăciun"}
             </h3>
@@ -95,9 +98,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Sezonul sărbătorilor se apropie cu pași grăbiți. Așa cum v-am obișnuit, luna decembrie este luna cadourilor și la Pro Erudio. Astfel, îi invităm pe copilași sâmbătă, 9"}
-            </p>
+            <p>{"Prezentarea atelierului de creație Atelierul lui Moș Crăciun, organizat la Pro Erudio în decembrie 2017, cu activități pe grupe de vârstă."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -107,7 +108,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/ziua-certificatelor-cambridge/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/ziua-certificatelor-cambridge/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/ziua-certificatelor-cambridge/")} />
             <h3>
               {"ZIUA CERTIFICATELOR CAMBRIDGE!"}
             </h3>
@@ -116,9 +118,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"ZIUA CERTIFICATELOR CAMBRIDGE! Fiecare examen Cambridge reprezintă mult mai mult decât un rezultat. În spatele fiecărui certificat se află luni de învățare, exercițiu,"}
-            </p>
+            <p>{"Citește despre festivitatea din cadrul căreia Pro Erudio recunoaște efortul cursanților și le înmânează certificatele Cambridge English."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -128,7 +128,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2026-2027/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2026-2027/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar-2026-2027/")} />
             <h3>
               {"Structura anului școlar 2026-2027"}
             </h3>
@@ -137,9 +138,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2026-2027 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro Erudio"}
-            </p>
+            <p>{"Consultă structura anului școlar 2026–2027 la Pro Erudio: module, vacanțe, zile libere, teste de progres și evenimente."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -149,7 +148,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/copilul-asculta-doar-daca-tipi-mit-sau-realitate/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/copilul-asculta-doar-daca-tipi-mit-sau-realitate/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/copilul-asculta-doar-daca-tipi-mit-sau-realitate/")} />
             <h3>
               {"Copilul ascultă doar dacă țipi. Mit sau realitate?"}
             </h3>
@@ -158,9 +158,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"O tabăra este un mod ideal de a experimenta activități noi (inclusiv exersarea limbii engleze cu trainer nativ),de a se distra și a-și face prieteni noi."}
-            </p>
+            <p>{"Un articol despre momentele în care părinții ridică vocea și despre alternative pentru comunicarea cu copiii."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -169,8 +167,9 @@ export default function Page() {
             </span>
           </div>
         </a>
-        <a className={"related-content-card"} href={"/8-motive-sa-mi-trimit-copilul-in-tabara/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/8-motive-sa-mi-trimit-copilul-in-tabara/")}")`}}>
+        <a className={"related-content-card"} href={"/8-motive-sa-mi-trimit-copilul-tabara/"}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/8-motive-sa-mi-trimit-copilul-tabara/")} />
             <h3>
               {"8 motive să-mi trimit copilul în tabără"}
             </h3>
@@ -179,9 +178,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"O tabăra este un mod ideal de a experimenta activități noi (inclusiv exersarea limbii engleze cu trainer nativ),de a se distra și a-și face prieteni noi."}
-            </p>
+            <p>{"Descoperă cum activitățile de tabără le oferă copiilor ocazia să devină mai autonomi, să își facă prieteni și să încerce lucruri noi."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>

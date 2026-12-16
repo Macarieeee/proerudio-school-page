@@ -1,4 +1,13 @@
 # Logs
+.env
+.env.*
+!.env.example
+backend/registration/private/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+test-results/
+playwright-report/
 logs
 *.log
 npm-debug.log*

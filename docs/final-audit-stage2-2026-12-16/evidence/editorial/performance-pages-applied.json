@@ -1,0 +1,3678 @@
+{
+  "scope": "Cele 33 de pagini atribuite grupului de performanță în inventarul editorial. A doua intervenție s-a limitat la modulele sursă indicate.",
+  "summary": {
+    "pages": 33,
+    "pagesWithAdditionalChanges": 21,
+    "additionalChanges": 78,
+    "confirmedUnmatchedDispositionCount": 58
+  },
+  "checks": [
+    "Toate modulele au fost analizate sintactic ca TypeScript JSX.",
+    "Atributele href, src și srcSet au fost comparate înainte și după. Singura înlocuire de fișier este fotografia greșită de dans din antetul vechi al paginii Ziua certificatelor Cambridge.",
+    "Nu au fost găsite formulare CF7, mesaje de formular vechi sau substituenți „DE COMPLETAT” în aceste 33 de module.",
+    "Nu mai există paragrafe goale, rezumate duplicate imediat înainte de corp sau titluri care conțin doar fotografii în scanarea AST. Elementul TOEFL de la linia 486 conține text din template literal, deci nu este gol.",
+    "Verificarea git diff --check pentru cele 33 de module a trecut cu CRLF acceptat."
+  ],
+  "pending": [
+    "Pentru oferta comercială și datele care cer confirmare se păstrează inventarul de mai jos.",
+    "Verificarea în browser și regenerarea site-ului sunt prevăzute în rularea comună după măsurarea de referință."
+  ],
+  "pages": [
+    {
+      "path": "/speranta-atasiei-2/",
+      "file": "src/pages/speranta-atasiei-2/index.tsx",
+      "changes": [
+        {
+          "before": "{\"“AMI Children’s House Assistants”\"}",
+          "after": "{\" „AMI Children’s House Assistants” \"}",
+          "reason": "Corectură editorială verificată în sursă"
+        },
+        {
+          "before": "{\"“Convergent versus Divergent Thinking”,\"}",
+          "after": "{\" „Convergent versus Divergent Thinking”,\"}",
+          "reason": "Corectură editorială verificată în sursă"
+        },
+        {
+          "before": "{\"“Preparing Students for Cambridge YLE Exams”,\"}",
+          "after": "{\" „Preparing Students for Cambridge YLE Exams”,\"}",
+          "reason": "Corectură editorială verificată în sursă"
+        },
+        {
+          "before": "{\"Internațional\"}",
+          "after": "{\" International\"}",
+          "reason": "Corectură editorială verificată în sursă"
+        },
+        {
+          "before": "{\" si \"}",
+          "after": "{\" și \"}",
+          "reason": "Corectură editorială verificată în sursă"
+        },
+        {
+          "before": "Fischer International, 2 si 3 septembrie",
+          "after": "Fischer International, 2 și 3 septembrie",
+          "reason": "Corectură editorială verificată în sursă"
+        }
+      ],
+      "metadata": {
+        "title": "Speranța Atasiei",
+        "description": "Află mai multe despre studiile în limbi străine, formarea psihopedagogică și experiența didactică a Speranței Atasiei."
+      },
+      "rootExactEdits": [
+        {
+          "target": "body",
+          "before": "Conferinta Copilul tau, campion la viata- Cum crestem stima de sine a copiilor si tinerilor, acasa si la scoala",
+          "after": "Conferința „Copilul tău, campion la viață” – Cum creștem stima de sine a copiilor și tinerilor, acasă și la școală",
+          "reason": "Diacritice și delimitarea titlului.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "Cambridge University Press and Assessement",
+          "after": "Cambridge University Press and Assessment",
+          "reason": "Denumire oficială, eroare de tastare.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "psiho-pedagogic",
+          "after": "psihopedagogic",
+          "reason": "Termen compus.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "Carturesti si",
+          "after": "Cărturești și",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        }
+      ],
+      "rootStructuralActions": [],
+      "unmatchedDispositions": [
+        {
+          "target": "body",
+          "before": "Cursul“Preparing Students for Cambridge YLE Exams”",
+          "after": "Cursul „Preparing Students for Cambridge YLE Exams”",
+          "reason": "Ghilimele și spațiu.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "body",
+          "before": "YLE Exam Preparation Made Fun si Reaching Higher",
+          "after": "YLE Exam Preparation Made Fun și Reaching Higher",
+          "reason": "Conjuncția românească.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "body",
+          "before": "Seminarul“Convergent versus Divergent Thinking”",
+          "after": "Seminarul „Convergent versus Divergent Thinking”",
+          "reason": "Ghilimele și spațiu.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "body",
+          "before": "Cursul“AMI Children’s House Assistants”pentru",
+          "after": "Cursul „AMI Children’s House Assistants” pentru",
+          "reason": "Spații și ghilimele.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "body",
+          "before": "Internațional House",
+          "after": "International House",
+          "reason": "Denumirea organizației este în engleză.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        }
+      ],
+      "confirmationNeeded": []
+    },
+    {
+      "path": "/corina-gugulus/",
+      "file": "src/pages/corina-gugulus/index.tsx",
+      "changes": [
+        {
+          "line": 206,
+          "reason": "Eliminat paragraf gol"
+        },
+        {
+          "line": 198,
+          "reason": "Eliminat paragraf gol"
+        }
+      ],
+      "metadata": {
+        "title": "Corina Guguluș",
+        "description": "Află mai multe despre formarea profesională, bursa de studii și experiența didactică a Corinei Guguluș."
+      },
+      "rootExactEdits": [
+        {
+          "target": "body",
+          "before": "și calculator la grădiniță în timpul facultății, și după",
+          "after": "și utilizarea calculatorului la grădiniță în timpul facultății și după",
+          "reason": "Elimină virgula dintre coordonate. Menține activitatea, fără a rescrie experiența.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "title",
+          "before": "Corina Guguluș",
+          "after": "Corina Guguluș",
+          "reason": "Nume deja scris corect în același profil, normalizare Unicode.",
+          "certainty": "confirmed",
+          "occurrences": 2
+        },
+        {
+          "target": "body",
+          "before": "“`html",
+          "after": "",
+          "reason": "Marcaj de cod rămas în conținut.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        }
+      ],
+      "rootStructuralActions": [],
+      "unmatchedDispositions": [],
+      "confirmationNeeded": []
+    },
+    {
+      "path": "/dilan-yalcin/",
+      "file": "src/pages/dilan-yalcin/index.tsx",
+      "changes": [],
+      "metadata": {
+        "title": "Dilan Yalçin",
+        "description": "Citește despre studiile lui Dilan Yalçin în predarea limbii engleze ca limbă străină și despre experiența sa profesională."
+      },
+      "rootExactEdits": [
+        {
+          "target": "body",
+          "before": "de participare si premiul",
+          "after": "de participare și premiul",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "din Constanța, Romania",
+          "after": "din Constanța, România",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "English Exporers Camps",
+          "after": "English Explorers Camps",
+          "reason": "Eroare de literă în denumirea taberei.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "Feb 2021 – Jun 2021-",
+          "after": "februarie 2021 – iunie 2021 –",
+          "reason": "Luni și punctuația intervalului.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "Feb 2023- Jun 2023",
+          "after": "februarie 2023 – iunie 2023",
+          "reason": "Luni calendaristice în text românesc.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "organizata de",
+          "after": "organizată de",
+          "reason": "Acord și diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        }
+      ],
+      "rootStructuralActions": [],
+      "unmatchedDispositions": [
+        {
+          "target": "body",
+          "before": "Bucureș ti",
+          "after": "București",
+          "reason": "Cuvânt despărțit accidental.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        }
+      ],
+      "confirmationNeeded": []
+    },
+    {
+      "path": "/fa-o-fapta-buna/",
+      "file": "src/pages/fa-o-fapta-buna/index.tsx",
+      "changes": [],
+      "metadata": {
+        "title": "Fă o faptă bună",
+        "description": "Descoperă inițiativa Pro Erudio care sprijină accesul la educație al copiilor care întâmpină dificultăți financiare."
+      },
+      "rootExactEdits": [],
+      "rootStructuralActions": [],
+      "unmatchedDispositions": [],
+      "confirmationNeeded": []
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+      "file": "src/pages/curs-de-limba-engleza-join-us-in-englishland/index.tsx",
+      "changes": [
+        {
+          "line": 272,
+          "reason": "Eliminat paragraf gol"
+        },
+        {
+          "line": 270,
+          "reason": "Eliminat paragraf gol"
+        },
+        {
+          "line": 124,
+          "reason": "Eliminat paragraf gol"
+        },
+        {
+          "line": 69,
+          "reason": "Eliminat paragraf gol"
+        },
+        {
+          "before": "{\"Număr participanți: \"}",
+          "after": "{\"Număr de participanți: \"}",
+          "reason": "Corectură editorială verificată în sursă"
+        },
+        {
+          "before": "{\"maxim 10 în grupă\"}",
+          "after": "{\"maximum 10 în grupă\"}",
+          "reason": "Corectură editorială verificată în sursă"
+        }
+      ],
+      "metadata": {
+        "title": "Join Us in Englishland – engleză prin joc",
+        "description": "Un curs introductiv în care copiii descoperă limba engleză prin joc, povești și activități creative."
+      },
+      "rootExactEdits": [
+        {
+          "target": "body",
+          "before": "joacă roluri esențial în dezvoltarea copiilor",
+          "after": "joacă roluri esențiale în dezvoltarea copiilor",
+          "reason": "Acordul adjectivului cu substantivul plural.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "în jurul poveștilor, a personajelor preferate",
+          "after": "în jurul poveștilor și al personajelor preferate",
+          "reason": "Coordonare corectă și acordul articolului genitival.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "title",
+          "before": "Curs de limba engleza",
+          "after": "Curs de limba engleză",
+          "reason": "Diacritice în titlu.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        }
+      ],
+      "rootStructuralActions": [],
+      "unmatchedDispositions": [
+        {
+          "target": "body",
+          "before": "Număr participanți: maxim 10 în grupă",
+          "after": "Număr de participanți: maximum 10 în grupă",
+          "reason": "Etichetă și adverb.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        }
+      ],
+      "confirmationNeeded": []
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-pentru-tineri-head-for-toefl/",
+      "file": "src/pages/curs-de-limba-engleza-pentru-tineri-head-for-toefl/index.tsx",
+      "changes": [
+        {
+          "line": 448,
+          "reason": "Eliminat paragraf gol"
+        },
+        {
+          "line": 440,
+          "reason": "Eliminat paragraf gol"
+        },
+        {
+          "line": 386,
+          "reason": "Eliminat paragraf gol"
+        },
+        {
+          "line": 369,
+          "reason": "Eliminat paragraf gol"
+        }
+      ],
+      "metadata": {
+        "title": "Head for TOEFL – curs de pregătire",
+        "description": "Descoperă cursul de engleză pentru tinerii care vor să își consolideze competențele și să se pregătească pentru examenul TOEFL."
+      },
+      "rootExactEdits": [
+        {
+          "target": "title",
+          "before": "Curs de limba engleza",
+          "after": "Curs de limba engleză",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "CURS DE LIMBA ENGLEZA",
+          "after": "CURS DE LIMBA ENGLEZĂ",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        }
+      ],
+      "rootStructuralActions": [],
+      "unmatchedDispositions": [],
+      "confirmationNeeded": []
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-limba-germana-pentru-copii-si-adolescenti/",
+      "file": "src/pages/cursuri-de-limba-germana-pentru-copii-si-adolescenti/index.tsx",
+      "changes": [
+        {
+          "line": 61,
+          "reason": "Rezumat distinct; primul paragraf integral păstrat"
+        }
+      ],
+      "metadata": {
+        "title": "Cursuri de germană pentru copii și adolescenți",
+        "description": "Cunoaște cursurile de germană la Pro Erudio, unde poveștile, cântecele și exercițiile îi ajută pe copii să descopere limba."
+      },
+      "rootExactEdits": [
+        {
+          "target": "card copy",
+          "before": "Cursuri de limba spaniolă pentru copii cu profesori nativi spanioli. Spaniola nu este numai limba telenovelelor, dar și a exprimarii pasiunii, limba iubirii",
+          "after": "Cursuri de limba spaniolă pentru copii, cu profesori nativi spanioli.",
+          "reason": "Repară descrierea care se întrerupe după virgulă.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Cursuri de șah pentru copii. Practicand jocul de sah, copilul dezvolta notiuni de strategie, planificare, competitie, anticipare, amenintare, autocontrol.",
+          "after": "Practicând șahul, copiii își dezvoltă gândirea strategică, planificarea, anticiparea și autocontrolul.",
+          "reason": "Diacritice și concordanță lexicală.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Teatru pentru copii - Cursuri in care dezvoltam expresivitatea copiilor prin exercitii de respiratie, mimica, controlarea expresiilor de mirare, fericire",
+          "after": "Cursuri de teatru pentru copii, cu exerciții de respirație, mimică și exprimare a emoțiilor.",
+          "reason": "Completează descrierea și restituie diacriticele.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Proiectul ARTA COLABORARE De această dată, nu arta în sine este cea care dezvoltă abilitățile",
+          "after": "Descoperă Proiectul ARTA – Colaborare.",
+          "reason": "Altfel descrierea se oprește în mijlocul propoziției.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Planeta animalelor (pentru copii de 5-7 și 8 - 10 ani) Prezentare generală Lumea animalelor",
+          "after": "Planeta animalelor este un curs pentru copii de 5–7 și 8–10 ani despre lumea animalelor.",
+          "reason": "Elimină titlul de secțiune rămas în excerpt.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Creioane și culori (pentru copii de 5-7 si 8 - 10 ani) Prezentare generală Desenul este",
+          "after": "Copiii de 5–7 și 8–10 ani explorează desenul și culorile prin activități adaptate vârstei.",
+          "reason": "Etichetă trunchiată și diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "învățarea limbii germane este destul de lent",
+          "after": "învățarea limbii germane este destul de lentă",
+          "reason": "Acord.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "o limba inabordabil de grea",
+          "after": "o limbă foarte greu de învățat",
+          "reason": "Formă nearticulată și formulare firească.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "de exemplu marionete",
+          "after": "de exemplu, marionete",
+          "reason": "Virgulă după locuțiune.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "nu se va repetă",
+          "after": "nu se va repeta",
+          "reason": "Infinitiv după auxiliarul de viitor.",
+          "certainty": "confirmed",
+          "occurrences": 2
+        },
+        {
+          "target": "body",
+          "before": "anul scolar",
+          "after": "anul școlar",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        }
+      ],
+      "rootStructuralActions": [],
+      "unmatchedDispositions": [
+        {
+          "target": "title",
+          "before": "Cursuri de limba germana pentru copii si adolescenti",
+          "after": "Cursuri de limba germană pentru copii și adolescenți",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "resolution": "Titlul și descrierea au fost rescrise complet în catalogul SEO editorial."
+        }
+      ],
+      "confirmationNeeded": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-4-7-ani/",
+      "file": "src/pages/storytime-copii-4-7-ani/index.tsx",
+      "changes": [],
+      "metadata": {
+        "title": "Storytime! – engleză prin povești pentru copii de 4–7 ani",
+        "description": "La Storytime!, copiii de 4–7 ani descoperă engleza prin povești, dialoguri, cântece și jocuri de rol."
+      },
+      "rootExactEdits": [
+        {
+          "target": "body",
+          "before": "Număr participanți:",
+          "after": "Număr de participanți:",
+          "reason": "Etichetă completă.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        }
+      ],
+      "rootStructuralActions": [],
+      "unmatchedDispositions": [],
+      "confirmationNeeded": []
+    },
+    {
+      "path": "/summer-fun-with-my-favourite-teacher/",
+      "file": "src/pages/summer-fun-with-my-favourite-teacher/index.tsx",
+      "changes": [],
+      "metadata": {
+        "title": "Summer Fun with My Favourite Teacher",
+        "description": "Descoperă programul de vară în care copiii continuă să exerseze engleza alături de profesorul preferat."
+      },
+      "rootExactEdits": [],
+      "rootStructuralActions": [
+        {
+          "before": "programul de vară Summer Fun with My Favourite Teacher, ce se va desfășura",
+          "after": "programul de vară Summer Fun with My Favourite Teacher, care se va desfășura",
+          "kind": "inline-boundary"
+        },
+        {
+          "before": "Programul de Summer Fun va fi public în luna iunie.",
+          "after": "Programul Summer Fun va fi publicat în luna iunie.",
+          "kind": "inline-boundary"
+        }
+      ],
+      "unmatchedDispositions": [
+        {
+          "target": "body",
+          "before": "programul de vară Summer Fun with My Favourite Teacher, ce se va desfășura",
+          "after": "programul de vară Summer Fun with My Favourite Teacher, care se va desfășura",
+          "reason": "Formulare cursivă.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "body",
+          "before": "Programul de Summer Fun va fi public în luna iunie.",
+          "after": "Programul Summer Fun va fi publicat în luna iunie.",
+          "reason": "Verb adecvat contextului.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        }
+      ],
+      "confirmationNeeded": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-summer-boost/",
+      "file": "src/pages/english-summer-boost/index.tsx",
+      "changes": [
+        {
+          "line": 343,
+          "reason": "Eliminat paragraf gol"
+        },
+        {
+          "line": 83,
+          "reason": "Rezumat distinct; primul paragraf integral păstrat"
+        },
+        {
+          "before": "{\"Număr participanți: \"}",
+          "after": "{\"Număr de participanți: \"}",
+          "reason": "Corectură editorială verificată în sursă"
+        },
+        {
+          "before": "{\" maxim 10 copii în grupă\"}",
+          "after": "{\"maximum 10 copii în grupă\"}",
+          "reason": "Corectură editorială verificată în sursă"
+        }
+      ],
+      "metadata": {
+        "title": "English Summer Boost – pregătire Cambridge de vară",
+        "description": "Află cum poți folosi vacanța pentru a exersa engleza și a te pregăti pentru examenele Cambridge English."
+      },
+      "rootExactEdits": [
+        {
+          "target": "card copy",
+          "before": "Motivarea pentru invatarea limbii germane va fi deplina fiindca copiii vor avea ocazia sa faca ce le place: sa se joace, sa deseneze, sa confectioneze obiecte, sa puna intrebari, sa cante, sa faca miscare, sa vizioneze episoade de film animat (“Muzzy”), sa invete cantece si sa se prefaca pentru a intra in rolul personajului preferat.",
+          "after": "Copiii învață germana în timp ce fac ceea ce le place: se joacă, desenează, confecționează obiecte, pun întrebări, cântă, fac mișcare, urmăresc episoade din „Muzzy” și intră în rolul personajelor preferate.",
+          "reason": "Restituie diacriticele și înlătură formularea nefirească.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Vom citi, vom privi, vom canta, vom interpreta roluri, vom participa la intreceri distractive si vom invata o gramada de lucruri noi in limba engleza. Sunteti gata sa inceapa distractia? La sfarsitul cursului copiii:Vor descoperi placerea de a citi si de a asculta povesti in limba engleza",
+          "after": "Vom citi, vom privi, vom cânta, vom interpreta roluri, vom participa la întreceri și vom învăța lucruri noi în limba engleză. Sunteți gata să înceapă distracția?",
+          "reason": "Diacritice și eliminarea finalului trunchiat.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "În cadrul cursului de vară de limba germană, vă propunem un curs de învățare prin povești. Mai întâi copiilor li se prezintă vocabularul necesar înțelegerii poveștii, învață un cântec sau participă la un joc pentru consolidarea vocabularului, după care ascultă povestea, o citesc,",
+          "after": "La cursul de vară de limba germană, copiii descoperă vocabularul prin povești, cântece și jocuri. Apoi ascultă și citesc povestea.",
+          "reason": "Închide fraza întreruptă la virgulă.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Daca e sa fie petrecere, atunci sa fie in limba engleza ca sa si castigam cate ceva, de exemplu fluenta in exprimare, coerenta in organizarea discursului, rapiditate in procesarea intrebarii si pregatirea raspunsului, spontaneitate si creativitate in argumentatie etc.",
+          "after": "Dacă e să fie petrecere, atunci să fie în limba engleză! Exersăm fluența în exprimare, coerența discursului, pregătirea răspunsurilor, spontaneitatea și creativitatea în argumentare.",
+          "reason": "Diacritice și exprimare cursivă a activităților descrise.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Vom descoperi tematici si motive comune, proiectarea societatii in film si, desigur, implicarea noastra ca indivizi in povestile de pe marile ecrane. Vom discuta despre influenta filmului in vietile noastre si puterea realitatii in lumea filmului.",
+          "after": "Vom descoperi teme și motive comune, felul în care societatea se reflectă în film și rolul nostru în poveștile de pe marile ecrane. Vom discuta despre influența filmului în viețile noastre și despre puterea realității în lumea filmului.",
+          "reason": "Diacritice și coordonare.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "inscrie-te la cursurile de vara Be DRAMAtic si invata sa transpui textul in replici, apoi etaleaza-ti talentele actoricesti. Te vom initia in tainele dulcelui grai englezesc, iti vei exersa intonatia si dezvolta prezenta scenica.",
+          "after": "Înscrie-te la cursurile de vară Be DRAMAtic și învață să transpui textul în replici. Îți vei exersa intonația și îți vei dezvolta prezența scenică.",
+          "reason": "Diacritice, majusculă și coordonarea verbelor.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Cu totii stim ca atunci cand ne place un cantec il ascultam pana il invatam pe dinafara, atunci de ce sa nu exploatam aceasta placere si acest obicei intr-o metoda de invatare a limbii engleze.",
+          "after": "Cu toții știm că, atunci când ne place un cântec, îl ascultăm până îl învățăm pe dinafară. De ce să nu folosim această plăcere pentru a învăța engleza?",
+          "reason": "Diacritice și delimitarea propoziției interogative.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Disponibil la sediu și online! Doriți să vă înscrieți copilul la un curs de engleză în anul școlar următor? Copilul",
+          "after": "Doriți să vă înscrieți copilul la un curs de engleză în anul școlar următor? Programul este disponibil la sediu și online.",
+          "reason": "Elimină ultimul cuvânt rămas fără continuare.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "☀️ VARA ACEASTA CĂLĂTORIM ÎN JURUL LUMII… ÎN PAȘI DE DANS! 🌍💃🕺 Cursuri de vară pentru copii În perioada 22 iunie",
+          "after": "Cursuri de vară pentru copii: călătorim în jurul lumii în pași de dans!",
+          "reason": "Elimină intervalul trunchiat, fără a înlocui datele comerciale.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "HAPPY CONFIDENT ME Curs de vară de dezvoltare personală prin limba",
+          "after": "Happy Confident Me este un curs de vară de dezvoltare personală în limba engleză.",
+          "reason": "Închide propoziția întreruptă.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "adecvat vârstei tale și nivelul tău",
+          "after": "adecvat vârstei tale și nivelului tău",
+          "reason": "Ambele complemente au formă de dativ.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "minim 10 candidați",
+          "after": "minimum 10 candidați",
+          "reason": "Adverb.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "Linkedin",
+          "after": "LinkedIn",
+          "reason": "Marcă.",
+          "certainty": "confirmed",
+          "occurrences": 2
+        }
+      ],
+      "rootStructuralActions": [
+        {
+          "before": "Cursuri de vara de limba engleza Puppet Theatre In timp ce se joaca cu marioneta copilul devine un alt personaj si chiar un copil timid se poate exprima fara inhibitii cand vorbeste marioneta, nu el insusi. In plus, in lumea papusilor totul devine posibil,",
+          "after": "La cursul de vară de limba engleză Puppet Theatre, copilul intră în rolul unui personaj. Chiar și un copil timid se poate exprima fără inhibiții atunci când vorbește marioneta.",
+          "kind": "inline-boundary"
+        },
+        {
+          "before": "Storytime este mijlocul magic de transport cu ajutorul caruia putem sa ne deplasam in timp si spatiu si sa traim aventuri de neuitat. Limba engleza va fi doar mijlocul de comunicare pentru dezlegarea misterelor, iar noi vom invata prin joc la fiecare ora o alta poveste. (“The Princess and the Frog”; “Archie’s pet”; “What’s the matter, Tiger?”; “I’m very hungry!”; “Gerry the Giant”; “Puss in boots” etc).",
+          "after": "Storytime este un mijloc magic de a călători în timp și spațiu. La fiecare oră descoperim o altă poveste și folosim engleza pentru a dezlega mistere prin joc.",
+          "kind": "inline-boundary"
+        },
+        {
+          "before": "Cursuri de vară de limba engleza Head for Exams Cursuri pentru copii de 13 - 18 ani. Pregătire pentru examenele de limba engleză.",
+          "after": "Head for Exams este un curs de vară pentru copii și adolescenți de 13–18 ani care se pregătesc pentru examenele de limba engleză.",
+          "kind": "inline-boundary"
+        },
+        {
+          "before": "Cursuri de vară Summer School PERFECT FIT Engleză pentru copii de 6 - 11 ani În sfârșit, după o",
+          "after": "Summer School PERFECT FIT este un program de vară de engleză pentru copii de 6–11 ani.",
+          "kind": "inline-boundary"
+        }
+      ],
+      "unmatchedDispositions": [
+        {
+          "target": "card copy",
+          "before": "Storytime este mijlocul magic de transport cu ajutorul caruia putem sa ne deplasam in timp si spatiu si sa traim aventuri de neuitat. Limba engleza va fi doar mijlocul de comunicare pentru dezlegarea misterelor, iar noi vom invata prin joc la fiecare ora o alta poveste. (“The Princess and the Frog”; “Archie’s pet”; “What’s the matter, Tiger?”; “I’m very hungry!”; “Gerry the Giant”; “Puss in boots” etc).",
+          "after": "Storytime este un mijloc magic de a călători în timp și spațiu. La fiecare oră descoperim o altă poveste și folosim engleza pentru a dezlega mistere prin joc.",
+          "reason": "Diacritice și fraze complete pentru card.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "card copy",
+          "before": "Cursuri de vara de limba engleza Puppet Theatre In timp ce se joaca cu marioneta copilul devine un alt personaj si chiar un copil timid se poate exprima fara inhibitii cand vorbeste marioneta, nu el insusi. In plus, in lumea papusilor totul devine posibil,",
+          "after": "La cursul de vară de limba engleză Puppet Theatre, copilul intră în rolul unui personaj. Chiar și un copil timid se poate exprima fără inhibiții atunci când vorbește marioneta.",
+          "reason": "Diacritice și închiderea descrierii care se întrerupe la virgulă.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "card copy",
+          "before": "Cursuri de vară de limba engleza Head for Exams Cursuri pentru copii de 13 - 18 ani. Pregătire pentru examenele de limba engleză.",
+          "after": "Head for Exams este un curs de vară pentru copii și adolescenți de 13–18 ani care se pregătesc pentru examenele de limba engleză.",
+          "reason": "Diacritice și eliminarea titlului duplicat.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "card copy",
+          "before": "Cursuri de vară Summer School PERFECT FIT Engleză pentru copii de 6 - 11 ani În sfârșit, după o",
+          "after": "Summer School PERFECT FIT este un program de vară de engleză pentru copii de 6–11 ani.",
+          "reason": "Repară fragmentul incomplet.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "body",
+          "before": "Număr participanți: maxim 10 copii în grupă",
+          "after": "Număr de participanți: maximum 10 copii în grupă",
+          "reason": "Etichetă și adverb.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        }
+      ],
+      "confirmationNeeded": []
+    },
+    {
+      "path": "/apprendre-en-samusant/",
+      "file": "src/pages/apprendre-en-samusant/index.tsx",
+      "changes": [
+        {
+          "line": 222,
+          "reason": "Eliminat paragraf gol"
+        }
+      ],
+      "metadata": {
+        "title": "Apprendre en s’amusant – franceză prin joacă",
+        "description": "Descoperă cursul intensiv de vară care îi ajută pe copii să învețe și să exerseze limba franceză într-un cadru prietenos."
+      },
+      "rootExactEdits": [
+        {
+          "target": "card copy",
+          "before": "Motivarea pentru invatarea limbii germane va fi deplina fiindca copiii vor avea ocazia sa faca ce le place: sa se joace, sa deseneze, sa confectioneze obiecte, sa puna intrebari, sa cante, sa faca miscare, sa vizioneze episoade de film animat (“Muzzy”), sa invete cantece si sa se prefaca pentru a intra in rolul personajului preferat.",
+          "after": "Copiii învață germana în timp ce fac ceea ce le place: se joacă, desenează, confecționează obiecte, pun întrebări, cântă, fac mișcare, urmăresc episoade din „Muzzy” și intră în rolul personajelor preferate.",
+          "reason": "Restituie diacriticele și înlătură formularea nefirească.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Vom citi, vom privi, vom canta, vom interpreta roluri, vom participa la intreceri distractive si vom invata o gramada de lucruri noi in limba engleza. Sunteti gata sa inceapa distractia? La sfarsitul cursului copiii:Vor descoperi placerea de a citi si de a asculta povesti in limba engleza",
+          "after": "Vom citi, vom privi, vom cânta, vom interpreta roluri, vom participa la întreceri și vom învăța lucruri noi în limba engleză. Sunteți gata să înceapă distracția?",
+          "reason": "Diacritice și eliminarea finalului trunchiat.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "În cadrul cursului de vară de limba germană, vă propunem un curs de învățare prin povești. Mai întâi copiilor li se prezintă vocabularul necesar înțelegerii poveștii, învață un cântec sau participă la un joc pentru consolidarea vocabularului, după care ascultă povestea, o citesc,",
+          "after": "La cursul de vară de limba germană, copiii descoperă vocabularul prin povești, cântece și jocuri. Apoi ascultă și citesc povestea.",
+          "reason": "Închide fraza întreruptă la virgulă.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Daca e sa fie petrecere, atunci sa fie in limba engleza ca sa si castigam cate ceva, de exemplu fluenta in exprimare, coerenta in organizarea discursului, rapiditate in procesarea intrebarii si pregatirea raspunsului, spontaneitate si creativitate in argumentatie etc.",
+          "after": "Dacă e să fie petrecere, atunci să fie în limba engleză! Exersăm fluența în exprimare, coerența discursului, pregătirea răspunsurilor, spontaneitatea și creativitatea în argumentare.",
+          "reason": "Diacritice și exprimare cursivă a activităților descrise.",
+          "certainty": "confirmed",
+          "occurrences": 2
+        },
+        {
+          "target": "card copy",
+          "before": "Vom descoperi tematici si motive comune, proiectarea societatii in film si, desigur, implicarea noastra ca indivizi in povestile de pe marile ecrane. Vom discuta despre influenta filmului in vietile noastre si puterea realitatii in lumea filmului.",
+          "after": "Vom descoperi teme și motive comune, felul în care societatea se reflectă în film și rolul nostru în poveștile de pe marile ecrane. Vom discuta despre influența filmului în viețile noastre și despre puterea realității în lumea filmului.",
+          "reason": "Diacritice și coordonare.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "inscrie-te la cursurile de vara Be DRAMAtic si invata sa transpui textul in replici, apoi etaleaza-ti talentele actoricesti. Te vom initia in tainele dulcelui grai englezesc, iti vei exersa intonatia si dezvolta prezenta scenica.",
+          "after": "Înscrie-te la cursurile de vară Be DRAMAtic și învață să transpui textul în replici. Îți vei exersa intonația și îți vei dezvolta prezența scenică.",
+          "reason": "Diacritice, majusculă și coordonarea verbelor.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Cu totii stim ca atunci cand ne place un cantec il ascultam pana il invatam pe dinafara, atunci de ce sa nu exploatam aceasta placere si acest obicei intr-o metoda de invatare a limbii engleze.",
+          "after": "Cu toții știm că, atunci când ne place un cântec, îl ascultăm până îl învățăm pe dinafară. De ce să nu folosim această plăcere pentru a învăța engleza?",
+          "reason": "Diacritice și delimitarea propoziției interogative.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Disponibil la sediu și online! Doriți să vă înscrieți copilul la un curs de engleză în anul școlar următor? Copilul",
+          "after": "Doriți să vă înscrieți copilul la un curs de engleză în anul școlar următor? Programul este disponibil la sediu și online.",
+          "reason": "Elimină ultimul cuvânt rămas fără continuare.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "☀️ VARA ACEASTA CĂLĂTORIM ÎN JURUL LUMII… ÎN PAȘI DE DANS! 🌍💃🕺 Cursuri de vară pentru copii În perioada 22 iunie",
+          "after": "Cursuri de vară pentru copii: călătorim în jurul lumii în pași de dans!",
+          "reason": "Elimină intervalul trunchiat, fără a înlocui datele comerciale.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "HAPPY CONFIDENT ME Curs de vară de dezvoltare personală prin limba",
+          "after": "Happy Confident Me este un curs de vară de dezvoltare personală în limba engleză.",
+          "reason": "Închide propoziția întreruptă.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "Cet été, ayez une longueur d’avance!",
+          "after": "Cet été, ayez une longueur d’avance !",
+          "reason": "Spațiu tipografic în franceză.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "maxim 10 participanți",
+          "after": "maximum 10 participanți",
+          "reason": "Adverb.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "120 minute",
+          "after": "120 de minute",
+          "reason": "Construcție numerală.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        }
+      ],
+      "rootStructuralActions": [
+        {
+          "kind": "empty-heading"
+        },
+        {
+          "before": "Cursuri de vara de limba engleza Puppet Theatre In timp ce se joaca cu marioneta copilul devine un alt personaj si chiar un copil timid se poate exprima fara inhibitii cand vorbeste marioneta, nu el insusi. In plus, in lumea papusilor totul devine posibil,",
+          "after": "La cursul de vară de limba engleză Puppet Theatre, copilul intră în rolul unui personaj. Chiar și un copil timid se poate exprima fără inhibiții atunci când vorbește marioneta.",
+          "kind": "inline-boundary"
+        },
+        {
+          "before": "Storytime este mijlocul magic de transport cu ajutorul caruia putem sa ne deplasam in timp si spatiu si sa traim aventuri de neuitat. Limba engleza va fi doar mijlocul de comunicare pentru dezlegarea misterelor, iar noi vom invata prin joc la fiecare ora o alta poveste. (“The Princess and the Frog”; “Archie’s pet”; “What’s the matter, Tiger?”; “I’m very hungry!”; “Gerry the Giant”; “Puss in boots” etc).",
+          "after": "Storytime este un mijloc magic de a călători în timp și spațiu. La fiecare oră descoperim o altă poveste și folosim engleza pentru a dezlega mistere prin joc.",
+          "kind": "inline-boundary"
+        },
+        {
+          "before": "Cursuri de vară de limba engleza Head for Exams Cursuri pentru copii de 13 - 18 ani. Pregătire pentru examenele de limba engleză.",
+          "after": "Head for Exams este un curs de vară pentru copii și adolescenți de 13–18 ani care se pregătesc pentru examenele de limba engleză.",
+          "kind": "inline-boundary"
+        },
+        {
+          "before": "Cursuri de vară Summer School PERFECT FIT Engleză pentru copii de 6 - 11 ani În sfârșit, după o",
+          "after": "Summer School PERFECT FIT este un program de vară de engleză pentru copii de 6–11 ani.",
+          "kind": "inline-boundary"
+        }
+      ],
+      "unmatchedDispositions": [
+        {
+          "target": "card copy",
+          "before": "Storytime este mijlocul magic de transport cu ajutorul caruia putem sa ne deplasam in timp si spatiu si sa traim aventuri de neuitat. Limba engleza va fi doar mijlocul de comunicare pentru dezlegarea misterelor, iar noi vom invata prin joc la fiecare ora o alta poveste. (“The Princess and the Frog”; “Archie’s pet”; “What’s the matter, Tiger?”; “I’m very hungry!”; “Gerry the Giant”; “Puss in boots” etc).",
+          "after": "Storytime este un mijloc magic de a călători în timp și spațiu. La fiecare oră descoperim o altă poveste și folosim engleza pentru a dezlega mistere prin joc.",
+          "reason": "Diacritice și fraze complete pentru card.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "card copy",
+          "before": "Cursuri de vara de limba engleza Puppet Theatre In timp ce se joaca cu marioneta copilul devine un alt personaj si chiar un copil timid se poate exprima fara inhibitii cand vorbeste marioneta, nu el insusi. In plus, in lumea papusilor totul devine posibil,",
+          "after": "La cursul de vară de limba engleză Puppet Theatre, copilul intră în rolul unui personaj. Chiar și un copil timid se poate exprima fără inhibiții atunci când vorbește marioneta.",
+          "reason": "Diacritice și închiderea descrierii care se întrerupe la virgulă.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "card copy",
+          "before": "Cursuri de vară de limba engleza Head for Exams Cursuri pentru copii de 13 - 18 ani. Pregătire pentru examenele de limba engleză.",
+          "after": "Head for Exams este un curs de vară pentru copii și adolescenți de 13–18 ani care se pregătesc pentru examenele de limba engleză.",
+          "reason": "Diacritice și eliminarea titlului duplicat.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "card copy",
+          "before": "Cursuri de vară Summer School PERFECT FIT Engleză pentru copii de 6 - 11 ani În sfârșit, după o",
+          "after": "Summer School PERFECT FIT este un program de vară de engleză pentru copii de 6–11 ani.",
+          "reason": "Repară fragmentul incomplet.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "title",
+          "before": "Apprendre en s\\'amusant - Pro Erudio - School of English",
+          "after": "Apprendre en s’amusant – Pro Erudio",
+          "reason": "Elimină bara inversă și păstrează apostroful francez.",
+          "certainty": "confirmed",
+          "resolution": "Titlul și descrierea au fost rescrise complet în catalogul SEO editorial."
+        }
+      ],
+      "confirmationNeeded": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/",
+      "file": "src/pages/arts-and-crafts/index.tsx",
+      "changes": [
+        {
+          "line": 224,
+          "reason": "Eliminat paragraf gol"
+        },
+        {
+          "line": 114,
+          "reason": "Rezumat distinct; primul paragraf integral păstrat"
+        }
+      ],
+      "metadata": {
+        "title": "Arts and Crafts – curs de vară creativ",
+        "description": "Copiii pasionați de lucrul manual încearcă materiale și tehnici noi și își dezvoltă creativitatea prin proiecte practice."
+      },
+      "rootExactEdits": [
+        {
+          "target": "card copy",
+          "before": "Motivarea pentru invatarea limbii germane va fi deplina fiindca copiii vor avea ocazia sa faca ce le place: sa se joace, sa deseneze, sa confectioneze obiecte, sa puna intrebari, sa cante, sa faca miscare, sa vizioneze episoade de film animat (“Muzzy”), sa invete cantece si sa se prefaca pentru a intra in rolul personajului preferat.",
+          "after": "Copiii învață germana în timp ce fac ceea ce le place: se joacă, desenează, confecționează obiecte, pun întrebări, cântă, fac mișcare, urmăresc episoade din „Muzzy” și intră în rolul personajelor preferate.",
+          "reason": "Restituie diacriticele și înlătură formularea nefirească.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Vom citi, vom privi, vom canta, vom interpreta roluri, vom participa la intreceri distractive si vom invata o gramada de lucruri noi in limba engleza. Sunteti gata sa inceapa distractia? La sfarsitul cursului copiii:Vor descoperi placerea de a citi si de a asculta povesti in limba engleza",
+          "after": "Vom citi, vom privi, vom cânta, vom interpreta roluri, vom participa la întreceri și vom învăța lucruri noi în limba engleză. Sunteți gata să înceapă distracția?",
+          "reason": "Diacritice și eliminarea finalului trunchiat.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "În cadrul cursului de vară de limba germană, vă propunem un curs de învățare prin povești. Mai întâi copiilor li se prezintă vocabularul necesar înțelegerii poveștii, învață un cântec sau participă la un joc pentru consolidarea vocabularului, după care ascultă povestea, o citesc,",
+          "after": "La cursul de vară de limba germană, copiii descoperă vocabularul prin povești, cântece și jocuri. Apoi ascultă și citesc povestea.",
+          "reason": "Închide fraza întreruptă la virgulă.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Daca e sa fie petrecere, atunci sa fie in limba engleza ca sa si castigam cate ceva, de exemplu fluenta in exprimare, coerenta in organizarea discursului, rapiditate in procesarea intrebarii si pregatirea raspunsului, spontaneitate si creativitate in argumentatie etc.",
+          "after": "Dacă e să fie petrecere, atunci să fie în limba engleză! Exersăm fluența în exprimare, coerența discursului, pregătirea răspunsurilor, spontaneitatea și creativitatea în argumentare.",
+          "reason": "Diacritice și exprimare cursivă a activităților descrise.",
+          "certainty": "confirmed",
+          "occurrences": 2
+        },
+        {
+          "target": "card copy",
+          "before": "Vom descoperi tematici si motive comune, proiectarea societatii in film si, desigur, implicarea noastra ca indivizi in povestile de pe marile ecrane. Vom discuta despre influenta filmului in vietile noastre si puterea realitatii in lumea filmului.",
+          "after": "Vom descoperi teme și motive comune, felul în care societatea se reflectă în film și rolul nostru în poveștile de pe marile ecrane. Vom discuta despre influența filmului în viețile noastre și despre puterea realității în lumea filmului.",
+          "reason": "Diacritice și coordonare.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "inscrie-te la cursurile de vara Be DRAMAtic si invata sa transpui textul in replici, apoi etaleaza-ti talentele actoricesti. Te vom initia in tainele dulcelui grai englezesc, iti vei exersa intonatia si dezvolta prezenta scenica.",
+          "after": "Înscrie-te la cursurile de vară Be DRAMAtic și învață să transpui textul în replici. Îți vei exersa intonația și îți vei dezvolta prezența scenică.",
+          "reason": "Diacritice, majusculă și coordonarea verbelor.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Cu totii stim ca atunci cand ne place un cantec il ascultam pana il invatam pe dinafara, atunci de ce sa nu exploatam aceasta placere si acest obicei intr-o metoda de invatare a limbii engleze.",
+          "after": "Cu toții știm că, atunci când ne place un cântec, îl ascultăm până îl învățăm pe dinafară. De ce să nu folosim această plăcere pentru a învăța engleza?",
+          "reason": "Diacritice și delimitarea propoziției interogative.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Disponibil la sediu și online! Doriți să vă înscrieți copilul la un curs de engleză în anul școlar următor? Copilul",
+          "after": "Doriți să vă înscrieți copilul la un curs de engleză în anul școlar următor? Programul este disponibil la sediu și online.",
+          "reason": "Elimină ultimul cuvânt rămas fără continuare.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "☀️ VARA ACEASTA CĂLĂTORIM ÎN JURUL LUMII… ÎN PAȘI DE DANS! 🌍💃🕺 Cursuri de vară pentru copii În perioada 22 iunie",
+          "after": "Cursuri de vară pentru copii: călătorim în jurul lumii în pași de dans!",
+          "reason": "Elimină intervalul trunchiat, fără a înlocui datele comerciale.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "HAPPY CONFIDENT ME Curs de vară de dezvoltare personală prin limba",
+          "after": "Happy Confident Me este un curs de vară de dezvoltare personală în limba engleză.",
+          "reason": "Închide propoziția întreruptă.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "unui produs fizic de care să ne mândrim",
+          "after": "unui obiect cu care să ne mândrim",
+          "reason": "Regimul verbului și exprimare naturală.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "de la pictură și desen, la colaje",
+          "after": "de la pictură și desen la colaje",
+          "reason": "Elimină virgula care separă elementele construcției.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "Arts and crafts",
+          "after": "Arts and Crafts",
+          "reason": "Uniformizarea numelui cursului.",
+          "certainty": "confirmed",
+          "occurrences": 3
+        },
+        {
+          "target": "body",
+          "before": "90 minute",
+          "after": "90 de minute",
+          "reason": "Construcție numerală.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        }
+      ],
+      "rootStructuralActions": [
+        {
+          "before": "Cursuri de vara de limba engleza Puppet Theatre In timp ce se joaca cu marioneta copilul devine un alt personaj si chiar un copil timid se poate exprima fara inhibitii cand vorbeste marioneta, nu el insusi. In plus, in lumea papusilor totul devine posibil,",
+          "after": "La cursul de vară de limba engleză Puppet Theatre, copilul intră în rolul unui personaj. Chiar și un copil timid se poate exprima fără inhibiții atunci când vorbește marioneta.",
+          "kind": "inline-boundary"
+        },
+        {
+          "before": "Storytime este mijlocul magic de transport cu ajutorul caruia putem sa ne deplasam in timp si spatiu si sa traim aventuri de neuitat. Limba engleza va fi doar mijlocul de comunicare pentru dezlegarea misterelor, iar noi vom invata prin joc la fiecare ora o alta poveste. (“The Princess and the Frog”; “Archie’s pet”; “What’s the matter, Tiger?”; “I’m very hungry!”; “Gerry the Giant”; “Puss in boots” etc).",
+          "after": "Storytime este un mijloc magic de a călători în timp și spațiu. La fiecare oră descoperim o altă poveste și folosim engleza pentru a dezlega mistere prin joc.",
+          "kind": "inline-boundary"
+        },
+        {
+          "before": "Cursuri de vară de limba engleza Head for Exams Cursuri pentru copii de 13 - 18 ani. Pregătire pentru examenele de limba engleză.",
+          "after": "Head for Exams este un curs de vară pentru copii și adolescenți de 13–18 ani care se pregătesc pentru examenele de limba engleză.",
+          "kind": "inline-boundary"
+        },
+        {
+          "before": "Cursuri de vară Summer School PERFECT FIT Engleză pentru copii de 6 - 11 ani În sfârșit, după o",
+          "after": "Summer School PERFECT FIT este un program de vară de engleză pentru copii de 6–11 ani.",
+          "kind": "inline-boundary"
+        }
+      ],
+      "unmatchedDispositions": [
+        {
+          "target": "card copy",
+          "before": "Storytime este mijlocul magic de transport cu ajutorul caruia putem sa ne deplasam in timp si spatiu si sa traim aventuri de neuitat. Limba engleza va fi doar mijlocul de comunicare pentru dezlegarea misterelor, iar noi vom invata prin joc la fiecare ora o alta poveste. (“The Princess and the Frog”; “Archie’s pet”; “What’s the matter, Tiger?”; “I’m very hungry!”; “Gerry the Giant”; “Puss in boots” etc).",
+          "after": "Storytime este un mijloc magic de a călători în timp și spațiu. La fiecare oră descoperim o altă poveste și folosim engleza pentru a dezlega mistere prin joc.",
+          "reason": "Diacritice și fraze complete pentru card.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "card copy",
+          "before": "Cursuri de vara de limba engleza Puppet Theatre In timp ce se joaca cu marioneta copilul devine un alt personaj si chiar un copil timid se poate exprima fara inhibitii cand vorbeste marioneta, nu el insusi. In plus, in lumea papusilor totul devine posibil,",
+          "after": "La cursul de vară de limba engleză Puppet Theatre, copilul intră în rolul unui personaj. Chiar și un copil timid se poate exprima fără inhibiții atunci când vorbește marioneta.",
+          "reason": "Diacritice și închiderea descrierii care se întrerupe la virgulă.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "card copy",
+          "before": "Cursuri de vară de limba engleza Head for Exams Cursuri pentru copii de 13 - 18 ani. Pregătire pentru examenele de limba engleză.",
+          "after": "Head for Exams este un curs de vară pentru copii și adolescenți de 13–18 ani care se pregătesc pentru examenele de limba engleză.",
+          "reason": "Diacritice și eliminarea titlului duplicat.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "card copy",
+          "before": "Cursuri de vară Summer School PERFECT FIT Engleză pentru copii de 6 - 11 ani În sfârșit, după o",
+          "after": "Summer School PERFECT FIT este un program de vară de engleză pentru copii de 6–11 ani.",
+          "reason": "Repară fragmentul incomplet.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        }
+      ],
+      "confirmationNeeded": []
+    },
+    {
+      "path": "/evenimente/halloween-party/",
+      "file": "src/pages/halloween-party/index.tsx",
+      "changes": [],
+      "metadata": {
+        "title": "Halloween Party la Pro Erudio",
+        "description": "Află ce presupune petrecerea de Halloween a școlii, cu jocuri, muzică, costume și provocări pentru copii."
+      },
+      "rootExactEdits": [],
+      "rootStructuralActions": [],
+      "unmatchedDispositions": [],
+      "confirmationNeeded": []
+    },
+    {
+      "path": "/evenimente/playday-pro-erudio/",
+      "file": "src/pages/playday-pro-erudio/index.tsx",
+      "changes": [],
+      "metadata": {
+        "title": "Playday la Pro Erudio – program și participare",
+        "description": "Află cum sunt organizate activitățile Playday, în care copiii se joacă, învață și petrec timp împreună în vacanță."
+      },
+      "rootExactEdits": [
+        {
+          "target": "body",
+          "before": "fară influența adultului",
+          "after": "fără influența adultului",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "timpul nu va permite",
+          "after": "timpul nu vă permite",
+          "reason": "Pronume de politețe.",
+          "certainty": "confirmed",
+          "occurrences": 2
+        },
+        {
+          "target": "body",
+          "before": "o zonă „linistita”",
+          "after": "o zonă „liniștită”",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "citeste mai multe",
+          "after": "citește mai multe",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "jocuri de carti",
+          "after": "jocuri de cărți",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "boardgames",
+          "after": "board games",
+          "reason": "Ortografie engleză.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        }
+      ],
+      "rootStructuralActions": [
+        {
+          "kind": "empty-heading"
+        },
+        {
+          "before": "Playday @ Pro Erudio ,",
+          "after": "Playday @ Pro Erudio,",
+          "kind": "inline-boundary"
+        }
+      ],
+      "unmatchedDispositions": [
+        {
+          "target": "body",
+          "before": "Playday @ Pro Erudio ,",
+          "after": "Playday @ Pro Erudio,",
+          "reason": "Spațiu înainte de virgulă.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        }
+      ],
+      "confirmationNeeded": []
+    },
+    {
+      "path": "/expresii-din-limbi-straine-folosite-in-viata-de-zi-cu-zi/",
+      "file": "src/pages/expresii-din-limbi-straine-folosite-in-viata-de-zi-cu-zi/index.tsx",
+      "changes": [
+        {
+          "line": 117,
+          "reason": "Rezumat distinct; primul paragraf integral păstrat"
+        }
+      ],
+      "metadata": {
+        "title": "Expresii din limbi străine folosite în viața de zi cu zi",
+        "description": "Află sensul unor expresii împrumutate din limbi străine și descoperă în ce contexte le poți folosi."
+      },
+      "rootExactEdits": [
+        {
+          "target": "card copy",
+          "before": "O tabăra este un mod ideal de a experimenta activități noi (inclusiv exersarea limbii engleze cu trainer nativ),de a se distra și a-și face prieteni noi.",
+          "after": "O tabără îi ajută pe copii să încerce activități noi, să exerseze engleza cu un profesor nativ, să se distreze și să își facă prieteni.",
+          "reason": "Diacritice, spații și construcție completă.",
+          "certainty": "confirmed",
+          "occurrences": 2
+        },
+        {
+          "target": "body",
+          "before": "Literar ʺje ne sais quoiʺ se traduce prin un ʺnu știu ceʺ.",
+          "after": "Literal, „je ne sais quoi” se traduce prin „nu știu ce”.",
+          "reason": "Sens, ghilimele și exprimare.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "este adesea folosit in argumentație",
+          "after": "este adesea folosită în argumentație",
+          "reason": "Acord cu expresia și diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "Faimoasă expresie latină face",
+          "after": "Faimoasa expresie latină face",
+          "reason": "Articol hotărât.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "Literar aceasta înseamnă",
+          "after": "Literal, aceasta înseamnă",
+          "reason": "Sens și punctuație.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "se face diferențiat",
+          "after": "se distinge",
+          "reason": "Exprimare corectă.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "bucuriile momentul",
+          "after": "bucuriile momentului",
+          "reason": "Genitiv.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "Se traduce literar",
+          "after": "Se traduce literal",
+          "reason": "Sens.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "nu îl cunoastem",
+          "after": "nu îl cunoaștem",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 2
+        },
+        {
+          "target": "body",
+          "before": "bucurii si fără",
+          "after": "bucurii și fără",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "sensul literar",
+          "after": "sensul literal",
+          "reason": "Sens exact, nu sens literar.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "Sensul literar",
+          "after": "Sensul literal",
+          "reason": "Sens exact.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "o viața ideală",
+          "after": "o viață ideală",
+          "reason": "Formă nearticulată.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "unei discutii",
+          "after": "unei discuții",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "pret-a-porter",
+          "after": "prêt-à-porter",
+          "reason": "Ortografie franceză.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "A la carte",
+          "after": "À la carte",
+          "reason": "Ortografie franceză.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        }
+      ],
+      "rootStructuralActions": [],
+      "unmatchedDispositions": [],
+      "confirmationNeeded": []
+    },
+    {
+      "path": "/cursuri-de-weekend-in-limba-engleza/curs-in-limba-engleza-speak-up/",
+      "file": "src/pages/curs-in-limba-engleza-speak-up/index.tsx",
+      "changes": [
+        {
+          "line": 201,
+          "reason": "Eliminat paragraf gol"
+        },
+        {
+          "line": 161,
+          "reason": "Eliminat paragraf gol"
+        },
+        {
+          "line": 81,
+          "reason": "Rezumat distinct; primul paragraf integral păstrat"
+        }
+      ],
+      "metadata": {
+        "title": "Speak Up! – vorbire în public în engleză",
+        "description": "Află cum cursanții învață să își organizeze ideile și să se exprime liber și convingător în fața unui public."
+      },
+      "rootExactEdits": [
+        {
+          "target": "card copy",
+          "before": "Poeziile și cântecelele englezești clasice pentru copii (celebrele nursery rhymes și chants), îi vor ajută pe copiii dumneavoastă să învețe primele cuvinte și noțiuni în limba engleză într-un mod plăcut. Elementul nou constă în dramatizarea textelor, fiecare poezie fiind transpusă de grupul de copii în scurte scenete jucate chiar de ei.",
+          "after": "Poeziile și cântecelele englezești clasice îi vor ajuta pe copiii dumneavoastră să învețe primele cuvinte în limba engleză. Copiii dramatizează textele și le transformă în scurte scenete.",
+          "reason": "Acord, eliminarea virgulei dintre subiect și predicat, diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "cu gestică și mimica potrivită contextului",
+          "after": "cu gestică și mimică potrivite contextului",
+          "reason": "Acord la plural.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "în față unui public",
+          "after": "în fața unui public",
+          "reason": "Formă articulată.",
+          "certainty": "confirmed",
+          "occurrences": 2
+        },
+        {
+          "target": "body",
+          "before": "a te exprimă liber",
+          "after": "a te exprima liber",
+          "reason": "Infinitiv.",
+          "certainty": "confirmed",
+          "occurrences": 2
+        },
+        {
+          "target": "body",
+          "before": "o sarcina de lucru",
+          "after": "o sarcină de lucru",
+          "reason": "Formă nearticulată.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "în artă retoricii",
+          "after": "în arta retoricii",
+          "reason": "Formă articulată.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "să va admirați",
+          "after": "să vă admirați",
+          "reason": "Pronume.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "o tema dată",
+          "after": "o temă dată",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        }
+      ],
+      "rootStructuralActions": [
+        {
+          "before": "Evaluarea va constă într-o proba filmată",
+          "after": "Evaluarea va consta într-o probă filmată",
+          "kind": "inline-boundary"
+        }
+      ],
+      "unmatchedDispositions": [
+        {
+          "target": "body",
+          "before": "Evaluarea va constă într-o proba filmată",
+          "after": "Evaluarea va consta într-o probă filmată",
+          "reason": "Infinitiv și diacritice.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        }
+      ],
+      "confirmationNeeded": []
+    },
+    {
+      "path": "/storytime-5-6-ani-galerie-foto/",
+      "file": "src/pages/storytime-5-6-ani-galerie-foto/index.tsx",
+      "changes": [
+        {
+          "line": 161,
+          "reason": "Eliminat paragraf gol"
+        },
+        {
+          "line": 157,
+          "reason": "Eliminat paragraf gol"
+        }
+      ],
+      "metadata": {
+        "title": "Storytime 5–6 ani – galerie foto",
+        "description": "Imagini de la cursul Storytime, unde copiii de 5–6 ani au ascultat povești și au învățat engleza prin joc."
+      },
+      "rootExactEdits": [
+        {
+          "target": "card copy",
+          "before": "În atmosfera mai mohorâtă de inceput de toamna, o petrecere tematică de Halloween este alegerea perfectă pentru o dupa-amiaza de sambata. Sarbatoarea de Halloween",
+          "after": "O după-amiază de toamnă cu petrecere tematică de Halloween. Descoperă atmosfera și fotografiile din 2016.",
+          "reason": "Diacritice și final de propoziție.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Playday – Prima sesiune Prima sesiune Playday a fost o petrecere în toată regula, după spusele copiilor participanți. Chiar dacă",
+          "after": "Prima sesiune Playday a fost o petrecere în toată regula, după spusele copiilor participanți.",
+          "reason": "Elimină titlul repetat și propoziția trunchiată.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "Galerie foto completa",
+          "after": "Galerie foto completă",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "dans si voie-bună",
+          "after": "dans și voie bună",
+          "reason": "Conjuncție și ortografie.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "jucandu-ne",
+          "after": "jucându-ne",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "de mancare",
+          "after": "de mâncare",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        }
+      ],
+      "rootStructuralActions": [
+        {
+          "before": "Storytime – seria 13-24 iulie (8 - 10 ani) Poveștile sunt o mare parte din viața noastră, fie că e vorba de",
+          "after": "Galerie foto de la Storytime, seria 13–24 iulie, pentru copii de 8–10 ani.",
+          "kind": "inline-boundary"
+        },
+        {
+          "before": "Curs de vară de limba engleză Storytime (6-8) ani Am citit, ascultat și vizionat povești în limba engleză, am interpretat",
+          "after": "La Storytime, copiii de 6–8 ani au citit, ascultat și vizionat povești în engleză.",
+          "kind": "inline-boundary"
+        }
+      ],
+      "unmatchedDispositions": [
+        {
+          "target": "card copy",
+          "before": "Curs de vară de limba engleză Storytime (6-8) ani Am citit, ascultat și vizionat povești în limba engleză, am interpretat",
+          "after": "La Storytime, copiii de 6–8 ani au citit, ascultat și vizionat povești în engleză.",
+          "reason": "Repară fraza trunchiată și păstrează vârsta arhivată.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "card copy",
+          "before": "Storytime – seria 13-24 iulie (8 - 10 ani) Poveștile sunt o mare parte din viața noastră, fie că e vorba de",
+          "after": "Galerie foto de la Storytime, seria 13–24 iulie, pentru copii de 8–10 ani.",
+          "reason": "Repară fraza trunchiată și păstrează oferta istorică.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        }
+      ],
+      "confirmationNeeded": []
+    },
+    {
+      "path": "/halloween-party-2015/",
+      "file": "src/pages/halloween-party-2015/index.tsx",
+      "changes": [
+        {
+          "line": 140,
+          "reason": "Eliminat paragraf gol"
+        },
+        {
+          "line": 136,
+          "reason": "Eliminat paragraf gol"
+        },
+        {
+          "before": "{\"– Galerie foto completă\"}",
+          "after": "{\" – Galerie foto completă\"}",
+          "reason": "Corectură editorială verificată în sursă"
+        }
+      ],
+      "metadata": {
+        "title": "Halloween Party 2015 – galerie foto",
+        "description": "Privește imagini de la petrecerea de Halloween din 2015: costume, dovleci, fantome și jocuri pentru copii."
+      },
+      "rootExactEdits": [
+        {
+          "target": "card copy",
+          "before": "În atmosfera mai mohorâtă de inceput de toamna, o petrecere tematică de Halloween este alegerea perfectă pentru o dupa-amiaza de sambata. Sarbatoarea de Halloween",
+          "after": "O după-amiază de toamnă cu petrecere tematică de Halloween. Descoperă atmosfera și fotografiile din 2016.",
+          "reason": "Diacritice și final de propoziție.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "PETRECERI HALLOWEEN 2017 Anul acesta pentru petrecerea de Halloween am avut mai multe serii, în urma cererilor numeroase de participare. Mulțumim",
+          "after": "În 2017, cererile numeroase de participare ne-au încurajat să organizăm mai multe serii ale petrecerii de Halloween.",
+          "reason": "Context istoric și eliminarea ultimului cuvânt izolat.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Atelierele lui Moș Crăciun (9 și 10 decembrie 2017) Distracția din Atelierul lui Moș Crăciun, alături de Rudolph și spiridușul Ioana,",
+          "after": "Fotografii din Atelierele lui Moș Crăciun din 9 și 10 decembrie 2017, alături de Rudolph și de spiridușul Ioana.",
+          "reason": "Închide descrierea întreruptă.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Distracție la căldurică Deși iarnă cu zăpadă se lasă așteptată, “Distracția la căldurică” nu a avut nimic de pierdut. Ne-am",
+          "after": "Deși iarna cu zăpadă s-a lăsat așteptată, participanții s-au bucurat de „Distracție la căldurică”.",
+          "reason": "Acord și închiderea fragmentului.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "Petrecerea poată să înceapă",
+          "after": "Petrecerea poate să înceapă",
+          "reason": "Indicativ prezent.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "după o săptămâna întreagă",
+          "after": "după o săptămână întreagă",
+          "reason": "Formă nearticulată.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "după aventură cu dovlecii",
+          "after": "după aventura cu dovlecii",
+          "reason": "Formă articulată.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "de la o ureche la altă",
+          "after": "de la o ureche la alta",
+          "reason": "Pronume.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "vor continuă acasă",
+          "after": "vor continua acasă",
+          "reason": "Infinitiv după auxiliar.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        }
+      ],
+      "rootStructuralActions": [],
+      "unmatchedDispositions": [
+        {
+          "target": "body",
+          "before": "Halloween Party 2015– Galerie foto completă",
+          "after": "Halloween Party 2015 – Galerie foto completă",
+          "reason": "Spațiere.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        }
+      ],
+      "confirmationNeeded": []
+    },
+    {
+      "path": "/halloween-party-2016/",
+      "file": "src/pages/halloween-party-2016/index.tsx",
+      "changes": [
+        {
+          "line": 255,
+          "reason": "Eliminat paragraf gol"
+        },
+        {
+          "line": 251,
+          "reason": "Eliminat paragraf gol"
+        },
+        {
+          "line": 173,
+          "reason": "Eliminat paragraf gol"
+        },
+        {
+          "line": 169,
+          "reason": "Eliminat paragraf gol"
+        }
+      ],
+      "metadata": {
+        "title": "Halloween Party 2016 – galerie foto",
+        "description": "Revino în atmosfera petrecerii tematice de Halloween din 2016 prin fotografii și impresii de la eveniment."
+      },
+      "rootExactEdits": [
+        {
+          "target": "body",
+          "before": "atât în cultură occidentală, cât și la Pro Erudio fiind un centru de învățare a limbii engleze nu poate decât să cinstească cum se cuvine tradițiile spațiului în care se vorbește engleză că limba maternă.",
+          "after": "atât în cultura occidentală, cât și la Pro Erudio. Ca centru de limba engleză, sărbătorim și noi tradițiile din țările în care engleza este limbă maternă.",
+          "reason": "Reface propoziția fără a schimba informația despre eveniment.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Playday – Prima sesiune Prima sesiune Playday a fost o petrecere în toată regula, după spusele copiilor participanți. Chiar dacă",
+          "after": "Prima sesiune Playday a fost o petrecere în toată regula, după spusele copiilor participanți.",
+          "reason": "Elimină titlul repetat și propoziția trunchiată.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "și și-a descris costumul în cel mai neașteptat fel și au defilat",
+          "after": "și și-a descris costumul în cel mai neașteptat fel, apoi a defilat",
+          "reason": "Acord cu fiecare personaj.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "“masăa și dansul”",
+          "after": "„masa și dansul”",
+          "reason": "Literă dublată și ghilimele.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "dansat că niște",
+          "after": "dansat ca niște",
+          "reason": "Comparație.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "de dată aceasta",
+          "after": "de data aceasta",
+          "reason": "Formă articulată.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "Haloween Party",
+          "after": "Halloween Party",
+          "reason": "Ortografie engleză.",
+          "certainty": "confirmed",
+          "occurrences": 2
+        },
+        {
+          "target": "body",
+          "before": "ne dăenergie",
+          "after": "ne dă energie",
+          "reason": "Spațiu între cuvinte.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        }
+      ],
+      "rootStructuralActions": [
+        {
+          "before": "Storytime – seria 13-24 iulie (8 - 10 ani) Poveștile sunt o mare parte din viața noastră, fie că e vorba de",
+          "after": "Galerie foto de la Storytime, seria 13–24 iulie, pentru copii de 8–10 ani.",
+          "kind": "inline-boundary"
+        },
+        {
+          "before": "Curs de vară de limba engleză Storytime (6-8) ani Am citit, ascultat și vizionat povești în limba engleză, am interpretat",
+          "after": "La Storytime, copiii de 6–8 ani au citit, ascultat și vizionat povești în engleză.",
+          "kind": "inline-boundary"
+        },
+        {
+          "before": "Curs de vară de limba engleză – Storytime (5 - 6 ani) Am fost un grup plin de energie și",
+          "after": "La Storytime, copiii de 5–6 ani au învățat engleza prin joc. Descoperă fotografiile de la curs.",
+          "kind": "inline-boundary"
+        }
+      ],
+      "unmatchedDispositions": [
+        {
+          "target": "card copy",
+          "before": "Curs de vară de limba engleză Storytime (6-8) ani Am citit, ascultat și vizionat povești în limba engleză, am interpretat",
+          "after": "La Storytime, copiii de 6–8 ani au citit, ascultat și vizionat povești în engleză.",
+          "reason": "Repară fraza trunchiată și păstrează vârsta arhivată.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "card copy",
+          "before": "Storytime – seria 13-24 iulie (8 - 10 ani) Poveștile sunt o mare parte din viața noastră, fie că e vorba de",
+          "after": "Galerie foto de la Storytime, seria 13–24 iulie, pentru copii de 8–10 ani.",
+          "reason": "Repară fraza trunchiată și păstrează oferta istorică.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "card copy",
+          "before": "Curs de vară de limba engleză – Storytime (5 - 6 ani) Am fost un grup plin de energie și",
+          "after": "La Storytime, copiii de 5–6 ani au învățat engleza prin joc. Descoperă fotografiile de la curs.",
+          "reason": "Fragment trunchiat.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        }
+      ],
+      "confirmationNeeded": []
+    },
+    {
+      "path": "/structura-anului-scolar/",
+      "file": "src/pages/structura-anului-scolar/index.tsx",
+      "changes": [],
+      "metadata": {
+        "title": "Structura anului școlar 2025–2026",
+        "description": "Arhiva calendarului Pro Erudio pentru 2025–2026, cu module, vacanțe, zile libere și activități ale școlii."
+      },
+      "rootExactEdits": [
+        {
+          "target": "body",
+          "before": "deci vor desfășura ore obișnuite de curs",
+          "after": "deci se vor desfășura ore obișnuite de curs",
+          "reason": "Construcție impersonală.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "Săptămână dinaintea sărbătorilor",
+          "after": "Săptămâna dinaintea sărbătorilor",
+          "reason": "Formă articulată.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "Perioade teste de progress",
+          "after": "Perioade de testare a progresului",
+          "reason": "Nume de secțiune și ortografie.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "asa cum a fost publicată",
+          "after": "așa cum a fost publicată",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "pe whatsapp sau prin sms",
+          "after": "pe WhatsApp sau prin SMS",
+          "reason": "Marcă și siglă.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "cu minim 24 de ore",
+          "after": "cu minimum 24 de ore",
+          "reason": "Adverb.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "posibilitata",
+          "after": "posibilitatea",
+          "reason": "Literă omisă.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        }
+      ],
+      "rootStructuralActions": [
+        {
+          "before": "esteBring a FriendWeek,adică",
+          "after": "este Bring a Friend Week, adică",
+          "kind": "inline-boundary"
+        }
+      ],
+      "unmatchedDispositions": [
+        {
+          "target": "body",
+          "before": "esteBring a FriendWeek,adică",
+          "after": "este Bring a Friend Week, adică",
+          "reason": "Spații la marginile formatării inline.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        }
+      ],
+      "confirmationNeeded": []
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/proiectul-arta/cutiuta-magica/",
+      "file": "src/pages/cutiuta-magica/index.tsx",
+      "changes": [],
+      "metadata": {
+        "title": "Cutiuța magică – lucru manual pentru copii",
+        "description": "Un curs în care copiii își folosesc imaginația și creează obiecte din hârtie, lipici, sfoară și alte materiale."
+      },
+      "rootExactEdits": [
+        {
+          "target": "body",
+          "before": "La fiecare ședința",
+          "after": "La fiecare ședință",
+          "reason": "Formă nearticulată.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "impaturire",
+          "after": "împăturire",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "feed-back",
+          "after": "feedback",
+          "reason": "Ortografie.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "60 minute",
+          "after": "60 de minute",
+          "reason": "Construcție numerală.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "90 minute",
+          "after": "90 de minute",
+          "reason": "Construcție numerală.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        }
+      ],
+      "rootStructuralActions": [],
+      "unmatchedDispositions": [],
+      "confirmationNeeded": []
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/creioane-si-culori/",
+      "file": "src/pages/creioane-si-culori/index.tsx",
+      "changes": [
+        {
+          "line": 87,
+          "reason": "Rezumat distinct; primul paragraf integral păstrat"
+        },
+        {
+          "before": "tehnicafără gumă",
+          "after": "tehnica fără gumă",
+          "reason": "Corectură editorială verificată în sursă"
+        },
+        {
+          "before": "dinlumea artei",
+          "after": "din lumea artei",
+          "reason": "Corectură editorială verificată în sursă"
+        },
+        {
+          "before": "–Vom",
+          "after": "– Vom",
+          "reason": "Corectură editorială verificată în sursă"
+        },
+        {
+          "before": "cutehnica griduluiși",
+          "after": "cu tehnica gridului și",
+          "reason": "Corectură editorială verificată în sursă"
+        },
+        {
+          "before": "despreculorile",
+          "after": "despre culorile",
+          "reason": "Corectură editorială verificată în sursă"
+        },
+        {
+          "before": "nonculorile,culorile",
+          "after": "nonculorile, culorile",
+          "reason": "Corectură editorială verificată în sursă"
+        }
+      ],
+      "metadata": {
+        "title": "Creioane și culori – curs de desen pentru copii",
+        "description": "Descoperă cursul de desen și pictură în care copiii învață tehnici de lucru și își exprimă ideile și emoțiile prin imagini."
+      },
+      "rootExactEdits": [
+        {
+          "target": "card copy",
+          "before": "Cursuri de limba spaniolă pentru copii cu profesori nativi spanioli. Spaniola nu este numai limba telenovelelor, dar și a exprimarii pasiunii, limba iubirii",
+          "after": "Cursuri de limba spaniolă pentru copii, cu profesori nativi spanioli.",
+          "reason": "Repară descrierea care se întrerupe după virgulă.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Cursuri de șah pentru copii. Practicand jocul de sah, copilul dezvolta notiuni de strategie, planificare, competitie, anticipare, amenintare, autocontrol.",
+          "after": "Practicând șahul, copiii își dezvoltă gândirea strategică, planificarea, anticiparea și autocontrolul.",
+          "reason": "Diacritice și concordanță lexicală.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Teatru pentru copii - Cursuri in care dezvoltam expresivitatea copiilor prin exercitii de respiratie, mimica, controlarea expresiilor de mirare, fericire",
+          "after": "Cursuri de teatru pentru copii, cu exerciții de respirație, mimică și exprimare a emoțiilor.",
+          "reason": "Completează descrierea și restituie diacriticele.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Proiectul ARTA COLABORARE De această dată, nu arta în sine este cea care dezvoltă abilitățile",
+          "after": "Descoperă Proiectul ARTA – Colaborare.",
+          "reason": "Altfel descrierea se oprește în mijlocul propoziției.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Planeta animalelor (pentru copii de 5-7 și 8 - 10 ani) Prezentare generală Lumea animalelor",
+          "after": "Planeta animalelor este un curs pentru copii de 5–7 și 8–10 ani despre lumea animalelor.",
+          "reason": "Elimină titlul de secțiune rămas în excerpt.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "planuri etc și a vocabularului",
+          "after": "planuri etc. și a vocabularului",
+          "reason": "Abreviere.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "utilizare ale culorilor",
+          "after": "utilizare a culorilor",
+          "reason": "Acord cu utilizare.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "exprimarii artistice",
+          "after": "exprimării artistice",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 2
+        },
+        {
+          "target": "body",
+          "before": "Vom lasă pătrățelele",
+          "after": "Vom lăsa pătrățelele",
+          "reason": "Infinitiv după auxiliar.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "multi-dimensională",
+          "after": "multidimensională",
+          "reason": "Ortografie.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "non-culorile",
+          "after": "nonculorile",
+          "reason": "Ortografie.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        }
+      ],
+      "rootStructuralActions": [
+        {
+          "before": "imaginația.Vom",
+          "after": "imaginația. Vom",
+          "kind": "inline-boundary"
+        },
+        {
+          "before": "detalii,desenele",
+          "after": "detalii, desenele",
+          "kind": "inline-boundary"
+        },
+        {
+          "before": "abordat.Tot",
+          "after": "abordat. Tot",
+          "kind": "inline-boundary"
+        }
+      ],
+      "unmatchedDispositions": [
+        {
+          "target": "body",
+          "before": "detalii,desenele",
+          "after": "detalii, desenele",
+          "reason": "Spațiu după virgulă.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "body",
+          "before": "imaginația.Vom",
+          "after": "imaginația. Vom",
+          "reason": "Spațiu după punct.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "body",
+          "before": "abordat.Tot",
+          "after": "abordat. Tot",
+          "reason": "Spațiu după punct.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        }
+      ],
+      "confirmationNeeded": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/british-games-cursuri-intensive-de-vara/",
+      "file": "src/pages/british-games-cursuri-intensive-de-vara/index.tsx",
+      "changes": [],
+      "metadata": {
+        "title": "British Games – jocuri britanice în engleză",
+        "description": "Învață jocuri populare din Marea Britanie și exersează limba engleză prin activități în echipă și jocuri de mișcare."
+      },
+      "rootExactEdits": [
+        {
+          "target": "card copy",
+          "before": "Motivarea pentru invatarea limbii germane va fi deplina fiindca copiii vor avea ocazia sa faca ce le place: sa se joace, sa deseneze, sa confectioneze obiecte, sa puna intrebari, sa cante, sa faca miscare, sa vizioneze episoade de film animat (“Muzzy”), sa invete cantece si sa se prefaca pentru a intra in rolul personajului preferat.",
+          "after": "Copiii învață germana în timp ce fac ceea ce le place: se joacă, desenează, confecționează obiecte, pun întrebări, cântă, fac mișcare, urmăresc episoade din „Muzzy” și intră în rolul personajelor preferate.",
+          "reason": "Restituie diacriticele și înlătură formularea nefirească.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Vom citi, vom privi, vom canta, vom interpreta roluri, vom participa la intreceri distractive si vom invata o gramada de lucruri noi in limba engleza. Sunteti gata sa inceapa distractia? La sfarsitul cursului copiii:Vor descoperi placerea de a citi si de a asculta povesti in limba engleza",
+          "after": "Vom citi, vom privi, vom cânta, vom interpreta roluri, vom participa la întreceri și vom învăța lucruri noi în limba engleză. Sunteți gata să înceapă distracția?",
+          "reason": "Diacritice și eliminarea finalului trunchiat.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "În cadrul cursului de vară de limba germană, vă propunem un curs de învățare prin povești. Mai întâi copiilor li se prezintă vocabularul necesar înțelegerii poveștii, învață un cântec sau participă la un joc pentru consolidarea vocabularului, după care ascultă povestea, o citesc,",
+          "after": "La cursul de vară de limba germană, copiii descoperă vocabularul prin povești, cântece și jocuri. Apoi ascultă și citesc povestea.",
+          "reason": "Închide fraza întreruptă la virgulă.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Daca e sa fie petrecere, atunci sa fie in limba engleza ca sa si castigam cate ceva, de exemplu fluenta in exprimare, coerenta in organizarea discursului, rapiditate in procesarea intrebarii si pregatirea raspunsului, spontaneitate si creativitate in argumentatie etc.",
+          "after": "Dacă e să fie petrecere, atunci să fie în limba engleză! Exersăm fluența în exprimare, coerența discursului, pregătirea răspunsurilor, spontaneitatea și creativitatea în argumentare.",
+          "reason": "Diacritice și exprimare cursivă a activităților descrise.",
+          "certainty": "confirmed",
+          "occurrences": 2
+        },
+        {
+          "target": "card copy",
+          "before": "Vom descoperi tematici si motive comune, proiectarea societatii in film si, desigur, implicarea noastra ca indivizi in povestile de pe marile ecrane. Vom discuta despre influenta filmului in vietile noastre si puterea realitatii in lumea filmului.",
+          "after": "Vom descoperi teme și motive comune, felul în care societatea se reflectă în film și rolul nostru în poveștile de pe marile ecrane. Vom discuta despre influența filmului în viețile noastre și despre puterea realității în lumea filmului.",
+          "reason": "Diacritice și coordonare.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "inscrie-te la cursurile de vara Be DRAMAtic si invata sa transpui textul in replici, apoi etaleaza-ti talentele actoricesti. Te vom initia in tainele dulcelui grai englezesc, iti vei exersa intonatia si dezvolta prezenta scenica.",
+          "after": "Înscrie-te la cursurile de vară Be DRAMAtic și învață să transpui textul în replici. Îți vei exersa intonația și îți vei dezvolta prezența scenică.",
+          "reason": "Diacritice, majusculă și coordonarea verbelor.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Cu totii stim ca atunci cand ne place un cantec il ascultam pana il invatam pe dinafara, atunci de ce sa nu exploatam aceasta placere si acest obicei intr-o metoda de invatare a limbii engleze.",
+          "after": "Cu toții știm că, atunci când ne place un cântec, îl ascultăm până îl învățăm pe dinafară. De ce să nu folosim această plăcere pentru a învăța engleza?",
+          "reason": "Diacritice și delimitarea propoziției interogative.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Disponibil la sediu și online! Doriți să vă înscrieți copilul la un curs de engleză în anul școlar următor? Copilul",
+          "after": "Doriți să vă înscrieți copilul la un curs de engleză în anul școlar următor? Programul este disponibil la sediu și online.",
+          "reason": "Elimină ultimul cuvânt rămas fără continuare.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "☀️ VARA ACEASTA CĂLĂTORIM ÎN JURUL LUMII… ÎN PAȘI DE DANS! 🌍💃🕺 Cursuri de vară pentru copii În perioada 22 iunie",
+          "after": "Cursuri de vară pentru copii: călătorim în jurul lumii în pași de dans!",
+          "reason": "Elimină intervalul trunchiat, fără a înlocui datele comerciale.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "HAPPY CONFIDENT ME Curs de vară de dezvoltare personală prin limba",
+          "after": "Happy Confident Me este un curs de vară de dezvoltare personală în limba engleză.",
+          "reason": "Închide propoziția întreruptă.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "despre cultură britanică",
+          "after": "despre cultura britanică",
+          "reason": "Formă articulată.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "să facem o incursiunea",
+          "after": "să facem o incursiune",
+          "reason": "Formă nearticulată.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "și va propunem",
+          "after": "și vă propunem",
+          "reason": "Pronume.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "a exprimarii",
+          "after": "a exprimării",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 2
+        },
+        {
+          "target": "body",
+          "before": "Tic-tac-toe’",
+          "after": "Tic-tac-toe",
+          "reason": "Apostrof rătăcit.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "Aîmbrățișa",
+          "after": "A îmbrățișa",
+          "reason": "Spațiu între cuvinte.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "Vom învață",
+          "after": "Vom învăța",
+          "reason": "Infinitiv după auxiliar.",
+          "certainty": "confirmed",
+          "occurrences": 3
+        },
+        {
+          "target": "body",
+          "before": "cursului :",
+          "after": "cursului:",
+          "reason": "Spațiere.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "curs :",
+          "after": "curs:",
+          "reason": "Spațiere.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        }
+      ],
+      "rootStructuralActions": [
+        {
+          "before": "Cursuri de vara de limba engleza Puppet Theatre In timp ce se joaca cu marioneta copilul devine un alt personaj si chiar un copil timid se poate exprima fara inhibitii cand vorbeste marioneta, nu el insusi. In plus, in lumea papusilor totul devine posibil,",
+          "after": "La cursul de vară de limba engleză Puppet Theatre, copilul intră în rolul unui personaj. Chiar și un copil timid se poate exprima fără inhibiții atunci când vorbește marioneta.",
+          "kind": "inline-boundary"
+        },
+        {
+          "before": "Storytime este mijlocul magic de transport cu ajutorul caruia putem sa ne deplasam in timp si spatiu si sa traim aventuri de neuitat. Limba engleza va fi doar mijlocul de comunicare pentru dezlegarea misterelor, iar noi vom invata prin joc la fiecare ora o alta poveste. (“The Princess and the Frog”; “Archie’s pet”; “What’s the matter, Tiger?”; “I’m very hungry!”; “Gerry the Giant”; “Puss in boots” etc).",
+          "after": "Storytime este un mijloc magic de a călători în timp și spațiu. La fiecare oră descoperim o altă poveste și folosim engleza pentru a dezlega mistere prin joc.",
+          "kind": "inline-boundary"
+        },
+        {
+          "before": "Cursuri de vară de limba engleza Head for Exams Cursuri pentru copii de 13 - 18 ani. Pregătire pentru examenele de limba engleză.",
+          "after": "Head for Exams este un curs de vară pentru copii și adolescenți de 13–18 ani care se pregătesc pentru examenele de limba engleză.",
+          "kind": "inline-boundary"
+        },
+        {
+          "before": "Cursuri de vară Summer School PERFECT FIT Engleză pentru copii de 6 - 11 ani În sfârșit, după o",
+          "after": "Summer School PERFECT FIT este un program de vară de engleză pentru copii de 6–11 ani.",
+          "kind": "inline-boundary"
+        }
+      ],
+      "unmatchedDispositions": [
+        {
+          "target": "card copy",
+          "before": "Storytime este mijlocul magic de transport cu ajutorul caruia putem sa ne deplasam in timp si spatiu si sa traim aventuri de neuitat. Limba engleza va fi doar mijlocul de comunicare pentru dezlegarea misterelor, iar noi vom invata prin joc la fiecare ora o alta poveste. (“The Princess and the Frog”; “Archie’s pet”; “What’s the matter, Tiger?”; “I’m very hungry!”; “Gerry the Giant”; “Puss in boots” etc).",
+          "after": "Storytime este un mijloc magic de a călători în timp și spațiu. La fiecare oră descoperim o altă poveste și folosim engleza pentru a dezlega mistere prin joc.",
+          "reason": "Diacritice și fraze complete pentru card.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "card copy",
+          "before": "Cursuri de vara de limba engleza Puppet Theatre In timp ce se joaca cu marioneta copilul devine un alt personaj si chiar un copil timid se poate exprima fara inhibitii cand vorbeste marioneta, nu el insusi. In plus, in lumea papusilor totul devine posibil,",
+          "after": "La cursul de vară de limba engleză Puppet Theatre, copilul intră în rolul unui personaj. Chiar și un copil timid se poate exprima fără inhibiții atunci când vorbește marioneta.",
+          "reason": "Diacritice și închiderea descrierii care se întrerupe la virgulă.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "card copy",
+          "before": "Cursuri de vară de limba engleza Head for Exams Cursuri pentru copii de 13 - 18 ani. Pregătire pentru examenele de limba engleză.",
+          "after": "Head for Exams este un curs de vară pentru copii și adolescenți de 13–18 ani care se pregătesc pentru examenele de limba engleză.",
+          "reason": "Diacritice și eliminarea titlului duplicat.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "card copy",
+          "before": "Cursuri de vară Summer School PERFECT FIT Engleză pentru copii de 6 - 11 ani În sfârșit, după o",
+          "after": "Summer School PERFECT FIT este un program de vară de engleză pentru copii de 6–11 ani.",
+          "reason": "Repară fragmentul incomplet.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        }
+      ],
+      "confirmationNeeded": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/",
+      "file": "src/pages/cursuri-de-vara-in-limba-engleza/index.tsx",
+      "changes": [
+        {
+          "line": 348,
+          "reason": "Fotografia păstrată în figure, fără titlu gol"
+        },
+        {
+          "line": 306,
+          "reason": "Fotografia păstrată în figure, fără titlu gol"
+        },
+        {
+          "line": 202,
+          "reason": "Refăcut spațierea frazei fragmentate din sursă, păstrând linkul"
+        },
+        {
+          "line": 188,
+          "reason": "Fotografia păstrată în figure, fără titlu gol"
+        },
+        {
+          "before": "alt={\"Dig-into-Reading-brut\"}",
+          "after": "alt={\"\"}",
+          "reason": "Corectură editorială verificată în sursă"
+        },
+        {
+          "before": "alt={\"dramatic-brut\"}",
+          "after": "alt={\"Be Dramatic\"}",
+          "reason": "Corectură editorială verificată în sursă"
+        },
+        {
+          "before": "alt={\"music-brut\"}",
+          "after": "alt={\"English Through Songs\"}",
+          "reason": "Corectură editorială verificată în sursă"
+        },
+        {
+          "before": "în cursul de vară“Puppet Theatre”",
+          "after": "în cursul de vară „Puppet Theatre”",
+          "reason": "Corectură editorială verificată în sursă"
+        },
+        {
+          "before": " – Copii 6 - 8 ani",
+          "after": " – Copii 6–8 ani",
+          "reason": "Corectură editorială verificată în sursă"
+        }
+      ],
+      "metadata": {
+        "title": "Cursuri de vară în limba engleză",
+        "description": "Explorează cursurile de engleză din vacanță, cu jocuri și povești pentru începători și proiecte pentru cursanții mai avansați."
+      },
+      "rootExactEdits": [
+        {
+          "target": "card copy",
+          "before": "Vom citi, vom privi, vom canta, vom interpreta roluri, vom participa la intreceri distractive si vom invata o gramada de lucruri noi in limba engleza. Sunteti gata sa inceapa distractia? La sfarsitul cursului copiii:Vor descoperi placerea de a citi si de a asculta povesti in limba engleza",
+          "after": "Vom citi, vom privi, vom cânta, vom interpreta roluri, vom participa la întreceri și vom învăța lucruri noi în limba engleză. Sunteți gata să înceapă distracția?",
+          "reason": "Diacritice și eliminarea finalului trunchiat.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Daca e sa fie petrecere, atunci sa fie in limba engleza ca sa si castigam cate ceva, de exemplu fluenta in exprimare, coerenta in organizarea discursului, rapiditate in procesarea intrebarii si pregatirea raspunsului, spontaneitate si creativitate in argumentatie etc.",
+          "after": "Dacă e să fie petrecere, atunci să fie în limba engleză! Exersăm fluența în exprimare, coerența discursului, pregătirea răspunsurilor, spontaneitatea și creativitatea în argumentare.",
+          "reason": "Diacritice și exprimare cursivă a activităților descrise.",
+          "certainty": "confirmed",
+          "occurrences": 2
+        },
+        {
+          "target": "card copy",
+          "before": "Vom descoperi tematici si motive comune, proiectarea societatii in film si, desigur, implicarea noastra ca indivizi in povestile de pe marile ecrane. Vom discuta despre influenta filmului in vietile noastre si puterea realitatii in lumea filmului.",
+          "after": "Vom descoperi teme și motive comune, felul în care societatea se reflectă în film și rolul nostru în poveștile de pe marile ecrane. Vom discuta despre influența filmului în viețile noastre și despre puterea realității în lumea filmului.",
+          "reason": "Diacritice și coordonare.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "inscrie-te la cursurile de vara Be DRAMAtic si invata sa transpui textul in replici, apoi etaleaza-ti talentele actoricesti. Te vom initia in tainele dulcelui grai englezesc, iti vei exersa intonatia si dezvolta prezenta scenica.",
+          "after": "Înscrie-te la cursurile de vară Be DRAMAtic și învață să transpui textul în replici. Îți vei exersa intonația și îți vei dezvolta prezența scenică.",
+          "reason": "Diacritice, majusculă și coordonarea verbelor.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Cu totii stim ca atunci cand ne place un cantec il ascultam pana il invatam pe dinafara, atunci de ce sa nu exploatam aceasta placere si acest obicei intr-o metoda de invatare a limbii engleze.",
+          "after": "Cu toții știm că, atunci când ne place un cântec, îl ascultăm până îl învățăm pe dinafară. De ce să nu folosim această plăcere pentru a învăța engleza?",
+          "reason": "Diacritice și delimitarea propoziției interogative.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Disponibil la sediu și online! Doriți să vă înscrieți copilul la un curs de engleză în anul școlar următor? Copilul",
+          "after": "Doriți să vă înscrieți copilul la un curs de engleză în anul școlar următor? Programul este disponibil la sediu și online.",
+          "reason": "Elimină ultimul cuvânt rămas fără continuare.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "☀️ VARA ACEASTA CĂLĂTORIM ÎN JURUL LUMII… ÎN PAȘI DE DANS! 🌍💃🕺 Cursuri de vară pentru copii În perioada 22 iunie",
+          "after": "Cursuri de vară pentru copii: călătorim în jurul lumii în pași de dans!",
+          "reason": "Elimină intervalul trunchiat, fără a înlocui datele comerciale.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "HAPPY CONFIDENT ME Curs de vară de dezvoltare personală prin limba",
+          "after": "Happy Confident Me este un curs de vară de dezvoltare personală în limba engleză.",
+          "reason": "Închide propoziția întreruptă.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "cursuri de vara în limba engleză",
+          "after": "cursuri de vară în limba engleză",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "în limba engleză nevom îmbogăți",
+          "after": "în limba engleză, ne vom îmbogăți",
+          "reason": "Separare și spațiu.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "pentru copii cursul următor",
+          "after": "pentru copii la cursul următor",
+          "reason": "Prepoziție.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "marioneta copilul devine",
+          "after": "marioneta, copilul devine",
+          "reason": "Virgulă după subordonată.",
+          "certainty": "confirmed",
+          "occurrences": 2
+        },
+        {
+          "target": "body",
+          "before": "cursuri de varacopiii",
+          "after": "cursuri de vară, copiii",
+          "reason": "Diacritice și spațiu.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "o mica recapitulare",
+          "after": "o mică recapitulare",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "(read more)",
+          "after": "(citește mai mult)",
+          "reason": "Etichetă românească.",
+          "certainty": "confirmed",
+          "occurrences": 3
+        },
+        {
+          "target": "body",
+          "before": "Gândiți-va",
+          "after": "Gândiți-vă",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        }
+      ],
+      "rootStructuralActions": [
+        {
+          "before": "rolurile.În timp ce",
+          "after": "rolurile. În timp ce",
+          "kind": "inline-boundary"
+        },
+        {
+          "before": "6 - 8ani",
+          "after": "6–8 ani",
+          "kind": "inline-boundary"
+        },
+        {
+          "before": "Storytime este mijlocul magic de transport cu ajutorul caruia putem sa ne deplasam in timp si spatiu si sa traim aventuri de neuitat. Limba engleza va fi doar mijlocul de comunicare pentru dezlegarea misterelor, iar noi vom invata prin joc la fiecare ora o alta poveste. (“The Princess and the Frog”; “Archie’s pet”; “What’s the matter, Tiger?”; “I’m very hungry!”; “Gerry the Giant”; “Puss in boots” etc).",
+          "after": "Storytime este un mijloc magic de a călători în timp și spațiu. La fiecare oră descoperim o altă poveste și folosim engleza pentru a dezlega mistere prin joc.",
+          "kind": "inline-boundary"
+        },
+        {
+          "before": "Cursuri de vară de limba engleza Head for Exams Cursuri pentru copii de 13 - 18 ani. Pregătire pentru examenele de limba engleză.",
+          "after": "Head for Exams este un curs de vară pentru copii și adolescenți de 13–18 ani care se pregătesc pentru examenele de limba engleză.",
+          "kind": "inline-boundary"
+        },
+        {
+          "before": "Cursuri de vară Summer School PERFECT FIT Engleză pentru copii de 6 - 11 ani În sfârșit, după o",
+          "after": "Summer School PERFECT FIT este un program de vară de engleză pentru copii de 6–11 ani.",
+          "kind": "inline-boundary"
+        }
+      ],
+      "unmatchedDispositions": [
+        {
+          "target": "card copy",
+          "before": "Storytime este mijlocul magic de transport cu ajutorul caruia putem sa ne deplasam in timp si spatiu si sa traim aventuri de neuitat. Limba engleza va fi doar mijlocul de comunicare pentru dezlegarea misterelor, iar noi vom invata prin joc la fiecare ora o alta poveste. (“The Princess and the Frog”; “Archie’s pet”; “What’s the matter, Tiger?”; “I’m very hungry!”; “Gerry the Giant”; “Puss in boots” etc).",
+          "after": "Storytime este un mijloc magic de a călători în timp și spațiu. La fiecare oră descoperim o altă poveste și folosim engleza pentru a dezlega mistere prin joc.",
+          "reason": "Diacritice și fraze complete pentru card.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "card copy",
+          "before": "Cursuri de vara de limba engleza Puppet Theatre In timp ce se joaca cu marioneta copilul devine un alt personaj si chiar un copil timid se poate exprima fara inhibitii cand vorbeste marioneta, nu el insusi. In plus, in lumea papusilor totul devine posibil,",
+          "after": "La cursul de vară de limba engleză Puppet Theatre, copilul intră în rolul unui personaj. Chiar și un copil timid se poate exprima fără inhibiții atunci când vorbește marioneta.",
+          "reason": "Diacritice și închiderea descrierii care se întrerupe la virgulă.",
+          "certainty": "confirmed",
+          "resolution": "Descrierea veche de pe card nu se mai găsește în JSX. Textul final este fie varianta comună deja revizuită, fie rezumatul local complet."
+        },
+        {
+          "target": "body",
+          "before": "Dar parcătot e plăcereamaimarecândsimțifila unei cărți sub degete, o paginăcareabia așteaptăsă fie întoarsă pentru a descoperi noi aventuri ale eroilor imprimațiîntrecoperțilecărților.",
+          "after": "Dar parcă plăcerea e mai mare când simți fila unei cărți sub degete, o pagină care abia așteaptă să fie întoarsă pentru a descoperi noi aventuri ale eroilor dintre coperți.",
+          "reason": "Reface cuvintele lipite și exprimarea.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "card copy",
+          "before": "Cursuri de vară de limba engleza Head for Exams Cursuri pentru copii de 13 - 18 ani. Pregătire pentru examenele de limba engleză.",
+          "after": "Head for Exams este un curs de vară pentru copii și adolescenți de 13–18 ani care se pregătesc pentru examenele de limba engleză.",
+          "reason": "Diacritice și eliminarea titlului duplicat.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "card copy",
+          "before": "Cursuri de vară Summer School PERFECT FIT Engleză pentru copii de 6 - 11 ani În sfârșit, după o",
+          "after": "Summer School PERFECT FIT este un program de vară de engleză pentru copii de 6–11 ani.",
+          "reason": "Repară fragmentul incomplet.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "body",
+          "before": "Internetul șirețelele sociale",
+          "after": "Internetul și rețelele sociale",
+          "reason": "Spațiere.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "body",
+          "before": "rolurile.În timp ce",
+          "after": "rolurile. În timp ce",
+          "reason": "Spațiu după punct.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "body",
+          "before": "6 - 8ani",
+          "after": "6–8 ani",
+          "reason": "Spațierea intervalului.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        }
+      ],
+      "confirmationNeeded": []
+    },
+    {
+      "path": "/ziua-certificatelor-cambridge/",
+      "file": "src/pages/ziua-certificatelor-cambridge/index.tsx",
+      "changes": [
+        {
+          "line": 141,
+          "reason": "Secțiunea primește titlu semantic"
+        },
+        {
+          "line": 138,
+          "reason": "Eliminat paragraf gol"
+        },
+        {
+          "line": 135,
+          "reason": "Eliminat paragraf gol"
+        },
+        {
+          "line": 126,
+          "reason": "Secțiunea primește titlu semantic"
+        },
+        {
+          "line": 117,
+          "reason": "Secțiunea primește titlu semantic"
+        },
+        {
+          "before": "<img loading=\"lazy\" src={\"/media/5698c793ed3ebc721b9f.webp\"} alt={\"\"} decoding={\"async\"} srcSet={\"/media/5698c793ed3ebc721b9f.webp 1116w, /media/aa52d5e233b1b176a7d3.webp 300w, /media/6e40b58091ba486757bf.webp 1024w, /media/1a615c98ed0ba05b4f53.webp 768w, /media/2af423555dc3c4469a82.webp 1536w, /media/9a67f93f11a9ba4de940.webp 133w, /media/c07c577b4a08ef8314df.webp 480w, /media/6aca9bfad25129c9731f.webp 1920w\"} sizes={\"(max-width:767px) 480px, (max-width:1116px) 100vw, 1116px\"} className={\"original-intro-image\"} />",
+          "after": "<img loading=\"lazy\" src={\"/media/cabddd656cc1725b9fe3.webp\"} alt={\"Copii care susțin un examen de limba engleză\"} decoding={\"async\"} srcSet={`${import.meta.env.BASE_URL}media/adc0b24581a8557c3209.webp 640w, ${import.meta.env.BASE_URL}media/cabddd656cc1725b9fe3.webp 1200w`} sizes=\"(max-width: 767px) 100vw, 768px\" className={\"original-intro-image\"} />",
+          "reason": "Înlocuit fotografia de dans din antetul vechi, cu aceeași fotografie de examen din hero"
+        },
+        {
+          "before": "\n                                <p>\r\n                                  {\"Ziua certificatelor Cambridge\"}\r\n                                </p>",
+          "after": "",
+          "reason": "Eliminat etichetă redundantă, titlul este prezent și în introducere"
+        }
+      ],
+      "metadata": {
+        "title": "Ziua certificatelor Cambridge",
+        "description": "Citește despre festivitatea din cadrul căreia Pro Erudio recunoaște efortul cursanților și le înmânează certificatele Cambridge English."
+      },
+      "rootExactEdits": [
+        {
+          "target": "body",
+          "before": "Pentru informații suplimentare și detalii privind participarea, ne puteți contacta prin email la **[EMAIL DE COMPLETAT]**.",
+          "after": "Pentru informații suplimentare privind participarea, consultă pagina de contact.",
+          "reason": "Folosește legătura internă existentă.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "**Festivitatea de Decernare a Certificatelor Cambridge**",
+          "after": "festivitatea de decernare a certificatelor Cambridge",
+          "reason": "Elimină marcajele și majusculele nejustificate.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "**Pro Erudio – Sediul Orizont, Drumul Taberei**",
+          "after": "Pro Erudio – sediul Orizont, Drumul Taberei",
+          "reason": "Marcaje Markdown și majuscule.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "##### **🎥 Filmulețe de la festivitate**",
+          "after": "",
+          "reason": "Suprimă secțiunea goală până la disponibilitatea unei filmări confirmate.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "### **ZIUA CERTIFICATELOR CAMBRIDGE!**",
+          "after": "Ziua certificatelor Cambridge",
+          "reason": "Marcaje Markdown ajunse literal în HTML.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "**înmânarea certificatelor Cambridge**",
+          "after": "înmânarea certificatelor Cambridge",
+          "reason": "Marcaje Markdown.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "[LINK YOUTUBE – DE ADĂUGAT]",
+          "after": "",
+          "reason": "În pagină nu există un videoclip valid pentru acest marcaj.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "##### **📅 Data și ora**",
+          "after": "Data și ora",
+          "reason": "Marcaje Markdown.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "##### **📸 Fotografii**",
+          "after": "Fotografii",
+          "reason": "Marcaje Markdown.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "**Echipa Pro Erudio**",
+          "after": "Echipa Pro Erudio",
+          "reason": "Marcaje Markdown.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "##### **📍 Locație**",
+          "after": "Locul festivității",
+          "reason": "Marcaje Markdown.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "**Young Learners**",
+          "after": "Young Learners",
+          "reason": "Marcaje Markdown.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "**C2 Proficiency**",
+          "after": "C2 Proficiency",
+          "reason": "Marcaje Markdown.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        }
+      ],
+      "rootStructuralActions": [],
+      "unmatchedDispositions": [
+        {
+          "target": "body",
+          "before": "**Data:** [DE COMPLETAT] **Ora:** [DE COMPLETAT]",
+          "after": "Pentru data și ora festivității, contactează secretariatul.",
+          "reason": "Înlocuiește câmpurile de șablon cu o indicație neutră către contact.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "body",
+          "before": "Vezi albumul foto pe Facebook&type=3)",
+          "after": "Vezi albumul foto pe Facebook",
+          "reason": "Curăță eticheta legăturii fără a elimina parametrii reali ai URL-ului.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        }
+      ],
+      "confirmationNeeded": []
+    },
+    {
+      "path": "/cine-suntem/alexandru-lica/",
+      "file": "src/pages/alexandru-lica/index.tsx",
+      "changes": [
+        {
+          "line": 61,
+          "reason": "Funcția profesorului este text descriptiv sub nume, fără salt la H6"
+        },
+        {
+          "line": 55,
+          "reason": "Fotografia păstrată în figure, fără titlu gol"
+        },
+        {
+          "before": "alt={\"alexandrulica\"}",
+          "after": "alt={\"Alexandru Lică\"}",
+          "reason": "Corectură editorială verificată în sursă"
+        }
+      ],
+      "metadata": {
+        "title": "Alexandru Lica",
+        "description": "Află mai multe despre formarea lui Alexandru Lica în artele circului, atelierele urmate și parcursul său profesional."
+      },
+      "rootExactEdits": [
+        {
+          "target": "body",
+          "before": "Copiii Circului in Timișoara",
+          "after": "Copiii Circului în Timișoara",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "2008 si 2009",
+          "after": "2008 și 2009",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "în Franta",
+          "after": "în Franța",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        }
+      ],
+      "rootStructuralActions": [],
+      "unmatchedDispositions": [],
+      "confirmationNeeded": []
+    },
+    {
+      "path": "/cine-suntem/loreta-neculai/",
+      "file": "src/pages/loreta-neculai/index.tsx",
+      "changes": [
+        {
+          "line": 61,
+          "reason": "Funcția profesorului este text descriptiv sub nume, fără salt la H6"
+        },
+        {
+          "line": 55,
+          "reason": "Fotografia păstrată în figure, fără titlu gol"
+        },
+        {
+          "before": "alt={\"loretaneculai\"}",
+          "after": "alt={\"Loreta Neculai\"}",
+          "reason": "Corectură editorială verificată în sursă"
+        }
+      ],
+      "metadata": {
+        "title": "Loreta Neculai",
+        "description": "Descoperă parcursul Loretei Neculai în teatru, pedagogie teatrală și studiile de consiliere și educație a familiei."
+      },
+      "rootExactEdits": [
+        {
+          "target": "body",
+          "before": "școlile Centerstage și Pygmalion, Bucuresti",
+          "after": "școlile Centerstage și Pygmalion, București",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "actrită piese pentru copii",
+          "after": "actriță în piese pentru copii",
+          "reason": "Diacritice și prepoziție.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "“Gh.Pastia”, Focsani",
+          "after": "„Gh. Pastia”, Focșani",
+          "reason": "Ghilimele, inițială și diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "prezent- trupa",
+          "after": "prezent – trupa",
+          "reason": "Spațiere în cronologie.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "R Moldova",
+          "after": "Republica Moldova",
+          "reason": "Denumire completă.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "D.Vitcu",
+          "after": "D. Vitcu",
+          "reason": "Spațiere după inițială.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "Baiesu",
+          "after": "Băieșu",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "Iasi",
+          "after": "Iași",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        }
+      ],
+      "rootStructuralActions": [],
+      "unmatchedDispositions": [],
+      "confirmationNeeded": []
+    },
+    {
+      "path": "/jocul-modul-perfect-de-a-pune-bazele-unei-educatii-solide/",
+      "file": "src/pages/jocul-modul-perfect-de-a-pune-bazele-unei-educatii-solide/index.tsx",
+      "changes": [
+        {
+          "line": 176,
+          "reason": "Eliminat paragraf gol"
+        },
+        {
+          "line": 137,
+          "reason": "Eliminat paragraf gol"
+        }
+      ],
+      "metadata": {
+        "title": "Jocul – modul de a pune bazele unei educații solide",
+        "description": "Află de ce jocul are un rol important în educația copiilor și cum le susține curiozitatea și învățarea."
+      },
+      "rootExactEdits": [
+        {
+          "target": "card copy",
+          "before": "O tabăra este un mod ideal de a experimenta activități noi (inclusiv exersarea limbii engleze cu trainer nativ),de a se distra și a-și face prieteni noi.",
+          "after": "O tabără îi ajută pe copii să încerce activități noi, să exerseze engleza cu un profesor nativ, să se distreze și să își facă prieteni.",
+          "reason": "Diacritice, spații și construcție completă.",
+          "certainty": "confirmed",
+          "occurrences": 2
+        },
+        {
+          "target": "card copy",
+          "before": "Copii fericiți versus copii de succes – secretele unei copilării fericite – Când vine vorba de copii, părinții din zilele",
+          "after": "Articol despre așteptările părinților și ce înseamnă o copilărie fericită.",
+          "reason": "Fragment trunchiat.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "dezvoltării mentale și psihologice ale copiilor",
+          "after": "dezvoltării mentale și psihologice a copiilor",
+          "reason": "Acord.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "prin restructurare și reorganizare lor",
+          "after": "prin restructurarea și reorganizarea lor",
+          "reason": "Articulare.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "Academia Americana a Pediatrilor",
+          "after": "Academia Americană de Pediatrie",
+          "reason": "Denumirea organizației.",
+          "certainty": "confirmed",
+          "occurrences": 2
+        },
+        {
+          "target": "body",
+          "before": "activităților extracuriculare",
+          "after": "activităților extracurriculare",
+          "reason": "Ortografie.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "imaginația si creativitatea",
+          "after": "imaginația și creativitatea",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "pentru copii dumneavoastră",
+          "after": "pentru copiii dumneavoastră",
+          "reason": "Articol hotărât.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "din imediată apropiere",
+          "after": "din imediata apropiere",
+          "reason": "Formă articulată.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "o serie de recomandari",
+          "after": "o serie de recomandări",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "cu copii dumneavoastră",
+          "after": "cu copiii dumneavoastră",
+          "reason": "Articol hotărât.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "a declarat in 1989 ca",
+          "after": "a declarat în 1989 că",
+          "reason": "Diacritice, fără a garanta atribuirea citatului.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "statisticile arată ca",
+          "after": "statisticile arată că",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "„plictiseală” joacă",
+          "after": "„plictiseala” joacă",
+          "reason": "Formă articulată.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "prin simplă analiză",
+          "after": "prin simpla analiză",
+          "reason": "Articol hotărât.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "puterea de reflexie",
+          "after": "capacitatea de reflecție",
+          "reason": "Cuvântul corect în contextul gândirii.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "Încurajați copii să",
+          "after": "Încurajați copiii să",
+          "reason": "Articol hotărât.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "emoționale de baza",
+          "after": "emoționale de bază",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "O figura ilustră",
+          "after": "O figură ilustră",
+          "reason": "Formă nearticulată.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "Primul inhibator",
+          "after": "Primul inhibitor",
+          "reason": "Ortografie.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "lucrul in echipă",
+          "after": "lucrul în echipă",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "title",
+          "before": "educatii solide",
+          "after": "educații solide",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 9
+        },
+        {
+          "target": "body",
+          "before": "treci la treaba",
+          "after": "treci la treabă",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "co-echipierului",
+          "after": "coechipierului",
+          "reason": "Ortografie.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "aceștia declara",
+          "after": "aceștia declară",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "nu are șansă să",
+          "after": "nu are șansa să",
+          "reason": "Formă articulată.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "Nici o extremă",
+          "after": "Nicio extremă",
+          "reason": "Ortografie.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "A învață este",
+          "after": "A învăța este",
+          "reason": "Infinitiv.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "toată viață",
+          "after": "toată viața",
+          "reason": "Formă articulată.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "auto-didact",
+          "after": "autodidact",
+          "reason": "Ortografie.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "să adresam",
+          "after": "să adresăm",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        }
+      ],
+      "rootStructuralActions": [],
+      "unmatchedDispositions": [],
+      "confirmationNeeded": []
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/",
+      "file": "src/pages/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/index.tsx",
+      "changes": [
+        {
+          "before": "{\"Testul \"}<strong>{\"TOEFL iBT®\"}</strong>{\" (Test of English as a Foreign Language – Internet Based Testing) se administrează prin intermediul Internetului și este o etapă importantă în călătoria ta către o universitate dintr-o țară în care se vorbește limba engleză.\"}",
+          "after": "<strong>{\"TOEFL iBT®\"}</strong>{\" evaluează competențele de limba engleză necesare în contexte academice.\"}",
+          "reason": "Corectură editorială verificată în sursă"
+        }
+      ],
+      "metadata": {
+        "title": "Engleză pentru copii și adolescenți de 12–19 ani",
+        "description": "Descoperă programele de engleză pentru vârstele de 12–19 ani, de la comunicare la pregătirea pentru examene internaționale."
+      },
+      "rootExactEdits": [
+        {
+          "target": "card copy",
+          "before": "Cursurile Head for FCE/CAE urmează aceeași structura și au un scop bine-definit: să te ghideze către obținerea acestui certificat prin antrenarea tuturor abilităților: scris, citit, vorbit și întelegerea mesajului audiat pentru creșterea nivelului de cunoștințe la limba engleză.",
+          "after": "Cursurile Head for FCE/CAE urmăresc dezvoltarea celor patru competențe: scriere, citire, vorbire și înțelegerea mesajului audiat.",
+          "reason": "Acord și diacritice în descrierea comună.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "title",
+          "before": "Cursuri de limba engleza",
+          "after": "Cursuri de limba engleză",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 5
+        },
+        {
+          "target": "body",
+          "before": "dintr-o țara",
+          "after": "dintr-o țară",
+          "reason": "Formă nearticulată.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "iți dă",
+          "after": "îți dă",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        }
+      ],
+      "rootStructuralActions": [],
+      "unmatchedDispositions": [
+        {
+          "target": "card copy",
+          "before": "Testul TOEFL iBT® (Test of English as a Foreign Language – Internet Based Testing) se administrează prin intermediul Internetului și este o etapă importantă în călătoria ta către o universitate dintr-o țara în care se vorbește limba engleză.",
+          "after": "TOEFL iBT® evaluează competențele de limba engleză necesare în contexte academice.",
+          "reason": "Formularea inițială dezvoltă incorect acronimul iBT și conține eroarea „dintr-o țara”.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "body",
+          "before": "întelegerea mesajului",
+          "after": "înțelegerea mesajului",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "body",
+          "before": "aceeași structura",
+          "after": "aceeași structură",
+          "reason": "Formă nearticulată.",
+          "certainty": "confirmed",
+          "resolution": "Verificare în modulul curent: formularea despre înțelegerea mesajului este corectă; celelalte construcții de la referința inițială au dispărut din sursă."
+        },
+        {
+          "target": "body",
+          "before": "scop bine-definit",
+          "after": "scop bine definit",
+          "reason": "Ortografie.",
+          "certainty": "confirmed",
+          "resolution": "Verificare în modulul curent: formularea despre înțelegerea mesajului este corectă; celelalte construcții de la referința inițială au dispărut din sursă."
+        }
+      ],
+      "confirmationNeeded": []
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/creioane-si-culori/",
+      "file": "src/pages/creioane-si-culori-10604/index.tsx",
+      "changes": [
+        {
+          "line": 79,
+          "reason": "Rezumat distinct; primul paragraf integral păstrat"
+        },
+        {
+          "before": "tehnicafără gumă",
+          "after": "tehnica fără gumă",
+          "reason": "Corectură editorială verificată în sursă"
+        },
+        {
+          "before": "dinlumea artei",
+          "after": "din lumea artei",
+          "reason": "Corectură editorială verificată în sursă"
+        },
+        {
+          "before": "–Vom",
+          "after": "– Vom",
+          "reason": "Corectură editorială verificată în sursă"
+        },
+        {
+          "before": "cutehnica griduluiși",
+          "after": "cu tehnica gridului și",
+          "reason": "Corectură editorială verificată în sursă"
+        },
+        {
+          "before": "despreculorile",
+          "after": "despre culorile",
+          "reason": "Corectură editorială verificată în sursă"
+        },
+        {
+          "before": "nonculorile,culorile",
+          "after": "nonculorile, culorile",
+          "reason": "Corectură editorială verificată în sursă"
+        }
+      ],
+      "metadata": {
+        "title": "Creioane și culori – curs de vară",
+        "description": "Ediția de vară a cursului Creioane și culori le oferă copiilor ocazia să exerseze desenul și să experimenteze cu materiale și culori."
+      },
+      "rootExactEdits": [
+        {
+          "target": "card copy",
+          "before": "Cursuri de limba spaniolă pentru copii cu profesori nativi spanioli. Spaniola nu este numai limba telenovelelor, dar și a exprimarii pasiunii, limba iubirii",
+          "after": "Cursuri de limba spaniolă pentru copii, cu profesori nativi spanioli.",
+          "reason": "Repară descrierea care se întrerupe după virgulă.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Cursuri de șah pentru copii. Practicand jocul de sah, copilul dezvolta notiuni de strategie, planificare, competitie, anticipare, amenintare, autocontrol.",
+          "after": "Practicând șahul, copiii își dezvoltă gândirea strategică, planificarea, anticiparea și autocontrolul.",
+          "reason": "Diacritice și concordanță lexicală.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Teatru pentru copii - Cursuri in care dezvoltam expresivitatea copiilor prin exercitii de respiratie, mimica, controlarea expresiilor de mirare, fericire",
+          "after": "Cursuri de teatru pentru copii, cu exerciții de respirație, mimică și exprimare a emoțiilor.",
+          "reason": "Completează descrierea și restituie diacriticele.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Proiectul ARTA COLABORARE De această dată, nu arta în sine este cea care dezvoltă abilitățile",
+          "after": "Descoperă Proiectul ARTA – Colaborare.",
+          "reason": "Altfel descrierea se oprește în mijlocul propoziției.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Planeta animalelor (pentru copii de 5-7 și 8 - 10 ani) Prezentare generală Lumea animalelor",
+          "after": "Planeta animalelor este un curs pentru copii de 5–7 și 8–10 ani despre lumea animalelor.",
+          "reason": "Elimină titlul de secțiune rămas în excerpt.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "card copy",
+          "before": "Creioane și culori (pentru copii de 5-7 si 8 - 10 ani) Prezentare generală Desenul este",
+          "after": "Copiii de 5–7 și 8–10 ani explorează desenul și culorile prin activități adaptate vârstei.",
+          "reason": "Etichetă trunchiată și diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "utilizare ale culorilor",
+          "after": "utilizare a culorilor",
+          "reason": "Acord.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "exprimarii artistice",
+          "after": "exprimării artistice",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 2
+        },
+        {
+          "target": "body",
+          "before": "Vom lasă pătrățelele",
+          "after": "Vom lăsa pătrățelele",
+          "reason": "Infinitiv.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "multi-dimensională",
+          "after": "multidimensională",
+          "reason": "Ortografie.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "non-culorile",
+          "after": "nonculorile",
+          "reason": "Ortografie.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        }
+      ],
+      "rootStructuralActions": [
+        {
+          "before": "imaginația.Vom",
+          "after": "imaginația. Vom",
+          "kind": "inline-boundary"
+        },
+        {
+          "before": "detalii,desenele",
+          "after": "detalii, desenele",
+          "kind": "inline-boundary"
+        },
+        {
+          "before": "abordat.Tot",
+          "after": "abordat. Tot",
+          "kind": "inline-boundary"
+        }
+      ],
+      "unmatchedDispositions": [
+        {
+          "target": "body",
+          "before": "detalii,desenele",
+          "after": "detalii, desenele",
+          "reason": "Spațiu după virgulă.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "body",
+          "before": "imaginația.Vom",
+          "after": "imaginația. Vom",
+          "reason": "Spațiu după punct.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        },
+        {
+          "target": "body",
+          "before": "abordat.Tot",
+          "after": "abordat. Tot",
+          "reason": "Spațiu după punct.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        }
+      ],
+      "confirmationNeeded": []
+    },
+    {
+      "path": "/cursuri-de-pregatire-pentru-examene/",
+      "file": "src/pages/cursuri-de-pregatire-pentru-examene/index.tsx",
+      "changes": [],
+      "metadata": {
+        "title": "Cursuri de pregătire pentru examene",
+        "description": "Explorează cursurile de pregătire pentru examenele de limba engleză și alege programul potrivit nivelului și obiectivelor cursantului."
+      },
+      "rootExactEdits": [
+        {
+          "target": "card copy",
+          "before": "Cursurile Head for FCE/CAE urmează aceeași structura și au un scop bine-definit: să te ghideze către obținerea acestui certificat prin antrenarea tuturor abilităților: scris, citit, vorbit și întelegerea mesajului audiat pentru creșterea nivelului de cunoștințe la limba engleză.",
+          "after": "Cursurile Head for FCE/CAE urmăresc dezvoltarea celor patru competențe: scriere, citire, vorbire și înțelegerea mesajului audiat.",
+          "reason": "Acord și diacritice în descrierea comună.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "title",
+          "before": "Cursuri de pregatire pentru examene",
+          "after": "Cursuri de pregătire pentru examene",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 4
+        }
+      ],
+      "rootStructuralActions": [
+        {
+          "before": "Testul TOEFL iBT® (Test of English as a Foreign Language – Internet Based Testing) se administrează prin intermediul Internetului și este o etapă importantă în călătoria ta către o universitate dintr-o țara în care se vorbește limba engleză.",
+          "after": "TOEFL iBT® evaluează competențele de limba engleză necesare în contexte academice.",
+          "kind": "inline-boundary"
+        }
+      ],
+      "unmatchedDispositions": [
+        {
+          "target": "card copy",
+          "before": "Testul TOEFL iBT® (Test of English as a Foreign Language – Internet Based Testing) se administrează prin intermediul Internetului și este o etapă importantă în călătoria ta către o universitate dintr-o țara în care se vorbește limba engleză.",
+          "after": "TOEFL iBT® evaluează competențele de limba engleză necesare în contexte academice.",
+          "reason": "Formularea inițială dezvoltă incorect acronimul iBT și conține eroarea „dintr-o țara”.",
+          "certainty": "confirmed",
+          "resolution": "Formularea corectată este prezentă în sursă."
+        }
+      ],
+      "confirmationNeeded": []
+    },
+    {
+      "path": "/structura-anului-scolar-2016-2017/",
+      "file": "src/pages/structura-anului-scolar-2016-2017/index.tsx",
+      "changes": [],
+      "metadata": {
+        "title": "Structura anului școlar 2016–2017",
+        "description": "Consultă calendarul arhivat al Pro Erudio pentru 2016–2017, cu reperele semestrelor, vacanțelor și zilelor libere."
+      },
+      "rootExactEdits": [
+        {
+          "target": "body",
+          "before": "Ultima săptămâna înaintea sărbătorilor importante, vor fi dedicate",
+          "after": "Ultima săptămână înaintea sărbătorilor importante va fi dedicată",
+          "reason": "Acord la singular și eliminarea virgulei dintre subiect și predicat.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "Structura anului școlar la Pro Erudio, urmează",
+          "after": "Structura anului școlar la Pro Erudio urmează",
+          "reason": "Nu se desparte subiectul de predicat prin virgulă.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "vacanță intersemestriala",
+          "after": "vacanță intersemestrială",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "noi vom urmă cursurile",
+          "after": "noi vom urma cursurile",
+          "reason": "Infinitiv.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "a două zi de Rusalii",
+          "after": "a doua zi de Rusalii",
+          "reason": "Numeral ordinal.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "vacanță de vara",
+          "after": "vacanță de vară",
+          "reason": "Diacritice.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "1 mai )",
+          "after": "1 mai)",
+          "reason": "Spațiere.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        }
+      ],
+      "rootStructuralActions": [],
+      "unmatchedDispositions": [],
+      "confirmationNeeded": []
+    },
+    {
+      "path": "/niveluri-limba-engleza-a1-a2-b1-b2-c1-c2/",
+      "file": "src/pages/niveluri-limba-engleza-a1-a2-b1-b2-c1-c2/index.tsx",
+      "changes": [],
+      "metadata": {
+        "title": "Nivelurile de limba engleză A1–C2",
+        "description": "Află ce înseamnă nivelurile CEFR de la A1 la C2, ce abilități presupun și cum îți poți evalua cunoștințele de engleză."
+      },
+      "rootExactEdits": [
+        {
+          "target": "body",
+          "before": "Să pui și să răspunzi la întrebări simple.",
+          "after": "Să pui întrebări simple și să răspunzi la ele.",
+          "reason": "Regimuri diferite ale verbelor.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "vorbitori de limba engleză",
+          "after": "vorbitori de limbă engleză",
+          "reason": "Construcție gramaticală.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "100–150 ore",
+          "after": "100–150 de ore",
+          "reason": "Construcție numerală.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "150–200 ore",
+          "after": "150–200 de ore",
+          "reason": "Construcție numerală.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "180–260 ore",
+          "after": "180–260 de ore",
+          "reason": "Construcție numerală.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        },
+        {
+          "target": "body",
+          "before": "200–300 ore",
+          "after": "200–300 de ore",
+          "reason": "Construcție numerală.",
+          "certainty": "confirmed",
+          "occurrences": 2
+        },
+        {
+          "target": "body",
+          "before": "90–100 ore",
+          "after": "90–100 de ore",
+          "reason": "Construcție numerală.",
+          "certainty": "confirmed",
+          "occurrences": 1
+        }
+      ],
+      "rootStructuralActions": [],
+      "unmatchedDispositions": [],
+      "confirmationNeeded": []
+    }
+  ]
+}

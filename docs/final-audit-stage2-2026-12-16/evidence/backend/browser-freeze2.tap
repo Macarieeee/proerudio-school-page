@@ -1,0 +1,41 @@
+﻿TAP version 13
+# Subtest: staging simulation: prerendered pages, actual PHP HTTP intake and SQLite
+    # Subtest: annual posts to the real adapter
+    ok 1 - annual posts to the real adapter
+      ---
+      duration_ms: 1182.5333
+      ...
+    # Subtest: summer posts to the real adapter
+    ok 2 - summer posts to the real adapter
+      ---
+      duration_ms: 877.7916
+      ...
+    # Subtest: values entered before hydration survive; Enter sends no native POST; one JSON request is accepted after hydration
+    ok 3 - values entered before hydration survive; Enter sends no native POST; one JSON request is accepted after hydration
+      ---
+      duration_ms: 935.9372
+      ...
+    # Subtest: consent: a real storage event propagates grant and withdrawal to a second tab
+    ok 4 - consent: a real storage event propagates grant and withdrawal to a second tab
+      ---
+      duration_ms: 1924.2783
+      ...
+    # Subtest: consent: when localStorage writes fail, tracking remains denied after accepting and reloading
+    ok 5 - consent: when localStorage writes fail, tracking remains denied after accepting and reloading
+      ---
+      duration_ms: 689.1101
+      ...
+    1..5
+ok 1 - staging simulation: prerendered pages, actual PHP HTTP intake and SQLite
+  ---
+  duration_ms: 6376.4455
+  ...
+1..1
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 7838.674

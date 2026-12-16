@@ -1,3 +1,7 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { getPageImage as getContentPageImage } from '@/lib/page-images';
+import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
+import { Palette as ContentPaletteIcon, Target as ContentTargetIcon, BookOpen as ContentBookOpenIcon, CalendarDays as ContentCalendarDaysIcon, Sprout as ContentSproutIcon, Info as ContentInfoIcon } from 'lucide-react';
 import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
@@ -6,7 +10,7 @@ import image0 from "@/assets/about-classroom.jpg";
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={"https://www.proerudio.ro/wp-content/uploads/2018/10/clubul-iubeste-arta.jpg"} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={"/media/a6928b2fb1d5dfdb0eb7.webp"} srcSet={`${import.meta.env.BASE_URL}media/b4ae80e56808e37ca67d.webp 640w, ${import.meta.env.BASE_URL}media/a6928b2fb1d5dfdb0eb7.webp 1200w`} sizes="100vw" alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -24,16 +28,15 @@ export default function Page() {
           {"Pro Erudio · School of English"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          {"Clubul Iubeste ARTA"}
+          {"Clubul iubește ARTA"}
         </h1>
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
-      <section className={"mobile-page-intro"} aria-label={"Clubul Iubeste ARTA"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2018/10/clubul-iubeste-arta.jpg"} alt={"Clubul Iubeste ARTA"} decoding={"async"} />
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-purple">
+      <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"Clubul Iubeste ARTA"}>
         <h1>
-          {"Clubul Iubeste ARTA"}
+          {"Clubul iubește ARTA"}
         </h1>
       </section>
       <div>
@@ -50,18 +53,13 @@ export default function Page() {
                           <div>
                             <figure className={"original-intro-image"}>
                               <div>
-                                <img decoding={"async"} alt={""} title={"clubul-iubeste-arta"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2018/10/clubul-iubeste-arta.jpg 1200w, https://www.proerudio.ro/wp-content/uploads/2018/10/clubul-iubeste-arta-300x157.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2018/10/clubul-iubeste-arta-768x402.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2018/10/clubul-iubeste-arta-1024x536.jpg 1024w, https://www.proerudio.ro/wp-content/uploads/2018/10/clubul-iubeste-arta-260x136.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2018/10/clubul-iubeste-arta-50x26.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2018/10/clubul-iubeste-arta-143x75.jpg 143w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"https://www.proerudio.ro/wp-content/uploads/2018/10/clubul-iubeste-arta.jpg"} />
+                                <img loading="lazy" decoding={"async"} alt={""} title={"clubul-iubeste-arta"} srcSet={"/media/a6928b2fb1d5dfdb0eb7.webp 1200w, /media/d3a9eeeaf413b2470ced.webp 300w, /media/69447de47c1d99371d32.webp 768w, /media/c4594de6acce154e4321.webp 1024w, /media/bd38b14dca9603196115.webp 260w, /media/ff82ebd0ff27c086702d.webp 50w, /media/648e2bb8a2410a6639fb.webp 143w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"/media/a6928b2fb1d5dfdb0eb7.webp"} />
                               </div>
                             </figure>
                           </div>
                           <div>
                             <div>
-                              <h2>
-                                <span>
-                                  {"Clubul"}
-                                </span>
-                                {" "}<strong>{"iubește ARTA"}</strong>
-                              </h2>
+
                             </div>
                           </div>
                           <div>
@@ -76,23 +74,23 @@ export default function Page() {
                                   <div>
                                     <div>
                                       <div data-wow-delay={"0ms"} data-wow-iteration={"1"}>
-                                        <h2>
+                                        <ContentHeading as="h2" icon={ContentPaletteIcon}>
                                           <span>
                                             {"Clubul "}<strong>{"iubește ARTA"}</strong>{" – prezentare generală"}
                                           </span>
-                                        </h2>
+                                        </ContentHeading>
                                       </div>
                                       <div>
                                         <div>
-                                          <p>
+                                          <ArticleIntroduction title={"Clubul Iubeste ARTA"} label={"Ateliere creative"} icon={ContentPaletteIcon}><p>
                                             {"De ce arta? Arta are o multitudine de forme și toate ajută la dezvoltarea copiilor: dansul, muzica, teatrul și nu în ultimul rând, artele plastice."}
-                                          </p>
+                                          </p></ArticleIntroduction>
                                           <p>
                                             {"De-a lungul timpului, oameni de știință din diferite domenii: educație, psihologie, antropologie au subliniat importanța artei atât în dezvoltarea individului, cât și în dezvoltarea societății."}
                                           </p>
-                                          <p>
+                                          <ContentHeading as="h3" icon={ContentTargetIcon}>
                                             {"Iată 10 abilități și caracteristici dezvoltate prin artă:"}
-                                          </p>
+                                          </ContentHeading>
                                         </div>
                                       </div>
                                     </div>
@@ -112,11 +110,11 @@ export default function Page() {
                                     <div>
                                       <div>
                                         <div>
-                                          <h4>
+                                          <ContentHeading as="h4" icon={ContentPaletteIcon}>
                                             {"CREATIVITATE"}
-                                          </h4>
+                                          </ContentHeading>
                                           <p>
-                                            {"Este cunoscut că arta dezvoltă creativitatea copiilor și îi încurajează să-și folosească imaginația într-un mod artistic. Deși de cele mai multe ori creativitatea este corelată artei, aceasta este foarte importantă și în procesul de rezolvare a problemelor într-un mod ingenios. Inovația merge mâna în mâna cu creativitatea, iar noi credem cu tărie că inovația este necesară progresului și evoluției noastre ca oameni și ca societate."}
+                                            {"Este cunoscut că arta dezvoltă creativitatea copiilor și îi încurajează să-și folosească imaginația într-un mod artistic. Deși de cele mai multe ori creativitatea este asociată cu arta, aceasta este foarte importantă și în procesul de rezolvare a problemelor într-un mod ingenios. Inovația merge mâna în mâna cu creativitatea, iar noi credem cu tărie că inovația este necesară progresului și evoluției noastre ca oameni și ca societate."}
                                           </p>
                                         </div>
                                       </div>
@@ -126,11 +124,11 @@ export default function Page() {
                                     <div>
                                       <div>
                                         <div>
-                                          <h4>
+                                          <ContentHeading as="h4" icon={ContentTargetIcon}>
                                             {"ABILITĂȚI MOTORII"}
-                                          </h4>
+                                          </ContentHeading>
                                           <p>
-                                            {"Cu cât arta este introdusă în viața copilului mai devreme, cu atât va avea mai mult de câștigat în această arie. De la ținerea în mâna a diferitelor instrumente, la mânuirea unei diversități mare de materiale, artele ajută copiii să învețe să-și folosească mânuțele cu precizie și atenție."}
+                                            {"Cu cât arta este introdusă în viața copilului mai devreme, cu atât va avea mai mult de câștigat în această arie. De la ținerea în mână a diferitelor instrumente, la mânuirea unei mari diversități de materiale, artele ajută copiii să învețe să-și folosească mânuțele cu precizie și atenție."}
                                           </p>
                                         </div>
                                       </div>
@@ -140,13 +138,13 @@ export default function Page() {
                                     <div>
                                       <div>
                                         <div>
-                                          <h4>
+                                          <ContentHeading as="h4" icon={ContentBookOpenIcon}>
                                             {"ÎNVĂȚAREA VIZUALĂ"}
-                                          </h4>
+                                          </ContentHeading>
                                           <p>
-                                            {"Valabil mai ales pentru copiii mici, desenul, pictura, sculptura și colajul ajută la dezvoltarea inteligenței de tip visual-spațial."}
+                                            {"Valabil mai ales pentru copiii mici, desenul, pictura, sculptura și colajul ajută la dezvoltarea inteligenței de tip vizual-spațial."}
                                             <i>
-                                              {"‘Copiii au nevoie să știe mai multe despre lume decât ce pot învață prin cuvinte și numere’"}
+                                              {"‘Copiii au nevoie să știe mai multe despre lume decât pot învăța prin cuvinte și numere’"}
                                             </i>
                                             {", spune Dr. Kerry Freedman de la Universitatea “Northern Illinois”."}
                                             <span lang={"DE"}>
@@ -161,9 +159,9 @@ export default function Page() {
                                     <div>
                                       <div>
                                         <div>
-                                          <h4>
+                                          <ContentHeading as="h4" icon={ContentPaletteIcon}>
                                             {"PERSEVERENȚA"}
-                                          </h4>
+                                          </ContentHeading>
                                           <p>
                                             {"Nimic nu este ușor când încerci pentru prima dată, dar proiectele de artă îi încurajează pe cei mici să nu renunțe. Motivația intrinsecă este cea mai importantă aici, pentru că nu participă pentru că așa li s-a spus, ci participă pentru că își doresc să o facă. Dacă sunt nemulțumiți de rezultat, copiii vor cere să o ia de la început pentru că doar ei știu ce vor să creeze."}
                                           </p>
@@ -175,11 +173,11 @@ export default function Page() {
                                     <div>
                                       <div>
                                         <div>
-                                          <h4>
+                                          <ContentHeading as="h4" icon={ContentCalendarDaysIcon}>
                                             {"COLABORAREA"}
-                                          </h4>
+                                          </ContentHeading>
                                           <p>
-                                            {"De această dată, nu arta în sine este cea care dezvoltă abilitățile de colaborare, ci mediul în care se desfășoară activitățile. Copiii trebuie să învețe să împartă, să se ajute unii pe alții, să ia decizii împreună și să dea feed-back pozitiv colegilor. Astfel, nu doar proiectele de grup sunt cele care promovează colaborarea, ci și cele individuale."}
+                                            {"De această dată, nu arta în sine este cea care dezvoltă abilitățile de colaborare, ci mediul în care se desfășoară activitățile. Copiii trebuie să învețe să împartă, să se ajute unii pe alții, să ia decizii împreună și să dea feedback pozitiv colegilor. Astfel, nu doar proiectele de grup sunt cele care promovează colaborarea, ci și cele individuale."}
                                           </p>
                                         </div>
                                       </div>
@@ -198,9 +196,9 @@ export default function Page() {
                                     <div>
                                       <div>
                                         <div>
-                                          <h4>
+                                          <ContentHeading as="h4" icon={ContentPaletteIcon}>
                                             {"PERFORMANȚA ACADEMICĂ"}
-                                          </h4>
+                                          </ContentHeading>
                                           <p>
                                             {"Un proiect de artă dezvoltă o gamă largă de abilități ce vor contribui și la îmbunătățirea progresului academic al copiilor. Dexteritatea, motricitatea fină, răbdarea șiatenția la detalii sunt doar câteva exemple de abilități dezvoltate în cadrul orelor de artă, abilități care susțin capacitatea copiilor de a învăța și a se adapta diferitelor situații din viața de școlar."}
                                           </p>
@@ -212,9 +210,9 @@ export default function Page() {
                                     <div>
                                       <div>
                                         <div>
-                                          <h4>
+                                          <ContentHeading as="h4" icon={ContentSproutIcon}>
                                             {"ÎNCREDEREA DE SINE"}
-                                          </h4>
+                                          </ContentHeading>
                                           <p>
                                             {"În lumea imaginației nu există corect sau greșit, ceea ce permite copiilor să se exprime liber și cu încredere. Satisfacția resimțită în urma finalizării proiectelor propuse contribuie în mod direct la creșterea încrederii de sine. Pe lângă asta, coordonatorii noștri au grijă să laude atât reușitele copiilor, cât și efortul depus, indiferent de rezultat."}
                                           </p>
@@ -226,11 +224,11 @@ export default function Page() {
                                     <div>
                                       <div>
                                         <div>
-                                          <h4>
+                                          <ContentHeading as="h4" icon={ContentPaletteIcon}>
                                             {"LUAREA DECIZIILOR"}
-                                          </h4>
+                                          </ContentHeading>
                                           <p>
-                                            {"Artele susțin dezvoltarea abilității de rezolvare a problemelor prin amplificarea creativității și gândirii critice. Vizualizarea posibilelor consecințe ale deciziilor noastre (de exemplu prin combinarea culorilor), precum și abilitatea de a vedea soluții inovatoare (transformăm un copac într-un om) sunt alte două abilități dezvoltate de artă și care ii vor asista pe copii in luarea deciziilor de-a lungul vieții."}
+                                            {"Artele susțin dezvoltarea abilității de rezolvare a problemelor prin amplificarea creativității și gândirii critice. Vizualizarea posibilelor consecințe ale deciziilor noastre (de exemplu prin combinarea culorilor), precum și abilitatea de a vedea soluții inovatoare (transformăm un copac într-un om) sunt alte două abilități dezvoltate de artă și care îi vor ajuta pe copii să ia decizii de-a lungul vieții."}
                                           </p>
                                         </div>
                                       </div>
@@ -240,9 +238,9 @@ export default function Page() {
                                     <div>
                                       <div>
                                         <div>
-                                          <h4>
+                                          <ContentHeading as="h4" icon={ContentPaletteIcon}>
                                             {"CONCENTRAREA"}
-                                          </h4>
+                                          </ContentHeading>
                                           <p>
                                             {"Cu toții simțim viteza lumii în care trăim, fiind obișnuiți să ne mișcăm repede și să obținem rezultate imediate (în general printr-o simplă apăsare pe butonul potrivit). Arta îi învață pe copii să încetinească, să fie atenți și să se concentreze la detalii. Să te poți detașa de alte zgomote, gânduri sau senzații și să fii trup și suflet implicat în activitatea desfășurată este o abilitate pe care toți ar trebui să o exersăm."}
                                           </p>
@@ -254,9 +252,9 @@ export default function Page() {
                                     <div>
                                       <div>
                                         <div>
-                                          <h4>
-                                            {"RESPONSABILITATE / RASPUNDERE"}
-                                          </h4>
+                                          <ContentHeading as="h4" icon={ContentTargetIcon}>
+                                            {"RESPONSABILITATE / RĂSPUNDERE"}
+                                          </ContentHeading>
                                           <p>
                                             {"Posibilitatea de a lua singuri decizii cu privire la proiectul lor este primul pas în a învăța să-și asume responsabilitatea. Dacă nu ne place cum se potrivesc două culori, nu trebuie decât să recunoaștem că am ales o combinație nepotrivită, să schimbăm una dintre ele și gata! Fără consecințe grave, copiii se vor simți în siguranță și vor învăța că pentru orice greșeală există o rezolvare."}
                                           </p>
@@ -290,10 +288,10 @@ export default function Page() {
                                           {"Spre deosebire de cursurile oferite în cadrul Proiectului “ARTA”, clubul nu separă copiii în grupe de vârstă. Ne întâlnim cu toții în același spațiu, în același timp, fiind o oportunitate educativă de a interacționa și a învăța să comunice cu alți copii, de vârste diferite. Desigur, coordonatorul nostru va fi prezent pentru a-i ajuta și a le dirija conversațiile la început. Din experiența noastră, în mediul potrivit, copiii învață repede să se asculte și să se respecte reciproc, făcând orice activitate mai plăcută."}
                                         </p>
                                         <p>
-                                          {"În cadrul ședințelor, copiii pot face cunoștință cu opere de artă celebre, unele clasice, altele moderne și de-a dreptul ciudate, pot crea ei mici opere de artă sau pot lucra în echipă pentru a construi un mic orășel de hârtie. Pot învață să creeze obiecte de utilizare obișnuită, precum o brățară, o jucărie sau un obiect decorativ pentru casă."}
+                                          {"În cadrul ședințelor, copiii pot face cunoștință cu opere de artă celebre, unele clasice, altele moderne și de-a dreptul ciudate, pot crea ei mici opere de artă sau pot lucra în echipă pentru a construi un mic orășel de hârtie. Pot învăța să creeze obiecte de utilizare obișnuită, precum o brățară, o jucărie sau un obiect decorativ pentru casă."}
                                         </p>
                                         <p>
-                                          {"Membrii clubului au libertatea să aleagă evenimentele la care vor să participe, în funcție de tematica fiecăruia, dar noi încurajăm toți copiii să-și învingă teamă de necunoscut și să încerce activități complet noi pentru ei. Spre sfârșitul anului școlar, înainte de a ne împrăștia la mare, la munte sau la bunici, vom organiza o expoziție de artă în cadrul căreia părinții vor putea admira lucrările copiilor, iar cei mici se vor simți mândri de efortul depus și de rezultatele obținute."}
+                                          {"Membrii clubului au libertatea să aleagă evenimentele la care vor să participe, în funcție de tematica fiecăruia, dar noi încurajăm toți copiii să-și învingă teama de necunoscut și să încerce activități complet noi pentru ei. Spre sfârșitul anului școlar, înainte de a ne împrăștia la mare, la munte sau la bunici, vom organiza o expoziție de artă în cadrul căreia părinții vor putea admira lucrările copiilor, iar cei mici se vor simți mândri de efortul depus și de rezultatele obținute."}
                                         </p>
                                       </div>
                                     </div>
@@ -316,9 +314,9 @@ export default function Page() {
                                   </div>
                                   <div>
                                     <div>
-                                      <h4>
+                                      <ContentHeading as="h3" data-heading-style="h4" icon={ContentInfoIcon}>
                                         {"Detalii organizatorice:"}
-                                      </h4>
+                                      </ContentHeading>
                                     </div>
                                   </div>
                                 </div>
@@ -329,34 +327,24 @@ export default function Page() {
                             <div>
                               <div>
                                 <div>
-                                  <CourseDetailsCard>
-                                    <div className={"course-details-header"}>
-                                      <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
-                                        <img decoding={"async"} alt={"clubul-iubeste-arta-b"} src={"https://www.proerudio.ro/wp-content/uploads/2018/10/clubul-iubeste-arta-b.jpg"} />
-                                      </div>
-                                      <h2>
+                                  <CourseDetailsCard
+  heading={<><h2>
                                         {"CLUBUL "}<strong>{"IUBEȘTE ARTA"}</strong>
-                                      </h2>
-                                      <div className={"course-price"}>
-                                        <sup>
-                                          {"Lei"}
-                                        </sup>
-                                        <span>
-                                          {"50"}
-                                        </span>
-                                        <sup></sup>
-                                      </div>
-                                      <hr />
-                                      <p>
+                                      </h2></>}
+  category={<><p>
                                         <big>
                                           {"PROIECTUL ARTA"}
                                         </big>
-                                      </p>
-                                    </div>
-                                    <div className={"course-details-facts"}>
+                                      </p></>}
+  image={{ src: getContentPageImage("/alte-cursuri-pentru-copii/proiectul-arta/clubul-iubeste-arta/") }}
+  fallbackPhoto={<div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
+                                        <img loading="lazy" decoding={"async"} alt={"clubul-iubeste-arta-b"} src={"/media/3ae834aaf85198f4af7b.webp"} />
+                                      </div>}
+  tariff={{ kind: 'standard', price: {"amount":"50","currency":"Lei","unit":""} }}
+  facts={<>
                                       <span>
                                         <p></p>
-                                        <ul>
+                                        <ul className="course-facts-list">
                                           <li className={"course-fact"}>
                                             <span className={"course-fact-icon"}>
                                               <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
@@ -385,15 +373,15 @@ export default function Page() {
                                         </ul>
                                         <p></p>
                                       </span>
-                                    </div>
-                                    <div className={"course-details-footer"}>
+                                    </>}
+  action={<>
                                       <a href={"/inscriere-cursuri-pentru-copii-si-adolescenti/"} title={"Inscrie-te la acest curs"} className={"course-enroll-button"}>
                                         <span>
                                           {"Inscrie-te la acest curs"}
                                         </span>
                                       </a>
-                                    </div>
-                                  </CourseDetailsCard>
+                                    </>}
+/>
                                 </div>
                               </div>
                             </div>
@@ -402,9 +390,9 @@ export default function Page() {
                                 <div>
                                   <div>
                                     <div>
-                                      <h2>
+                                      <ContentHeading as="h2" icon={ContentPaletteIcon}>
                                         {"Clubul "}<strong>{"Iubește ARTA"}</strong>{" pe scurt …"}
-                                      </h2>
+                                      </ContentHeading>
                                     </div>
                                   </div>
                                   <div>
@@ -434,7 +422,7 @@ export default function Page() {
                                         <div>
                                           <p>
                                             <strong>
-                                              {"Pentru membrii:"}
+                                              {"Pentru membri:"}
                                             </strong>
                                           </p>
                                           <ul>
@@ -454,9 +442,9 @@ export default function Page() {
                                   </div>
                                   <div>
                                     <div>
-                                      <h4>
+                                      <ContentHeading as="h3" data-heading-style="h4" icon={ContentPaletteIcon}>
                                         {"OFERTĂ: Dacă participați la 4 evenimente, al cincilea eveniment devine gratuit"}
-                                      </h4>
+                                      </ContentHeading>
                                     </div>
                                   </div>
                                 </div>
@@ -469,9 +457,9 @@ export default function Page() {
                                 <div>
                                   <div>
                                     <div>
-                                      <h4>
-                                        {"Acest eveniment este realizat in colaborare cu:"}
-                                      </h4>
+                                      <ContentHeading as="h4" icon={ContentCalendarDaysIcon}>
+                                        {"Acest eveniment este realizat în colaborare cu:"}
+                                      </ContentHeading>
                                     </div>
                                   </div>
                                 </div>
@@ -483,7 +471,7 @@ export default function Page() {
                                   <div>
                                     <div>
                                       <p>
-                                        <img decoding={"async"} alt={""} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/12/puideom-300x131.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2016/12/puideom-768x336.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2016/12/puideom-260x114.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2016/12/puideom-50x22.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/12/puideom-150x66.jpg 150w, https://www.proerudio.ro/wp-content/uploads/2016/12/puideom.jpg 831w"} sizes={"(max-width:767px) 300px, 300px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/12/puideom-300x131.jpg"} />
+                                        <img loading="lazy" decoding={"async"} alt={""} srcSet={"/media/013befec51c47589ce25.webp 300w, /media/6d0b8bfb3ecab92e1457.webp 768w, /media/235f20333f76e2e52bce.webp 260w, /media/b1069b6339c285c787de.webp 50w, /media/459826e7ab08c02703a0.webp 150w, /media/d4c8de47deb66a714e1b.webp 831w"} sizes={"(max-width:767px) 300px, 300px"} src={"/media/013befec51c47589ce25.webp"} />
                                       </p>
                                     </div>
                                   </div>
@@ -517,7 +505,7 @@ export default function Page() {
                                         <div>
                                           <div className={"course-share"}>
                                             <span>
-                                              {"Share this..."}
+                                              {"Distribuie"}
                                             </span>
                                             <br />
                                             <ul className={"course-share-links"}>
@@ -592,8 +580,8 @@ export default function Page() {
                                                       </g>
                                                     </svg>
                                                   </span>
-                                                  <div title={"Linkedin"}>
-                                                    {"Linkedin"}
+                                                  <div title={"LinkedIn"}>
+                                                    {"LinkedIn"}
                                                   </div>
                                                 </a>
                                               </li>
@@ -617,9 +605,9 @@ export default function Page() {
                         <div>
                           <div>
                             <div>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentPaletteIcon}>
                                 {"Alte proiecte ARTA:"}
-                              </h3>
+                              </ContentHeading>
                             </div>
                           </div>
                           <div>
@@ -633,7 +621,8 @@ export default function Page() {
                           <div>
                             <div className={"related-content-grid"}>
                               <a href={"/alte-cursuri-pentru-copii/proiectul-arta/cutiuta-magica/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/cutiuta-magica/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/cutiuta-magica/")} />
                                   <h3>
                                     {"Cutiuța magică"}
                                   </h3>
@@ -642,9 +631,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"Este un curs proiectat să încurajeze imaginația copiilor. Ce poți crea din hârtie, lipici, sfoară și câteva culori? O câmpie cu flori, desigur! Sau niște fluturași!"}
-                                  </p>
+                                  <p>{"Un curs în care copiii își folosesc imaginația și creează obiecte din hârtie, lipici, sfoară și alte materiale."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -654,7 +641,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/alte-cursuri-pentru-copii/proiectul-arta/pictaaam/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/pictaaam/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/pictaaam/")} />
                                   <h3>
                                     {"Pictăăăm"}
                                   </h3>
@@ -663,9 +651,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"Când ne gândim la pictură ne gândim la marii artiști ai trecutului și prezentului, la tablouri care se vând cu milioane de dolari, la picturi murale și mulți ani de exercițiu pentru a dobândi abilitățile și cunoștințele necesare pentru a stăpâni această formă de artă… sau nu?"}
-                                  </p>
+                                  <p>{"Află cum cursul Pictăăăm îi invită pe copii să exploreze pictura, să folosească materiale diferite și să își exprime ideile artistic."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -675,7 +661,8 @@ export default function Page() {
                                 </div>
                               </a>
           <a href={"/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/creioane-si-culori/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/creioane-si-culori/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/creioane-si-culori/")} />
                                   <h3>
                                     {"Creioane și culori"}
                                   </h3>
@@ -684,9 +671,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"Desen și explorarea culorilor pentru copii de 5–7 și 8–10 ani."}
-                                  </p>
+                                  <p>{"Descoperă cursul de desen și pictură în care copiii învață tehnici de lucru și își exprimă ideile și emoțiile prin imagini."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>

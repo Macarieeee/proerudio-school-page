@@ -1,11 +1,28 @@
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
+import { UsersRound as ContentUsersRoundIcon, BookOpen as ContentBookOpenIcon, GraduationCap as ContentGraduationCapIcon } from 'lucide-react';
 import TeamGrid from "@/components/TeamGrid";
 import ContentPageLayout from '@/components/ContentPageLayout';
 
+const archivedProfiles = [
+  ['Adelinda Șelaru', 'adelinda-selaru'],
+  ['Ioana Zăbavă', 'ioana-zabava'],
+  ['Monica Arsenie', 'monica-arsenie'],
+  ['Adelina Chirieci', 'adelina-chirieci'],
+  ['Alexandru Lica', 'alexandru-lica'],
+  ['Ana-Maria Barbu', 'ana-maria-barbu'],
+  ['Aura Țăranu', 'aura-taranu'],
+  ['Ionela-Alina Croitoru', 'ionela-alina-croitoru'],
+  ['Luis Fernandez', 'luis-fernandez'],
+  ['Hunter Wilson', 'hunter-wilson'],
+  ['Cătălina Irimia', 'catalina-irimia'],
+  ['Miguel Angel Villaescusa', 'miguel-angel-villaescusa'],
+];
 
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={"https://www.proerudio.ro/wp-content/uploads/2021/10/pro-erudio-cine-suntem.jpg"} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={"/media/045ce9c81ff58c4144d9.jpg"} srcSet={`${import.meta.env.BASE_URL}media/2b7749ba76942766d007.webp 640w, ${import.meta.env.BASE_URL}media/045ce9c81ff58c4144d9.jpg 850w`} sizes="100vw" alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -28,9 +45,9 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
       <section className={"mobile-page-intro"} aria-label={"Echipa Pro Erudio"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2021/10/pro-erudio-cine-suntem.jpg"} alt={"Echipa Pro Erudio"} decoding={"async"} />
+        <img loading="lazy" src={"/media/045ce9c81ff58c4144d9.jpg"} alt={"Echipa Pro Erudio"} decoding={"async"} />
         <h1>
           {"Echipa Pro Erudio"}
         </h1>
@@ -50,7 +67,7 @@ export default function Page() {
                             <figure className={"original-intro-image"}>
                               <div>
                                 <picture title={"pro-erudio-cine-suntem"}>
-                                  <source type={"image/webp"} data-lazy-srcset={"https://www.proerudio.ro/wp-content/uploads/2021/10/pro-erudio-cine-suntem.jpg.webp 850w, https://www.proerudio.ro/wp-content/uploads/2021/10/pro-erudio-cine-suntem-300x142.jpg.webp 300w, https://www.proerudio.ro/wp-content/uploads/2021/10/pro-erudio-cine-suntem-768x364.jpg.webp 768w, https://www.proerudio.ro/wp-content/uploads/2021/10/pro-erudio-cine-suntem-260x123.jpg.webp 260w, https://www.proerudio.ro/wp-content/uploads/2021/10/pro-erudio-cine-suntem-50x24.jpg.webp 50w, https://www.proerudio.ro/wp-content/uploads/2021/10/pro-erudio-cine-suntem-150x71.jpg.webp 150w"} sizes={"(max-width:767px) 480px, (max-width:850px) 100vw, 850px"} />
+                                  <source type={"image/webp"} data-lazy-srcset={"/media/d025c08db34caaa6ee97.webp 850w, /media/79453e1d03d72632388f.webp 300w, /media/c2aaddfb9f431cda611e.webp 768w, /media/220f25ac78208d1631b2.webp 260w, /media/56e080dc1fb2af5c0990.webp 50w, /media/0b94c9be75328ced5b12.webp 150w"} sizes={"(max-width:767px) 480px, (max-width:850px) 100vw, 850px"} />
 
                                 </picture>
                               </div>
@@ -58,9 +75,9 @@ export default function Page() {
                           </div>
                           <div>
                             <div>
-                              <h2>
+                              <ContentHeading as="h2" icon={ContentUsersRoundIcon}>
                                 {"Cine suntem?"}
-                              </h2>
+                              </ContentHeading>
                             </div>
                           </div>
                           <div>
@@ -70,11 +87,11 @@ export default function Page() {
                           </div>
                           <div>
                             <div>
-                              <p>
+                              <ArticleIntroduction title={"Echipa Pro Erudio"} label={"Profesorii Pro Erudio"} icon={ContentUsersRoundIcon}><p>
                                 <span>
                                   {"Suntem o echipă de profesori tineri, dedicați și pasionați de educație, cu cel puțin 10 ani de experiență în lucrul cu copiii. Cunoaștem îndeaproape avantajele și provocările sistemului de învățământ de stat și valorificăm această experiență pentru a oferi cursuri de calitate, îmbinând metodele tradiționale de predare cu abordări moderne, menite să faciliteze și să accelereze învățarea."}
                                 </span>
-                              </p>
+                              </p></ArticleIntroduction>
                               <p>
                                 <span>
                                   {"Pregătirea noastră profesională este susținută de participarea la numeroase cursuri de formare și dezvoltare profesională, în țară și în străinătate, alături de dorința constantă de a experimenta noi abordări educaționale cu scopul de a crește calitatea actului educativ."}
@@ -89,9 +106,9 @@ export default function Page() {
                           </div>
                           <div>
                             <div>
-                              <h2>
+                              <ContentHeading as="h2" icon={ContentBookOpenIcon}>
                                 {"Povestea noastră"}
-                              </h2>
+                              </ContentHeading>
                               <p>
                                 <span>
                                   {"Pro Erudio School of English a luat naștere în anul 2011, din inițiativa câtorva profesoare de limba engleză din învățământul de stat, unite de dorința de a le oferi copiilor mai multe oportunități de învățare. Într-o perioadă în care cunoașterea limbii engleze devenea o prioritate pentru familii din toate mediile sociale, am pus bazele unui cadru organizat pentru cursurile private, într-un spațiu închiriat în apropierea Foișorului de Foc."}
@@ -99,12 +116,12 @@ export default function Page() {
                               </p>
                               <p>
                                 <span>
-                                  {"După doi ani, am înțeles că puteam răspunde mai bine nevoilor copiilor și familiilor din cartierul Rahova. Ne-am mutat astfel într-o vilă spațioasă din apropierea Pieței de Flori, în locul pe care astăzi îl numim „acasă”. Aici, proiectul nostru a crescut și s-a dezvoltat, ajutând în prezent sute de copii, în fiecare an, să comunice în limba engleză și alte limbi străine și să acceseze noi oportunități în carieră și studii datorită cunoștințelor lor lingvistice."}
+                                  {"După doi ani, am înțeles că puteam răspunde mai bine nevoilor copiilor și familiilor din cartierul Rahova. Ne-am mutat astfel într-o vilă spațioasă din apropierea Pieței de Flori, în locul pe care astăzi îl numim „acasă”. Aici, proiectul nostru a crescut și s-a dezvoltat, ajutând în prezent sute de copii, în fiecare an, să comunice în limba engleză și în alte limbi străine și să acceseze noi oportunități în carieră și studii datorită cunoștințelor lor lingvistice."}
                                 </span>
                               </p>
                               <p>
                                 <span>
-                                  {"În 2013, am devenit centru acreditat de pregătire pentru examenele Cambridge English, iar din 2024 suntem Gold Preparation Centre, adică ajutăm anual peste 250 de candidați să își atingă potențialul prin promovarea cu brio a prestigioaselor examene Cambridge, de la nivelul super începător Pre A1 (Starters) și terminând cu C2 (CPE), adică nivel aproape nativ."}
+                                  {"În 2013, am devenit centru acreditat de pregătire pentru examenele Cambridge English, iar din 2024 suntem Gold Preparation Centre, adică ajutăm anual peste 250 de candidați să își atingă potențialul prin promovarea cu brio a prestigioaselor examene Cambridge, de la nivelul Pre A1 (Starters) și terminând cu C2 (CPE), adică nivel aproape nativ."}
                                 </span>
                               </p>
                               <p>
@@ -116,9 +133,9 @@ export default function Page() {
                           </div>
                           <div>
                             <div>
-                              <h2>
+                              <ContentHeading as="h2" icon={ContentUsersRoundIcon}>
                                 {"Misiunea noastră"}
-                              </h2>
+                              </ContentHeading>
                               <p>
                                 <span>
                                   {"La Pro Erudio, învățarea limbilor străine merge mână în mână cu dezvoltarea abilităților de comunicare și relaționare. Ne bucurăm să observăm, zi de zi, cum activitățile de la curs îi ajută pe copii să își depășească timiditatea, să lege prietenii și să participe cu mai multă încredere. Devin mai curioși, mai atenți la lumea din jur și mai deschiși să își exprime ideile."}
@@ -148,9 +165,9 @@ export default function Page() {
                           </div>
                           <div>
                             <div>
-                              <h2>
+                              <ContentHeading as="h2" icon={ContentUsersRoundIcon}>
                                 {"Viziunea noastră"}
-                              </h2>
+                              </ContentHeading>
                               <p>
                                 <span>
                                   {"Credem cu tărie că educația întemeiată pe dreptate, corectitudine, integritate, perseverență, deschidere către cunoaștere, respect, generozitate, amabilitate și toleranță poate contribui la construirea unei societăți mai bune. Ne dorim ca generațiile viitoare să consolideze o Românie în care să aleagă să trăiască și să se dezvolte, chiar și atunci când viața le oferă oportunități atractive în alte țări."}
@@ -161,6 +178,7 @@ export default function Page() {
                                   {"De aceea, integrăm aceste valori în toate cursurile noastre, atât prin temele abordate, cât și prin felul în care predăm și interacționăm. Îi încurajăm pe copii să le înțeleagă, să și le însușească și să le transforme în repere pentru alegerile de zi cu zi."}
                                 </span>
                               </p>
+                              <p>Prin inițiativa <a href="/fa-o-fapta-buna/">Fă o faptă bună</a> sprijinim accesul la educație al copiilor care întâmpină dificultăți financiare.</p>
                               <p>
                                 <span>
                                   {"Considerăm, totodată, că educația presupune și formarea unei atitudini responsabile față de mediu și propria sănătate. Prin discuții și activități adaptate vârstei, îi ajutăm pe copii să conștientizeze importanța protejării naturii, a folosirii responsabile a resurselor și a obiceiurilor care susțin sănătatea fizică și echilibrul emoțional. Ne dorim să înțeleagă cum alegerile lor cotidiene influențează atât propria stare de bine, cât și lumea în care trăiesc."}
@@ -171,18 +189,18 @@ export default function Page() {
                                   {"Privim astfel cunoașterea limbilor străine ca pe un pașaport către o viață mai bună, atât pentru cursanții noștri, cât și pentru cei din jurul lor. Rolul nostru este să le deschidem ușa și să le oferim îndrumarea necesară; curiozitatea, implicarea și perseverența îi ajută să pășească mai departe cu încredere."}
                                 </span>
                               </p>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentUsersRoundIcon}>
                                 <span>
                                   {"„A teacher opens the door, but you must enter by yourself.”"}
                                 </span>
-                              </h3>
+                              </ContentHeading>
                             </div>
                           </div>
                           <div>
                             <div>
-                              <h2>
+                              <ContentHeading as="h2" icon={ContentGraduationCapIcon}>
                                 {"Echipa Pro Erudio"}
-                              </h2>
+                              </ContentHeading>
                             </div>
                           </div>
                           <div>
@@ -198,6 +216,15 @@ export default function Page() {
                               <div>
                                 <div>
                                   <TeamGrid />
+                                  <section className="mt-8 border-t pt-6" aria-labelledby="team-archive-title">
+                                    <h3 id="team-archive-title">Profiluri din arhiva echipei</h3>
+                                    <ul className="grid gap-x-6 gap-y-2 sm:grid-cols-2">
+                                      <li><a href="/corina-gugulus/">Corina Guguluș</a></li>
+                                      {archivedProfiles.map(([name, slug]) => (
+                                        <li key={slug}><a href={`/cine-suntem/${slug}/`}>{name}</a></li>
+                                      ))}
+                                    </ul>
+                                  </section>
                                 </div>
                               </div>
                             </div>
@@ -216,7 +243,7 @@ export default function Page() {
                                       <div>
                                         <div className={"course-share"}>
                                           <span>
-                                            {"Share this..."}
+                                            {"Distribuie"}
                                           </span>
                                           <br />
                                           <ul className={"course-share-links"}>
@@ -291,8 +318,8 @@ export default function Page() {
                                                     </g>
                                                   </svg>
                                                 </span>
-                                                <div title={"Linkedin"}>
-                                                  {"Linkedin"}
+                                                <div title={"LinkedIn"}>
+                                                  {"LinkedIn"}
                                                 </div>
                                               </a>
                                             </li>

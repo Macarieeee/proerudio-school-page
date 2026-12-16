@@ -1,3 +1,7 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import ConsentEmbed from '@/components/ConsentEmbed';
+import { ArticleIntroduction, ContentHeading } from '@/components/ContentPresentation';
+import { Gift as ContentGiftIcon, Camera as ContentCameraIcon } from 'lucide-react';
 import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 
@@ -5,7 +9,7 @@ import ContentPageLayout from '@/components/ContentPageLayout';
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Christmas-is-coming.jpg"} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={"/media/fcdcea59c4959a37bda2.webp"} srcSet={`${import.meta.env.BASE_URL}media/4fbb0f72b9c5912aa28e.webp 640w, ${import.meta.env.BASE_URL}media/fcdcea59c4959a37bda2.webp 1200w`} sizes="100vw" alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/articole-pro-erudio/"}>
@@ -45,9 +49,10 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-green">
+<aside role="note" className="mb-6 rounded-xl border p-4">Arhivă: informațiile de mai jos descriu o ofertă anterioară și nu confirmă disponibilitatea actuală.</aside>
       <section className={"mobile-page-intro"} aria-label={"Christmas is coming…"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Christmas-is-coming.jpg"} alt={"Christmas is coming…"} decoding={"async"} />
+        <img loading="lazy" src={"/media/fcdcea59c4959a37bda2.webp"} alt={"Christmas is coming…"} decoding={"async"} />
         <h1>
           {"Christmas is coming…"}
         </h1>
@@ -66,7 +71,7 @@ export default function Page() {
                 <div>
                   <div>
                     <div>
-                      <img alt={""} decoding={"async"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/Christmas-is-coming.jpg 1200w, https://www.proerudio.ro/wp-content/uploads/2016/01/Christmas-is-coming-300x120.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2016/01/Christmas-is-coming-768x307.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2016/01/Christmas-is-coming-1024x410.jpg 1024w, https://www.proerudio.ro/wp-content/uploads/2016/01/Christmas-is-coming-260x104.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2016/01/Christmas-is-coming-50x20.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/Christmas-is-coming-150x60.jpg 150w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Christmas-is-coming.jpg"} className={"original-intro-image"} />
+                      <img loading="lazy" alt={""} decoding={"async"} srcSet={"/media/fcdcea59c4959a37bda2.webp 1200w, /media/2d05d2500e5375c4fb64.webp 300w, /media/62bf3a3851df5052020b.webp 768w, /media/5976cc70feaed61989a7.webp 1024w, /media/de3421e5616774ebffc8.webp 260w, /media/b33c0728419b33cb4304.webp 50w, /media/fb80720614c63ec773a6.webp 150w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"/media/fcdcea59c4959a37bda2.webp"} className={"original-intro-image"} />
                     </div>
                   </div>
                 </div>
@@ -85,27 +90,22 @@ export default function Page() {
                           <div>
                             <div>
                               <div>
-                                <h2>
-                                  <span>
-                                    {"Christmas"}
-                                  </span>
-                                  {" is coming…"}
-                                </h2>
+
                               </div>
                             </div>
                             <div>
                               <div>
-                                <div data-href={"https://www.proerudio.ro/christmas-is-coming/"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"true"}></div>
+                                <div data-href={"/christmas-is-coming/"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"true"}></div>
                               </div>
                             </div>
                             <div>
                               <div>
-                                <p>
-                                  {"Vine Crăciunul și ca în fiecare an, ne pregătim intens pentru sărbătoarea cea mai iubită de copii. Bradul este împodobit, decorațiuni cu fulgi și oameni de zăpadă, săniuțe, clopoței, Moș Crăciun și reni zburători, coronițe tradiționale și luminițe sunt peste tot, în jurul nostru. "}
+                                <ArticleIntroduction title={"Christmas is coming…"} label={"Bucuria de a dărui"} icon={ContentGiftIcon}><p>
+                                  {"Vine Crăciunul și, ca în fiecare an, ne pregătim intens pentru sărbătoarea cea mai iubită de copii. Bradul este împodobit, decorațiuni cu fulgi și oameni de zăpadă, săniuțe, clopoței, Moș Crăciun și reni zburători, coronițe tradiționale și luminițe sunt peste tot, în jurul nostru. "}
                                   {"Zâmbetele de pe fețele copiilor și sclipirea din ochi anunță cea mai așteptată întâlnire din an: cea cu Moș Crăciun."}
-                                </p>
+                                </p></ArticleIntroduction>
                                 <p>
-                                  {"Iar pentru că această întâlnire să aibă rezultatul scontat, trebuie îndeplinite anumite ritualuri, după puterile vârstei:"}
+                                  {"Iar pentru ca această întâlnire să aibă rezultatul scontat, trebuie îndeplinite anumite ritualuri, după puterile vârstei:"}
                                 </p>
                               </div>
                             </div>
@@ -113,7 +113,7 @@ export default function Page() {
                               <div>
                                 <ul>
                                   <li>
-                                    {"Să învățăm să-i cântăm Moșului măcar un căntecel în limba engleză/germană"}
+                                    {"Să învățăm să-i cântăm Moșului măcar un cântecel în limba engleză/germană"}
                                   </li>
                                   <li>
                                     {"Să îi confecționăm o felicitare sau chiar să-i scriem o scrisoare în engleză sau germană"}
@@ -122,7 +122,7 @@ export default function Page() {
                                     {"Să cântăm colinde și să dansăm alături de toată “gașca” de Crăciun: Moșu’, omul de zăpadă, bradul de Crăciun și renii"}
                                   </li>
                                   <li>
-                                    {"Să participăm într-o scenetă pe temele Crăciunului"}
+                                    {"Să participăm la o scenetă pe temele Crăciunului"}
                                   </li>
                                   <li>
                                     {"Să organizăm între noi celebrul moment Secret Santa, dar nu oricum, ci oferindu-ne decorațiuni confecționate de mânuțele noastre"}
@@ -138,9 +138,9 @@ export default function Page() {
                                   </li>
                                 </ul>
                                 <p>
-                                  {"Mai jos găsiți dovadă faptului că nu doar ne lăudăm!"}
+                                  {"Mai jos găsiți dovada faptului că nu doar ne lăudăm!"}
                                   <br />
-                                  {"\nInvitați-l și pe Moșul să caute clip-ul și poza în care apăreți. Veți vedea ce impresionat va fi!"}
+                                  {"\nInvitați-l și pe Moșul să caute clipul și poza în care apăreți. Veți vedea ce impresionat va fi!"}
                                 </p>
                               </div>
                             </div>
@@ -154,18 +154,16 @@ export default function Page() {
                           <div>
                             <div>
                               <div>
-                                <h2>
+                                <ContentHeading as="h2" icon={ContentCameraIcon}>
                                   <span>
                                     {"Christmas is coming"}
                                   </span>
-                                  {"– Galerie foto-video completă"}
-                                </h2>
+                                  {" – Galerie foto-video completă"}
+                                </ContentHeading>
                                 <p></p>
-                                <p>
-                                  <a href={"https://www.proerudio.ro/christmas-is-coming/"} data-original-form={"true"} target={"_blank"} rel={"noopener noreferrer"}>
-                                    {"Vezi galeria foto pe site-ul original"}
-                                  </a>
-                                </p>
+
+                                  <p className="text-sm text-muted-foreground">Oferta prezentată este arhivată. Pentru programele disponibile, consultă <a href="/contact/">secretariatul</a>.</p>
+
                                 <p></p>
                               </div>
                             </div>
@@ -180,7 +178,7 @@ export default function Page() {
                             <div>
                               <div>
                                 <div>
-                                  <iframe loading={"lazy"} title={"join us in englishland 1   I am a little star"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/Kil5sj93vUw?feature=oembed"}></iframe>
+                                  <ConsentEmbed loading={"lazy"} title={"join us in englishland 1   I am a little star"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/Kil5sj93vUw?feature=oembed"}></ConsentEmbed>
                                 </div>
                               </div>
                             </div>
@@ -193,7 +191,7 @@ export default function Page() {
                             <div>
                               <div>
                                 <div>
-                                  <iframe loading={"lazy"} title={"join us in englishland 2   Let’s Build a Snowman"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/6v8UjOK26xo?feature=oembed"}></iframe>
+                                  <ConsentEmbed loading={"lazy"} title={"join us in englishland 2   Let’s Build a Snowman"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/6v8UjOK26xo?feature=oembed"}></ConsentEmbed>
                                 </div>
                               </div>
                             </div>
@@ -206,48 +204,7 @@ export default function Page() {
                             <div>
                               <div>
                                 <div>
-                                  <iframe loading={"lazy"} title={"join us for english 3   Mrs Claus’s Christmas Gift"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/IOQD90B9ulc?feature=oembed"}></iframe>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div>
-                      <div>
-                        <div>
-                          <div>
-                            <div>
-                              <div>
-                                <div>
-                                  <iframe loading={"lazy"} title={"join us for english 3   Mrs Claus’s Christmas Gift incepatori 2"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/GgAlPas2Ryw?feature=oembed"}></iframe>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                      <div>
-                        <div>
-                          <div>
-                            <div>
-                              <div>
-                                <div>
-                                  <iframe loading={"lazy"} title={"join us for english 3   Mrs Claus’s Christmas Gift incepatori"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/RUh9rAmj0M0?feature=oembed"}></iframe>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                      <div>
-                        <div>
-                          <div>
-                            <div>
-                              <div>
-                                <div>
-                                  <iframe loading={"lazy"} title={"join us for english 3   The Story of Santa Claus"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/vdQZx9WzfAM?feature=oembed"}></iframe>
+                                  <ConsentEmbed loading={"lazy"} title={"join us for english 3   Mrs Claus’s Christmas Gift"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/IOQD90B9ulc?feature=oembed"}></ConsentEmbed>
                                 </div>
                               </div>
                             </div>
@@ -262,7 +219,7 @@ export default function Page() {
                             <div>
                               <div>
                                 <div>
-                                  <iframe loading={"lazy"} title={"join us for english 4   Father Christmas"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/dsNk_S2wmK0?feature=oembed"}></iframe>
+                                  <ConsentEmbed loading={"lazy"} title={"join us for english 3   Mrs Claus’s Christmas Gift incepatori 2"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/GgAlPas2Ryw?feature=oembed"}></ConsentEmbed>
                                 </div>
                               </div>
                             </div>
@@ -275,7 +232,7 @@ export default function Page() {
                             <div>
                               <div>
                                 <div>
-                                  <iframe loading={"lazy"} title={"join us for english 4   Mrs Claus’s Christmas Gift   incepatori"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/55RIBhf_MkE?feature=oembed"}></iframe>
+                                  <ConsentEmbed loading={"lazy"} title={"join us for english 3   Mrs Claus’s Christmas Gift incepatori"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/RUh9rAmj0M0?feature=oembed"}></ConsentEmbed>
                                 </div>
                               </div>
                             </div>
@@ -288,48 +245,7 @@ export default function Page() {
                             <div>
                               <div>
                                 <div>
-                                  <iframe loading={"lazy"} title={"join us for english 4   Mrs Claus’s Christmas Gift"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/CRhqZPMvNYI?feature=oembed"}></iframe>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div>
-                      <div>
-                        <div>
-                          <div>
-                            <div>
-                              <div>
-                                <div>
-                                  <iframe loading={"lazy"} title={"What Would You Like for Christmas"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/h1IHo84Ploo?feature=oembed"}></iframe>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                      <div>
-                        <div>
-                          <div>
-                            <div>
-                              <div>
-                                <div>
-                                  <iframe loading={"lazy"} title={"S A N T A"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/CsmIqpkN95I?feature=oembed"}></iframe>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                      <div>
-                        <div>
-                          <div>
-                            <div>
-                              <div>
-                                <div>
-                                  <iframe loading={"lazy"} title={"Santa Claus Is Coming to Town  2"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/8csQij9gEVg?feature=oembed"}></iframe>
+                                  <ConsentEmbed loading={"lazy"} title={"join us for english 3   The Story of Santa Claus"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/vdQZx9WzfAM?feature=oembed"}></ConsentEmbed>
                                 </div>
                               </div>
                             </div>
@@ -344,7 +260,7 @@ export default function Page() {
                             <div>
                               <div>
                                 <div>
-                                  <iframe loading={"lazy"} title={"Santa Claus Is Coming to Town"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/u7z0hJILYDQ?feature=oembed"}></iframe>
+                                  <ConsentEmbed loading={"lazy"} title={"join us for english 4   Father Christmas"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/dsNk_S2wmK0?feature=oembed"}></ConsentEmbed>
                                 </div>
                               </div>
                             </div>
@@ -357,7 +273,7 @@ export default function Page() {
                             <div>
                               <div>
                                 <div>
-                                  <iframe loading={"lazy"} title={"O, Tannenbaum!"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/2XO3qXGu8lA?feature=oembed"}></iframe>
+                                  <ConsentEmbed loading={"lazy"} title={"join us for english 4   Mrs Claus’s Christmas Gift   incepatori"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/55RIBhf_MkE?feature=oembed"}></ConsentEmbed>
                                 </div>
                               </div>
                             </div>
@@ -370,48 +286,7 @@ export default function Page() {
                             <div>
                               <div>
                                 <div>
-                                  <iframe loading={"lazy"} title={"Kling Glöckchen klingelingeling"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/SXdvQ18nGks?feature=oembed"}></iframe>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div>
-                      <div>
-                        <div>
-                          <div>
-                            <div>
-                              <div>
-                                <div>
-                                  <iframe loading={"lazy"} title={"ABC, die Katze lief im Schnee"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/FwpWjwHGtog?feature=oembed"}></iframe>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                      <div>
-                        <div>
-                          <div>
-                            <div>
-                              <div>
-                                <div>
-                                  <iframe loading={"lazy"} title={"santa where are you"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/naSwYi9tQRA?feature=oembed"}></iframe>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                      <div>
-                        <div>
-                          <div>
-                            <div>
-                              <div>
-                                <div>
-                                  <iframe loading={"lazy"} title={"Mrs Claus's Christmas Gift"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/hFUYhCsnHQ0?feature=oembed"}></iframe>
+                                  <ConsentEmbed loading={"lazy"} title={"join us for english 4   Mrs Claus’s Christmas Gift"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/CRhqZPMvNYI?feature=oembed"}></ConsentEmbed>
                                 </div>
                               </div>
                             </div>
@@ -426,7 +301,130 @@ export default function Page() {
                             <div>
                               <div>
                                 <div>
-                                  <iframe loading={"lazy"} title={"Mrs Claus’s Christmas Gift"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/IGSC9dUPasA?feature=oembed"}></iframe>
+                                  <ConsentEmbed loading={"lazy"} title={"What Would You Like for Christmas"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/h1IHo84Ploo?feature=oembed"}></ConsentEmbed>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div>
+                        <div>
+                          <div>
+                            <div>
+                              <div>
+                                <div>
+                                  <ConsentEmbed loading={"lazy"} title={"S A N T A"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/CsmIqpkN95I?feature=oembed"}></ConsentEmbed>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div>
+                        <div>
+                          <div>
+                            <div>
+                              <div>
+                                <div>
+                                  <ConsentEmbed loading={"lazy"} title={"Santa Claus Is Coming to Town  2"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/8csQij9gEVg?feature=oembed"}></ConsentEmbed>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div>
+                      <div>
+                        <div>
+                          <div>
+                            <div>
+                              <div>
+                                <div>
+                                  <ConsentEmbed loading={"lazy"} title={"Santa Claus Is Coming to Town"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/u7z0hJILYDQ?feature=oembed"}></ConsentEmbed>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div>
+                        <div>
+                          <div>
+                            <div>
+                              <div>
+                                <div>
+                                  <ConsentEmbed loading={"lazy"} title={"O, Tannenbaum!"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/2XO3qXGu8lA?feature=oembed"}></ConsentEmbed>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div>
+                        <div>
+                          <div>
+                            <div>
+                              <div>
+                                <div>
+                                  <ConsentEmbed loading={"lazy"} title={"Kling Glöckchen klingelingeling"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/SXdvQ18nGks?feature=oembed"}></ConsentEmbed>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div>
+                      <div>
+                        <div>
+                          <div>
+                            <div>
+                              <div>
+                                <div>
+                                  <ConsentEmbed loading={"lazy"} title={"ABC, die Katze lief im Schnee"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/FwpWjwHGtog?feature=oembed"}></ConsentEmbed>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div>
+                        <div>
+                          <div>
+                            <div>
+                              <div>
+                                <div>
+                                  <ConsentEmbed loading={"lazy"} title={"santa where are you"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/naSwYi9tQRA?feature=oembed"}></ConsentEmbed>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div>
+                        <div>
+                          <div>
+                            <div>
+                              <div>
+                                <div>
+                                  <ConsentEmbed loading={"lazy"} title={"Mrs Claus's Christmas Gift"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/hFUYhCsnHQ0?feature=oembed"}></ConsentEmbed>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div>
+                      <div>
+                        <div>
+                          <div>
+                            <div>
+                              <div>
+                                <div>
+                                  <ConsentEmbed loading={"lazy"} title={"Mrs Claus’s Christmas Gift"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/IGSC9dUPasA?feature=oembed"}></ConsentEmbed>
                                 </div>
                               </div>
                             </div>
@@ -454,7 +452,7 @@ export default function Page() {
                                 <div>
                                   <div className={"course-share"}>
                                     <span>
-                                      {"Share this..."}
+                                      {"Distribuie"}
                                     </span>
                                     <br />
                                     <ul className={"course-share-links"}>
@@ -529,8 +527,8 @@ export default function Page() {
                                               </g>
                                             </svg>
                                           </span>
-                                          <div title={"Linkedin"}>
-                                            {"Linkedin"}
+                                          <div title={"LinkedIn"}>
+                                            {"LinkedIn"}
                                           </div>
                                         </a>
                                       </li>
@@ -557,7 +555,8 @@ export default function Page() {
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
         <a className={"related-content-card"} href={"/halloween-party-2016/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/halloween-party-2016/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/halloween-party-2016/")} />
             <h3>
               {"Halloween Party 2016"}
             </h3>
@@ -566,9 +565,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"În atmosfera mai mohorâtă de inceput de toamna, o petrecere tematică de Halloween este alegerea perfectă pentru o dupa-amiaza de sambata. Sarbatoarea de Halloween"}
-            </p>
+            <p>{"Revino în atmosfera petrecerii tematice de Halloween din 2016 prin fotografii și impresii de la eveniment."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -578,18 +575,17 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/puppet-theatre-13-24-iulie/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/puppet-theatre-13-24-iulie/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/puppet-theatre-13-24-iulie/")} />
             <h3>
-              {"Curs de vară de limba engleză "}<strong>{"PUPPET THEATRE"}</strong>{" (4 - 6 ani)"}
+              {"Curs de vară de limba engleză "}<strong>{"PUPPET THEATRE"}</strong>{" (4–6 ani)"}
             </h3>
           </div>
           <div className={"related-content-body"}>
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              <strong>{"PUPPET THEATRE"}</strong>{" – seria 13 – 24 iulie (4 - 6 ani) Vara este momentul cel mai potrivit să încercăm ceva nou."}
-            </p>
+            <p>{"Arhivă Puppet Theatre: copiii de 4–6 ani au exersat engleza prin jocuri, cântece și reprezentații cu marionete."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -599,18 +595,17 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/storytime-13-24-iulie/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/storytime-13-24-iulie/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/storytime-13-24-iulie/")} />
             <h3>
-              {"Curs de vara de limba engleza "}<strong>{"STORYTIME"}</strong>{" – (8 - 10 ani)"}
+              {"Curs de vară de limba engleză "}<strong>{"STORYTIME"}</strong>{" – (8–10 ani)"}
             </h3>
           </div>
           <div className={"related-content-body"}>
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              <strong>{"Storytime"}</strong>{" – seria 13-24 iulie (8 - 10 ani) Poveștile sunt o mare parte din viața noastră, fie că e vorba de"}
-            </p>
+            <p>{"Arhivă Storytime pentru copii de 8–10 ani: povești în engleză, jocuri de vocabular, teatru și o galerie foto."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -620,7 +615,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/playday-la-pro-erudio/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/playday-la-pro-erudio/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/playday-la-pro-erudio/")} />
             <h3>
               {"Playday la Pro Erudio"}
             </h3>
@@ -629,9 +625,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Playday – Prima sesiune Prima sesiune Playday a fost o petrecere în toată regula, după spusele copiilor participanți. Chiar dacă"}
-            </p>
+            <p>{"Retrăiește în fotografii prima sesiune Playday, cu activități, jocuri și momente de petrecere pentru copii."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -641,18 +635,17 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/storytime-6-8-ani-galerie-foto/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/storytime-6-8-ani-galerie-foto/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/storytime-6-8-ani-galerie-foto/")} />
             <h3>
-              {"Curs de vara de limba engleza "}<strong>{"STORYTIME"}</strong>{" (6 - 8 ani)"}
+              {"Curs de vară de limba engleză "}<strong>{"STORYTIME"}</strong>{" (6–8 ani)"}
             </h3>
           </div>
           <div className={"related-content-body"}>
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Curs de vară de limba engleză "}<strong>{"Storytime"}</strong>{" (6-8) ani Am citit, ascultat și vizionat povești în limba engleză, am interpretat"}
-            </p>
+            <p>{"Descoperă imagini cu copiii de 6–8 ani de la Storytime, unde au citit povești, au interpretat roluri și s-au jucat în engleză."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -662,18 +655,17 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/storytime-5-6-ani-galerie-foto/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/storytime-5-6-ani-galerie-foto/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/storytime-5-6-ani-galerie-foto/")} />
             <h3>
-              <strong>{"Storytime"}</strong>{" (5 - 6 ani) – Galerie foto"}
+              <strong>{"Storytime"}</strong>{" (5–6 ani) – Galerie foto"}
             </h3>
           </div>
           <div className={"related-content-body"}>
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Curs de vară de limba engleză – "}<strong>{"Storytime"}</strong>{" (5 - 6 ani) Am fost un grup plin de energie și"}
-            </p>
+            <p>{"Imagini de la cursul Storytime, unde copiii de 5–6 ani au ascultat povești și au învățat engleza prin joc."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>

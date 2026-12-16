@@ -1,3 +1,6 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { Languages as ContentLanguagesIcon, Video as ContentVideoIcon, Camera as ContentCameraIcon } from 'lucide-react';
 import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 
@@ -5,7 +8,7 @@ import ContentPageLayout from '@/components/ContentPageLayout';
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-vara-in-limba-engleza-Cinematics-sesiunea-1.jpg"} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={"/media/c9eba31193216af21b9f.webp"} srcSet={`${import.meta.env.BASE_URL}media/f4279ec3e25970c15690.webp 640w, ${import.meta.env.BASE_URL}media/c9eba31193216af21b9f.webp 1200w`} sizes="100vw" alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/articole-pro-erudio/"}>
@@ -15,7 +18,7 @@ export default function Page() {
           </svg>
           {"Toate articolele"}
         </a>
-        <p className={"mb-4 flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.2em] text-background/75"}>
+        {" "}<p className={"mb-4 flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.2em] text-background/75"}>
           <svg xmlns={"http://www.w3.org/2000/svg"} width={"24"} height={"24"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"} className={"lucide lucide-book-open h-4 w-4"}>
             <path d={"M12 7v14"}></path>
             <path d={"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"}></path>
@@ -23,7 +26,7 @@ export default function Page() {
           {"Resurse Pro Erudio"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          {"Cursuri de vara in limba engleza "}<strong>{"Cinematics"}</strong>{" – sesiunea 1"}
+          {"Cursuri de vară în limba engleză "}<strong>{"Cinematics"}</strong>{" – sesiunea 1"}
         </h1>
         <p className={"mt-6 flex items-center gap-2 text-sm text-background/80"}>
           <svg xmlns={"http://www.w3.org/2000/svg"} width={"24"} height={"24"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"} className={"lucide lucide-calendar-days h-4 w-4"}>
@@ -45,11 +48,12 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
-      <section className={"mobile-page-intro"} aria-label={"Cursuri de vara in limba engleza Cinematics – sesiunea 1"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-vara-in-limba-engleza-Cinematics-sesiunea-1.jpg"} alt={"Cursuri de vara in limba engleza Cinematics – sesiunea 1"} decoding={"async"} />
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-purple">
+<aside role="note" className="mb-6 rounded-xl border p-4">Arhivă: informațiile de mai jos descriu o ofertă anterioară și nu confirmă disponibilitatea actuală.</aside>
+      <section className={"mobile-page-intro"} aria-label={"Cursuri de vară în limba engleză Cinematics – sesiunea 1"}>
+        <img loading="lazy" src={"/media/c9eba31193216af21b9f.webp"} alt={"Cursuri de vară în limba engleză Cinematics – sesiunea 1"} decoding={"async"} />
         <h1>
-          {"Cursuri de vara in limba engleza "}<strong>{"Cinematics"}</strong>{" – sesiunea 1"}
+          {"Cursuri de vară în limba engleză "}<strong>{"Cinematics"}</strong>{" – sesiunea 1"}
         </h1>
       </section>
       <div>
@@ -66,7 +70,7 @@ export default function Page() {
                 <div>
                   <div>
                     <div>
-                      <img alt={""} decoding={"async"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-vara-in-limba-engleza-Cinematics-sesiunea-1.jpg 1200w, https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-vara-in-limba-engleza-Cinematics-sesiunea-1-300x120.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-vara-in-limba-engleza-Cinematics-sesiunea-1-768x307.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-vara-in-limba-engleza-Cinematics-sesiunea-1-1024x410.jpg 1024w, https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-vara-in-limba-engleza-Cinematics-sesiunea-1-260x104.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-vara-in-limba-engleza-Cinematics-sesiunea-1-50x20.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-vara-in-limba-engleza-Cinematics-sesiunea-1-150x60.jpg 150w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Cursuri-de-vara-in-limba-engleza-Cinematics-sesiunea-1.jpg"} className={"original-intro-image"} />
+                      <img loading="lazy" alt={""} decoding={"async"} srcSet={"/media/c9eba31193216af21b9f.webp 1200w, /media/60868b44748bae195249.webp 300w, /media/024fd9dc2e52f4286e27.webp 768w, /media/86805f12c0a7ee6eca18.webp 1024w, /media/03cfc52e11addc232953.webp 260w, /media/55af72285cfd17d87f01.webp 50w, /media/e718ef5332bf704123ab.webp 150w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"/media/c9eba31193216af21b9f.webp"} className={"original-intro-image"} />
                     </div>
                   </div>
                 </div>
@@ -85,7 +89,7 @@ export default function Page() {
                           <div>
                             <div>
                               <div>
-                                <h2>
+                                <ContentHeading as="h2" icon={ContentLanguagesIcon}>
                                   <span>
                                     {"Cursuri de vară în limba engleză "}
                                     <span>
@@ -93,21 +97,21 @@ export default function Page() {
                                     </span>
                                   </span>
                                   <span>
-                                    {"– Sesiunea 1"}
+                                    {" – Sesiunea 1"}
                                   </span>
-                                </h2>
+                                </ContentHeading>
                               </div>
                             </div>
                             <div>
                               <div>
-                                <div data-href={"https://www.proerudio.ro/cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1/"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"true"}></div>
+                                <div data-href={"/cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1/"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"true"}></div>
                               </div>
                             </div>
                             <div>
                               <div>
-                                <h4>
+                                <ContentHeading as="p" data-heading-style="h4" icon={ContentVideoIcon}>
                                   {"5, 4, 3, 2, 1 START! Începe incursiunea în lumea filmului."}
-                                </h4>
+                                </ContentHeading>
                               </div>
                             </div>
                             <div>
@@ -118,8 +122,8 @@ export default function Page() {
                                   </span>
                                 </p>
                                 <p>
-                                  <img decoding={"async"} alt={"film-mut2"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/film-mut2.jpg 100w, https://www.proerudio.ro/wp-content/uploads/2016/01/film-mut2-50x50.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/film-mut2-80x80.jpg 80w, https://www.proerudio.ro/wp-content/uploads/2016/01/film-mut2-75x75.jpg 75w, https://www.proerudio.ro/wp-content/uploads/2016/01/film-mut2-85x85.jpg 85w"} sizes={"(max-width:767px) 100px, 100px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/film-mut2.jpg"} />
-                                  {"Așa cum stă bine unui curs introductiv, prima sesiune a fost dedicată primelor încercări cinematografice. Am învățat despre primul “motion picture”, prima proiecție cu public, primul film original, pentru ca apoi să discutăm despre filmul alb-negru, despre filmul mut și introducerea sunetului (mai întâi muzica live, apoi coloana sonoră), dezvoltarea industriei cinematografice americane și introducerea filmului color ca normă în cinematografia modernă. Am vizionat câteva secvențe de importantă istorică și am discutat despre evoluția tehnicilor și viziunilor. Desigur, pentru a ne cunoaște mai bine, am discutat despre filmul preferat și ne-am pus la încercare cunoștințele despre lumea filmului într-un quiz pe echipe."}
+                                  <img loading="lazy" decoding={"async"} alt={"film-mut2"} srcSet={"/media/b12f395ba95e9a7390de.webp 100w, /media/6cf77fb88204988e94e8.webp 50w, /media/64583cdb1e5a219bbe35.webp 80w, /media/45d927a2688328461f5d.webp 75w, /media/b8dc0f9096b287fffa4f.webp 85w"} sizes={"(max-width:767px) 100px, 100px"} src={"/media/b12f395ba95e9a7390de.webp"} />
+                                  {"Așa cum stă bine unui curs introductiv, prima sesiune a fost dedicată primelor încercări cinematografice. Am învățat despre primul “motion picture”, prima proiecție cu public, primul film original, pentru ca apoi să discutăm despre filmul alb-negru, despre filmul mut și introducerea sunetului (mai întâi muzica live, apoi coloana sonoră), dezvoltarea industriei cinematografice americane și introducerea filmului color ca normă în cinematografia modernă. Am vizionat câteva secvențe de importanță istorică și am discutat despre evoluția tehnicilor și viziunilor. Desigur, pentru a ne cunoaște mai bine, am discutat despre filmul preferat și ne-am pus la încercare cunoștințele despre lumea filmului într-un quiz pe echipe."}
                                 </p>
                               </div>
                             </div>
@@ -131,10 +135,10 @@ export default function Page() {
                                   </span>
                                 </p>
                                 <p>
-                                  <img decoding={"async"} alt={"hansel-si-gretel"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/hansel-si-gretel.jpg 100w, https://www.proerudio.ro/wp-content/uploads/2016/01/hansel-si-gretel-50x50.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/hansel-si-gretel-80x80.jpg 80w, https://www.proerudio.ro/wp-content/uploads/2016/01/hansel-si-gretel-75x75.jpg 75w, https://www.proerudio.ro/wp-content/uploads/2016/01/hansel-si-gretel-85x85.jpg 85w"} sizes={"(max-width:767px) 100px, 100px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/hansel-si-gretel.jpg"} />
+                                  <img loading="lazy" decoding={"async"} alt={"hansel-si-gretel"} srcSet={"/media/dc3c3cc21c20e32dd890.webp 100w, /media/c14454eac61acc1004eb.webp 50w, /media/dbd8ed93a1aa440ccfa7.webp 80w, /media/911104c51587c0fb410f.webp 75w, /media/d2aa9ab3fa99cdc21703.webp 85w"} sizes={"(max-width:767px) 100px, 100px"} src={"/media/dc3c3cc21c20e32dd890.webp"} />
                                   {"În urma discuțiilor din ziua precedentă, ne-am supus regulilor democrației și am vizionat (acasă) și discutat (la curs) un film propus de copii."}
                                   <br />
-                                  {"\nPoate alegerea nu a fost cea mai fericită (“Hansel and Gretel – The Witch Hunters”), dar am învață că orice pelicula poate stârni discuții aprinse și ne-am bucurat de câteva momente pline de energie."}
+                                  {"\nPoate alegerea nu a fost cea mai fericită (“Hansel and Gretel – The Witch Hunters”), dar am învățat că orice peliculă poate stârni discuții aprinse și ne-am bucurat de câteva momente pline de energie."}
                                   <br />
                                   {"\nAm descoperit câteva “greșeli” de regie, am comparat filmul cu povestea clasică, am discutat despre scenele grotești, dar și cele amuzante, am citit recenzii și chiar ne-am erijat în critici și am redactat o recenzie după ce am învățat în prealabil care sunt etapele redactării și ce trebuie să cuprindă un asemenea text funcțional."}
                                 </p>
@@ -148,7 +152,7 @@ export default function Page() {
                                   </span>
                                 </p>
                                 <p>
-                                  <img decoding={"async"} alt={"braveheart"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/braveheart.jpg 100w, https://www.proerudio.ro/wp-content/uploads/2016/01/braveheart-50x50.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/braveheart-80x80.jpg 80w, https://www.proerudio.ro/wp-content/uploads/2016/01/braveheart-75x75.jpg 75w, https://www.proerudio.ro/wp-content/uploads/2016/01/braveheart-85x85.jpg 85w"} sizes={"(max-width:767px) 100px, 100px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/braveheart.jpg"} />
+                                  <img loading="lazy" decoding={"async"} alt={"braveheart"} srcSet={"/media/73e1faa2af6e4fa52cd4.webp 100w, /media/33ff8e68918d1fa73e1a.webp 50w, /media/90097145f36f75c40390.webp 80w, /media/5283fa0982698ad7171f.webp 75w, /media/1018d89fce4e740f4ec8.webp 85w"} sizes={"(max-width:767px) 100px, 100px"} src={"/media/73e1faa2af6e4fa52cd4.webp"} />
                                   {"A fost emoționantă prin prisma filmului ales: “"}
                                   <a href={"https://www.imdb.com/title/tt0112573/"} target={"_blank"}>
                                     {"Braveheart"}
@@ -165,8 +169,8 @@ export default function Page() {
                                   </span>
                                 </p>
                                 <p>
-                                  <img decoding={"async"} alt={"sound-of-music"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/sound-of-music.jpg 100w, https://www.proerudio.ro/wp-content/uploads/2016/01/sound-of-music-50x50.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/sound-of-music-80x80.jpg 80w, https://www.proerudio.ro/wp-content/uploads/2016/01/sound-of-music-75x75.jpg 75w, https://www.proerudio.ro/wp-content/uploads/2016/01/sound-of-music-85x85.jpg 85w"} sizes={"(max-width:767px) 100px, 100px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/sound-of-music.jpg"} />
-                                  {"A fost dedicată filmului musical “The Sound of Music” și am avut plăcuta surpriză (în ciuda faptului că toți participanții la curs au fost băieți între 14 și 16 ani) să nu fie respins ca demodat. Am discutat despre dramatizarea poveștii reale din viață familiei Von Trapp, despre expresivitatea cântecelor și motivele pentru care sunt inserate în poveste, despre ce este încă de actualitate în povestea personajelor, despre jocul actorilor și tehnicile cinematografiei destul de rudimentare, dat fiind că filmul a fost produs în anul 1965. În a două parte a cursului am discutat despre tipuri de filme și am încercat să exemplificăm fiecare tip aducând motive care să justifice apartenența la tipul respectiv."}
+                                  <img loading="lazy" decoding={"async"} alt={"sound-of-music"} srcSet={"/media/2f49eced8f51f51256fe.webp 100w, /media/e0c9b67de9ac47956fd5.webp 50w, /media/138586e9e9c7e6bcbe1f.webp 80w, /media/01bdb0c45d2a0dd5930b.webp 75w, /media/1145aa14d7f19733b2e8.webp 85w"} sizes={"(max-width:767px) 100px, 100px"} src={"/media/2f49eced8f51f51256fe.webp"} />
+                                  {"A fost dedicată filmului musical “The Sound of Music” și am avut plăcuta surpriză (în ciuda faptului că toți participanții la curs au fost băieți între 14 și 16 ani) să nu fie respins ca demodat. Am discutat despre dramatizarea poveștii reale din viața familiei Von Trapp, despre expresivitatea cântecelor și motivele pentru care sunt inserate în poveste, despre ce este încă de actualitate în povestea personajelor, despre jocul actorilor și tehnicile cinematografiei destul de rudimentare, dat fiind că filmul a fost produs în anul 1965. În a doua parte a cursului am discutat despre tipuri de filme și am încercat să exemplificăm fiecare tip aducând motive care să justifice apartenența la tipul respectiv."}
                                 </p>
                               </div>
                             </div>
@@ -178,12 +182,12 @@ export default function Page() {
                                   </span>
                                 </p>
                                 <p>
-                                  <img decoding={"async"} alt={"divergent"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/divergent.jpg 100w, https://www.proerudio.ro/wp-content/uploads/2016/01/divergent-50x50.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/divergent-80x80.jpg 80w, https://www.proerudio.ro/wp-content/uploads/2016/01/divergent-75x75.jpg 75w, https://www.proerudio.ro/wp-content/uploads/2016/01/divergent-85x85.jpg 85w"} sizes={"(max-width:767px) 100px, 100px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/divergent.jpg"} />
+                                  <img loading="lazy" decoding={"async"} alt={"divergent"} srcSet={"/media/1b0549b5c2336f150eee.webp 100w, /media/947923a919c6df9ebdbb.webp 50w, /media/fbed06ea98e51fc5c366.webp 80w, /media/70eefc9677ba4542f07a.webp 75w, /media/97042ac44ccbf72ebc01.webp 85w"} sizes={"(max-width:767px) 100px, 100px"} src={"/media/1b0549b5c2336f150eee.webp"} />
                                   {"A venit și timpul filmului science fiction. Am ales un film recent “The Divergent” la sugestia copiilor și am fost mulțumiți de alegerea făcută întrucât filmul invită la o mulțime de "}
                                   <a href={"/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligentei-emotionale-la-copii/"} target={"_blank"}>
                                     {"discuții"}
                                   </a>
-                                  {". După am trecut în revistăcele mai importante tehnici folosite pentru crearea efectelor speciale de la machete și ecrane verzi și albastre până la animațiile făcute pe calculator și cascadorii spectaculoase, am identificat efectele special și elementele de science fiction din film. Apoi am discutat despre diferențele dintre lumea reală și cea prezentată în film, am identificat tipologiile umane din fiecare facțiune și posibilitatea evoluției omenirii în direcția sugerată de film, precum și stadiile inițierii unei adolescente pentru a deveni eroina care restaurează pacea într-o societate aflată în criză."}
+                                  {". După ce am trecut în revistă cele mai importante tehnici folosite pentru crearea efectelor speciale de la machete și ecrane verzi și albastre până la animațiile făcute pe calculator și cascadorii spectaculoase, am identificat efectele speciale și elementele de science fiction din film. Apoi am discutat despre diferențele dintre lumea reală și cea prezentată în film, am identificat tipologiile umane din fiecare facțiune și posibilitatea evoluției omenirii în direcția sugerată de film, precum și stadiile inițierii unei adolescente pentru a deveni eroina care restaurează pacea într-o societate aflată în criză."}
                                 </p>
                               </div>
                             </div>
@@ -196,8 +200,8 @@ export default function Page() {
                                 </p>
                                 <p>
                                   {"A fost dedicată filmului de animație și din nou la sugestia băieților, am discutat "}
-                                  <img decoding={"async"} alt={"Lorax"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/Lorax.jpg 150w, https://www.proerudio.ro/wp-content/uploads/2016/01/Lorax-50x32.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/Lorax-117x75.jpg 117w"} sizes={"(max-width:767px) 150px, 150px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Lorax.jpg"} />
-                                  {"despre “The Lorax”. Am fost din nou plăcut impresionate de alegerea lor fiindcă este o pelicula cu tente ecologiste și foarte moralizatoare. Fiind o animație bazată pe o carte de Dr Seuss, am discutat despre diferențele și asemănările dintre cele două, despre tipurile de personaje și reprezentarea lor în lumea reală, despre mesajul filmului și simbolurile diferitelor elemente. De asemenea, am folosit cântecul “How bad can I be?” care este plin de înțelesuri pentru o scurtă analiză pe text și am discutat despre trăsăturile personajelor principale și a felului în care ele evoluează de-a lungul filmului. În plus, am adus în discuție rolul educativ al desenelor animate și gesturi inadecvate ale personajelor ce apar în unele dintre ele: unii fumează, alții se îmbată sau se iau la harța din orice."}
+                                  <img loading="lazy" decoding={"async"} alt={"Lorax"} srcSet={"/media/b58ba4bd89a17016f641.webp 150w, /media/a11147e5f32172c67012.webp 50w, /media/78708b008adab5bbe490.webp 117w"} sizes={"(max-width:767px) 150px, 150px"} src={"/media/b58ba4bd89a17016f641.webp"} />
+                                  {"despre “The Lorax”. Am fost din nou plăcut impresionate de alegerea lor fiindcă este o peliculă cu tente ecologiste și foarte moralizatoare. Fiind o animație bazată pe o carte de Dr Seuss, am discutat despre diferențele și asemănările dintre cele două, despre tipurile de personaje și reprezentarea lor în lumea reală, despre mesajul filmului și simbolurile diferitelor elemente. De asemenea, am folosit cântecul “How bad can I be?” care este plin de înțelesuri pentru o scurtă analiză pe text și am discutat despre trăsăturile personajelor principale și despre felul în care ele evoluează de-a lungul filmului. În plus, am adus în discuție rolul educativ al desenelor animate și gesturi inadecvate ale personajelor ce apar în unele dintre ele: unii fumează, alții se îmbată sau se iau la harță din orice."}
                                 </p>
                               </div>
                             </div>
@@ -209,8 +213,8 @@ export default function Page() {
                                   </span>
                                 </p>
                                 <p>
-                                  <img decoding={"async"} alt={"birds"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/birds.jpg 150w, https://www.proerudio.ro/wp-content/uploads/2016/01/birds-50x28.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/birds-134x75.jpg 134w"} sizes={"(max-width:767px) 150px, 150px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/birds.jpg"} />
-                                  {"Fiindcă ne apropiem deja de final, credem că este momentul potrivit pentru un alt classic. Am ales “Păsările” în regia lui Alfred Hitchcock și ne-am temut că reacția copiilor va fi una negativă. Chiar deloc! Ne-au mărturisit chiar (era prima vizionare pentru toți) că au fost impresionați de încărcătură dramatică și scenele atacurilor și chiar au tresărit în câteva momente. Am găsit surprinzătoare reacția lor în sensul că în lumea efectelor speciale uimitor de reale, un film în care în mod vizibil păsările sunt marionete în imagini juxtapuse peste personaje, spectatorul ar putea să nu mai guste intensitatea momentelor de suspans. Am discutat astfel despre trăsăturile primului film considerat thriller, despre elementele de gradare a suspansului (alternarea momentelor de calm cu cele dramatice), despre finalul incert, despre simbolistica celor două “love birds” etc. La final le-am provocat imaginația, cerându-le să modifice o scenă la alegere. Rezultatele au fost cel puțin interesante."}
+                                  <img loading="lazy" decoding={"async"} alt={"birds"} srcSet={"/media/24e5d0b3c19d183f0f42.webp 150w, /media/1c9ce5e5bf5db60f45cd.webp 50w, /media/79b2f25cb643efa3c3e9.webp 134w"} sizes={"(max-width:767px) 150px, 150px"} src={"/media/24e5d0b3c19d183f0f42.webp"} />
+                                  {"Fiindcă ne apropiem deja de final, credem că este momentul potrivit pentru un alt clasic. Am ales “Păsările” în regia lui Alfred Hitchcock și ne-am temut că reacția copiilor va fi una negativă. Chiar deloc! Ne-au mărturisit chiar (era prima vizionare pentru toți) că au fost impresionați de încărcătura dramatică și scenele atacurilor și chiar au tresărit în câteva momente. Am găsit surprinzătoare reacția lor în sensul că în lumea efectelor speciale uimitor de reale, un film în care în mod vizibil păsările sunt marionete în imagini juxtapuse peste personaje, spectatorul ar putea să nu mai guste intensitatea momentelor de suspans. Am discutat astfel despre trăsăturile primului film considerat thriller, despre elementele de gradare a suspansului (alternarea momentelor de calm cu cele dramatice), despre finalul incert, despre simbolistica celor două “love birds” etc. La final le-am provocat imaginația, cerându-le să modifice o scenă la alegere. Rezultatele au fost cel puțin interesante."}
                                 </p>
                               </div>
                             </div>
@@ -223,7 +227,7 @@ export default function Page() {
                                 </p>
                                 <p>
                                   {"A fost deosebit de intensă datorită greutății filmului discutat: “Life Is"}
-                                  <img decoding={"async"} alt={"la-vita-e-bella"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/la-vita-e-bella.jpg 150w, https://www.proerudio.ro/wp-content/uploads/2016/01/la-vita-e-bella-50x27.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/la-vita-e-bella-139x75.jpg 139w"} sizes={"(max-width:767px) 150px, 150px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/la-vita-e-bella.jpg"} />
+                                  <img loading="lazy" decoding={"async"} alt={"la-vita-e-bella"} srcSet={"/media/2bf4e0d6de4cefda32a3.webp 150w, /media/1348bd5fb1ff009866f1.webp 50w, /media/eb58cd646c31ec5c4b3a.webp 139w"} sizes={"(max-width:767px) 150px, 150px"} src={"/media/2bf4e0d6de4cefda32a3.webp"} />
                                   {" Beautiful” sau în original “La vita e bella”, actor principal și regizor Roberto Benigni. Am considerat că o incursiune în lumea cinematografiei nu poate fi completă fără un film non-Hollywood. Discuțiile au fost diverse: manifestul rasist și contextul istoric general, aluzii la discriminare rasială, realitate și ficțiune în felul în care este prezentat lagărul de concentrare, momente comice și coincidențe spectaculoase, povestea creată de tată în a doua parte a filmului – între veridic și neveridic, personaje eroice, deznodământul Hollywood-ian puțin forțat prin sosirea trupelor americane salvatoare exact la momentul oportun și întâlnirea cu mama etc. Mai apoi, am încercat să devenim noi scenariști și să scriem un alt final filmului."}
                                 </p>
                               </div>
@@ -236,8 +240,8 @@ export default function Page() {
                                   </span>
                                 </p>
                                 <p>
-                                  <img decoding={"async"} alt={"Shanghai-Noon"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/Shanghai-Noon.jpg 150w, https://www.proerudio.ro/wp-content/uploads/2016/01/Shanghai-Noon-50x33.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/Shanghai-Noon-113x75.jpg 113w"} sizes={"(max-width:767px) 150px, 150px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Shanghai-Noon.jpg"} />
-                                  {"Ne apropiem de sfârșit, deci e momentul pentru un film mai “light”, în special după experiență din ziua precedentă. În urmă discuțiilor cu copiii, ne-am oprit la “Shanghai Noon” cu Jacky Chan și Owen Wilson. Și acest film s-a dovedit mai ofertant decât am fi crezut în privința discuțiilor. Am discutat despre diferențele culturale dintre cele trei rase: albă, galbenă și roșie, dar și despre sursele umorului de-a lungul fimului. Am discutat despre cascadorii și efectele speciale din timpul bătăilor, despre prietenia dintre cele două personaje principale, dar și despre cele două povești de dragoste ce se conturează spre finalul filmului. În a două parte a cursului le-am pregătit o activitate interactivă pentru a înțelege felul în care filmul american poate distorsiona felul în care înțelegem lumea prin explorarea unor clișee tipice."}
+                                  <img loading="lazy" decoding={"async"} alt={"Shanghai-Noon"} srcSet={"/media/fe88497fc6865a13c163.webp 150w, /media/6a86f3de73f00ae1955e.webp 50w, /media/19d78e36e8488ccc1aa9.webp 113w"} sizes={"(max-width:767px) 150px, 150px"} src={"/media/fe88497fc6865a13c163.webp"} />
+                                  {"Ne apropiem de sfârșit, deci e momentul pentru un film mai “light”, în special după experiența din ziua precedentă. În urma discuțiilor cu copiii, ne-am oprit la “Shanghai Noon” cu Jackie Chan și Owen Wilson. Și acest film s-a dovedit mai ofertant decât am fi crezut în privința discuțiilor. Am discutat despre diferențele culturale dintre cele trei rase: albă, galbenă și roșie, dar și despre sursele umorului de-a lungul filmului. Am discutat despre cascadorii și efectele specialee din timpul bătăilor, despre prietenia dintre cele două personaje principale, dar și despre cele două povești de dragoste ce se conturează spre finalul filmului. În a doua parte a cursului le-am pregătit o activitate interactivă pentru a înțelege felul în care filmul american poate distorsiona felul în care înțelegem lumea prin explorarea unor clișee tipice."}
                                 </p>
                               </div>
                             </div>
@@ -249,16 +253,16 @@ export default function Page() {
                                   </span>
                                 </p>
                                 <p>
-                                  <img decoding={"async"} alt={"chicago"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/chicago.jpg 150w, https://www.proerudio.ro/wp-content/uploads/2016/01/chicago-50x31.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/chicago-120x75.jpg 120w"} sizes={"(max-width:767px) 150px, 150px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/chicago.jpg"} />
-                                  {"Ultimul curs. Suntem deja triști că ne apropiem de sfârșit… Este momentul bilanțului, așa că am propus fiecărui participant să aleagă o scurtă secvență din filmul preferat și să o discutăm împreună. Cătălin 1 a ales “Fast and Furious”, Andrei “Star Wars”, Cătălin 2 “Jurassic World”, Vlad “Mordecai”, Mihai “American Sniper”, iar Elena “Chicago”. Au fost discuții interesante, puncte de vedere diferite, dar bine argumentate și pertinente de fiecare dată. La final, pentru a închide cercul, am făcut un nou quiz pentru cinefili în care băieții trebuia să recunoască actorul, filmul și să intuiască perioada în care a fost produs. Răspunsurile de cele mai multe ori exacte ne-au dovedit o dată în plus că cinematografia este un subiect de actualitate, că tinerii din ziua de astăzi sunt foarte interesați de îmbogățirea culturii generale, dar și de dezvoltarea capacității de analiză și interpretare."}
+                                  <img loading="lazy" decoding={"async"} alt={"chicago"} srcSet={"/media/d6cb72615d642de67c67.webp 150w, /media/1e86a018621bded95ed1.webp 50w, /media/670e8be4a1f50bb301d0.webp 120w"} sizes={"(max-width:767px) 150px, 150px"} src={"/media/d6cb72615d642de67c67.webp"} />
+                                  {"Ultimul curs. Suntem deja triști că ne apropiem de sfârșit… Este momentul bilanțului, așa că am propus fiecărui participant să aleagă o scurtă secvență din filmul preferat și să o discutăm împreună. Cătălin 1 a ales “Fast and Furious”, Andrei “Star Wars”, Cătălin 2 “Jurassic World”, Vlad “Mordecai”, Mihai “American Sniper”, iar Elena “Chicago”. Au fost discuții interesante, puncte de vedere diferite, dar bine argumentate și pertinente de fiecare dată. La final, pentru a închide cercul, am făcut un nou quiz pentru cinefili în care băieții trebuiau să recunoască actorul, filmul și să intuiască perioada în care a fost produs. Răspunsurile de cele mai multe ori exacte ne-au dovedit o dată în plus că cinematografia este un subiect de actualitate, că tinerii din ziua de astăzi sunt foarte interesați de îmbogățirea culturii generale, dar și de dezvoltarea capacității de analiză și interpretare."}
                                 </p>
                               </div>
                             </div>
                             <div>
                               <div>
-                                <h4>
+                                <ContentHeading as="p" data-heading-style="h4" icon={ContentVideoIcon}>
                                   {"Așteptăm cu nerăbdare sesiunea următoare!"}
-                                </h4>
+                                </ContentHeading>
                               </div>
                             </div>
                           </div>
@@ -271,7 +275,7 @@ export default function Page() {
                           <div>
                             <div>
                               <div>
-                                <h2>
+                                <ContentHeading as="h2" icon={ContentCameraIcon}>
                                   <span>
                                     {"Cursuri de vară"}
                                     <span>
@@ -281,14 +285,12 @@ export default function Page() {
                                   <span>
                                     {"(Sesiunea 1)"}
                                   </span>
-                                  {"– Galerie foto completa"}
-                                </h2>
+                                  {"– Galerie foto completă"}
+                                </ContentHeading>
                                 <p></p>
-                                <p>
-                                  <a href={"https://www.proerudio.ro/cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1/"} data-original-form={"true"} target={"_blank"} rel={"noopener noreferrer"}>
-                                    {"Vezi galeria foto pe site-ul original"}
-                                  </a>
-                                </p>
+
+                                  <p className="text-sm text-muted-foreground">Oferta prezentată este arhivată. Pentru programele disponibile, consultă <a href="/contact/">secretariatul</a>.</p>
+
                                 <p></p>
                               </div>
                             </div>
@@ -316,12 +318,12 @@ export default function Page() {
                                 <div>
                                   <div className={"course-share"}>
                                     <span>
-                                      {"Share this..."}
+                                      {"Distribuie"}
                                     </span>
                                     <br />
                                     <ul className={"course-share-links"}>
                                       <li>
-                                        <a data-site={"facebook"} href={"https://www.facebook.com/sharer.php?t=Cursuri de vara in limba engleza “Cinematics” – sesiunea 1&u=https://www.proerudio.ro/cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1/"} target={"_blank"} rel={"noopener noreferrer"}>
+                                        <a data-site={"facebook"} href={"https://www.facebook.com/sharer.php?t=Cursuri de vară în limba engleză “Cinematics” – sesiunea 1&u=https://www.proerudio.ro/cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1/"} target={"_blank"} rel={"noopener noreferrer"}>
                                           <span>
                                             <svg xmlns={"http://www.w3.org/2000/svg"} fill={"#fff"} preserveAspectRatio={"xMidYMid meet"} viewBox={"0 0 40 40"}>
                                               <g>
@@ -340,7 +342,7 @@ export default function Page() {
                                         </a>
                                       </li>
                                       <li>
-                                        <a data-site={"pinterest"} href={"https://pinterest.com/pin/create/button/?description=Cursuri de vara in limba engleza “Cinematics” – sesiunea 1&media=&url=https://www.proerudio.ro/cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1/"} target={"_blank"} rel={"noopener noreferrer"}>
+                                        <a data-site={"pinterest"} href={"https://pinterest.com/pin/create/button/?description=Cursuri de vară în limba engleză “Cinematics” – sesiunea 1&media=&url=https://www.proerudio.ro/cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1/"} target={"_blank"} rel={"noopener noreferrer"}>
                                           <span>
                                             <svg xmlns={"http://www.w3.org/2000/svg"} fill={"#fff"} preserveAspectRatio={"xMidYMid meet"} viewBox={"0 0 40 40"}>
                                               <g>
@@ -359,7 +361,7 @@ export default function Page() {
                                         </a>
                                       </li>
                                       <li>
-                                        <a data-site={"twitter"} href={"https://twitter.com/intent/tweet?text=Cursuri de vara in limba engleza “Cinematics” – sesiunea 1&url=https://www.proerudio.ro/cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1/&via="} target={"_blank"} rel={"noopener noreferrer"}>
+                                        <a data-site={"twitter"} href={"https://twitter.com/intent/tweet?text=Cursuri de vară în limba engleză “Cinematics” – sesiunea 1&url=https://www.proerudio.ro/cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1/&via="} target={"_blank"} rel={"noopener noreferrer"}>
                                           <span>
                                             <svg viewBox={"0 0 25 25"} fill={"none"} xmlns={"http://www.w3.org/2000/svg"}>
                                               <path d={"M14.4821 11.6218L21.0389 4H19.4852L13.7919 10.6179L9.24467 4H4L10.8763 14.0074L4 22H5.55385L11.5661 15.0113L16.3683 22H21.613L14.4821 11.6218ZM6.11371 5.16972H8.50031L19.4859 20.8835H17.0993L6.11371 5.16972Z"} fill={"white"}></path>
@@ -376,7 +378,7 @@ export default function Page() {
                                         </a>
                                       </li>
                                       <li>
-                                        <a data-site={"linkedin"} href={"https://www.linkedin.com/shareArticle?title=Cursuri de vara in limba engleza “Cinematics” – sesiunea 1&url=https://www.proerudio.ro/cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1/"} target={"_blank"} rel={"noopener noreferrer"}>
+                                        <a data-site={"linkedin"} href={"https://www.linkedin.com/shareArticle?title=Cursuri de vară în limba engleză “Cinematics” – sesiunea 1&url=https://www.proerudio.ro/cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1/"} target={"_blank"} rel={"noopener noreferrer"}>
                                           <span>
                                             <svg xmlns={"http://www.w3.org/2000/svg"} fill={"#fff"} preserveAspectRatio={"xMidYMid meet"} viewBox={"0 0 40 40"}>
                                               <g>
@@ -391,8 +393,8 @@ export default function Page() {
                                               </g>
                                             </svg>
                                           </span>
-                                          <div title={"Linkedin"}>
-                                            {"Linkedin"}
+                                          <div title={"LinkedIn"}>
+                                            {"LinkedIn"}
                                           </div>
                                         </a>
                                       </li>
@@ -419,7 +421,8 @@ export default function Page() {
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
         <a className={"related-content-card"} href={"/storytime-13-24-iulie/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/storytime-13-24-iulie/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/storytime-13-24-iulie/")} />
             <h3>
               {"Curs de vara de limba engleza "}<strong>{"STORYTIME"}</strong>{" – (8 - 10 ani)"}
             </h3>
@@ -428,9 +431,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              <strong>{"Storytime"}</strong>{" – seria 13-24 iulie (8 - 10 ani) Poveștile sunt o mare parte din viața noastră, fie că e vorba de"}
-            </p>
+            <p>{"Arhivă Storytime pentru copii de 8–10 ani: povești în engleză, jocuri de vocabular, teatru și o galerie foto."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -440,7 +441,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/storytime-6-8-ani-galerie-foto/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/storytime-6-8-ani-galerie-foto/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/storytime-6-8-ani-galerie-foto/")} />
             <h3>
               {"Curs de vara de limba engleza "}<strong>{"STORYTIME"}</strong>{" (6 - 8 ani)"}
             </h3>
@@ -449,9 +451,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Curs de vară de limba engleză "}<strong>{"Storytime"}</strong>{" (6-8) ani Am citit, ascultat și vizionat povești în limba engleză, am interpretat"}
-            </p>
+            <p>{"Descoperă imagini cu copiii de 6–8 ani de la Storytime, unde au citit povești, au interpretat roluri și s-au jucat în engleză."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -461,7 +461,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/puppet-theatre-13-24-iulie/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/puppet-theatre-13-24-iulie/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/puppet-theatre-13-24-iulie/")} />
             <h3>
               {"Curs de vară de limba engleză "}<strong>{"PUPPET THEATRE"}</strong>{" (4 - 6 ani)"}
             </h3>
@@ -470,9 +471,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              <strong>{"PUPPET THEATRE"}</strong>{" – seria 13 – 24 iulie (4 - 6 ani) Vara este momentul cel mai potrivit să încercăm ceva nou."}
-            </p>
+            <p>{"Arhivă Puppet Theatre: copiii de 4–6 ani au exersat engleza prin jocuri, cântece și reprezentații cu marionete."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -481,29 +480,10 @@ export default function Page() {
             </span>
           </div>
         </a>
-        <a className={"related-content-card"} href={"/tabara-in-anglia-2018/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/tabara-in-anglia-2018/")}")`}}>
-            <h3>
-              {"Tabără în Anglia 2018"}
-            </h3>
-          </div>
-          <div className={"related-content-body"}>
-            <span className={"related-content-badge"}>
-              {"Articole"}
-            </span>
-            <p>
-              {"Jurnal de tabără în Marea Britanie WINCHESTER 2018 Ziua I Imediat ce am aterizat pe aeroportul din Londra, am trecut"}
-            </p>
-            <span className={"related-content-action"}>
-              {"Citește articolul"}
-              <span aria-hidden={"true"}>
-                {"→"}
-              </span>
-            </span>
-          </div>
-        </a>
+
         <a className={"related-content-card"} href={"/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/")} />
             <h3>
               {"Atelierele lui Moș Crăciun (9 și 10 decembrie 2017)"}
             </h3>
@@ -512,9 +492,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Atelierele lui Moș Crăciun (9 și 10 decembrie 2017) Distracția din Atelierul lui Moș Crăciun, alături de Rudolph și spiridușul Ioana,"}
-            </p>
+            <p>{"Galerie foto de la atelierele lui Moș Crăciun din decembrie 2017, cu globuri pictate și activități de sărbători."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -524,7 +502,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/petreceri-halloween-2017/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/petreceri-halloween-2017/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/petreceri-halloween-2017/")} />
             <h3>
               {"Petreceri Halloween 2017"}
             </h3>
@@ -533,9 +512,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"PETRECERI HALLOWEEN 2017 Anul acesta pentru petrecerea de Halloween am avut mai multe serii, în urma cererilor numeroase de participare. Mulțumim"}
-            </p>
+            <p>{"Descoperă imagini și momente de la cele patru petreceri de Halloween organizate de Pro Erudio în 2017."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>

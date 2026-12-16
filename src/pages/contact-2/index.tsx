@@ -1,4 +1,5 @@
-﻿import { MessageCircleMore } from 'lucide-react';
+﻿import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { MessageCircleMore } from 'lucide-react';
 import ContactDetails, { ContactActions } from '@/components/ContactDetails';
 import ContentPageLayout from '@/components/ContentPageLayout';
 import FriendlyDoodles from '@/components/FriendlyDoodles';
@@ -19,7 +20,7 @@ export default function FriendlyContact() {
           <ContactActions />
         </div>
         <div className="contact-portrait" aria-hidden="true">
-          <img src={photo} alt="" />
+          <ResponsivePhoto variant="hero" sizes="(max-width: 767px) min(82vw, 380px), 37vw" src={photo} alt="" />
           <svg className="hello-sun" viewBox="0 0 64 64" fill="none" stroke="#674311" strokeWidth="3" strokeLinecap="round">
             <g stroke="#ec9700" strokeWidth="4">
               {Array.from({ length: 12 }, (_, i) => <path key={i} transform={`rotate(${i * 30} 32 32)`} d="M32 3v5" />)}

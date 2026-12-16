@@ -1,0 +1,12 @@
+{
+  "normalization": "5-token set Jaccard, related lists/nav/aside/mobile/hero removed, threshold 0.67",
+  "pairs": [
+    {
+      "similarity": 0.782,
+      "paths": [
+        "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/creioane-si-culori/",
+        "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/creioane-si-culori/"
+      ]
+    }
+  ]
+}

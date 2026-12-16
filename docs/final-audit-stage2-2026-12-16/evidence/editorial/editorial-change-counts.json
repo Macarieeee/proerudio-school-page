@@ -1,0 +1,1172 @@
+{
+  "method": "Visible JSX text/string-literal sequence comparison with preserved snapshot. Counts textual rewrites and paragraph deduplication, not formatting-only/image attributes. Shared component text is outside this route-module count. Metadata has a separate complete166 authored catalog.",
+  "activeReviewed": 166,
+  "activeModuleTextChanged": 160,
+  "activeMetadataChanged": 166,
+  "archiveReviewed": 41,
+  "archiveModuleTextChanged": 40,
+  "active": [
+    {
+      "path": "/",
+      "file": "src/pages/pro-erudio-2/index.tsx",
+      "bodyTextChanged": false,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cine-suntem/ioana-marin/",
+      "file": "src/pages/ioana-marin/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/adelina-gheorghe/",
+      "file": "src/pages/adelina-gheorghe/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/maria-mirabela-chirculete/",
+      "file": "src/pages/maria-mirabela-chirculete/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/da-valoare-diplomelor-tale/",
+      "file": "src/pages/da-valoare-diplomelor-tale/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-for-english/",
+      "file": "src/pages/curs-de-limba-engleza-join-us-for-english/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/modul-optional-de-pregatire-pentru-examenele-cambridge-english/",
+      "file": "src/pages/modul-optional-de-pregatire-pentru-examenele-cambridge-english/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/parler-francais-cest-cool/",
+      "file": "src/pages/parler-francais-cest-cool/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-8-11-ani/",
+      "file": "src/pages/storytime-copii-8-11-ani/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-through-songs-copii-9-12-ani/",
+      "file": "src/pages/english-through-songs-copii-9-12-ani/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-over-a-glass-of-lemonade-copii-13-18-ani/",
+      "file": "src/pages/english-over-a-glass-of-lemonade-copii-13-18-ani/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/alte-cursuri-de-vara/hola-spaniola/",
+      "file": "src/pages/hola-spaniola/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/calatorie-in-pasi-de-dans/",
+      "file": "src/pages/calatorie-in-pasi-de-dans/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/evenimente/bring-a-friend-week/",
+      "file": "src/pages/bring-a-friend-week/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/contact/",
+      "file": "src/pages/contact-2/index.tsx",
+      "bodyTextChanged": false,
+      "metadataChanged": true
+    },
+    {
+      "path": "/copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite/",
+      "file": "src/pages/copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-limba-spaniola-pentru-copii/",
+      "file": "src/pages/cursuri-de-limba-spaniola-pentru-copii/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/playday-la-pro-erudio/",
+      "file": "src/pages/playday-la-pro-erudio/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1/",
+      "file": "src/pages/cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/petreceri-halloween-2017/",
+      "file": "src/pages/petreceri-halloween-2017/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/structura-anului-scolar-2024-2025/",
+      "file": "src/pages/structura-anului-scolar-2024-2025/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/proiectul-arta/",
+      "file": "src/pages/proiectul-arta/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/puppet-theatre-copii-4-6-ani/",
+      "file": "src/pages/puppet-theatre-copii-4-6-ani/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/dig-into-reading/",
+      "file": "src/pages/dig-into-reading/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/",
+      "file": "src/pages/cursuri-de-vara-in-limba-germana/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cine-suntem/adelinda-selaru/",
+      "file": "src/pages/adelinda-selaru/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cine-suntem/ana-maria-barbu/",
+      "file": "src/pages/ana-maria-barbu/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cine-suntem/titica-iasmina/",
+      "file": "src/pages/titica-iasmina/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/structura-anului-scolar-2021-2022/",
+      "file": "src/pages/structura-anului-scolar-2021-2022/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligentei-emotionale-la-copii/",
+      "file": "src/pages/curs-pentru-dezvoltarea-inteligentei-emotionale-la-copii/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog-3/",
+      "file": "src/pages/curs-de-dezvoltare-personala-cu-psiholog-3/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cine-suntem/anamaria-mihai/",
+      "file": "src/pages/anamaria-mihai/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/structura-anului-scolar-2015-2016/",
+      "file": "src/pages/structura-anului-scolar-2015-2016/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/termeni-si-conditii-de-utilizare/",
+      "file": "src/pages/termeni-si-conditii-de-utilizare/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/echipa-pro-erudio/",
+      "file": "src/pages/echipa-pro-erudio/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cine-suntem/paula-vasii/",
+      "file": "src/pages/paula-vasii/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/alexandra-florina-matei/",
+      "file": "src/pages/alexandra-florina-matei/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/test-de-plasare/",
+      "file": "src/pages/test-de-plasare/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/file-de-poveste/",
+      "file": "src/pages/galerii-foto/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/",
+      "file": "src/pages/curs-de-limba-engleza-head-for-ketpet/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cambridge-mock-tests/",
+      "file": "src/pages/cambridge-mock-tests/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/descopera-magia-dansului/",
+      "file": "src/pages/descopera-magia-dansului/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/animal-kingdom/",
+      "file": "src/pages/animal-kingdom/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/be-dramatic-copii-9-12-ani/",
+      "file": "src/pages/be-dramatic-copii-9-12-ani/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/cinematics-copii-13-18-ani/",
+      "file": "src/pages/cinematics-copii-13-18-ani/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/alte-cursuri-de-vara/japonia-cool/",
+      "file": "src/pages/japonia-cool/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/evenimente/",
+      "file": "src/pages/evenimente/index.tsx",
+      "bodyTextChanged": false,
+      "metadataChanged": true
+    },
+    {
+      "path": "/evenimente/atelierul-lui-mos-craciun/",
+      "file": "src/pages/atelierul-lui-mos-craciun/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cine-suntem/",
+      "file": "src/pages/cine-suntem/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/structura-anului-scolar-2026-2027/",
+      "file": "src/pages/structura-anului-scolar-2026-2027/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-teatru-pentru-copii/",
+      "file": "src/pages/cursuri-de-teatru-pentru-copii/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/storytime-13-24-iulie/",
+      "file": "src/pages/storytime-13-24-iulie/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/puppet-theatre-13-24-iulie/",
+      "file": "src/pages/puppet-theatre-13-24-iulie/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/",
+      "file": "src/pages/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/structura-anului-scolar-2023-2024/",
+      "file": "src/pages/structura-anului-scolar-2023-2024/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/proiectul-arta/clubul-iubeste-arta/",
+      "file": "src/pages/clubul-iubeste-arta/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-1-copii-8-11-ani/",
+      "file": "src/pages/deutsch-durch-geschichten-1-copii-8-11-ani/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/head-for-exams-copii-13-18-ani/",
+      "file": "src/pages/head-for-exams-copii-13-18-ani/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/",
+      "file": "src/pages/cursuri-de-vara-de-dezvoltare-personala/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cine-suntem/ioana-zabava/",
+      "file": "src/pages/ioana-zabava/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cine-suntem/aura-taranu/",
+      "file": "src/pages/aura-taranu/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cine-suntem/hunter-wilson/",
+      "file": "src/pages/hunter-wilson/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/structura-anului-scolar-2020-2021/",
+      "file": "src/pages/structura-anului-scolar-2020-2021/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/its-funny-and-you-know-it/",
+      "file": "src/pages/its-funny-and-you-know-it/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog-2/",
+      "file": "src/pages/curs-de-dezvoltare-personala-cu-psiholog-2/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/",
+      "file": "src/pages/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cum-sa-i-cultiv-copilului-meu-dragul-de-lectura/",
+      "file": "src/pages/cum-sa-i-cultiv-copilului-meu-dragul-de-lectura/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cine-suntem/elena-marin/",
+      "file": "src/pages/elena-marin/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cristina-raluca-oprea/",
+      "file": "src/pages/cristina-raluca-oprea/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/andra-vasile/",
+      "file": "src/pages/andra-vasile/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+      "file": "src/pages/inscriere-cursuri-pentru-copii-si-adolescenti/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-si-adolescenti/",
+      "file": "src/pages/cursuri-de-limba-engleza-pentru-copii-si-adolescenti/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ielts/",
+      "file": "src/pages/curs-de-limba-engleza-head-for-ielts/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/",
+      "file": "src/pages/alte-cursuri-pentru-copii/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/",
+      "file": "src/pages/cursuri-de-vara/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words/",
+      "file": "src/pages/a-world-of-words/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/editors-club/",
+      "file": "src/pages/editors-club/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-9-13-ani/",
+      "file": "src/pages/sprechen-sie-deutsch-copii-9-13-ani/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-de-dezvoltare-emotionala-cu-psiholog/",
+      "file": "src/pages/curs-de-dezvoltare-emotionala-cu-psiholog/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/atelier-de-dansuri-populare/",
+      "file": "src/pages/atelier-de-dansuri-populare/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/mos-nicolae-vine-cu-surprize-la-pro-erudio/",
+      "file": "src/pages/mos-nicolae-vine-cu-surprize-la-pro-erudio/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/8-motive-sa-mi-trimit-copilul-tabara/",
+      "file": "src/pages/8-motive-sa-mi-trimit-copilul-tabara/index.tsx",
+      "bodyTextChanged": false,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-weekend-in-limba-engleza/curs-de-limba-engleza-act-out/",
+      "file": "src/pages/curs-de-limba-engleza-act-out/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/parinti-informati-copii-motivati-galerie-foto/",
+      "file": "src/pages/parinti-informati-copii-motivati-galerie-foto/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/distractie-la-caldurica/",
+      "file": "src/pages/distractie-la-caldurica/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/christmas-is-coming/",
+      "file": "src/pages/christmas-is-coming/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/copilul-asculta-doar-daca-tipi-mit-sau-realitate/",
+      "file": "src/pages/copilul-asculta-doar-daca-tipi-mit-sau-realitate/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/proiectul-arta/pictaaam/",
+      "file": "src/pages/pictaaam/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/o-lume-de-poveste/",
+      "file": "src/pages/o-lume-de-poveste/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-romana-si-engleza/the-earth-is-alive-copii-6-10-ani/",
+      "file": "src/pages/the-earth-is-alive-copii-6-10-ani/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/love-gaming-learn-english/",
+      "file": "src/pages/love-gaming-learn-english/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/tomorrows-leaders/",
+      "file": "src/pages/tomorrows-leaders/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cine-suntem/adelina-chirieci/",
+      "file": "src/pages/adelina-chirieci/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cine-suntem/luis-fernandez/",
+      "file": "src/pages/luis-fernandez/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cine-suntem/miguel-angel-villaescusa/",
+      "file": "src/pages/miguel-angel-villaescusa/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cine-suntem/georgeta-nedelcu/",
+      "file": "src/pages/georgeta-nedelcu/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/planeta-animalelor/",
+      "file": "src/pages/planeta-animalelor-10618/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta/",
+      "file": "src/pages/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/structura-anului-scolar-2017-2018/",
+      "file": "src/pages/structura-anului-scolar-2017-2018/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/regulament-de-ordine-interioara/",
+      "file": "src/pages/regulament-de-ordine-interioara/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cine-suntem/roxana-popescu/",
+      "file": "src/pages/roxana-popescu/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/simona-luncasu/",
+      "file": "src/pages/simona-luncasu/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cine-suntem/sorina-dumitru/",
+      "file": "src/pages/sorina-dumitru/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/inscriere-cursuri-pro-erudio/",
+      "file": "src/pages/inscriere-cursuri-pro-erudio/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/articole-pro-erudio/",
+      "file": "src/pages/articole-pro-erudio/index.tsx",
+      "bodyTextChanged": false,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-fce-cae-cpe/",
+      "file": "src/pages/curs-de-limba-engleza-head-for-fce-cae-cpe/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-weekend-in-limba-engleza/cursuri-interactive-de-conversatie-cu-profesori-internationali/",
+      "file": "src/pages/cursuri-interactive-de-conversatie-cu-profesori-internationali/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-limba-japoneza-pentru-copii/",
+      "file": "src/pages/cursuri-de-limba-japoneza-pentru-copii/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/english-summer-courses/",
+      "file": "src/pages/english-summer-courses/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words-2/",
+      "file": "src/pages/a-world-of-words-2/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-5-8-ani/",
+      "file": "src/pages/sprechen-sie-deutsch-copii-5-8-ani/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/happy-confident-me/",
+      "file": "src/pages/happy-confident-me/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/atelier-de-dansuri-de-craciun/",
+      "file": "src/pages/atelier-de-dansuri-de-craciun/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/evenimente/simulare-cambridge-english-exams/",
+      "file": "src/pages/simulare-cambridge-english-exams/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+      "file": "src/pages/examen-cambridge-english-de-ce-sa-il-sustii/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-weekend-in-limba-engleza/curs-de-limba-engleza-style-up/",
+      "file": "src/pages/curs-de-limba-engleza-style-up/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-sah-pentru-copii/",
+      "file": "src/pages/cursuri-de-sah-pentru-copii/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/jurnalul-unui-pusti/",
+      "file": "src/pages/jurnalul-unui-pusti/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/storytime-6-8-ani-galerie-foto/",
+      "file": "src/pages/storytime-6-8-ani-galerie-foto/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/conversatie-cu-profesor-nativ-englez-cadoul-meu-de-mos-nicolae/",
+      "file": "src/pages/conversatie-cu-profesor-nativ-englez-cadoul-meu-de-mos-nicolae/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/ateliere-de-dezvoltare-emotionala-pentru-copii-2/",
+      "file": "src/pages/ateliere-de-dezvoltare-emotionala-pentru-copii-2/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/planeta-animalelor/",
+      "file": "src/pages/planeta-animalelor/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-2-copii-8-11-ani/",
+      "file": "src/pages/deutsch-durch-geschichten-2-copii-8-11-ani/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/summer-school-perfect-fit/",
+      "file": "src/pages/summer-school-perfect-fit/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/be-your-own-kind-of-beautiful/",
+      "file": "src/pages/be-your-own-kind-of-beautiful/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cine-suntem/monica-arsenie/",
+      "file": "src/pages/monica-arsenie/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cine-suntem/ionela-alina-croitoru/",
+      "file": "src/pages/ionela-alina-croitoru/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cine-suntem/catalina-irimia/",
+      "file": "src/pages/catalina-irimia/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/structura-anului-scolar-2018-2019/",
+      "file": "src/pages/structura-anului-scolar-2018-2019/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/successful-writers-copii-9-12-ani/",
+      "file": "src/pages/successful-writers-copii-9-12-ani/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog/",
+      "file": "src/pages/curs-de-dezvoltare-personala-cu-psiholog/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/de-ce-limba-engleza/",
+      "file": "src/pages/de-ce-limba-engleza/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/declaratie-de-consimtamant/",
+      "file": "src/pages/declaratie-de-consimtamant/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/speranta-atasiei-2/",
+      "file": "src/pages/speranta-atasiei-2/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/corina-gugulus/",
+      "file": "src/pages/corina-gugulus/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/dilan-yalcin/",
+      "file": "src/pages/dilan-yalcin/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/fa-o-fapta-buna/",
+      "file": "src/pages/fa-o-fapta-buna/index.tsx",
+      "bodyTextChanged": false,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+      "file": "src/pages/curs-de-limba-engleza-join-us-in-englishland/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-pentru-tineri-head-for-toefl/",
+      "file": "src/pages/curs-de-limba-engleza-pentru-tineri-head-for-toefl/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-limba-germana-pentru-copii-si-adolescenti/",
+      "file": "src/pages/cursuri-de-limba-germana-pentru-copii-si-adolescenti/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-4-7-ani/",
+      "file": "src/pages/storytime-copii-4-7-ani/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/summer-fun-with-my-favourite-teacher/",
+      "file": "src/pages/summer-fun-with-my-favourite-teacher/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-summer-boost/",
+      "file": "src/pages/english-summer-boost/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/apprendre-en-samusant/",
+      "file": "src/pages/apprendre-en-samusant/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/",
+      "file": "src/pages/arts-and-crafts/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/evenimente/halloween-party/",
+      "file": "src/pages/halloween-party/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/evenimente/playday-pro-erudio/",
+      "file": "src/pages/playday-pro-erudio/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/expresii-din-limbi-straine-folosite-in-viata-de-zi-cu-zi/",
+      "file": "src/pages/expresii-din-limbi-straine-folosite-in-viata-de-zi-cu-zi/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-weekend-in-limba-engleza/curs-in-limba-engleza-speak-up/",
+      "file": "src/pages/curs-in-limba-engleza-speak-up/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/storytime-5-6-ani-galerie-foto/",
+      "file": "src/pages/storytime-5-6-ani-galerie-foto/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/halloween-party-2015/",
+      "file": "src/pages/halloween-party-2015/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/halloween-party-2016/",
+      "file": "src/pages/halloween-party-2016/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/structura-anului-scolar/",
+      "file": "src/pages/structura-anului-scolar/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/proiectul-arta/cutiuta-magica/",
+      "file": "src/pages/cutiuta-magica/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/creioane-si-culori/",
+      "file": "src/pages/creioane-si-culori/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/british-games-cursuri-intensive-de-vara/",
+      "file": "src/pages/british-games-cursuri-intensive-de-vara/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/",
+      "file": "src/pages/cursuri-de-vara-in-limba-engleza/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/ziua-certificatelor-cambridge/",
+      "file": "src/pages/ziua-certificatelor-cambridge/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cine-suntem/alexandru-lica/",
+      "file": "src/pages/alexandru-lica/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cine-suntem/loreta-neculai/",
+      "file": "src/pages/loreta-neculai/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/jocul-modul-perfect-de-a-pune-bazele-unei-educatii-solide/",
+      "file": "src/pages/jocul-modul-perfect-de-a-pune-bazele-unei-educatii-solide/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/",
+      "file": "src/pages/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/creioane-si-culori/",
+      "file": "src/pages/creioane-si-culori-10604/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/cursuri-de-pregatire-pentru-examene/",
+      "file": "src/pages/cursuri-de-pregatire-pentru-examene/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/structura-anului-scolar-2016-2017/",
+      "file": "src/pages/structura-anului-scolar-2016-2017/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    },
+    {
+      "path": "/niveluri-limba-engleza-a1-a2-b1-b2-c1-c2/",
+      "file": "src/pages/niveluri-limba-engleza-a1-a2-b1-b2-c1-c2/index.tsx",
+      "bodyTextChanged": true,
+      "metadataChanged": true
+    }
+  ],
+  "archived": [
+    {
+      "file": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-1/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-2/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-3/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-4/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-5/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-6/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-7/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-1/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-2/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-3/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-4/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-5/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-6/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-7/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/jurnal-de-tabara-british-camps-2015-seria-1/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/jurnal-de-tabara-british-camps-2015-seria-2/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/jurnal-de-tabara-british-camps-2016/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/jurnal-de-tabara-english-adventure-camp-2015-ziua-1/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/jurnal-de-tabara-english-adventure-camp-2015-ziua-2/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/jurnal-de-tabara-english-adventure-camp-2015-ziua-3/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/jurnal-de-tabara-english-adventure-camp-2015-ziua-4/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/jurnal-de-tabara-english-adventure-camp-2015-ziua-5/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/jurnal-de-tabara-english-adventure-camp-2015-ziua-6/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/jurnal-de-tabara-english-adventure-camp-2015-ziua-7/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/jurnal-de-tabara-english-explorers-camp-2021/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/scoala-de-vara-de-limba-engleza-la-dublin/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/tabara-de-limba-engleza-british-camps-seria-2-ziua-1/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/tabara-de-limba-engleza-british-camps-seria-2-ziua-2/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/tabara-de-limba-engleza-british-camps-seria-2-ziua-3/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/tabara-de-limba-engleza-british-camps-seria-2-ziua-4/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/tabara-de-limba-engleza-british-camps-seria-2-ziua-5/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/tabara-de-limba-engleza-british-camps-seria-2-ziua-6/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/tabara-de-limba-engleza-british-camps-seria-2-ziua-7/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/tabara-de-limba-engleza-si-aventura-in-romania-moinesti/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/tabara-de-limba-engleza-si-aventura-in-romania-moinesti-2026/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/tabara-de-limba-engleza-si-aventura-in-romania-poiana-marului-2025/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/tabara-de-limba-engleza-si-aventura-in-romania-poiana-marului-2026/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/tabara-in-anglia-2018/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/camp-archive/tabara-in-marea-britanie-grosvenor-hall-activity-centre/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/inactive-pages/8-motive-sa-mi-trimit-copilul-in-tabara/index.tsx",
+      "bodyTextChanged": true
+    },
+    {
+      "file": "migration/inactive-pages/join-us-in-englishland-2/index.tsx",
+      "bodyTextChanged": false
+    }
+  ]
+}

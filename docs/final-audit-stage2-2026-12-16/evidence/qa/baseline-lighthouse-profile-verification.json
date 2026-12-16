@@ -1,0 +1,585 @@
+﻿{
+  "status": "PASS",
+  "phase": "baseline",
+  "fingerprint": "0d60e791fc5957f2d91b3001eee4322873eda7696d90dd1f088f82f5bff7f18c",
+  "home": "33d1cacc6657f8973fb45503fa4d5c73871d159bdce96b676b277c1ae6ce52ac",
+  "rawPairs": 72,
+  "rows": 36,
+  "profiles": {
+    "mobile": {
+      "screenEmulation": {
+        "mobile": true,
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75,
+        "disabled": false
+      },
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+      "maxWaitForLoad": 30000,
+      "lighthouse": "12.8.2",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0"
+    },
+    "desktop": {
+      "screenEmulation": {
+        "mobile": false,
+        "width": 1350,
+        "height": 940,
+        "deviceScaleFactor": 1,
+        "disabled": false
+      },
+      "throttling": {
+        "rttMs": 40,
+        "throughputKbps": 10240,
+        "requestLatencyMs": 0,
+        "downloadThroughputKbps": 0,
+        "uploadThroughputKbps": 0,
+        "cpuSlowdownMultiplier": 1
+      },
+      "emulatedUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+      "maxWaitForLoad": 30000,
+      "lighthouse": "12.8.2",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0"
+    }
+  },
+  "hostCpuPercent": {
+    "min": 12.2,
+    "median": 20.1,
+    "max": 36.4
+  },
+  "scorecard": {
+    "mobile": {
+      "routes": 9,
+      "pass": {
+        "performance": 6,
+        "lcp": 1,
+        "cls": 9,
+        "tbt": 9
+      },
+      "weightedScore": 69.44444444444444
+    },
+    "desktop": {
+      "routes": 9,
+      "pass": {
+        "performance": 8,
+        "lcp": 9,
+        "cls": 9,
+        "tbt": 9
+      },
+      "weightedScore": 97.22222222222223
+    }
+  },
+  "checks": [
+    {
+      "run": "home-mobile-1",
+      "route": "/",
+      "device": "mobile",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:24:45.538Z"
+    },
+    {
+      "run": "home-mobile-2",
+      "route": "/",
+      "device": "mobile",
+      "repeat": 2,
+      "fetchTime": "2026-12-16T12:29:09.173Z"
+    },
+    {
+      "run": "home-mobile-3",
+      "route": "/",
+      "device": "mobile",
+      "repeat": 3,
+      "fetchTime": "2026-12-16T12:33:35.042Z"
+    },
+    {
+      "run": "home-desktop-1",
+      "route": "/",
+      "device": "desktop",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:24:56.129Z"
+    },
+    {
+      "run": "home-desktop-2",
+      "route": "/",
+      "device": "desktop",
+      "repeat": 2,
+      "fetchTime": "2026-12-16T12:29:23.339Z"
+    },
+    {
+      "run": "home-desktop-3",
+      "route": "/",
+      "device": "desktop",
+      "repeat": 3,
+      "fetchTime": "2026-12-16T12:33:48.159Z"
+    },
+    {
+      "run": "contact-mobile-1",
+      "route": "/contact/",
+      "device": "mobile",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:25:11.765Z"
+    },
+    {
+      "run": "contact-mobile-2",
+      "route": "/contact/",
+      "device": "mobile",
+      "repeat": 2,
+      "fetchTime": "2026-12-16T12:29:37.605Z"
+    },
+    {
+      "run": "contact-mobile-3",
+      "route": "/contact/",
+      "device": "mobile",
+      "repeat": 3,
+      "fetchTime": "2026-12-16T12:34:02.599Z"
+    },
+    {
+      "run": "contact-desktop-1",
+      "route": "/contact/",
+      "device": "desktop",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:25:26.344Z"
+    },
+    {
+      "run": "contact-desktop-2",
+      "route": "/contact/",
+      "device": "desktop",
+      "repeat": 2,
+      "fetchTime": "2026-12-16T12:29:51.493Z"
+    },
+    {
+      "run": "contact-desktop-3",
+      "route": "/contact/",
+      "device": "desktop",
+      "repeat": 3,
+      "fetchTime": "2026-12-16T12:34:16.969Z"
+    },
+    {
+      "run": "annual-mobile-1",
+      "route": "/inscriere-cursuri-pro-erudio/",
+      "device": "mobile",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:25:40.167Z"
+    },
+    {
+      "run": "annual-mobile-2",
+      "route": "/inscriere-cursuri-pro-erudio/",
+      "device": "mobile",
+      "repeat": 2,
+      "fetchTime": "2026-12-16T12:30:05.504Z"
+    },
+    {
+      "run": "annual-mobile-3",
+      "route": "/inscriere-cursuri-pro-erudio/",
+      "device": "mobile",
+      "repeat": 3,
+      "fetchTime": "2026-12-16T12:34:31.334Z"
+    },
+    {
+      "run": "annual-desktop-1",
+      "route": "/inscriere-cursuri-pro-erudio/",
+      "device": "desktop",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:25:54.859Z"
+    },
+    {
+      "run": "annual-desktop-2",
+      "route": "/inscriere-cursuri-pro-erudio/",
+      "device": "desktop",
+      "repeat": 2,
+      "fetchTime": "2026-12-16T12:30:20.297Z"
+    },
+    {
+      "run": "annual-desktop-3",
+      "route": "/inscriere-cursuri-pro-erudio/",
+      "device": "desktop",
+      "repeat": 3,
+      "fetchTime": "2026-12-16T12:34:46.214Z"
+    },
+    {
+      "run": "summer-mobile-1",
+      "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+      "device": "mobile",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:26:09.361Z"
+    },
+    {
+      "run": "summer-mobile-2",
+      "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+      "device": "mobile",
+      "repeat": 2,
+      "fetchTime": "2026-12-16T12:30:35.018Z"
+    },
+    {
+      "run": "summer-mobile-3",
+      "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+      "device": "mobile",
+      "repeat": 3,
+      "fetchTime": "2026-12-16T12:35:01.056Z"
+    },
+    {
+      "run": "summer-desktop-1",
+      "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+      "device": "desktop",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:26:22.597Z"
+    },
+    {
+      "run": "summer-desktop-2",
+      "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+      "device": "desktop",
+      "repeat": 2,
+      "fetchTime": "2026-12-16T12:30:48.207Z"
+    },
+    {
+      "run": "summer-desktop-3",
+      "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+      "device": "desktop",
+      "repeat": 3,
+      "fetchTime": "2026-12-16T12:35:14.220Z"
+    },
+    {
+      "run": "englishland-mobile-1",
+      "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+      "device": "mobile",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:26:35.867Z"
+    },
+    {
+      "run": "englishland-mobile-2",
+      "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+      "device": "mobile",
+      "repeat": 2,
+      "fetchTime": "2026-12-16T12:31:01.177Z"
+    },
+    {
+      "run": "englishland-mobile-3",
+      "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+      "device": "mobile",
+      "repeat": 3,
+      "fetchTime": "2026-12-16T12:35:27.491Z"
+    },
+    {
+      "run": "englishland-desktop-1",
+      "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+      "device": "desktop",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:26:49.739Z"
+    },
+    {
+      "run": "englishland-desktop-2",
+      "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+      "device": "desktop",
+      "repeat": 2,
+      "fetchTime": "2026-12-16T12:31:15.601Z"
+    },
+    {
+      "run": "englishland-desktop-3",
+      "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+      "device": "desktop",
+      "repeat": 3,
+      "fetchTime": "2026-12-16T12:35:43.084Z"
+    },
+    {
+      "run": "mock-mobile-1",
+      "route": "/cambridge-mock-tests/",
+      "device": "mobile",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:27:04.439Z"
+    },
+    {
+      "run": "mock-mobile-2",
+      "route": "/cambridge-mock-tests/",
+      "device": "mobile",
+      "repeat": 2,
+      "fetchTime": "2026-12-16T12:31:30.143Z"
+    },
+    {
+      "run": "mock-mobile-3",
+      "route": "/cambridge-mock-tests/",
+      "device": "mobile",
+      "repeat": 3,
+      "fetchTime": "2026-12-16T12:35:58.254Z"
+    },
+    {
+      "run": "mock-desktop-1",
+      "route": "/cambridge-mock-tests/",
+      "device": "desktop",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:27:18.039Z"
+    },
+    {
+      "run": "mock-desktop-2",
+      "route": "/cambridge-mock-tests/",
+      "device": "desktop",
+      "repeat": 2,
+      "fetchTime": "2026-12-16T12:31:43.406Z"
+    },
+    {
+      "run": "mock-desktop-3",
+      "route": "/cambridge-mock-tests/",
+      "device": "desktop",
+      "repeat": 3,
+      "fetchTime": "2026-12-16T12:36:12.687Z"
+    },
+    {
+      "run": "gallery-mobile-1",
+      "route": "/file-de-poveste/",
+      "device": "mobile",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:27:32.016Z"
+    },
+    {
+      "run": "gallery-mobile-2",
+      "route": "/file-de-poveste/",
+      "device": "mobile",
+      "repeat": 2,
+      "fetchTime": "2026-12-16T12:31:56.860Z"
+    },
+    {
+      "run": "gallery-mobile-3",
+      "route": "/file-de-poveste/",
+      "device": "mobile",
+      "repeat": 3,
+      "fetchTime": "2026-12-16T12:36:27.379Z"
+    },
+    {
+      "run": "gallery-desktop-1",
+      "route": "/file-de-poveste/",
+      "device": "desktop",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:27:48.275Z"
+    },
+    {
+      "run": "gallery-desktop-2",
+      "route": "/file-de-poveste/",
+      "device": "desktop",
+      "repeat": 2,
+      "fetchTime": "2026-12-16T12:32:13.199Z"
+    },
+    {
+      "run": "gallery-desktop-3",
+      "route": "/file-de-poveste/",
+      "device": "desktop",
+      "repeat": 3,
+      "fetchTime": "2026-12-16T12:36:41.865Z"
+    },
+    {
+      "run": "article-mobile-1",
+      "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+      "device": "mobile",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:28:04.330Z"
+    },
+    {
+      "run": "article-mobile-2",
+      "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+      "device": "mobile",
+      "repeat": 2,
+      "fetchTime": "2026-12-16T12:32:29.680Z"
+    },
+    {
+      "run": "article-mobile-3",
+      "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+      "device": "mobile",
+      "repeat": 3,
+      "fetchTime": "2026-12-16T12:36:59.382Z"
+    },
+    {
+      "run": "article-desktop-1",
+      "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+      "device": "desktop",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:28:19.452Z"
+    },
+    {
+      "run": "article-desktop-2",
+      "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+      "device": "desktop",
+      "repeat": 2,
+      "fetchTime": "2026-12-16T12:32:44.217Z"
+    },
+    {
+      "run": "article-desktop-3",
+      "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+      "device": "desktop",
+      "repeat": 3,
+      "fetchTime": "2026-12-16T12:37:15.238Z"
+    },
+    {
+      "run": "summerDirectory-mobile-1",
+      "route": "/cursuri-de-vara/",
+      "device": "mobile",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:28:34.051Z"
+    },
+    {
+      "run": "summerDirectory-mobile-2",
+      "route": "/cursuri-de-vara/",
+      "device": "mobile",
+      "repeat": 2,
+      "fetchTime": "2026-12-16T12:32:58.433Z"
+    },
+    {
+      "run": "summerDirectory-mobile-3",
+      "route": "/cursuri-de-vara/",
+      "device": "mobile",
+      "repeat": 3,
+      "fetchTime": "2026-12-16T12:37:30.710Z"
+    },
+    {
+      "run": "summerDirectory-desktop-1",
+      "route": "/cursuri-de-vara/",
+      "device": "desktop",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:28:51.086Z"
+    },
+    {
+      "run": "summerDirectory-desktop-2",
+      "route": "/cursuri-de-vara/",
+      "device": "desktop",
+      "repeat": 2,
+      "fetchTime": "2026-12-16T12:33:16.540Z"
+    },
+    {
+      "run": "summerDirectory-desktop-3",
+      "route": "/cursuri-de-vara/",
+      "device": "desktop",
+      "repeat": 3,
+      "fetchTime": "2026-12-16T12:37:48.890Z"
+    },
+    {
+      "run": "team-mobile-1",
+      "route": "/echipa-pro-erudio/",
+      "device": "mobile",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:38:06.854Z"
+    },
+    {
+      "run": "team-desktop-1",
+      "route": "/echipa-pro-erudio/",
+      "device": "desktop",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:38:22.803Z"
+    },
+    {
+      "run": "profile-mobile-1",
+      "route": "/cine-suntem/roxana-popescu/",
+      "device": "mobile",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:38:40.374Z"
+    },
+    {
+      "run": "profile-desktop-1",
+      "route": "/cine-suntem/roxana-popescu/",
+      "device": "desktop",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:38:54.369Z"
+    },
+    {
+      "run": "calendar-mobile-1",
+      "route": "/structura-anului-scolar-2026-2027/",
+      "device": "mobile",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:39:11.526Z"
+    },
+    {
+      "run": "calendar-desktop-1",
+      "route": "/structura-anului-scolar-2026-2027/",
+      "device": "desktop",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:39:25.349Z"
+    },
+    {
+      "run": "legal-mobile-1",
+      "route": "/regulament-de-ordine-interioara/",
+      "device": "mobile",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:39:40.096Z"
+    },
+    {
+      "run": "legal-desktop-1",
+      "route": "/regulament-de-ordine-interioara/",
+      "device": "desktop",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:39:54.116Z"
+    },
+    {
+      "run": "event-mobile-1",
+      "route": "/evenimente/atelierul-lui-mos-craciun/",
+      "device": "mobile",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:40:09.531Z"
+    },
+    {
+      "run": "event-desktop-1",
+      "route": "/evenimente/atelierul-lui-mos-craciun/",
+      "device": "desktop",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:40:25.548Z"
+    },
+    {
+      "run": "album-mobile-1",
+      "route": "/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/",
+      "device": "mobile",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:40:40.448Z"
+    },
+    {
+      "run": "album-desktop-1",
+      "route": "/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/",
+      "device": "desktop",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:40:56.937Z"
+    },
+    {
+      "run": "editorialDirectory-mobile-1",
+      "route": "/articole-pro-erudio/",
+      "device": "mobile",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:41:14.738Z"
+    },
+    {
+      "run": "editorialDirectory-desktop-1",
+      "route": "/articole-pro-erudio/",
+      "device": "desktop",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:41:29.428Z"
+    },
+    {
+      "run": "organization-mobile-1",
+      "route": "/cine-suntem/",
+      "device": "mobile",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:41:44.082Z"
+    },
+    {
+      "run": "organization-desktop-1",
+      "route": "/cine-suntem/",
+      "device": "desktop",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:42:00.569Z"
+    },
+    {
+      "run": "summerCourse-mobile-1",
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/",
+      "device": "mobile",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:42:16.947Z"
+    },
+    {
+      "run": "summerCourse-desktop-1",
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/",
+      "device": "desktop",
+      "repeat": 1,
+      "fetchTime": "2026-12-16T12:42:33.173Z"
+    }
+  ]
+}

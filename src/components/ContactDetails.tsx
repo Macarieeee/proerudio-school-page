@@ -1,4 +1,5 @@
 import FriendlyDoodles from '@/components/FriendlyDoodles';
+import ConsentEmbed from '@/components/ConsentEmbed';
 import { ArrowUpRight, Clock3, Globe, Mail, MapPin, MessageSquare, Phone, UsersRound, Video } from 'lucide-react';
 import '@/styles/contact-page.css';
 
@@ -52,12 +53,12 @@ export default function ContactDetails({ showIntro = true }: { showIntro?: boole
       <div className="contact-phone-list">
       <div className="contact-quick-card">
         <div className="contact-inline-heading"><span className="contact-icon"><Phone aria-hidden="true" /></span><h3>Secretariat 1 (înscrieri, absențe și plăți)</h3></div>
-        <a href="tel:+40771753323">0771 753 323</a>
+        <a href="https://wa.me/40771753323" target="_blank" rel="noopener noreferrer">0771 753 323</a>
         <p>Disponibil doar în timpul programului pentru informații referitoare la orar, înscrieri, absențe, recuperări și plăți.</p>
       </div>
       <div className="contact-quick-card">
-        <div className="contact-inline-heading"><span className="contact-icon"><Phone aria-hidden="true" /></span><h3>Secretariat 2 (teste plasare și informații despre evoluția cursanților)</h3></div>
-        <a href="tel:+40724527838">0724 527 838</a>
+        <div className="contact-inline-heading"><span className="contact-icon"><Phone aria-hidden="true" /></span><h3>Secretariat 2 (teste de plasare și informații despre evoluția cursanților)</h3></div>
+        <a href="https://wa.me/40724527838" target="_blank" rel="noopener noreferrer">0724 527 838</a>
         <p>Disponibil și în afara orelor de program pentru situații de urgență.</p>
       </div>
       </div>
@@ -77,7 +78,7 @@ export default function ContactDetails({ showIntro = true }: { showIntro?: boole
         <h2 id="parents-title">Păstrăm legătura</h2>
         <div className="contact-parent-item">
           <h3>Vrei să discuți cu un profesor?</h3>
-          <p>Sunteți cursant/părinte Pro Erudio și doriți să discutați cu unul dintre profesorii noștri? Sunați la <a href="tel:+40771753323">0771 753 323</a> în intervalele puse la dispoziție pentru consultații (orarul îl găsiți afișat în sala de așteptare și trimis pe email la înscriere) sau trimiteți un mesaj pe WhatsApp pentru a solicita o programare.</p>
+          <p>Sunteți cursant/părinte Pro Erudio și doriți să discutați cu unul dintre profesorii noștri? Sunați la <a href="https://wa.me/40771753323" target="_blank" rel="noopener noreferrer">0771 753 323</a> în intervalele puse la dispoziție pentru consultații (orarul îl găsiți afișat în sala de așteptare și trimis pe email la înscriere) sau trimiteți un mesaj pe WhatsApp pentru a solicita o programare.</p>
           <a className="contact-text-action" href="https://wa.me/40724527838" target="_blank" rel="noopener noreferrer"><MessageSquare aria-hidden="true" /> Solicită o programare pe WhatsApp <ArrowUpRight aria-hidden="true" /></a>
         </div>
         <div className="contact-parent-item">
@@ -99,7 +100,7 @@ export default function ContactDetails({ showIntro = true }: { showIntro?: boole
             <div><span className="contact-area">{location.area}</span><h3 id={`location-${index}`}>Sediul Pro Erudio {location.name}</h3></div>
           </div>
           <address>{location.address}</address>
-          <iframe
+          <ConsentEmbed
             title={`Google Maps — sediul Pro Erudio ${location.name}`}
             src={`https://www.google.com/maps?q=${encodeURIComponent(`Pro Erudio ${location.address}`)}&output=embed`}
             className="my-5 block h-[280px] w-full rounded-xl border-0"
@@ -112,14 +113,14 @@ export default function ContactDetails({ showIntro = true }: { showIntro?: boole
             <h3>Descoperă sediul {location.name}</h3>
           </div>
           <div className="contact-location-media">
-            {index === 0 ? <iframe
+            {index === 0 ? <ConsentEmbed
               title="Prezentarea sediului Pro Erudio Coșbuc"
               loading="lazy"
               src="https://www.youtube.com/embed/LVf-xSG23KU?wmode=opaque&n38cUR4mXus&rel=0&enablejsapi=1"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               allowFullScreen
               referrerPolicy="strict-origin-when-cross-origin"
-            /> : <iframe
+            /> : <ConsentEmbed
               title="Videoclip sediul Pro Erudio Orizont"
               src="https://www.youtube.com/embed/onSvZc9-ZQw?rel=0"
               loading="lazy"

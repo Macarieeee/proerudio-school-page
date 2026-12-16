@@ -1,0 +1,10 @@
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
+const dir=__dirname,baseline=JSON.parse(fs.readFileSync(path.join(dir,'baseline/snapshot.json'),'utf8').replace(/^\uFEFF/,''));
+const hash=file=>crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');
+const reports=baseline.previousReports.map(p=>({file:'docs/'+p.path,before:p.sha256.toLowerCase(),after:hash('docs/'+p.path)}));
+const protectedPaths=['backend/registration/course-catalog.json','src/data/approved-course-facts.ts','src/data/summer-registration.json','src/data/route-aliases.json','src/data/retired-routes.json'];
+const protectedData=protectedPaths.map(file=>({file,before:hash(path.join(baseline.snapshot,file)),after:hash(file)}));
+const failures=[...reports,...protectedData].filter(r=>r.before!==r.after);
+const output={status:failures.length?'FAIL':'PASS',checkedAt:new Date().toISOString(),snapshot:baseline.snapshot,previousReports:reports,commercialAndRouteData:protectedData,failures};
+fs.writeFileSync(path.join(dir,'preservation-verification.json'),JSON.stringify(output,null,2)+'\n');
+console.log({status:output.status,previousReports:reports.length,protectedData:protectedData.length,failures});if(failures.length)process.exitCode=1;

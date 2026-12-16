@@ -1,0 +1,21 @@
+[
+  {
+    "id": "metadata-after-SPA-navigation",
+    "status": "PASS",
+    "sameDocument": true,
+    "title": "Nivelurile de limba engleză A1–C2: ce înseamnă și cum îți dai seama la ce nivel te afli? - Pro Erudio",
+    "canonical": "https://www.proerudio.ro/niveluri-limba-engleza-a1-a2-b1-b2-c1-c2/",
+    "schemaTypes": [
+      "EducationalOrganization",
+      "WebSite",
+      "WebPage",
+      "Article"
+    ]
+  },
+  {
+    "id": "dynamic-chunk-failure-recovery",
+    "status": "PASS",
+    "manualRetry": true,
+    "path": "/examen-cambridge-english-de-ce-sa-il-sustii/"
+  }
+]

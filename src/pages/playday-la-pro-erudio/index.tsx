@@ -1,3 +1,7 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import ConsentEmbed from '@/components/ConsentEmbed';
+import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
+import { Sun as ContentSunIcon, Camera as ContentCameraIcon } from 'lucide-react';
 import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 
@@ -5,7 +9,7 @@ import ContentPageLayout from '@/components/ContentPageLayout';
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/prima-sesiune-playday.jpg"} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={"/media/5326764c28446e963b47.webp"} srcSet={`${import.meta.env.BASE_URL}media/ee5ecaf1c2f44d16f7d8.webp 640w, ${import.meta.env.BASE_URL}media/5326764c28446e963b47.webp 1200w`} sizes="100vw" alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/articole-pro-erudio/"}>
@@ -15,7 +19,7 @@ export default function Page() {
           </svg>
           {"Toate articolele"}
         </a>
-        <p className={"mb-4 flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.2em] text-background/75"}>
+        {" "}<p className={"mb-4 flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.2em] text-background/75"}>
           <svg xmlns={"http://www.w3.org/2000/svg"} width={"24"} height={"24"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"} className={"lucide lucide-book-open h-4 w-4"}>
             <path d={"M12 7v14"}></path>
             <path d={"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"}></path>
@@ -45,9 +49,10 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
+<aside role="note" className="mb-6 rounded-xl border p-4">Arhivă: informațiile de mai jos descriu o ofertă anterioară și nu confirmă disponibilitatea actuală.</aside>
       <section className={"mobile-page-intro"} aria-label={"Playday la Pro Erudio"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/prima-sesiune-playday.jpg"} alt={"Playday la Pro Erudio"} decoding={"async"} />
+        <img loading="lazy" src={"/media/5326764c28446e963b47.webp"} alt={"Playday la Pro Erudio"} decoding={"async"} />
         <h1>
           {"Playday la Pro Erudio"}
         </h1>
@@ -66,7 +71,7 @@ export default function Page() {
                 <div>
                   <div>
                     <div>
-                      <img alt={""} decoding={"async"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/prima-sesiune-playday.jpg 1200w, https://www.proerudio.ro/wp-content/uploads/2016/01/prima-sesiune-playday-300x120.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2016/01/prima-sesiune-playday-768x307.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2016/01/prima-sesiune-playday-1024x410.jpg 1024w, https://www.proerudio.ro/wp-content/uploads/2016/01/prima-sesiune-playday-260x104.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2016/01/prima-sesiune-playday-50x20.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/prima-sesiune-playday-150x60.jpg 150w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/prima-sesiune-playday.jpg"} className={"original-intro-image"} />
+                      <img loading="lazy" alt={""} decoding={"async"} srcSet={"/media/5326764c28446e963b47.webp 1200w, /media/863fd7ed46ca1c18b818.webp 300w, /media/cd311b890116ddce748f.webp 768w, /media/a42413bae0cb9b0ff2cd.webp 1024w, /media/0c274f58a176b75af316.webp 260w, /media/6f8418a4a3668666c90a.webp 50w, /media/600e061101cac0f0f916.webp 150w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"/media/5326764c28446e963b47.webp"} className={"original-intro-image"} />
                     </div>
                   </div>
                 </div>
@@ -85,26 +90,27 @@ export default function Page() {
                           <div>
                             <div>
                               <div>
-                                <h2>
+                                <ContentHeading as="h2" icon={ContentSunIcon}>
                                   <span>
                                     {"Playday – "}
                                     <span>
                                       {"Prima sesiune"}
                                     </span>
                                   </span>
-                                </h2>
+                                </ContentHeading>
                               </div>
                             </div>
                             <div>
                               <div>
-                                <div data-href={"http://www.proerudio.ro/playday-la-pro-erudio/"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"true"}></div>
+                                <div data-href={"/playday-la-pro-erudio/"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"true"}></div>
                               </div>
                             </div>
                             <div>
                               <div>
-                                <p>
-                                  {"Prima sesiune Playday a fost o petrecere în toată regula, după spusele copiilor participanți. Chiar dacă ne-am strâns mai greu, la ora 10 eram cu toții pe poziții și unii dintre noi chiar erau deja pe cale să încheie primul joc. Ne-am așezat în cerc și am discutat puțin, am râs și am glumit, toate cu scopul de a ne cunoaște mai bine. Mai apoi, am convenit la o serie de reguli de comportament pe care le vom adopta cu toții ca să profităm cât mai mult de timpul petrecut împreună. Am facut chiar și o poeziepe această temă :"}
-                                </p>
+                                <ArticleIntroduction title={"Playday la Pro Erudio"} label={"Experiențe de vacanță"} icon={ContentSunIcon}><p>
+                                  {"Prima sesiune Playday a fost o petrecere în toată regula, după spusele copiilor participanți. Chiar dacă ne-am strâns mai greu, la ora 10 eram cu toții pe poziții și unii dintre noi chiar erau deja pe cale să încheie primul joc. Ne-am așezat în cerc și am discutat puțin, am râs și am glumit, toate cu scopul de a ne cunoaște mai bine. Mai apoi, am convenit la o serie de reguli de comportament pe care le vom adopta cu toții ca să profităm cât mai mult de timpul petrecut împreună. Am făcut chiar și o poezie pe această temă :"}
+                                </p></ArticleIntroduction>
+
                                 <p>
                                   <span>
                                     {"«Aici vorbim politicos"}
@@ -142,14 +148,14 @@ export default function Page() {
                                 <p>
                                   {"Am început printr-o explorare a zonelor de joacă:"}
                                   <br />
-                                  {"\njocuri de constructie, "}
+                                  {"\njocuri de construcție, "}
                                   <a href={"/evenimente/playday-pro-erudio/"} target={"_blank"}>
-                                    {"jocuri de masa"}
+                                    {"jocuri de masă"}
                                   </a>
-                                  {", puzzle-uri, carti de rasfoit si fise de colorat, casa piticilor si marionete etc."}
+                                  {", puzzle-uri, cărți de răsfoit și fișe de colorat, casa piticilor și marionete etc."}
                                 </p>
                                 <p>
-                                  {"Unele ne-au entuziasmat fiindca le-am recunoscut, altele ne-au facut curioși. Am început să punem întrebări și să invităm alți colegi la joacă."}
+                                  {"Unele ne-au entuziasmat fiindcă le-am recunoscut, altele ne-au făcut curioși. Am început să punem întrebări și să invităm alți colegi la joacă."}
                                 </p>
                                 <p>
                                   {"După aceea, am demarat un joc dinamic de ‘Pantomima’ în care ne-am maimuțărit și la propriu și la figurat."}
@@ -168,7 +174,7 @@ export default function Page() {
                             <div>
                               <div>
                                 <div>
-                                  <iframe loading={"lazy"} title={"Playday @ Pro Erudio - prima sesiune de joaca"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/njXej0QhFsE?feature=oembed"}></iframe>
+                                  <ConsentEmbed loading={"lazy"} title={"Playday @ Pro Erudio - prima sesiune de joaca"} frameBorder={"0"} allow={"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"} allowFullScreen={true} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.youtube.com/embed/njXej0QhFsE?feature=oembed"}></ConsentEmbed>
                                 </div>
                               </div>
                             </div>
@@ -189,7 +195,7 @@ export default function Page() {
                                   <span>
                                     {"În"}
                                   </span>
-                                  {"\n sala de lectură am fost câțiva doritori și curioși. Am răsfoit cărticele despre marii conducători ai Marii Britanii, despre animale si tinuturi exotice (colecția de reviste "}
+                                  {"\n sala de lectură am fost câțiva doritori și curioși. Am răsfoit cărticele despre marii conducători ai Marii Britanii, despre animale și ținuturi exotice (colecția de reviste "}
                                   <a href={"http://www.nationalgeographic-magazine.com/eu/"} target={"_blank"}>
                                     {"National Geographic"}
                                   </a>
@@ -199,26 +205,24 @@ export default function Page() {
                             </div>
                             <div>
                               <div>
-                                <h2>
-                                  {"Playday(prima sesiune) – Galerie foto completa"}
-                                </h2>
+                                <ContentHeading as="h2" icon={ContentCameraIcon}>
+                                  {"Playday(prima sesiune) – Galerie foto completă"}
+                                </ContentHeading>
                                 <p></p>
-                                <p>
-                                  <a href={"https://www.proerudio.ro/playday-la-pro-erudio/"} data-original-form={"true"} target={"_blank"} rel={"noopener noreferrer"}>
-                                    {"Vezi galeria foto pe site-ul original"}
-                                  </a>
-                                </p>
+
+                                  <p className="text-sm text-muted-foreground">Oferta prezentată este arhivată. Pentru programele disponibile, consultă <a href="/contact/">secretariatul</a>.</p>
+
                                 <p></p>
                               </div>
                             </div>
                             <div>
                               <div>
                                 <p>
-                                  {"Am construit castele și le-am înfrumusețat cu flori după propria imaginație, am rezolvat puzzle-uri, am creat povești pe loc în sala cu papuși sau jocuri cu mingea de pluș în sala mare și în tot acest timp am fost cuminți, politicoși și prietenoși. Înainte de a pleca am participat cu toții la curățenie. Am strâns jocurile, am aranjat cărțile și apoi, în ultimele 10 minute, ne-am relaxat vizionând un film de animație de scurt metraj."}
+                                  {"Am construit castele și le-am înfrumusețat cu flori după propria imaginație, am rezolvat puzzle-uri, am creat povești pe loc în sala cu păpuși sau jocuri cu mingea de pluș în sala mare și în tot acest timp am fost cuminți, politicoși și prietenoși. Înainte de a pleca am participat cu toții la curățenie. Am strâns jocurile, am aranjat cărțile și apoi, în ultimele 10 minute, ne-am relaxat vizionând un film de animație de scurt metraj."}
                                 </p>
                                 <p>
                                   <strong>
-                                    {"Asteptăm cu nerăbdare următoarea petrecere!"}
+                                    {"Așteptăm cu nerăbdare următoarea petrecere!"}
                                   </strong>
                                 </p>
                               </div>
@@ -247,7 +251,7 @@ export default function Page() {
                                 <div>
                                   <div className={"course-share"}>
                                     <span>
-                                      {"Share this..."}
+                                      {"Distribuie"}
                                     </span>
                                     <br />
                                     <ul className={"course-share-links"}>
@@ -322,8 +326,8 @@ export default function Page() {
                                               </g>
                                             </svg>
                                           </span>
-                                          <div title={"Linkedin"}>
-                                            {"Linkedin"}
+                                          <div title={"LinkedIn"}>
+                                            {"LinkedIn"}
                                           </div>
                                         </a>
                                       </li>
@@ -350,7 +354,8 @@ export default function Page() {
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
         <a className={"related-content-card"} href={"/halloween-party-2016/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/halloween-party-2016/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/halloween-party-2016/")} />
             <h3>
               {"Halloween Party 2016"}
             </h3>
@@ -359,9 +364,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"În atmosfera mai mohorâtă de inceput de toamna, o petrecere tematică de Halloween este alegerea perfectă pentru o dupa-amiaza de sambata. Sarbatoarea de Halloween"}
-            </p>
+            <p>{"Revino în atmosfera petrecerii tematice de Halloween din 2016 prin fotografii și impresii de la eveniment."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -371,7 +374,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/christmas-is-coming/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/christmas-is-coming/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/christmas-is-coming/")} />
             <h3>
               {"Christmas is coming…"}
             </h3>
@@ -380,9 +384,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Christmas is coming… Vine Crăciunul și ca în fiecare an, ne pregătim intens pentru sărbătoarea cea mai iubită de copii."}
-            </p>
+            <p>{"Arhivă de Crăciun cu pregătirile copiilor pentru sărbătoare, de la brad și decorațiuni la activitățile de grup."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -392,7 +394,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/puppet-theatre-13-24-iulie/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/puppet-theatre-13-24-iulie/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/puppet-theatre-13-24-iulie/")} />
             <h3>
               {"Curs de vară de limba engleză "}<strong>{"PUPPET THEATRE"}</strong>{" (4 - 6 ani)"}
             </h3>
@@ -401,9 +404,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              <strong>{"PUPPET THEATRE"}</strong>{" – seria 13 – 24 iulie (4 - 6 ani) Vara este momentul cel mai potrivit să încercăm ceva nou."}
-            </p>
+            <p>{"Arhivă Puppet Theatre: copiii de 4–6 ani au exersat engleza prin jocuri, cântece și reprezentații cu marionete."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -413,7 +414,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/storytime-13-24-iulie/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/storytime-13-24-iulie/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/storytime-13-24-iulie/")} />
             <h3>
               {"Curs de vara de limba engleza "}<strong>{"STORYTIME"}</strong>{" – (8 - 10 ani)"}
             </h3>
@@ -422,9 +424,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              <strong>{"Storytime"}</strong>{" – seria 13-24 iulie (8 - 10 ani) Poveștile sunt o mare parte din viața noastră, fie că e vorba de"}
-            </p>
+            <p>{"Arhivă Storytime pentru copii de 8–10 ani: povești în engleză, jocuri de vocabular, teatru și o galerie foto."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -434,7 +434,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/storytime-6-8-ani-galerie-foto/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/storytime-6-8-ani-galerie-foto/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/storytime-6-8-ani-galerie-foto/")} />
             <h3>
               {"Curs de vara de limba engleza "}<strong>{"STORYTIME"}</strong>{" (6 - 8 ani)"}
             </h3>
@@ -443,9 +444,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Curs de vară de limba engleză "}<strong>{"Storytime"}</strong>{" (6-8) ani Am citit, ascultat și vizionat povești în limba engleză, am interpretat"}
-            </p>
+            <p>{"Descoperă imagini cu copiii de 6–8 ani de la Storytime, unde au citit povești, au interpretat roluri și s-au jucat în engleză."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -455,7 +454,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/storytime-5-6-ani-galerie-foto/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/storytime-5-6-ani-galerie-foto/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/storytime-5-6-ani-galerie-foto/")} />
             <h3>
               <strong>{"Storytime"}</strong>{" (5 - 6 ani) – Galerie foto"}
             </h3>
@@ -464,9 +464,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Curs de vară de limba engleză – "}<strong>{"Storytime"}</strong>{" (5 - 6 ani) Am fost un grup plin de energie și"}
-            </p>
+            <p>{"Imagini de la cursul Storytime, unde copiii de 5–6 ani au ascultat povești și au învățat engleza prin joc."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>

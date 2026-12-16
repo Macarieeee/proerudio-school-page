@@ -1,4 +1,7 @@
-import { useEffect, useState, type MouseEvent, type ReactNode } from 'react';
+import { useRef, useState, type MouseEvent, type ReactNode } from 'react';
+import { Content as DialogContent } from '@radix-ui/react-dialog';
+import { Dialog, DialogClose, DialogOverlay, DialogPortal, DialogTitle } from '@/components/ui/dialog';
+import { X } from 'lucide-react';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import DetailLayout from '@/components/DetailLayout';
@@ -6,38 +9,33 @@ import { expandCardGrid } from '@/lib/expand-card-grids';
 import { useLocation } from 'react-router-dom';
 import EventCards from '@/components/EventCards';
 import events from '@/data/events.json';
-import pages from '@/data/pages.json';
-import ContentPresentation from '@/components/ContentPresentation';
+import { findPage } from '@/lib/site-routes';
 import '@/styles/friendly-site.css';
 
 type Props = { hero: ReactNode; children: ReactNode; bodyClass: string };
 
 export default function ContentPageLayout({ hero, children, bodyClass }: Props) {
   const { pathname } = useLocation();
-  const page = pages.find(entry => entry.path.replace(/\/$/, '') === pathname.replace(/\/$/, ''));
-  const currentEvent = events.find(event => pathname.replace(/\/$/, '') === `/evenimente/${event.folder}`);
-  const [image, setImage] = useState<string | null>(null);
-  useEffect(() => {
-    if (!image) return;
-    const previous = document.body.style.overflow;
-    const close = (event: KeyboardEvent) => { if (event.key === 'Escape') setImage(null); };
-    document.body.style.overflow = 'hidden';
-    document.addEventListener('keydown', close);
-    return () => { document.body.style.overflow = previous; document.removeEventListener('keydown', close); };
-  }, [image]);
+  const page = findPage(pathname);
+  const currentEvent = events.find(event => event.folder === page?.folder);
+  const [image, setImage] = useState<{ src: string; alt: string } | null>(null);
+  const imageTrigger = useRef<HTMLAnchorElement | null>(null);
+  const mainRef = useRef<HTMLElement | null>(null);
   const onClick = (event: MouseEvent<HTMLElement>) => {
+    if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
     if (expandCardGrid(event.target)) return;
-    const link = (event.target as HTMLElement).closest<HTMLAnchorElement>('.photo-gallery a');
-    if (!link || !/\.(jpe?g|png|webp|gif)(\?|$)/i.test(link.href)) return;
+    const link = (event.target as Element).closest<HTMLAnchorElement>('.photo-gallery a');
+    if (!link || link.hasAttribute('download') || !/\.(jpe?g|png|webp|gif)$/i.test(new URL(link.href).pathname)) return;
     event.preventDefault();
-    setImage(link.href);
+    imageTrigger.current = link;
+    setImage({ src: link.href, alt: link.querySelector('img')?.alt || '' });
   };
   return <div className="friendly-home friendly-course friendly-site min-h-screen">
     <Header />
-    <main className="pt-[var(--site-header-height,88px)]" onClick={onClick}>
+    <main ref={mainRef} id="continut-principal" tabIndex={-1} className="pt-[var(--site-header-height,88px)]" onClick={onClick}>
       {hero}
       <section className={bodyClass}><DetailLayout>
-        <ContentPresentation page={page}>{children}</ContentPresentation>
+        {children}
         {currentEvent && <section className="mt-14 border-t pt-10" aria-labelledby="other-events-title">
           <h2 id="other-events-title" className="mb-6 text-2xl font-bold">Alte evenimente Pro Erudio</h2>
           <EventCards currentFolder={currentEvent.folder} />
@@ -45,9 +43,25 @@ export default function ContentPageLayout({ hero, children, bodyClass }: Props) 
       </DetailLayout></section>
     </main>
     <Footer />
-    {image && <div className="fixed inset-0 z-[100] flex items-center justify-center bg-foreground/90 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-label="Imagine mărită" onClick={() => setImage(null)}>
-      <button autoFocus type="button" className="absolute right-4 top-4 rounded-full bg-background p-3 text-foreground" aria-label="Închide imaginea" onClick={() => setImage(null)}>✕</button>
-      <img src={image} alt="Imagine mărită de la cursurile Pro Erudio" className="max-h-[90vh] max-w-[95vw] rounded-xl object-contain" onClick={event => event.stopPropagation()} />
-    </div>}
+    <Dialog open={image !== null} onOpenChange={open => { if (!open) setImage(null); }}>
+      <DialogPortal>
+        <DialogOverlay className="motion-reduce:animate-none" />
+        <DialogContent className="fixed left-1/2 top-1/2 z-[51] grid w-max max-w-[95vw] -translate-x-1/2 -translate-y-1/2 gap-2 outline-none"
+          aria-describedby={undefined}
+          onCloseAutoFocus={event => {
+            event.preventDefault();
+            const target = imageTrigger.current?.isConnected ? imageTrigger.current : mainRef.current;
+            target?.focus({ preventScroll: true });
+            imageTrigger.current = null;
+          }}>
+          <DialogTitle className="sr-only">Imagine mărită</DialogTitle>
+          <DialogClose aria-label="Închide imaginea"
+            className="justify-self-end rounded-full bg-background p-3 text-foreground focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-background">
+            <X className="size-5" aria-hidden="true" />
+          </DialogClose>
+          {image && <img src={image.src} alt={image.alt} className="max-h-[calc(100dvh-5rem)] max-w-full rounded-xl object-contain" />}
+        </DialogContent>
+      </DialogPortal>
+    </Dialog>
   </div>;
 }

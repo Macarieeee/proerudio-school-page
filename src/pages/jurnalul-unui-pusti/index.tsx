@@ -1,3 +1,5 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import '@/styles/content-presentation.css';
 import { getPageImage } from "@/lib/page-images";
 import EventWelcome from '@/components/EventWelcome';
 import ContentPageLayout from '@/components/ContentPageLayout';
@@ -6,7 +8,7 @@ import ContentPageLayout from '@/components/ContentPageLayout';
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/jurnalul-unui-pusti.jpg"} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={"/media/766a9f836ed6f348c5a0.webp"} srcSet={`${import.meta.env.BASE_URL}media/f8013df43911b4d75078.webp 640w, ${import.meta.env.BASE_URL}media/766a9f836ed6f348c5a0.webp 904w`} sizes="100vw" alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/articole-pro-erudio/"}>
@@ -24,7 +26,7 @@ export default function Page() {
           {"Resurse Pro Erudio"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          {"Jurnalul unui pusti"}
+          {"Jurnalul unui puști"}
         </h1>
         <p className={"mt-6 flex items-center gap-2 text-sm text-background/80"}>
           <svg xmlns={"http://www.w3.org/2000/svg"} width={"24"} height={"24"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"} className={"lucide lucide-calendar-days h-4 w-4"}>
@@ -46,12 +48,12 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content event-page event-theme-purple min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content event-page event-theme-purple min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
 <span id="post-620" aria-hidden="true" />
-<section className={"mobile-page-intro"} aria-label={"Jurnalul unui pusti"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/jurnalul-unui-pusti.jpg"} alt={"Jurnalul unui pusti"} decoding={"async"} />
+<section className={"mobile-page-intro"} aria-label={"Jurnalul unui puști"}>
+        <img loading="lazy" src={"/media/766a9f836ed6f348c5a0.webp"} alt={"Jurnalul unui puști"} decoding={"async"} />
         <h1>
-          {"Jurnalul unui pusti"}
+          {"Jurnalul unui puști"}
         </h1>
       </section>
 
@@ -67,7 +69,7 @@ export default function Page() {
                 <div>
                   <div>
                     <div>
-                      <img alt={""} decoding={"async"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/jurnalul-unui-pusti.jpg 904w, https://www.proerudio.ro/wp-content/uploads/2016/01/jurnalul-unui-pusti-300x156.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2016/01/jurnalul-unui-pusti-768x398.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2016/01/jurnalul-unui-pusti-260x135.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2016/01/jurnalul-unui-pusti-50x26.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/jurnalul-unui-pusti-145x75.jpg 145w"} sizes={"(max-width:767px) 480px, (max-width:904px) 100vw, 904px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/jurnalul-unui-pusti.jpg"} className={"original-intro-image"} />
+                      <img loading="lazy" alt={""} decoding={"async"} srcSet={"/media/766a9f836ed6f348c5a0.webp 904w, /media/f906f6ced0aef6a013fb.webp 300w, /media/d7e02a162c20e6df55b6.webp 768w, /media/7fe0821b516ccae21a62.webp 260w, /media/f08025e2e92110f44ad3.webp 50w, /media/83b6d3e20b283b0f6057.webp 145w"} sizes={"(max-width:767px) 480px, (max-width:904px) 100vw, 904px"} src={"/media/766a9f836ed6f348c5a0.webp"} className={"original-intro-image"} />
                     </div>
                   </div>
                 </div>
@@ -91,15 +93,15 @@ export default function Page() {
                                           {"Înainte era mai bine. Toate erau mai bune și mai frumoase. Să fie adevărat? Asta e întrebarea care-l"}
                                           {" frământă pe Greg Heffley când toată lumea din orașul lui alege să petreacă un weekend întreg fără"}
                                           {" telefoane și fără orice alte gadgeturi."}
-                                          {"Viața de azi are avantajele ei, iar Greg nu vrea să-și refuze nimic, doar de dragul de a trăi ca pe"}
+                                          {" Viața de azi are avantajele ei, iar Greg nu vrea să-și refuze nimic, doar de dragul de a trăi ca pe"}
                                           {" vremuri."}
                                         </p>
 <p>
-                                          {"Ziua de 6 decembrie a fost o zi cu adevarat specială pentru toți copiii fiindcă Moș Nicolae a venit încărcat cu bunătăți, dar în special pentru un grup de copii de la cursul nostru de teatru. Sub îndrumarea doamnei profesor Loreta Neculai, copiii au participat cu un mic spectacol cu prilejul lansării celui de-al zecelea volum al faimosului scriitor american Jeff Kinney, aflat într-un turneu mondial de promovare a ultimei sale publicații din seria "}
+                                          {"Ziua de 6 decembrie a fost o zi cu adevărat specială pentru toți copiii fiindcă Moș Nicolae a venit încărcat cu bunătăți, dar în special pentru un grup de copii de la cursul nostru de teatru. Sub îndrumarea doamnei profesor Loreta Neculai, copiii au participat cu un mic spectacol cu prilejul lansării celui de-al zecelea volum al faimosului scriitor american Jeff Kinney, aflat într-un turneu mondial de promovare a ultimei sale publicații din seria "}
                                           <strong>
                                             {"Jurnalul unui puști"}
                                           </strong>
-                                          {", intitulată"}
+                                          {", intitulată "}
                                           <strong>
                                             {"Old School"}
                                           </strong>
@@ -122,280 +124,13 @@ export default function Page() {
                                           {" cu cei peste 100 de copii invitați. Ce cărți citesc? Câte volume din Jurnalul unui puști au citit? În cât timp citesc o carte? Ce părere au despre personajul principal?"}
                                         </p>
 <p>
-                                          <img decoding={"async"} alt={"Jurnalul-unui-pusti-08-169x300"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnalul-unui-pusti-08-169x300.jpg"} className="article-photo" />
-                                          {"În aplauzele copiilor "}
-                                          <span contextMenu={"true"}>
-                                            {"își"}
-                                          </span>
-                                          {" face "}
-                                          <span contextMenu={"true"}>
-                                            {"apariția"}
-                                          </span>
-                                          {" Jeff Kinney, pentru a ne "}
-                                          <span contextMenu={"true"}>
-                                            {"prezența"}
-                                          </span>
-                                          <span contextMenu={"true"}>
-                                            {"povestea"}
-                                          </span>
-                                          <span contextMenu={"true"}>
-                                            {"publicării"}
-                                          </span>
-                                          {" îndrăgitei serii. Ne-a povestit despre "}
-                                          <span contextMenu={"true"}>
-                                            {"începutul"}
-                                          </span>
-                                          {" carierei "}
-                                          <span contextMenu={"true"}>
-                                            {"sale"}
-                                          </span>
-                                          <span contextMenu={"true"}>
-                                            {"ca"}
-                                          </span>
-                                          {"ilustrator, despre"}
-                                          <span contextMenu={"true"}>
-                                            {"începutul"}
-                                          </span>
-                                          {" anevoios (anul 2007) "}
-                                          <span contextMenu={"true"}>
-                                            {"și"}
-                                          </span>
-                                          {" refuzurile repetate ale diferitelor edituri de a-i "}
-                                          <span contextMenu={"true"}>
-                                            {"publica"}
-                                          </span>
-                                          {"benzile desenate, despre "}
-                                          <span contextMenu={"true"}>
-                                            {"nașterea"}
-                                          </span>
-                                          {" personajului Greg Heffley "}
-                                          <span contextMenu={"true"}>
-                                            {"și"}
-                                          </span>
-                                          {" felul "}
-                                          <span contextMenu={"true"}>
-                                            {"în"}
-                                          </span>
-                                          <span contextMenu={"true"}>
-                                            {"care"}
-                                          </span>
-                                          {" autorul "}
-                                          <span contextMenu={"true"}>
-                                            {"se"}
-                                          </span>
-                                          <span contextMenu={"true"}>
-                                            {"identifică"}
-                                          </span>
-                                          {"cu eroul benzilor desenate, despre "}
-                                          <span contextMenu={"true"}>
-                                            {"rutina"}
-                                          </span>
-                                          {"lui "}
-                                          <span contextMenu={"true"}>
-                                            {"ca"}
-                                          </span>
-                                          {"scriitor: cum "}
-                                          <span contextMenu={"true"}>
-                                            {"îi"}
-                                          </span>
-                                          <span contextMenu={"true"}>
-                                            {"vin"}
-                                          </span>
-                                          {" ideile, cum "}
-                                          <span contextMenu={"true"}>
-                                            {"lucrează"}
-                                          </span>
-                                          {" ("}
-                                          <span contextMenu={"true"}>
-                                            {"în"}
-                                          </span>
-                                          {" timpul verii 15 ore pe zi), cum "}
-                                          <span contextMenu={"true"}>
-                                            {"își"}
-                                          </span>
-                                          <span contextMenu={"true"}>
-                                            {"adună"}
-                                          </span>
-                                          {" poantele (fiecare carte "}
-                                          <span contextMenu={"true"}>
-                                            {"conține"}
-                                          </span>
-                                          <span contextMenu={"true"}>
-                                            {"cam"}
-                                          </span>
-                                          {"300 de "}
-                                          <span contextMenu={"true"}>
-                                            {"glumițe"}
-                                          </span>
-                                          {" pe "}
-                                          <span contextMenu={"true"}>
-                                            {"care"}
-                                          </span>
-                                          {" le "}
-                                          <span contextMenu={"true"}>
-                                            {"notează"}
-                                          </span>
-                                          <span contextMenu={"true"}>
-                                            {"în"}
-                                          </span>
-                                          {" caiet de-a lungul "}
-                                          <span contextMenu={"true"}>
-                                            {"întregului"}
-                                          </span>
-                                          <span contextMenu={"true"}>
-                                            {"an"}
-                                          </span>
-                                          {") "}
-                                          <span contextMenu={"true"}>
-                                            {"și"}
-                                          </span>
-                                          {" nu "}
-                                          <span contextMenu={"true"}>
-                                            {"în"}
-                                          </span>
-                                          {" ultimul "}
-                                          <span contextMenu={"true"}>
-                                            {"rând"}
-                                          </span>
-                                          {", fiorul pe "}
-                                          <span contextMenu={"true"}>
-                                            {"care"}
-                                          </span>
-                                          <span contextMenu={"true"}>
-                                            {"îl"}
-                                          </span>
-                                          {" simte atunci "}
-                                          <span contextMenu={"true"}>
-                                            {"când"}
-                                          </span>
-                                          <span contextMenu={"true"}>
-                                            {"ține"}
-                                          </span>
-                                          <span contextMenu={"true"}>
-                                            {"în"}
-                                          </span>
-                                          <span contextMenu={"true"}>
-                                            {"mâini"}
-                                          </span>
-                                          {" pentru "}
-                                          <span contextMenu={"true"}>
-                                            {"prima"}
-                                          </span>
-                                          <span contextMenu={"true"}>
-                                            {"oară"}
-                                          </span>
-                                          {"produsul propriei"}
-                                          <span contextMenu={"true"}>
-                                            {"imaginații"}
-                                          </span>
-                                          {": "}
-                                          <span contextMenu={"true"}>
-                                            {"cartea"}
-                                          </span>
-                                          <span contextMenu={"true"}>
-                                            {"tipărită"}
-                                          </span>
-                                          {". Au urmat "}
-                                          <span contextMenu={"true"}>
-                                            {"întrebările"}
-                                          </span>
-                                          {" discrete "}
-                                          <span contextMenu={"true"}>
-                                            {"și"}
-                                          </span>
-                                          <span contextMenu={"true"}>
-                                            {"mai"}
-                                          </span>
-                                          <span contextMenu={"true"}>
-                                            {"puțin"}
-                                          </span>
-                                          {" discrete "}
-                                          <span contextMenu={"true"}>
-                                            {"din"}
-                                          </span>
-                                          <span contextMenu={"true"}>
-                                            {"partea"}
-                                          </span>
-                                          {" publicului, "}
-                                          <span contextMenu={"true"}>
-                                            {"întrebări"}
-                                          </span>
-                                          {" adresate predominant "}
-                                          <span contextMenu={"true"}>
-                                            {"în"}
-                                          </span>
-                                          <span contextMenu={"true"}>
-                                            {"limba"}
-                                          </span>
-                                          <span contextMenu={"true"}>
-                                            {"engleză"}
-                                          </span>
-                                          {": "}
-                                          <span contextMenu={"true"}>
-                                            {"Câte"}
-                                          </span>
-                                          <span contextMenu={"true"}>
-                                            {"cărți"}
-                                          </span>
-                                          <span contextMenu={"true"}>
-                                            {"intenționează"}
-                                          </span>
-                                          <span contextMenu={"true"}>
-                                            {"să"}
-                                          </span>
-                                          <span contextMenu={"true"}>
-                                            {"mai"}
-                                          </span>
-                                          {" scrie? "}
-                                          <span contextMenu={"true"}>
-                                            {"Câte"}
-                                          </span>
-                                          <span contextMenu={"true"}>
-                                            {"dintre"}
-                                          </span>
-                                          {" personajele "}
-                                          <span contextMenu={"true"}>
-                                            {"cărții"}
-                                          </span>
-                                          <span contextMenu={"true"}>
-                                            {"sunt"}
-                                          </span>
-                                          <span contextMenu={"true"}>
-                                            {"inspirate"}
-                                          </span>
-                                          <span contextMenu={"true"}>
-                                            {"din"}
-                                          </span>
-                                          {" realitate? "}
-                                          <span contextMenu={"true"}>
-                                            {"Care"}
-                                          </span>
-                                          {" este "}
-                                          <span contextMenu={"true"}>
-                                            {"cartea"}
-                                          </span>
-                                          <span contextMenu={"true"}>
-                                            {"preferată"}
-                                          </span>
-                                          {"? Ce "}
-                                          <span contextMenu={"true"}>
-                                            {"părere"}
-                                          </span>
-                                          {" are despre transpunerea "}
-                                          <span contextMenu={"true"}>
-                                            {"peripețiilor"}
-                                          </span>
-                                          {" lui Greg "}
-                                          <span contextMenu={"true"}>
-                                            {"într"}
-                                          </span>
-                                          {"-un lungmetraj?"}
+                                          <img loading="lazy" decoding={"async"} alt={"Jurnalul-unui-pusti-08-169x300"} src={"/media/a762cebe002942e8034b.webp"} className="article-photo" />
+                                          {"În aplauzele copiilor își face apariția Jeff Kinney, pentru a ne prezenta povestea publicării îndrăgitei serii. Ne-a povestit despre începutul carierei sale ca ilustrator, despre începutul anevoios (anul 2007) și refuzurile repetate ale diferitelor edituri de a-i publica benzile desenate, despre nașterea personajului Greg Heffley și felul în care autorul se identifică cu eroul benzilor desenate, despre rutina lui ca scriitor: cum îi vin ideile, cum lucrează (în timpul verii, 15 ore pe zi), cum își adună poantele (fiecare carte conține cam 300 de glumițe pe care le notează în caiet de-a lungul întregului an) și, nu în ultimul rând, fiorul pe care îl simte atunci când ține în mâini pentru prima oară produsul propriei imaginații: cartea tipărită. Au urmat întrebările discrete și mai puțin discrete din partea publicului, întrebări adresate predominant în limba engleză: Câte cărți intenționează să mai scrie? Câte dintre personajele cărții sunt inspirate din realitate? Care este cartea preferată? Ce părere are despre transpunerea peripețiilor lui Greg într-un lungmetraj?"}</p>
+<p>
+                                          <img loading="lazy" decoding={"async"} alt={"Jurnalul-unui-pusti-07-300x169"} src={"/media/42ef7038ba75960bbfe2.webp"} className="article-photo" />
                                         </p>
 <p>
-                                          <img decoding={"async"} alt={"Jurnalul-unui-pusti-07-300x169"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnalul-unui-pusti-07-300x169.jpg"} className="article-photo" />
-                                        </p>
-<p>
-                                          {"Imediat după ce copiii au aflat raspunsurile la întrebările care îi frământau, au intrat în scena micii noștri actori. Filip l-a întruchipat pe Greg care se opune inițiativei mamei de a semna o petiție prin care să interzică folosirea telefoanelor mobile si a tuturor celorlalte tehnologii timp de 48 de ore, dar și adoptarii unui purceluș pe post de animal de companie. Totul, mai mult sugerat prin mimică"}
+                                          {"Imediat după ce copiii au aflat răspunsurile la întrebările care îi frământau, au intrat în scenă micii noștri actori. Filip l-a întruchipat pe Greg care se opune inițiativei mamei de a semna o petiție prin care să interzică folosirea telefoanelor mobile și a tuturor celorlalte tehnologii timp de 48 de ore, dar și adoptării unui purceluș pe post de animal de companie. Totul, mai mult sugerat prin mimică"}
                                           {" și gestică decât spus, perfect înțeles atât ca substrat, cât și ca mesaj direct exprimat. Jeff Kinney a felicitat călduros întreaga echipă."}
                                         </p>
 </section>
@@ -407,20 +142,20 @@ export default function Page() {
 <section className="event-section">
 <p></p>
 <p>
-                                          <img decoding={"async"} alt={"Jurnalul-unui-pusti-010-150x150"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Jurnalul-unui-pusti-010-150x150.jpg"} className="article-photo" />
-                                          {"Evenimentul s-a încheiat cu împărțirea cărților (toți participanții au primit un volum ) și a autografelor. Cei mici au avut ocazia să pună"}
+                                          <img loading="lazy" decoding={"async"} alt={"Jurnalul-unui-pusti-010-150x150"} src={"/media/af6fde67210f7c865f63.webp"} className="article-photo" />
+                                          {"Evenimentul s-a încheiat cu împărțirea cărților (toți participanții au primit un volum) și a autografelor. Cei mici au avut ocazia să pună"}
                                           {" întrebările pe care nu au avut curajul să le adreseze"}
                                           {" în public."}
                                         </p>
 <p>
-                                          {"Dupa ce trupa noastră"}
+                                          {"După ce trupa noastră"}
                                           {" și-a încheiat numărul, am răsuflat ușurați."}
                                           <br />
-                                          {"\nNe-am simțit împliniți la sfârșitul primei noastre ieșiri pe scena și nu oricum, ci în prezența unui superstar – Jeff Kinney, autorul seriei "}
+                                          {"\nNe-am simțit împliniți la sfârșitul primei noastre ieșiri pe scenă și nu oricum, ci în prezența unui superstar – Jeff Kinney, autorul seriei "}
                                           <strong>
-                                            {"Jurnalul unui pusti"}
+                                            {"Jurnalul unui puști"}
                                           </strong>
-                                          {"și unul dintre cei mai influenți 100 de oameni ai momentului, conform revistei "}
+                                          {" și unul dintre cei mai influenți 100 de oameni ai momentului, conform revistei "}
                                           <strong>
                                             {"Time"}
                                           </strong>
@@ -432,7 +167,7 @@ export default function Page() {
 
 <div className={"course-share"}>
                                     <span>
-                                      {"Share this..."}
+                                      {"Distribuie"}
                                     </span>
                                     <br />
                                     <ul className={"course-share-links"}>
@@ -507,8 +242,8 @@ export default function Page() {
                                               </g>
                                             </svg>
                                           </span>
-                                          <div title={"Linkedin"}>
-                                            {"Linkedin"}
+                                          <div title={"LinkedIn"}>
+                                            {"LinkedIn"}
                                           </div>
                                         </a>
                                       </li>
@@ -522,29 +257,10 @@ export default function Page() {
         {"Alte articole"}
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
-        <a className={"related-content-card"} href={"/tabara-in-anglia-2018/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/tabara-in-anglia-2018/")}")`}}>
-            <h3>
-              {"Tabără în Anglia 2018"}
-            </h3>
-          </div>
-          <div className={"related-content-body"}>
-            <span className={"related-content-badge"}>
-              {"Articole"}
-            </span>
-            <p>
-              {"Jurnal de tabără în Marea Britanie WINCHESTER 2018 Ziua I Imediat ce am aterizat pe aeroportul din Londra, am trecut"}
-            </p>
-            <span className={"related-content-action"}>
-              {"Citește articolul"}
-              <span aria-hidden={"true"}>
-                {"→"}
-              </span>
-            </span>
-          </div>
-        </a>
+
         <a className={"related-content-card"} href={"/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/")} />
             <h3>
               {"Atelierele lui Moș Crăciun (9 și 10 decembrie 2017)"}
             </h3>
@@ -553,9 +269,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Atelierele lui Moș Crăciun (9 și 10 decembrie 2017) Distracția din Atelierul lui Moș Crăciun, alături de Rudolph și spiridușul Ioana,"}
-            </p>
+            <p>{"Galerie foto de la atelierele lui Moș Crăciun din decembrie 2017, cu globuri pictate și activități de sărbători."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -565,7 +279,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/petreceri-halloween-2017/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/petreceri-halloween-2017/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/petreceri-halloween-2017/")} />
             <h3>
               {"Petreceri Halloween 2017"}
             </h3>
@@ -574,9 +289,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"PETRECERI HALLOWEEN 2017 Anul acesta pentru petrecerea de Halloween am avut mai multe serii, în urma cererilor numeroase de participare. Mulțumim"}
-            </p>
+            <p>{"Descoperă imagini și momente de la cele patru petreceri de Halloween organizate de Pro Erudio în 2017."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -586,7 +299,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/halloween-party-2016/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/halloween-party-2016/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/halloween-party-2016/")} />
             <h3>
               {"Halloween Party 2016"}
             </h3>
@@ -595,9 +309,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"În atmosfera mai mohorâtă de inceput de toamna, o petrecere tematică de Halloween este alegerea perfectă pentru o dupa-amiaza de sambata. Sarbatoarea de Halloween"}
-            </p>
+            <p>{"Revino în atmosfera petrecerii tematice de Halloween din 2016 prin fotografii și impresii de la eveniment."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -607,7 +319,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/distractie-la-caldurica/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/distractie-la-caldurica/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/distractie-la-caldurica/")} />
             <h3>
               {"Distracție la căldurică"}
             </h3>
@@ -616,9 +329,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Distracție la căldurică Deși iarnă cu zăpadă se lasă așteptată, “Distracția la căldurică” nu a avut nimic de pierdut. Ne-am"}
-            </p>
+            <p>{"Arhiva foto a întâlnirii Distracție la căldurică, cu activități și jocuri pentru copii într-o zi de iarnă."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -628,7 +339,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/christmas-is-coming/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/christmas-is-coming/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/christmas-is-coming/")} />
             <h3>
               {"Christmas is coming…"}
             </h3>
@@ -637,9 +349,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Christmas is coming… Vine Crăciunul și ca în fiecare an, ne pregătim intens pentru sărbătoarea cea mai iubită de copii."}
-            </p>
+            <p>{"Arhivă de Crăciun cu pregătirile copiilor pentru sărbătoare, de la brad și decorațiuni la activitățile de grup."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>

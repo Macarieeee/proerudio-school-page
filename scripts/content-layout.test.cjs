@@ -3,8 +3,12 @@ const fs = require('node:fs');
 const { parseHTML } = require('linkedom');
 const pages = require('../src/data/pages.json');
 const aliases = require('../src/data/route-aliases.json');
+const events = require('../src/data/events.json');
+const teachers = require('../src/data/team-members.json');
 const nav = fs.readFileSync('src/components/EnhancedHeader.tsx', 'utf8');
 const routes = new Set([...nav.matchAll(/"(\/[^" ]*\/)"/g)].map(match => aliases[match[1]] || match[1]));
+for (const event of events) routes.add(pages.find(page => page.folder === event.folder).path);
+for (const teacher of teachers) routes.add(teacher.to);
 let checked = 0;
 for (const route of routes) {
   const page = pages.find(page => page.path === route);
@@ -14,14 +18,12 @@ for (const route of routes) {
   if (!body) continue;
   const seen = new Set();
   for (const image of body.querySelectorAll('img')) {
-    if (image.closest('.photo-gallery, .team-card, .team-profile-header, .course-overview-card, .registration-course-card, .article-card')) continue;
+    if (image.closest('.photo-gallery, .team-card, .team-profile-header, .course-overview-card, .registration-course-card, .article-card, .related-content-card')) continue;
     const src = image.getAttribute('src').replace(/-\d+x\d+(?=\.(?:png|jpe?g|webp))/g, '');
     assert(!seen.has(src), `Repeated content image on ${route}: ${src}`);
     seen.add(src);
   }
-  for (const link of body.querySelectorAll('[data-original-form]')) {
-    assert(link.getAttribute('href').startsWith('https://www.proerudio.ro/'), `Form points back to local page: ${route}`);
-  }
+  assert.equal(body.querySelectorAll('[data-original-form]').length, 0, `Placeholder form: ${route}`);
   const intro = body.querySelector('.mobile-page-intro:not(.mobile-page-intro-no-image)');
   if (intro) assert(intro.querySelector('img'), `Missing mobile artwork: ${route}`);
   checked++;

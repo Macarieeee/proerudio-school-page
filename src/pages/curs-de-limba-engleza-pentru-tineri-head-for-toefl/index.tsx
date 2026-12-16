@@ -1,8 +1,15 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { approvedCourseFacts } from '@/data/approved-course-facts';
+import heroImage640w from '@/assets/optimized/00e9c0994828c5-640w.webp';
+import heroImage1280w from '@/assets/optimized/00e9c0994828c5-1280w.webp';
+import { getPageImage as getContentPageImage } from '@/lib/page-images';
+import { ArticleIntroduction, ContentHeading } from '@/components/ContentPresentation';
+import { ClipboardCheck as ContentClipboardCheckIcon, Wallet as ContentWalletIcon, UsersRound as ContentUsersRoundIcon, Info as ContentInfoIcon } from 'lucide-react';
 import ImportantNotice from '@/components/ImportantNotice';
 import OptionalExamNotice from '@/components/OptionalExamNotice';
 import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
-import heroImage from '@/assets/curs-de-limba-engleza-pentru-tineri-head-for-toefl.jpg';
+import heroImage from '@/assets/optimized/00e9c0994828c5-1920w.webp';
 import ContentPageLayout from '@/components/ContentPageLayout';
 import image1 from "@/assets/about-classroom.jpg";
 import image2 from "@/assets/curriculum-students.jpg";
@@ -12,7 +19,7 @@ import image4 from "@/assets/facility-library.jpg";
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body py-16 md:py-20" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground"}>
-      <img src={heroImage} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" srcSet={`${heroImage640w} 640w, ${heroImage1280w} 1280w, ${heroImage} 1920w`} sizes="100vw" src={heroImage} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto px-4 py-20 md:py-24"}>
         <div className={"max-w-4xl text-background"}>
@@ -38,9 +45,8 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 text-card-foreground shadow-sm md:p-10"}>
-      <section className={"mobile-page-intro"} aria-label={"Head for TOEFL — engleză pentru parcursul tău academic"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Curs-de-limba-engleza-TOEFL-iBT.jpg"} alt={"Head for TOEFL — engleză pentru parcursul tău academic"} decoding={"async"} />
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 text-card-foreground shadow-sm md:p-10 structured-content content-theme-blue">
+      <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"Head for TOEFL — engleză pentru parcursul tău academic"}>
         <h1>
           <strong>{"Head for TOEFL"}</strong>
         </h1>
@@ -51,16 +57,16 @@ export default function Page() {
         </p>
       </section>
       <div>
-        <p>
+        <ArticleIntroduction title={"Curs de limba engleză pentru tineri HEAD FOR TOEFL"} label={"Pregătire și evaluare"} icon={ContentClipboardCheckIcon}><p>
           {"Îți dorești să studiezi în străinătate și ai nevoie de o certificare a competențelor tale de limba engleză? Cursul "}
           <strong>
             {"Head for TOEFL"}
           </strong>
           {" te ajută să îți consolidezi cunoștințele și să te pregătești pentru cerințele testului, pornind de la nivelul tău și de la scorul solicitat de instituția aleasă."}
-        </p>
-        <h2>
+        </p></ArticleIntroduction>
+        <ContentHeading as="h2">
           {"Ce este "}<strong>{"TOEFL iBT®"}</strong>{"?"}
-        </h2>
+        </ContentHeading>
         <p>
           <strong>
             {"TOEFL iBT® — Test of English as a Foreign Language"}
@@ -82,9 +88,9 @@ export default function Page() {
           </strong>
           {", de acasă, cu supraveghere online și cu respectarea cerințelor tehnice și de examinare."}
         </p>
-        <h2>
+        <ContentHeading as="h2" icon={ContentClipboardCheckIcon}>
           {"Cum este structurat testul?"}
-        </h2>
+        </ContentHeading>
         <p>
           {"Începând cu "}
           <strong>
@@ -160,9 +166,9 @@ export default function Page() {
           </strong>
           {", inclusiv pentru instrucțiuni. Durata și numărul de întrebări pot varia, deoarece secțiunile Reading și Listening sunt adaptive."}
         </p>
-        <h2>
+        <ContentHeading as="h2" icon={ContentWalletIcon}>
           {"Cum se interpretează rezultatele?"}
-        </h2>
+        </ContentHeading>
         <p>
           {"Pentru testele susținute începând cu 21 ianuarie 2026, rezultatele sunt raportate pe o "}
           <strong>
@@ -252,9 +258,9 @@ export default function Page() {
           </strong>
           {"."}
         </p>
-        <h2>
+        <ContentHeading as="h2" icon={ContentUsersRoundIcon}>
           {"Cui se adresează?"}
-        </h2>
+        </ContentHeading>
         <p>
           {"TOEFL iBT poate fi o opțiune pentru cei care au nevoie de dovada competențelor de limba engleză pentru admitere la studii universitare sau postuniversitare, burse ori alte programe care acceptă acest test."}
         </p>
@@ -265,9 +271,9 @@ export default function Page() {
           </strong>
           {". Dacă urmărești echivalarea unei probe din sistemul de învățământ românesc, trebuie consultate condițiile oficiale aplicabile."}
         </p>
-        <h2>
+        <ContentHeading as="h2" icon={ContentClipboardCheckIcon}>
           {"Cum te ajutăm să te pregătești?"}
-        </h2>
+        </ContentHeading>
         <ul>
           <li>
             <strong>
@@ -309,9 +315,9 @@ export default function Page() {
         <p>
           {"Alternăm exercițiile specifice testului cu activități interactive, pentru ca pregătirea să fie antrenantă și să dezvolte abilități utile și dincolo de examen."}
         </p>
-        <h2>
+        <ContentHeading as="h2" icon={ContentClipboardCheckIcon}>
           {"Suntem alături de tine la fiecare etapă"}
-        </h2>
+        </ContentHeading>
         <ul>
           <li>
             {"Organizăm "}
@@ -335,9 +341,9 @@ export default function Page() {
             {"."}
           </li>
         </ul>
-        <h2>
+        <ContentHeading as="h2" icon={ContentClipboardCheckIcon}>
           {"TOEFL sau IELTS?"}
-        </h2>
+        </ContentHeading>
         <p>
           {"Alegerea pornește de la cerințele instituției la care dorești să aplici, apoi de la particularitățile fiecărui test și de la modul tău de lucru."}
         </p>
@@ -358,40 +364,26 @@ export default function Page() {
             {"Pornim de la obiectivul tău și construim împreună un parcurs de pregătire către scorul de care ai nevoie."}
           </strong>
         </p>
-        <h4>
+        <ContentHeading as="h3" data-heading-style="h4" icon={ContentInfoIcon}>
           {"Detalii organizatorice:"}
-        </h4>
-        <p></p>
+        </ContentHeading>
         <OptionalExamNotice />
-        <CourseDetailsCard>
-          <div className={"course-details-header"}>
-            <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image1 + "\")"}}>
-              <img src={image1 + ""} alt={""} />
-            </div>
-            <h2>
+        <CourseDetailsCard
+  heading={<><h2>
               <strong>{"TOEFL iBT®"}</strong>
-            </h2>
-            <div className={"course-price"}>
-              <sup>
-                {"Lei"}
-              </sup>
-              <span>
-                {"130"}
-              </span>
-              <sup>
-                {"Curs de 2 ore"}
-              </sup>
-            </div>
-            <hr />
-            <p>
+            </h2></>}
+  category={<><p>
               <big>
-                {"CURS DE LIMBA ENGLEZA"}
+                {"CURS DE LIMBA ENGLEZĂ"}
               </big>
-            </p>
-          </div>
-          <div className={"course-details-facts"}>
-            <p></p>
-            <ul>
+            </p></>}
+  image={{ src: getContentPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-pentru-tineri-head-for-toefl/") }}
+  fallbackPhoto={<div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image1 + "\")"}}>
+              <img loading="lazy" src={image1 + ""} alt={""} />
+            </div>}
+  tariff={{ kind: 'standard', price: {"amount":"130","currency":"Lei","unit":"curs (2 ore)"} }}
+  facts={<>
+            <ul className="course-facts-list">
               <li className={"course-fact"}>
                 <span className={"course-fact-icon"}>
                   <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
@@ -444,15 +436,13 @@ export default function Page() {
                 {"17 ani și peste"}
               </li>
             </ul>
-            <p></p>
-          </div>
-          <div className={"course-details-footer"}>
-            <a href={"/inscriere-cursuri-pro-erudio/"} className={"course-enroll-button"}>
+          </>}
+  action={<>
+            <a href="/inscriere-cursuri-pro-erudio/?course=curs-de-limba-engleza-pentru-tineri-head-for-toefl#inscriere" className={"course-enroll-button"}>
               {"Inscrie-te la acest curs"}
             </a>
-          </div>
-        </CourseDetailsCard>
-        <p></p>
+          </>}
+/>
         <ImportantNotice title="Modalități de plată">
         <p>
           {"Taxa cursurilor se poate achita în cont sau la casierie sediu Coșbuc:"}
@@ -465,7 +455,7 @@ export default function Page() {
             </strong>
           </li>
           <li>
-            {"în 5 tranșe egale (septembrie, noiembrie, ianuarie, martie si mai) (5% reducere), 864 lei/trașă plată."}
+            {"în 5 tranșe egale (septembrie, noiembrie, ianuarie, martie si mai) (5% reducere), 864 lei/tranșă plată."}
           </li>
           <li>
             {"Lunar până pe data de 5 a fiecarei luni prin înmulțirea numărului maxim de cursuri din lună cu prețul pe curs."}
@@ -479,24 +469,23 @@ export default function Page() {
           <p className={"mb-2 text-xs font-semibold uppercase tracking-[0.16em] text-primary"}>
             {"Continuă pregătirea"}
           </p>
-          <h2 className={"!m-0 !border-0 !p-0 !text-xl font-bold !text-foreground md:!text-2xl"}>
+          <ContentHeading as="h2" icon={ContentUsersRoundIcon} className={"!m-0 !border-0 !p-0 !text-xl font-bold !text-foreground md:!text-2xl"}>
             {"Alte cursuri pentru copii de 12 - 19 ani"}
-          </h2>
+          </ContentHeading>
         </div>
         <div id={":r0:"} className={"related-content-grid"}>
           <a className={"related-content-card"} href={"/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/"}>
-            <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/")}")`}}>
+            <div className="related-content-media isolate">
+              <CardBackgroundPhoto src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/")} />
               <h3>
                 <strong>{"Head For Key/Preliminary"}</strong>{" — pregătire pentru examenele Cambridge English"}
               </h3>
             </div>
             <div className={"related-content-body"}>
               <span className={"related-content-badge"}>
-                {"12 - 19 ani"}
+                {approvedCourseFacts.keyPreliminary.ageLabel}
               </span>
-              <p>
-                {"Cursuri pentru copii și adolescenți de 12 - 18 ani, disponibile la sediu și online"}
-              </p>
+              <p>{"Pregătire pentru A2 Key for Schools și B1 Preliminary for Schools. Află cum exersează cursanții competențele și formatul examenului."}</p>
               <span className={"related-content-action"}>
                 {"Vezi cursul"}
                 <span aria-hidden={"true"}>
@@ -506,7 +495,8 @@ export default function Page() {
             </div>
           </a>
           <a className={"related-content-card"} href={"/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-fce-cae-cpe/"}>
-            <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-fce-cae-cpe/")}")`}}>
+            <div className="related-content-media isolate">
+              <CardBackgroundPhoto src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-fce-cae-cpe/")} />
               <h3>
                 <strong>{"Head for FCE/CAE/CPE"}</strong>{" — engleză pentru noi perspective"}
               </h3>
@@ -515,9 +505,7 @@ export default function Page() {
               <span className={"related-content-badge"}>
                 {"12 - 19 ani"}
               </span>
-              <p>
-                {"Cursuri pentru adolescenți (14 - 19 ani), disponibile la sediu și online"}
-              </p>
+              <p>{"Explorează programul de pregătire pentru examenele Cambridge English B2 First, C1 Advanced și C2 Proficiency."}</p>
               <span className={"related-content-action"}>
                 {"Vezi cursul"}
                 <span aria-hidden={"true"}>
@@ -527,7 +515,8 @@ export default function Page() {
             </div>
           </a>
           <a className={"related-content-card"} href={"/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ielts/"}>
-            <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ielts/")}")`}}>
+            <div className="related-content-media isolate">
+              <CardBackgroundPhoto src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ielts/")} />
               <h3>
                 <strong>{"Head for IELTS"}</strong>{" — pregătire pentru următorul pas"}
               </h3>
@@ -536,9 +525,7 @@ export default function Page() {
               <span className={"related-content-badge"}>
                 {"12 - 19 ani"}
               </span>
-              <p>
-                {"Cursuri pentru tineri de 17 ani și peste, disponibile la sediu și online"}
-              </p>
+              <p>{"Află cum programul Head for IELTS îi ajută pe cursanți să își organizeze pregătirea pentru probele IELTS în funcție de obiectiv."}</p>
               <span className={"related-content-action"}>
                 {"Vezi cursul"}
                 <span aria-hidden={"true"}>

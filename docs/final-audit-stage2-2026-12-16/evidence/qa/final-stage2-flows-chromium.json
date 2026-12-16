@@ -1,0 +1,38 @@
+{
+  "engine": "chromium",
+  "origin": "http://127.0.0.1:4173/",
+  "results": [
+    {
+      "name": "Metadata după navigare SPA",
+      "status": "PASS"
+    },
+    {
+      "name": "Timeout real de client, HTTP 503 și retry",
+      "status": "PASS"
+    },
+    {
+      "name": "Primul Tab real și saltul la conținut",
+      "status": "PASS"
+    },
+    {
+      "name": "Focus vizibil în formular cu bannerul activ",
+      "status": "PASS"
+    },
+    {
+      "name": "Accesare directă 410 și rută retrasă",
+      "status": "PASS"
+    },
+    {
+      "name": "Numere WhatsApp și adrese de email în pagina de contact",
+      "status": "PASS"
+    },
+    {
+      "name": "Selecția articolelor, meniul Evenimente și certificatele Cambridge",
+      "status": "PASS"
+    },
+    {
+      "name": "Fotografii hero pe Storytime și File de poveste",
+      "status": "PASS"
+    }
+  ]
+}

@@ -1,3 +1,6 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
+import { Camera as ContentCameraIcon } from 'lucide-react';
 import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 
@@ -5,7 +8,7 @@ import ContentPageLayout from '@/components/ContentPageLayout';
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/18926483793_5a06806a2b_b-1024x480.jpg"} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={"/media/b9b908cd9dfdeed2d49b.webp"} srcSet={`${import.meta.env.BASE_URL}media/8fe4950843e55f1afe31.webp 640w, ${import.meta.env.BASE_URL}media/b9b908cd9dfdeed2d49b.webp 1024w`} sizes="100vw" alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/articole-pro-erudio/"}>
@@ -45,9 +48,10 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-purple">
+<aside role="note" className="mb-6 rounded-xl border p-4">Arhivă: informațiile de mai jos descriu o ofertă anterioară și nu confirmă disponibilitatea actuală.</aside>
       <section className={"mobile-page-intro"} aria-label={"Părinți informați, copii motivați – Galerie foto"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/18926483793_5a06806a2b_b-1024x480.jpg"} alt={"Părinți informați, copii motivați – Galerie foto"} decoding={"async"} />
+        <img loading="lazy" src={"/media/b9b908cd9dfdeed2d49b.webp"} alt={"Părinți informați, copii motivați – Galerie foto"} decoding={"async"} />
         <h1>
           {"Părinți informați, copii motivați – Galerie foto"}
         </h1>
@@ -66,7 +70,7 @@ export default function Page() {
                 <div>
                   <div>
                     <div>
-                      <img alt={""} decoding={"async"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/18926483793_5a06806a2b_b-1024x480.jpg 1024w, https://www.proerudio.ro/wp-content/uploads/2016/01/18926483793_5a06806a2b_b-1024x480-300x141.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2016/01/18926483793_5a06806a2b_b-1024x480-768x360.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2016/01/18926483793_5a06806a2b_b-1024x480-260x122.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2016/01/18926483793_5a06806a2b_b-1024x480-50x23.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/18926483793_5a06806a2b_b-1024x480-150x70.jpg 150w"} sizes={"(max-width:767px) 480px, (max-width:1024px) 100vw, 1024px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/18926483793_5a06806a2b_b-1024x480-1024x480.jpg"} />
+                      <img loading="lazy" alt={""} decoding={"async"} srcSet={"/media/b9b908cd9dfdeed2d49b.webp 1024w, /media/ad193ca82139fa649841.webp 300w, /media/6e3995f28c46f6665fb0.webp 768w, /media/8ca4d38b0e16b99b6b76.webp 260w, /media/6701d7ba3e2ba0feda40.webp 50w, /media/4b3139842712b6a3d62b.webp 150w"} sizes={"(max-width:767px) 480px, (max-width:1024px) 100vw, 1024px"} src={"/media/b905ede71d4d7de54227.webp"} />
                     </div>
                   </div>
                 </div>
@@ -85,9 +89,9 @@ export default function Page() {
                           <div>
                             <div>
                               <div>
-                                <h2>
+                                <ContentHeading as="h2" icon={ContentCameraIcon}>
                                   {"Atelier “Părinți informați, copii motivați”"}
-                                </h2>
+                                </ContentHeading>
                               </div>
                             </div>
                             <div>
@@ -97,15 +101,15 @@ export default function Page() {
                             </div>
                             <div>
                               <div>
-                                <p>
+                                <ArticleIntroduction title={"Părinți informați, copii motivați – Galerie foto"} label={"File de poveste"} icon={ContentCameraIcon}><p>
                                   <strong>
                                     {"Mulțumim tuturor participanților la atelierul PĂRINȚI INFORMAȚI, COPII MOTIVAȚI,"}
                                     <br />
                                     {"\natelier organizat de Pro Erudio împreună cu Train Your Mind. "}
                                   </strong>
-                                </p>
+                                </p></ArticleIntroduction>
                                 <p>
-                                  {"În cadrul atelierul am aflat diferența dintre "}
+                                  {"În cadrul atelierului am aflat diferența dintre "}
                                   <span>
                                     {"cuvintele care demoralizează"}
                                   </span>
@@ -116,7 +120,7 @@ export default function Page() {
                                   {", dintre cuvintele care incită la confruntare și cele care invită la cooperare, dintre cuvintele care blochează motivația copilului și cele care descătușează dorința firească de a învăța."}
                                 </p>
                                 <p>
-                                  {"De asemenea, am învățat cum putem menține deschise canalele de comunicare între noi și copilul nostru— în ambele sensuri, cum să ne exprimăm sentimentele negative (dezamăgire, furie, frustrare, dezaprobare) fără să rănim stima de sine a copilului, dar și fără să ne negăm propriile sentimente, cum să invităm la dialog fără să dăm sfaturi sau să interogăm, cum să abordăm o temă delicată cu înțelegere și tact."}
+                                  {"De asemenea, am învățat cum putem menține deschise canalele de comunicare între noi și copilul nostru — în ambele sensuri, cum să ne exprimăm sentimentele negative (dezamăgire, furie, frustrare, dezaprobare) fără să rănim stima de sine a copilului, dar și fără să ne negăm propriile sentimente, cum să invităm la dialog fără să dăm sfaturi sau să interogăm, cum să abordăm o temă delicată cu înțelegere și tact."}
                                 </p>
                               </div>
                             </div>
@@ -126,15 +130,13 @@ export default function Page() {
                                   <div>
                                     <div>
                                       <div>
-                                        <h3>
+                                        <ContentHeading as="h3" icon={ContentCameraIcon}>
                                           {"Atelier “Părinți informați, copii motivați” – Galerie foto"}
-                                        </h3>
+                                        </ContentHeading>
                                         <p></p>
-                                        <p>
-                                          <a href={"https://www.proerudio.ro/parinti-informati-copii-motivati-galerie-foto/"} data-original-form={"true"} target={"_blank"} rel={"noopener noreferrer"}>
-                                            {"Vezi galeria foto pe site-ul original"}
-                                          </a>
-                                        </p>
+
+                                          <p className="text-sm text-muted-foreground">Oferta prezentată este arhivată. Pentru programele disponibile, consultă <a href="/contact/">secretariatul</a>.</p>
+
                                         <p></p>
                                       </div>
                                     </div>
@@ -155,7 +157,7 @@ export default function Page() {
                                   <div>
                                     <div>
                                       <div>
-                                        <div data-href={"http://www.proerudio.ro/parinti-informati-copii-motivati-galerie-foto/"} data-layout={"button_count"} data-action={"like"} data-show-faces={"true"} data-share={"true"}></div>
+                                        <div data-href={"/parinti-informati-copii-motivati-galerie-foto/"} data-layout={"button_count"} data-action={"like"} data-show-faces={"true"} data-share={"true"}></div>
                                       </div>
                                     </div>
                                   </div>
@@ -169,7 +171,7 @@ export default function Page() {
                                         <div>
                                           <div className={"course-share"}>
                                             <span>
-                                              {"Share this..."}
+                                              {"Distribuie"}
                                             </span>
                                             <br />
                                             <ul className={"course-share-links"}>
@@ -244,8 +246,8 @@ export default function Page() {
                                                       </g>
                                                     </svg>
                                                   </span>
-                                                  <div title={"Linkedin"}>
-                                                    {"Linkedin"}
+                                                  <div title={"LinkedIn"}>
+                                                    {"LinkedIn"}
                                                   </div>
                                                 </a>
                                               </li>
@@ -276,18 +278,17 @@ export default function Page() {
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
         <a className={"related-content-card"} href={"/storytime-5-6-ani-galerie-foto/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/storytime-5-6-ani-galerie-foto/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/storytime-5-6-ani-galerie-foto/")} />
             <h3>
-              <strong>{"Storytime"}</strong>{" (5 - 6 ani) – Galerie foto"}
+              <strong>{"Storytime"}</strong>{" (5–6 ani) – Galerie foto"}
             </h3>
           </div>
           <div className={"related-content-body"}>
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Curs de vară de limba engleză – "}<strong>{"Storytime"}</strong>{" (5 - 6 ani) Am fost un grup plin de energie și"}
-            </p>
+            <p>{"Imagini de la cursul Storytime, unde copiii de 5–6 ani au ascultat povești și au învățat engleza prin joc."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -296,29 +297,10 @@ export default function Page() {
             </span>
           </div>
         </a>
-        <a className={"related-content-card"} href={"/tabara-in-anglia-2018/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/tabara-in-anglia-2018/")}")`}}>
-            <h3>
-              {"Tabără în Anglia 2018"}
-            </h3>
-          </div>
-          <div className={"related-content-body"}>
-            <span className={"related-content-badge"}>
-              {"Articole"}
-            </span>
-            <p>
-              {"Jurnal de tabără în Marea Britanie WINCHESTER 2018 Ziua I Imediat ce am aterizat pe aeroportul din Londra, am trecut"}
-            </p>
-            <span className={"related-content-action"}>
-              {"Citește articolul"}
-              <span aria-hidden={"true"}>
-                {"→"}
-              </span>
-            </span>
-          </div>
-        </a>
+
         <a className={"related-content-card"} href={"/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/")} />
             <h3>
               {"Atelierele lui Moș Crăciun (9 și 10 decembrie 2017)"}
             </h3>
@@ -327,9 +309,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Atelierele lui Moș Crăciun (9 și 10 decembrie 2017) Distracția din Atelierul lui Moș Crăciun, alături de Rudolph și spiridușul Ioana,"}
-            </p>
+            <p>{"Galerie foto de la atelierele lui Moș Crăciun din decembrie 2017, cu globuri pictate și activități de sărbători."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -339,7 +319,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/petreceri-halloween-2017/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/petreceri-halloween-2017/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/petreceri-halloween-2017/")} />
             <h3>
               {"Petreceri Halloween 2017"}
             </h3>
@@ -348,9 +329,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"PETRECERI HALLOWEEN 2017 Anul acesta pentru petrecerea de Halloween am avut mai multe serii, în urma cererilor numeroase de participare. Mulțumim"}
-            </p>
+            <p>{"Descoperă imagini și momente de la cele patru petreceri de Halloween organizate de Pro Erudio în 2017."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -360,7 +339,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/halloween-party-2016/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/halloween-party-2016/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/halloween-party-2016/")} />
             <h3>
               {"Halloween Party 2016"}
             </h3>
@@ -369,9 +349,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"În atmosfera mai mohorâtă de inceput de toamna, o petrecere tematică de Halloween este alegerea perfectă pentru o dupa-amiaza de sambata. Sarbatoarea de Halloween"}
-            </p>
+            <p>{"Revino în atmosfera petrecerii tematice de Halloween din 2016 prin fotografii și impresii de la eveniment."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -381,7 +359,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/distractie-la-caldurica/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/distractie-la-caldurica/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/distractie-la-caldurica/")} />
             <h3>
               {"Distracție la căldurică"}
             </h3>
@@ -390,9 +369,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Distracție la căldurică Deși iarnă cu zăpadă se lasă așteptată, “Distracția la căldurică” nu a avut nimic de pierdut. Ne-am"}
-            </p>
+            <p>{"Arhiva foto a întâlnirii Distracție la căldurică, cu activități și jocuri pentru copii într-o zi de iarnă."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>

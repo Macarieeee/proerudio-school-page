@@ -1,0 +1,21 @@
+.camp-benefits .camp-reasons { margin-top: 2rem; }
+.camp-benefits .camp-reason { display: grid; grid-template-columns: 3.5rem minmax(0, 1fr); gap: 1.5rem; padding-block: 2.25rem; border-bottom: 1px solid hsl(var(--border)); }
+.camp-benefits .camp-reason:last-child { border-bottom: 0; }
+.camp-benefits .camp-reason-symbol { display: grid; place-items: center; width: 3.5rem; height: 3.5rem; border-radius: 50%; background: #e8f1e9; color: #295e43; }
+.camp-benefits .camp-reason:nth-child(3n + 2) .camp-reason-symbol { background: #fff3cc; color: #75551b; }
+.camp-benefits .camp-reason:nth-child(3n) .camp-reason-symbol { background: #eeebf7; color: #624984; }
+.camp-benefits .camp-reason-symbol svg { width: 1.75rem; height: 1.75rem; }
+.page-content.camp-benefits .camp-reason h2 { margin: 0 0 1rem; padding: 0; border: 0; font-size: clamp(1.35rem, 2vw, 1.75rem); line-height: 1.35; color: #244b37; }
+.camp-reason-number { color: #6b816e; }
+.page-content.camp-benefits .camp-reason p { max-width: 66ch; margin: 0 0 1rem; }
+.page-content.camp-benefits .camp-reason p:last-child { margin-bottom: 0; }
+.camp-benefits .camp-reason-lead { font-weight: 600; color: #344b3b; }
+.page-content.camp-benefits .camp-benefits-cta { margin-top: 2rem; padding: clamp(1.5rem, 4vw, 2.5rem); border-radius: 1.25rem; background: #edf3e9; color: #244b37; }
+.page-content.camp-benefits .camp-benefits-cta h2 { margin-top: 0; }
+.page-content.camp-benefits .camp-benefits-cta p { color: #244b37; opacity: 1; }
+.page-content.camp-benefits .camp-benefits-cta a { background: #24533a; color: #fff; text-decoration: none; }
+.page-content.camp-benefits .camp-benefits-cta a:hover { background: #173d2b; }
+@media (max-width: 639px) {
+  .camp-benefits .camp-reason { grid-template-columns: minmax(0, 1fr); gap: 1rem; padding-block: 1.75rem; }
+  .camp-benefits .camp-reason-symbol { width: 3rem; height: 3rem; }
+}

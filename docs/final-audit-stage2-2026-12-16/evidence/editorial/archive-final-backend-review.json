@@ -1,0 +1,1319 @@
+[
+  {
+    "file": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-5/index.tsx",
+    "edits": [
+      {
+        "before": "– Jurnal de tabără – Ziua",
+        "after": " – Jurnal de tabără – ziua ",
+        "reason": "Adaugă delimitarea necesară la îmbinarea fragmentelor JSX ale aceluiași titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "La lecțiile de dimineață am inventat câte un produs și l-am prezentat în fața colegilor, am inventat o țară nouă și, ca de obicei, am jucat tot felul de jocuri. Cei mai mari au discutat despre modă și concepte din lumea modei, au completat un dating profile, unii mai serios, alții mai în glumă, dar a fost distractiv pentru toată lumea. Au discutat despre ce consideră copiii bun în lumea asta și ar vrea să păstreze într-un viitor ipotetic îndepărtat și ce elemente ar vrea să elimine. Desigur, de-a lungul taberei unele activități se repetă, dar mereu în grupe diferite.",
+        "after": "La lecțiile de dimineață am inventat câte un produs și l-am prezentat în fața colegilor, am inventat o țară nouă și, ca de obicei, am jucat tot felul de jocuri. Cei mai mari au discutat despre modă și concepte din lumea modei, au completat un profil de întâlniri, unii mai serios, alții mai în glumă, dar a fost distractiv pentru toată lumea. Au discutat despre ce li se pare copiilor bun în lumea de azi, despre ce ar vrea să păstreze într-un viitor îndepărtat și ce ar vrea să elimine. Desigur, de-a lungul taberei unele activități se repetă, dar mereu în grupe diferite.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "Prânzul a început cu ciorbă de pui pe care unii au adorat-o, cerând o a doua porție, iar alții nici nu s-au atins. Nimic neobișnuit pentru vârsta noastră, nu?  Felul doi, în schimb, a fost pe sufletul tuturor. Am primit un super-șnițel, cartofi prăjiți și salată de varză. O piersică la desert a încheiat masa în stil sănătos.",
+        "after": "Prânzul a început cu ciorbă de pui pe care unii au adorat-o, cerând o a doua porție, iar alții nici nu s-au atins de ea. Nimic neobișnuit pentru vârsta noastră, nu? Felul doi, în schimb, a fost pe sufletul tuturor. Am primit un superșnițel, cartofi prăjiți și salată de varză. O piersică la desert a încheiat masa în stil sănătos.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "După masă eram programați la piscină, dar după vizita la Paradisul Acvatic, cei mai mulți dintre noi am preferat să ne facem siesta liniștiți. De la ora 15.00, însă, am avut ocazia să pilotăm o dronă, ceea ce a fost palpitant, mai ales pentru cei care nu avem o dronă acasă.",
+        "after": "După masă eram programați la piscină, dar după vizita la Paradisul Acvatic, cei mai mulți dintre noi am preferat să ne facem siesta liniștiți. De la ora 15.00 însă am avut ocazia să pilotăm o dronă, ceea ce a fost palpitant, mai ales pentru cei care nu avem o dronă acasă.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "Programul de după-amiază s-a arătat foarte interesant. Pentru prima tură de ateliere am dat aproape toți năvală la paintball (doar tras la țintă), deși aveam mai multe variante. La paintball am stat la coadă, dar am apucat să tragem de vreo 3 ori fiecare. Cei sub 14 ani cu arme de jucărie, de putere mică, iar cei de peste 14 ani cu arme ceva mai serioase, mai puternice și semiautomate, ceea ce ne-a permis să lansăm bilele cu o viteză mai mare. Distractiv a fost pentru toată lumea și nu ne mai săturam de împușcat. Și atelierul de origami a avut ceva succes la copii de toate vârstele. Nature collage",
+        "after": "Programul de după-amiază s-a arătat foarte interesant. Pentru prima tură de ateliere am dat aproape toți năvală la paintball (doar tras la țintă), deși aveam mai multe variante. La paintball am stat la coadă, dar am apucat să tragem de vreo 3 ori fiecare. Cei sub 14 ani au tras cu arme de jucărie, de putere mică, iar cei de peste 14 ani au tras cu arme ceva mai serioase, mai puternice și semiautomate, ceea ce ne-a permis să lansăm bilele cu o viteză mai mare. Distractiv a fost pentru toată lumea și nu ne mai săturam de împușcat. Și atelierul de origami a avut ceva succes la copii de toate vârstele. Nature collage",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "Pentru cel de-al doilea atelier am avut ocazia să continuăm petrecerea paintball, de această dată, în formație de luptă. Înainte de orice, celor mari le-au fost citite o serie de reguli pe care trebuia nu doar să le știe, ci și să semneze că își asumă responsabilitatea de a respecta aceste reguli pe parcursul activității. Am primit echipament de protecție, instrucțiuni de utilizare și siguranță, apoi am putut, în sfârșit, să tragem unii în alții. Desigur că au existat și alte variante de ateliere: crearea de fanioane și cricket, dar atenția noastră toată s-a îndreptat către mult-așteptatul paintball.",
+        "after": "Pentru cel de-al doilea atelier am avut ocazia să continuăm petrecerea paintball, de această dată, în formație de luptă. Înainte de orice, celor mari li s-a citit o serie de reguli. Trebuiau să le cunoască și să semneze că își asumă răspunderea pentru respectarea lor pe parcursul activității. Am primit echipament de protecție, instrucțiuni de utilizare și siguranță, apoi am putut, în sfârșit, să tragem unii în alții. Desigur că au existat și alte variante de ateliere: crearea de fanioane și cricket, dar toată atenția noastră s-a îndreptat către mult-așteptatul paintball.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "Și dacă paintball-ul nu ne-a înseninat ziua, concursul de talente cu siguranță a făcut-o. Am avut și noi în grup cinci fetițe curajoase și mega-talentate. Întregul eveniment a fost deschis de Laura cu un recital la pian ce s-a încheiat într-o nebunie de aplauze. Iulia și Ariana ne-au încântat cu o versiune a cappella a celebrului When I’m Gone din filmul Pitch Perfect și, incredibil!!!, l-au învățat cu câteva ore înainte de concurs. Iar Diana și Lavinia ne-au arătat ce înseamnă să simți ritmul muzicii cu o coregrafie originală și dinamică ce ne-a făcut poftă de dans tuturor. Aplauzele nu au lipsit și nici zâmbetele de admirație ale spectatorilor. Un mare BRAVO tuturor fetelor pentru că ne-au reprezentat grupul atât de frumos! Iar dacă nu ne credeți, vă invităm să vizionați scurta înregistrare video de mai jos.",
+        "after": "Și dacă paintballul nu ne-a înseninat ziua, concursul de talente cu siguranță a făcut-o. Am avut și noi în grup cinci fetițe curajoase și megatalentate. Întregul eveniment a fost deschis de Laura cu un recital la pian ce s-a încheiat într-o nebunie de aplauze. Iulia și Ariana ne-au încântat cu o versiune a cappella a celebrului cântec „When I’m Gone” din filmul „Pitch Perfect”. Incredibil, l-au învățat cu câteva ore înainte de concurs. Iar Diana și Lavinia ne-au arătat ce înseamnă să simți ritmul muzicii cu o coregrafie originală și dinamică ce ne-a făcut poftă de dans tuturor. Aplauzele nu au lipsit și nici zâmbetele de admirație ale spectatorilor. Un mare BRAVO tuturor fetelor pentru că ne-au reprezentat grupul atât de frumos! Iar dacă nu ne credeți, vă invităm să vizionați scurta înregistrare video de mai jos.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "Concursul s-a terminat în jurul orei 23.00, dar Elena ne-a lăsat să ne culcăm la 12.00 astăzi, deci pentru noi distracția continuă 😀 .",
+        "after": "Concursul s-a terminat în jurul orei 23.00, dar Elena ne-a lăsat să ne culcăm la 12.00 astăzi, deci pentru noi distracția continuă. 😀",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2016 ziua 5",
+        "after": "British Camps 2016, ziua 5",
+        "reason": "Face eticheta fotografiei sau a galeriei lizibilă, păstrând ediția și ziua din arhivă.",
+        "match": "literal"
+      },
+      {
+        "before": "– Galerie foto completă",
+        "after": " – Galerie foto completă",
+        "reason": "Adaugă delimitarea necesară la îmbinarea fragmentelor JSX ale aceluiași titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "Share this...",
+        "after": "Distribuie articolul",
+        "reason": "Uniformizează eticheta de distribuire și grafia numelui platformei.",
+        "match": "literal"
+      },
+      {
+        "before": "Linkedin",
+        "after": "LinkedIn",
+        "reason": "Uniformizează eticheta de distribuire și grafia numelui platformei.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2016 – Jurnal de tabără – Ziua 7 Am deschis ochii la îndemnul vocii Elenei care ne anunța că e trecut de 8.00.",
+        "after": "British Camps 2016 – Jurnal de tabără – Ziua 7. La ora 8.00 încă dormeam. Ne-am trezit la glasul Elenei.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2016 – Jurnal de tabără – Ziua 6 Dimineața zilei a șasea ne-a găsit pe unii energici și pregătiți de o nouă aventură,",
+        "after": "British Camps 2016 – Jurnal de tabără – Ziua 6. În dimineața zilei a șasea, unii dintre noi erau gata de o nouă aventură, iar alții erau melancolici.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2016 – Jurnal de tabără – Ziua 4 Bună dimineața, ziua a treia a taberei! După ce am adormit cu toții la orele",
+        "after": "British Camps 2016 – Jurnal de tabără – Ziua 4. Jurnalul celei de-a patra zile de tabără.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2016 – Jurnal de tabără – Ziua 3 Bună dimineața, ziua a treia a taberei! După ce am adormit cu toții la orele",
+        "after": "British Camps 2016 – Jurnal de tabără – Ziua 3. „Bună dimineața, ziua a treia a taberei!” Așa începe jurnalul acestei zile.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2016 – Jurnal de tabără – Ziua 2 Elena ne-a spus că o să ne trezească la 8.30, dar noi am fost matinali",
+        "after": "British Camps 2016 – Jurnal de tabără – Ziua 2. Elena ne-a spus că o să ne trezească la 8.30, dar noi am fost matinali.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2016 – Jurnal de tabără – Ziua 1 La 10 fix am fost toți în microbuz și gata de plecare ușor somnoroși,",
+        "after": "British Camps 2016 – Jurnal de tabără – Ziua 1. La ora 10 eram cu toții în microbuz, ușor somnoroși și gata de plecare.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      }
+    ],
+    "flags": [
+      "Ora de culcare «12.00» urmează o activitate încheiată în jurul orei 23.00. Jurnalul nu precizează convenția de scriere a orelor; confirmați înainte de schimbarea ei.",
+      "Nu s-a verificat dacă înregistrarea video anunțată în text mai este disponibilă.",
+      "Atribut de accesibilitate: „Jurnal de tabăra British Camps 2016 ziua 5” se corectează în „Jurnal de tabără British Camps 2016, ziua 5”."
+    ]
+  },
+  {
+    "file": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-6/index.tsx",
+    "edits": [
+      {
+        "before": "– Jurnal de tabără – Ziua",
+        "after": " – Jurnal de tabără – ziua ",
+        "reason": "Adaugă delimitarea necesară la îmbinarea fragmentelor JSX ale aceluiași titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "Fiind ultima sesiune de cursuri, am vorbit despre experiența noastră în tabără, ce ne-a plăcut cel mai mult, despre emoții, sporturi și am scris despre trainerii noștri. Cei mici au desenat imagini reprezentative pentru momentele lor preferate și au jucat jocurile lor preferate.",
+        "after": "Fiind ultima sesiune de cursuri, am vorbit despre experiența noastră în tabără, despre ce ne-a plăcut cel mai mult, despre emoții și despre sport. Am scris și despre trainerii noștri. Cei mici au desenat imagini reprezentative pentru momentele lor preferate și au jucat jocurile lor preferate.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "Atelierele de după-amiază ne-au oferit o varietate de opțiuni. Pentru primul atelier am avut de ales între campionatul de fotbal, o plimbare prin natură, tir cu arme airsoft și pictat fluturi. Cei mai mulți înscriși la campionatul de fotbal au fost copii mici, dar am avut și câțiva băieți mari printre noi. Ei au fost căpitanii echipelor și, în ciuda faptului că nu ne cunoșteam, am lucrat bine împreună. La atelierul Airsoft am început prin a trage la țintă cu două arme diferite, apoi am avut ocazia să ne echipăm și să tragem unii în alții. În cel de-al doilea atelier am pilotat drone, am dansat, am avut din nou atelierul Airsoft, dar și un atelier de frumusețe în care ne-am făcut unghiile și ne-am împletit părul alături de trainerii noștri.",
+        "after": "Atelierele de după-amiază ne-au oferit o varietate de opțiuni. Pentru primul atelier am avut de ales între campionatul de fotbal, o plimbare prin natură, tir cu arme airsoft și pictarea fluturilor. Cei mai mulți înscriși la campionatul de fotbal au fost copii mici, dar am avut și câțiva băieți mari printre noi. Ei au fost căpitanii echipelor și, în ciuda faptului că nu ne cunoșteam, am lucrat bine împreună. La atelierul de airsoft am început prin a trage la țintă cu două arme diferite, apoi am avut ocazia să ne echipăm și să tragem unii în alții. În cel de-al doilea atelier am pilotat drone, am dansat, am avut din nou atelierul de airsoft, dar și un atelier de frumusețe în care ne-am făcut unghiile și ne-am împletit părul alături de trainerii noștri.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "Ne-am îndreptat spre restaurant pentru cină cu gândul la ultimele activități ale serii. Am mâncat macaroane cu brânză, carne de porc la tavă cu legume și orez, iar la desert o cană de compot de mere.",
+        "after": "Ne-am îndreptat spre restaurant pentru cină cu gândul la ultimele activități ale serii. Am mâncat macaroane cu brânză, carne de porc la tavă cu legume și orez, iar la desert am primit o cană de compot de mere.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "&",
+        "after": " ",
+        "reason": "Desface entitatea HTML afișată literal între două fragmente JSX și păstrează delimitarea cuvintelor.",
+        "match": "literal"
+      },
+      {
+        "before": "nbsp;centrului, am glumit, am râs, iar unii dintre noi ne-am jucat badminton.",
+        "after": "centrului, am glumit, am râs, iar unii dintre noi au jucat badminton.",
+        "reason": "Desface entitatea HTML afișată literal între două fragmente JSX și păstrează delimitarea cuvintelor.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2016 ziua 6",
+        "after": "British Camps 2016, ziua 6",
+        "reason": "Face eticheta fotografiei sau a galeriei lizibilă, păstrând ediția și ziua din arhivă.",
+        "match": "literal"
+      },
+      {
+        "before": "– Galerie foto completă",
+        "after": " – Galerie foto completă",
+        "reason": "Adaugă delimitarea necesară la îmbinarea fragmentelor JSX ale aceluiași titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "Share this...",
+        "after": "Distribuie articolul",
+        "reason": "Uniformizează eticheta de distribuire și grafia numelui platformei.",
+        "match": "literal"
+      },
+      {
+        "before": "Linkedin",
+        "after": "LinkedIn",
+        "reason": "Uniformizează eticheta de distribuire și grafia numelui platformei.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2016 – Jurnal de tabără – Ziua 7 Am deschis ochii la îndemnul vocii Elenei care ne anunța că e trecut de 8.00.",
+        "after": "British Camps 2016 – Jurnal de tabără – Ziua 7. La ora 8.00 încă dormeam. Ne-am trezit la glasul Elenei.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2016 – Jurnal de tabără – Ziua 5 În această dimineață mai puțini dintre noi au fost matinali. Normal că ne-am trezit mai",
+        "after": "British Camps 2016 – Jurnal de tabără – Ziua 5. În această dimineață mai puțini dintre noi au fost matinali. Ne-am trezit mai greu pentru că dormeam atât de bine.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2016 – Jurnal de tabără – Ziua 4 Bună dimineața, ziua a treia a taberei! După ce am adormit cu toții la orele",
+        "after": "British Camps 2016 – Jurnal de tabără – Ziua 4. Jurnalul celei de-a patra zile de tabără.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2016 – Jurnal de tabără – Ziua 3 Bună dimineața, ziua a treia a taberei! După ce am adormit cu toții la orele",
+        "after": "British Camps 2016 – Jurnal de tabără – Ziua 3. „Bună dimineața, ziua a treia a taberei!” Așa începe jurnalul acestei zile.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2016 – Jurnal de tabără – Ziua 2 Elena ne-a spus că o să ne trezească la 8.30, dar noi am fost matinali",
+        "after": "British Camps 2016 – Jurnal de tabără – Ziua 2. Elena ne-a spus că o să ne trezească la 8.30, dar noi am fost matinali.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2016 – Jurnal de tabără – Ziua 1 La 10 fix am fost toți în microbuz și gata de plecare ușor somnoroși,",
+        "after": "British Camps 2016 – Jurnal de tabără – Ziua 1. La ora 10 eram cu toții în microbuz, ușor somnoroși și gata de plecare.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      }
+    ],
+    "flags": [
+      "«12.00» apare în relatarea ultimei seri. Sensul probabil de miezul nopții trebuie verificat la sursă înainte de schimbarea valorii.",
+      "Textele alternative din atribute conțin nume tehnice de fișiere. Verificați fotografiile și redactați descrieri specifice: British-Camps-2016-Jurnal-de-tabara-Ziua-6."
+    ]
+  },
+  {
+    "file": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-7/index.tsx",
+    "edits": [
+      {
+        "before": "– Jurnal de tabără – Ziua",
+        "after": " – Jurnal de tabără – ziua ",
+        "reason": "Adaugă delimitarea necesară la îmbinarea fragmentelor JSX ale aceluiași titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "Am deschis ochii la îndemnul vocii Elenei care ne anunța că e trecut de 8.00. Pentru prima dată în această săptămână de tabără, majoritatea dintre noi dormeam adânc când a venit ea. La micul dejun am avut cereale cu lapte, omletă, salam, cașcaval și ardei, unt, gem și ceai. Tot ce avem nevoie pentru a ne începe ziua în forță.",
+        "after": "Am deschis ochii la glasul Elenei, care ne anunța că e trecut de 8.00. Pentru prima dată în această săptămână de tabără, majoritatea dintre noi dormeam adânc când a venit ea. La micul dejun am avut cereale cu lapte, omletă, salam, cașcaval și ardei, unt, gem și ceai. Tot ce ne trebuia pentru a ne începe ziua în forță.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "Cei harnici, cei",
+        "after": "Cei mai harnici dintre noi, cei",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "&",
+        "after": " ",
+        "reason": "Desface entitatea HTML afișată literal între două fragmente JSX și păstrează delimitarea cuvintelor.",
+        "match": "literal"
+      },
+      {
+        "before": "nbsp;care ne-am făcut bagajele de seară am avut timp pentru siestă, iar restul am plecat repede în cameră pentru a ne pregăti. La 10 ne-am întâlnit cu trainerii noștri pentru un ultim joc de Dodgeball. Am jucat pe echipe, ne-am susținut colegii și am avut ocazia să stăm de vorbă și să schimbăm păreri.",
+        "after": "care ne făcuserăm bagajele de seara, am avut timp de siestă. Ceilalți au plecat repede în cameră pentru a ne pregăti. La 10 ne-am întâlnit cu trainerii noștri pentru un ultim joc de dodgeball. Am jucat pe echipe, ne-am susținut colegii și am avut ocazia să stăm de vorbă și să schimbăm păreri.",
+        "reason": "Desface entitatea HTML afișată literal între două fragmente JSX și păstrează delimitarea cuvintelor.",
+        "match": "literal"
+      },
+      {
+        "before": "Până la 11.30 am eliberat cu toții camerele și ne-am pregătit pentru festivitatea de închidere. Ne-am strâns, ca de obicei, în Centrul de evenimente unde am fost întâmpinați de muzică. Am cântat împreună câteva piese de final, am primit diplome și medalii în aplauzele colegilor, apoi ne-am urmat trainerii englezi în afara centrului pentru alte câteva cadouri surpriză. Au fost mai multe momente emoționante, dar până la sfârșit, cu toții eram zâmbitori și entuziasmați că urmează să ne revedem părinții.",
+        "after": "Până la 11.30 am eliberat cu toții camerele și ne-am pregătit pentru festivitatea de închidere. Ne-am strâns, ca de obicei, în Centrul de evenimente, unde am fost întâmpinați de muzică. Am cântat împreună câteva piese de final, am primit diplome și medalii în aplauzele colegilor, apoi ne-am urmat trainerii englezi în afara centrului pentru alte câteva cadouri surpriză. Au fost mai multe momente emoționante, dar până la sfârșit cu toții eram zâmbitori și entuziasmați că urmează să ne revedem părinții.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "Înainte de plecare, ne-am îndreptat cu toții spre masa de prânz. Nu putem pleca cu stomacul gol, nu? Am început cu o supă cu tăiței, urmată de friptură de pui, cartofi la cuptor și salată. Pentru desert am primit câte un măr. Majoritatea dintre noi ne-am întâlnit cu părinții în parcare și ne-am luat rămas bun de la colegi și de la Elena, iar cei ce ne-am întors împreună la București ne-am făcut comozi în autocar și am pornit la drum în jurul orei 14.00.",
+        "after": "Înainte de plecare, ne-am îndreptat cu toții spre masa de prânz. Nu putem pleca cu stomacul gol, nu? Am început cu o supă cu tăiței, urmată de friptură de pui, cartofi la cuptor și salată. Pentru desert am primit câte un măr. Majoritatea dintre noi ne-am întâlnit cu părinții în parcare și ne-am luat rămas-bun de la colegi și de la Elena, iar cei ce ne-am întors împreună la București ne-am făcut comozi în autocar și am pornit la drum în jurul orei 14.00.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "Drumul a fost liniștit în ciuda faptului că am fost mulți. Unii am ascultat muzică, alții am citit sau ne-am jucat pe telefon, iar pe ici-colo am și ațipit puțin. Odată ajunși pe teritoriul capitalei ne-am lipit nasurile de geamuri uitându-ne după părinți. Am plecat spre casele noastre cu zâmbete largi pe față și cu amintirea unei săptămâni cu adevărat memorabile.",
+        "after": "Drumul a fost liniștit în ciuda faptului că am fost mulți. Unii am ascultat muzică, alții am citit sau ne-am jucat pe telefon, iar pe ici-colo am și ațipit puțin. Odată ajunși în capitală, ne-am lipit nasurile de geamuri, uitându-ne după părinți. Am plecat spre casele noastre cu zâmbete largi pe față și cu amintirea unei săptămâni cu adevărat memorabile.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2016 ziua 7",
+        "after": "British Camps 2016, ziua 7",
+        "reason": "Face eticheta fotografiei sau a galeriei lizibilă, păstrând ediția și ziua din arhivă.",
+        "match": "literal"
+      },
+      {
+        "before": "– Galerie foto completă",
+        "after": " – Galerie foto completă",
+        "reason": "Adaugă delimitarea necesară la îmbinarea fragmentelor JSX ale aceluiași titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "Share this...",
+        "after": "Distribuie articolul",
+        "reason": "Uniformizează eticheta de distribuire și grafia numelui platformei.",
+        "match": "literal"
+      },
+      {
+        "before": "Linkedin",
+        "after": "LinkedIn",
+        "reason": "Uniformizează eticheta de distribuire și grafia numelui platformei.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2016 – Jurnal de tabără – Ziua 6 Dimineața zilei a șasea ne-a găsit pe unii energici și pregătiți de o nouă aventură,",
+        "after": "British Camps 2016 – Jurnal de tabără – Ziua 6. În dimineața zilei a șasea, unii dintre noi erau gata de o nouă aventură, iar alții erau melancolici.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2016 – Jurnal de tabără – Ziua 5 În această dimineață mai puțini dintre noi au fost matinali. Normal că ne-am trezit mai",
+        "after": "British Camps 2016 – Jurnal de tabără – Ziua 5. În această dimineață mai puțini dintre noi au fost matinali. Ne-am trezit mai greu pentru că dormeam atât de bine.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2016 – Jurnal de tabără – Ziua 4 Bună dimineața, ziua a treia a taberei! După ce am adormit cu toții la orele",
+        "after": "British Camps 2016 – Jurnal de tabără – Ziua 4. Jurnalul celei de-a patra zile de tabără.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2016 – Jurnal de tabără – Ziua 3 Bună dimineața, ziua a treia a taberei! După ce am adormit cu toții la orele",
+        "after": "British Camps 2016 – Jurnal de tabără – Ziua 3. „Bună dimineața, ziua a treia a taberei!” Așa începe jurnalul acestei zile.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2016 – Jurnal de tabără – Ziua 2 Elena ne-a spus că o să ne trezească la 8.30, dar noi am fost matinali",
+        "after": "British Camps 2016 – Jurnal de tabără – Ziua 2. Elena ne-a spus că o să ne trezească la 8.30, dar noi am fost matinali.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2016 – Jurnal de tabără – Ziua 1 La 10 fix am fost toți în microbuz și gata de plecare ușor somnoroși,",
+        "after": "British Camps 2016 – Jurnal de tabără – Ziua 1. La ora 10 eram cu toții în microbuz, ușor somnoroși și gata de plecare.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      }
+    ],
+    "flags": [
+      "Textele alternative din atribute conțin nume tehnice de fișiere. Verificați fotografiile și redactați descrieri specifice: British-Camps-2016-Jurnal-de-tabara-Ziua-7."
+    ]
+  },
+  {
+    "file": "migration/camp-archive/jurnal-de-tabara-british-camps-2015-seria-1/index.tsx",
+    "edits": [
+      {
+        "before": "(seria I) galerii foto/video",
+        "after": "(seria I) — galerii foto și video",
+        "reason": "Delimitează seria taberei și ziua sau tipul galeriei în titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabără – Ziua 1 Dupa o calatorie de 4 ore cu microbuzul, am ajuns la destinatie plini",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 1. După o călătorie de 4 ore cu microbuzul, am ajuns la destinație.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabără – Ziua 2 Incepem o zi minunata de vara dupa toamna de ieri. Facem cursurile de",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 2. Începem o zi minunată de vară după toamna de ieri.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabără – Ziua 3 Dimineata ploua din nou! Dar nu ne deranjeaza fiindca stim ca dupa cursurile de",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 3. Dimineață plouă din nou, dar ploaia nu ne deranjează.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabără – Ziua 4 Începem ziua cu soare. Ne energizăm cu un joc muzical, apoi mergem la",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 4. Începem ziua cu soare și ne energizăm cu un joc muzical.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabără – Ziua 5 Ziua a cincea a fost plină de evenimente: am jucat strategic, pe echipe,",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 5. Ziua a cincea a fost plină de evenimente. Am jucat strategic, pe echipe.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabără – Ziua 6 După cursurile de dimineață am început pregătirile pentru petrecerea de bun-rămas. Am confecționat",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 6. După cursurile de dimineață am început pregătirile pentru petrecerea de rămas-bun.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2015 – Jurnal de tabără – Ziua 7 Ziua despărțirii. Toată lumea este tristă că tot începutul are și un sfarșit,",
+        "after": "British Camps 2015 – Jurnal de tabără – Ziua 7. În ziua despărțirii, toată lumea e tristă. Orice început are și un sfârșit.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "file": "migration/camp-archive/jurnal-de-tabara-british-camps-2015-seria-2/index.tsx",
+    "edits": [
+      {
+        "before": "(seria a II-a) galerii foto/video",
+        "after": "(seria a II-a) — galerii foto și video",
+        "reason": "Delimitează seria taberei și ziua sau tipul galeriei în titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "Tabăra de limba engleză BRITISH CAMPS seria 2 – Ziua 1",
+        "after": "Tabăra de limba engleză BRITISH CAMPS, seria 2 – Ziua 1",
+        "reason": "Delimitează seria taberei și ziua sau tipul galeriei în titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "Tabăra de limba engleză BRITISH CAMPS 2015 – seria 2 Jurnal de tabără British Camps 2015, seria 2 Locație: Cheile Grădiștei, Moeciu Ziua",
+        "after": "Tabăra de limba engleză BRITISH CAMPS 2015 – seria 2. Jurnal de tabără British Camps 2015, seria 2. Locație: Cheile Grădiștei, Moeciu.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "Tabăra de limba engleză BRITISH CAMPS seria 2 – Ziua 2",
+        "after": "Tabăra de limba engleză BRITISH CAMPS, seria 2 – Ziua 2",
+        "reason": "Delimitează seria taberei și ziua sau tipul galeriei în titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "Tabăra de limba engleză BRITISH CAMPS 2015 (seria 2) – Ziua 2 Jurnal de tabără British Camps 2015, seria 2 Locație: Cheile Grădiștei,",
+        "after": "Tabăra de limba engleză BRITISH CAMPS 2015 (seria 2) – Ziua 2. Jurnal de tabără British Camps 2015, seria 2. Locație: Cheile Grădiștei, Moeciu.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "Tabăra de limba engleză BRITISH CAMPS seria 2 – Ziua 3",
+        "after": "Tabăra de limba engleză BRITISH CAMPS, seria 2 – Ziua 3",
+        "reason": "Delimitează seria taberei și ziua sau tipul galeriei în titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "Tabăra de limba engleză BRITISH CAMPS 2015 (seria 2) – Ziua 3 Jurnal de tabără British Camps 2015, seria 2 Locație: Cheile Grădiștei, Moeciu Ziua 3",
+        "after": "Tabăra de limba engleză BRITISH CAMPS 2015 (seria 2) – Ziua 3. Jurnal de tabără British Camps 2015, seria 2. Locație: Cheile Grădiștei, Moeciu. Ziua 3.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "Tabăra de limba engleză BRITISH CAMPS seria 2 – Ziua 4",
+        "after": "Tabăra de limba engleză BRITISH CAMPS, seria 2 – Ziua 4",
+        "reason": "Delimitează seria taberei și ziua sau tipul galeriei în titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "Tabăra de limba engleză BRITISH CAMPS 2015 (seria 2) – Ziua 4 Jurnal de tabără British Camps 2015, seria 2 Locație: Cheile Grădiștei, Moeciu Ziua 4 Ne-am trezit",
+        "after": "Tabăra de limba engleză BRITISH CAMPS 2015 (seria 2) – Ziua 4. Jurnal de tabără British Camps 2015, seria 2. Locație: Cheile Grădiștei, Moeciu. Ziua 4.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "Tabăra de limba engleză BRITISH CAMPS seria 2 – Ziua 5",
+        "after": "Tabăra de limba engleză BRITISH CAMPS, seria 2 – Ziua 5",
+        "reason": "Delimitează seria taberei și ziua sau tipul galeriei în titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "Tabăra de limba engleză BRITISH CAMPS 2015 (seria 2) – Ziua 5 Jurnal de tabără British Camps 2015, seria 2 Locație: Cheile Grădiștei, Moeciu Ziua 5 După micul",
+        "after": "Tabăra de limba engleză BRITISH CAMPS 2015 (seria 2) – Ziua 5. Jurnal de tabără British Camps 2015, seria 2. Locație: Cheile Grădiștei, Moeciu. Ziua 5.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "Tabăra de limba engleză BRITISH CAMPS seria 2 – Ziua 6",
+        "after": "Tabăra de limba engleză BRITISH CAMPS, seria 2 – Ziua 6",
+        "reason": "Delimitează seria taberei și ziua sau tipul galeriei în titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "Tabăra de limba engleză BRITISH CAMPS 2015 (seria 2) – Ziua 6 Jurnal de tabără British Camps 2015, seria 2 Locație: Cheile Grădiștei, Moeciu Ziua 6 În ultima",
+        "after": "Tabăra de limba engleză BRITISH CAMPS 2015 (seria 2) – Ziua 6. Jurnal de tabără British Camps 2015, seria 2. Locație: Cheile Grădiștei, Moeciu. Ziua 6.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "Tabăra de limba engleză BRITISH CAMPS seria 2 – Ziua 7",
+        "after": "Tabăra de limba engleză BRITISH CAMPS, seria 2 – Ziua 7",
+        "reason": "Delimitează seria taberei și ziua sau tipul galeriei în titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "Tabăra de limba engleză BRITISH CAMPS 2015 (seria 2) – Ziua 6 Jurnal de tabără British Camps 2015, seria 2 Locație: Cheile Grădiștei, Moeciu Ziua 7 Este",
+        "after": "Tabăra de limba engleză BRITISH CAMPS 2015 (seria 2) – Ziua 6. Jurnal de tabără British Camps 2015, seria 2. Locație: Cheile Grădiștei, Moeciu. Ziua 7.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      }
+    ],
+    "flags": [
+      "În cardul zilei 7, titlul importat spune «Ziua 6», deși finalul rezumatului și titlul cardului spun «Ziua 7». Cifrele originale sunt păstrate; verificați articolul de destinație înainte de corectarea acestei neconcordanțe."
+    ]
+  },
+  {
+    "file": "migration/camp-archive/jurnal-de-tabara-british-camps-2016/index.tsx",
+    "edits": [
+      {
+        "before": "galerii foto/video",
+        "after": " — galerii foto și video",
+        "reason": "Adaugă delimitarea necesară la îmbinarea fragmentelor JSX ale aceluiași titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2016 – Jurnal de tabără – Ziua 1 La 10 fix am fost toți în microbuz și gata de plecare ușor somnoroși,",
+        "after": "British Camps 2016 – Jurnal de tabără – Ziua 1. La ora 10 eram cu toții în microbuz, ușor somnoroși și gata de plecare.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2016 – Jurnal de tabără – Ziua 2 Elena ne-a spus că o să ne trezească la 8.30, dar noi am fost matinali",
+        "after": "British Camps 2016 – Jurnal de tabără – Ziua 2. Elena ne-a spus că o să ne trezească la 8.30, dar noi am fost matinali.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2016 – Jurnal de tabără – Ziua 3 Bună dimineața, ziua a treia a taberei! După ce am adormit cu toții la orele",
+        "after": "British Camps 2016 – Jurnal de tabără – Ziua 3. „Bună dimineața, ziua a treia a taberei!” Așa începe jurnalul acestei zile.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2016 – Jurnal de tabără – Ziua 4 Bună dimineața, ziua a treia a taberei! După ce am adormit cu toții la orele",
+        "after": "British Camps 2016 – Jurnal de tabără – Ziua 4. Jurnalul celei de-a patra zile de tabără.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2016 – Jurnal de tabără – Ziua 5 În această dimineață mai puțini dintre noi au fost matinali. Normal că ne-am trezit mai",
+        "after": "British Camps 2016 – Jurnal de tabără – Ziua 5. În această dimineață mai puțini dintre noi au fost matinali. Ne-am trezit mai greu pentru că dormeam atât de bine.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2016 – Jurnal de tabără – Ziua 6 Dimineața zilei a șasea ne-a găsit pe unii energici și pregătiți de o nouă aventură,",
+        "after": "British Camps 2016 – Jurnal de tabără – Ziua 6. În dimineața zilei a șasea, unii dintre noi erau gata de o nouă aventură, iar alții erau melancolici.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "British Camps 2016 – Jurnal de tabără – Ziua 7 Am deschis ochii la îndemnul vocii Elenei care ne anunța că e trecut de 8.00.",
+        "after": "British Camps 2016 – Jurnal de tabără – Ziua 7. La ora 8.00 încă dormeam. Ne-am trezit la glasul Elenei.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "file": "migration/camp-archive/jurnal-de-tabara-english-adventure-camp-2015-ziua-1/index.tsx",
+    "edits": [
+      {
+        "before": "Jurnal de tabără",
+        "after": "Jurnal de tabără ",
+        "reason": "Adaugă delimitarea necesară la îmbinarea fragmentelor JSX ale aceluiași titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "– Ziua",
+        "after": "– ziua ",
+        "reason": "Adaugă delimitarea necesară la îmbinarea fragmentelor JSX ale aceluiași titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "După o călătorie cu microbuzul de aproape 4 ore, am ajuns la Poiana Brașov, Hotel Poiana. Am fost întâmpinați de ghizi și ghidușe, care ne așteptau cu cheile de la camerele deja pregătite pentru musafiri. Bagajele ne-au fost duse în camere în timp ce noi ne răcoream cu un pahar de apă de la dozatorul din recepție. Pe la ora 18.00, după ce au sosit toți copiii, a fost timpul pentru prima activitate ce urma să ne introducă în atmosfera de tabără: împărțirea pe echipe și comunicarea regulilor de tabăra, cu bune și cu rele.",
+        "after": "După o călătorie cu microbuzul de aproape 4 ore, am ajuns la Poiana Brașov, la Hotelul Poiana. Am fost întâmpinați de ghizi și ghidușe, care ne așteptau cu cheile de la camerele deja pregătite pentru musafiri. Bagajele ne-au fost duse în camere în timp ce noi ne răcoream cu un pahar de apă de la dozatorul din recepție. Pe la ora 18.00, după ce au sosit toți copiii, a fost timpul pentru prima activitate ce urma să ne introducă în atmosfera de tabără: împărțirea pe echipe și comunicarea regulilor de tabără, cu bune și cu rele.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": ", conduși de un “căpitan”, democratic ales, cu multe sarcini în programul de tabăra. Fiecare echipa a primit o bandană într-o culoare distinctivă pentru echipă: galben, lila, turcoaz, verde, vernal, portocaliu, roz și roșu. Personalul din tabăra poartă bandane albastre, iar profesorii însoțitori mov. Toată lumea are obligația de a purta semnele distinctive echipei căreia îi aparține pe toată durata taberei. Pedeapsa pentru cei ce nu se conformează – profesori și copii deopotrivă – este de 10 genuflexiuni “pe loc”.",
+        "after": ", conduși de un „căpitan” ales democratic, cu multe sarcini în programul de tabără. Fiecare echipă a primit o bandană într-o culoare distinctivă pentru echipă: galben, lila, turcoaz, verde, vernal, portocaliu, roz și roșu. Personalul din tabără poartă bandane albastre, iar profesorii însoțitori poartă bandane mov. Toată lumea are obligația de a purta semnele distinctive ale echipei căreia îi aparține pe toată durata taberei. Pedeapsa pentru cei ce nu se conformează – profesori și copii deopotrivă – este de 10 genuflexiuni „pe loc”.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "La ora 19.50 ne-am aliniat pe terenul din față, fiecare în echipa lui, am intrat pe rând la masă, în șir indian, câte două echipe. Încă sentimentul de apartenență nu este consolidat și sunt câțiva nemulțumiți care doresc să stea la masă cu prietenii de acasă, dar regulile sunt reguli și fiecare a stat cu echipa. Am mâncat copănele de pui pregătite la cuptor cu orez și salată asortată, iar la desert o prăjiturică de casă.",
+        "after": "La ora 19.50 ne-am aliniat pe terenul din față, fiecare în echipa lui. Am intrat pe rând la masă, în șir indian, câte două echipe. Încă sentimentul de apartenență nu este consolidat și sunt câțiva nemulțumiți care doresc să stea la masă cu prietenii de acasă, dar regulile sunt reguli și fiecare a stat cu echipa. Am mâncat copănele de pui pregătite la cuptor cu orez și salată asortată, iar la desert o prăjiturică de casă.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": ". Au ales un nume reprezentativ și o emblemă, iar căpitanul a avut ca “sarcină de serviciu” să învețe numele, vârsta, zodia și camera fiecărui membru al echipei. După o jumătate de oră de lucru intens a urmat prezentarea steagurilor și a echipelor în public. Mai întâi am aflat despre sistemul de acumulare/pierdere a punctelor, apoi a început prezentarea propriu-zisă. A fost primul moment în care copiii au simțit că aparțin unei echipe și lupta pentru un scop comun: punctele pentru echipa. De acum nu vor mai exista voci nemulțumite care să solicite mutarea din echipă.",
+        "after": ". Au ales un nume reprezentativ și o emblemă, iar căpitanul a avut ca „sarcină de serviciu” să învețe numele, vârsta, zodia și camera fiecărui membru al echipei. După o jumătate de oră de lucru intens a urmat prezentarea steagurilor și a echipelor în public. Mai întâi am aflat despre sistemul de acumulare/pierdere a punctelor, apoi a început prezentarea propriu-zisă. A fost primul moment în care copiii au simțit că aparțin unei echipe și luptă pentru un scop comun: punctele pentru echipă. De acum nu vor mai exista voci nemulțumite care să solicite mutarea din echipă.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "La 10.30 ne-am dus cu toții în camera pentru a ne pregăti de culcare. Prima seară, primul control. Echipe formate din ghizi au verificat fiecare cameră și au împărțit genuflexiuni unde a fost cazul.",
+        "after": "La 10.30 ne-am dus cu toții în cameră pentru a ne pregăti de culcare. Prima seară, primul control. Echipe formate din ghizi au verificat fiecare cameră și au împărțit genuflexiuni unde a fost cazul.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "Share this...",
+        "after": "Distribuie articolul",
+        "reason": "Uniformizează eticheta de distribuire și grafia numelui platformei.",
+        "match": "literal"
+      },
+      {
+        "before": "Linkedin",
+        "after": "LinkedIn",
+        "reason": "Uniformizează eticheta de distribuire și grafia numelui platformei.",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 7 Duminică, 30 august, Poiana Brașov 2015 – Ziua 7 În dimineață ultimei zile de tabăra copiii",
+        "after": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 7. Duminică, 30 august, Poiana Brașov 2015 – Ziua 7. Ultima dimineață de tabără.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 5 Vineri, 28 august, Poiana Brașov 2015 – Ziua 5 A venit în sfârșit ziua a",
+        "after": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 5. Vineri, 28 august, Poiana Brașov 2015 – Ziua 5. În această zi am plecat în excursie.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 4 Joi, 27 august, Poiana Brașov 2015 – Ziua 4 Ne-am trezit în dimineață zilei",
+        "after": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 4. Joi, 27 august, Poiana Brașov 2015 – Ziua 4. În această dimineață ne aștepta o activitate de tras la țintă.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 3 Miercuri, 26 august, Poiana Brașov 2015 O nouă zi, o nouă aventură. După trezirea",
+        "after": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 3. Miercuri, 26 august, Poiana Brașov 2015. O nouă zi, o nouă aventură.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 2 Marți, 25 August, Poiana Brașov 2015 Bună dimineața! Suntem în a două zi de",
+        "after": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 2. Marți, 25 august, Poiana Brașov 2015. Bună dimineața! Suntem în a doua zi de tabără.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      }
+    ],
+    "flags": [
+      "Culoarea «vernal» nu permite deducerea certă a culorii reale a bandanei. Necesită verificare în materialul original.",
+      "Orele «10.30» și «11.30» apar în contextul culcării. Confirmați convenția utilizată în jurnal înainte de modificare.",
+      "Textele alternative din atribute conțin nume tehnice de fișiere. Verificați fotografiile și redactați descrieri specifice: tabara_poiana_brasov_atgr_oldline-0148-150x150."
+    ]
+  },
+  {
+    "file": "migration/camp-archive/jurnal-de-tabara-english-adventure-camp-2015-ziua-2/index.tsx",
+    "edits": [
+      {
+        "before": "Jurnal de tabara English Adventure Camp 2015 – Ziua 2",
+        "after": "Jurnal de tabără English Adventure Camp 2015 – Ziua 2",
+        "reason": "Corectează diacritica din cuvântul «tabără».",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabără",
+        "after": "Jurnal de tabără ",
+        "reason": "Adaugă delimitarea necesară la îmbinarea fragmentelor JSX ale aceluiași titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "– Ziua",
+        "after": "– ziua ",
+        "reason": "Adaugă delimitarea necesară la îmbinarea fragmentelor JSX ale aceluiași titlu.",
+        "match": "literal"
+      },
+      {
+        "before": " ghizilor la ora 8.00 să facă trezirea “pe muzică” pentru ultimii somnoroși. Odată ajunși în fața hotelului, suntem aliniați în 8 șiruri indiene în funcție de culorile fiecărei echipe. Începem înviorarea cu toți ghizii în fața noastră, în frunte cu Jerry și Andreea coordonatori. Prima opțiune a fost prezentată de Jerry: încălzire “Army Style”.",
+        "after": " ghizilor la ora 8.00 să facă trezirea „pe muzică” pentru ultimii somnoroși. Odată ajunși în fața hotelului, suntem aliniați în 8 șiruri indiene în funcție de culorile fiecărei echipe. Începem înviorarea cu toți ghizii în fața noastră, în frunte cu coordonatorii Jerry și Andreea. Prima opțiune a fost prezentată de Jerry: încălzire „Army Style”.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": " A doua, prezentată de Andreea “Chocolate dance”. După ce ne-am dezmorțit și am ales felul în care vom face încălzirea de acum încolo, plecăm două câte două echipe la masă. ",
+        "after": " A doua opțiune, prezentată de Andreea, a fost „Chocolate dance”. După ce ne-am dezmorțit și am ales felul în care vom face încălzirea de acum încolo, plecăm două câte două echipe la masă. ",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": " cea mai cuminte echipă pleacă prima. Pe alocuri câte o pedeapsă de 5 genuflexiuni pentru cei care ies din rând sau grăbesc pasul. Disciplina este la ordinea zilei.",
+        "after": " cea mai cuminte echipă pleacă prima. Cei care ies din rând sau grăbesc pasul primesc uneori o pedeapsă de 5 genuflexiuni. Disciplina este la ordinea zilei.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": " cu super-omletă, super-crenvurști cu ketchup și muștar, lapte cu cereale de două feluri, lapte cu cacao, super-cornuri, cremă de ciocolată (Finetti),",
+        "after": " cu superomletă, supercrenvurști cu ketchup și muștar, lapte cu cereale de două feluri, lapte cu cacao, supercornuri, cremă de ciocolată (Finetti),",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": " iaurturi simple sau cu fructe, ceaiuri, cubulețe de unt și gemuri. Ajunși la mesele noastre, ne așteaptă felii de șuncă de porc și cașcaval, roșii și castraveți și pâine de două feluri, inclusiv pâine prăjită. De toate pentru toți!",
+        "after": " iaurturi simple sau cu fructe, ceaiuri, cubulețe de unt și gemuri. Când ajungem la mesele noastre, ne așteaptă felii de șuncă de porc și cașcaval, roșii și castraveți și pâine de două feluri, inclusiv pâine prăjită. De toate pentru toți!",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "La 10 și un sfert, după o jumătate de ora de program de voie, mergem cu toții afară și, organizați pe echipe, ni se alocă un ghid responsabil pentru câte o activitate. Jerry ne povestește despre aventurile lui Marco Polo și ne invită să experimentăm câteva dintre pățaniile acestuia: tuburile mișcătoare, întâlnire cu Yeti, peștera întunecată, ouăle dragonului, camuflarea cu baloane, puntea de gheață,",
+        "after": "La 10 și un sfert, după o jumătate de oră de program de voie, mergem cu toții afară, ne organizăm pe echipe și primim câte un ghid pentru fiecare activitate. Jerry ne povestește despre aventurile lui Marco Polo și ne invită să experimentăm câteva dintre pățaniile acestuia: tuburile mișcătoare, întâlnirea cu Yeti, peștera întunecată, ouăle dragonului, camuflarea cu baloane, puntea de gheață,",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": " avalanșă etc. 8 echipe, 8 stații de jocuri, 8 aventuri diferite, 8 rotații consecutive în așa fel încât fiecare echipă să participe la toate jocurile.",
+        "after": " avalanșa etc. 8 echipe, 8 stații de jocuri, 8 aventuri diferite, 8 rotații consecutive în așa fel încât fiecare echipă să participe la toate jocurile.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "Fiecare activitate trebuie să unească echipa și să ne învețe să ne coordonăm ca și grup, să ascultăm de liderul nostru, să",
+        "after": "Fiecare activitate trebuie să unească echipa și să ne învețe să ne coordonăm ca grup, să ascultăm de liderul nostru, să",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": " ținem cont de indicațiile ghidului și ale colegilor. Partea cea mai interesantă este că la sfârșitul fiecărei activități primim puncte în funcție de răspunsuri și performanță, dar și un cuvânt-cheie pe care să-l folosim într-o compunere despre aventurile prin care am trecut. Ultimul joc înainte de masă (Splat!) este cu câte doi reprezentanți din fiecare echipa până participă toți copiii, deci o nouă șansă să se cunoască și să se împrietenească.",
+        "after": " ținem cont de indicațiile ghidului și ale colegilor. Partea cea mai interesantă este că la sfârșitul fiecărei activități primim puncte în funcție de răspunsuri și performanță, dar și un cuvânt-cheie pe care să-l folosim într-o compunere despre aventurile prin care am trecut. Ultimul joc înainte de masă (Splat!) este cu câte doi reprezentanți din fiecare echipă până participă toți copiii, deci o nouă șansă să se cunoască și să se împrietenească.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": " Suntem atât de concentrați să câștigăm puncte și cuvinte magice, să ne cunoaștem între noi, să ne coordonăm în timpii precizați încât nici nu știm când a trecut vremea. Mai responsabili și mai disciplinați, ne încolonăm din nou pentru a merge la masă.",
+        "after": " Suntem atât de concentrați să câștigăm puncte și cuvinte magice, să ne cunoaștem între noi, să ne coordonăm în timpul stabilit, încât nici nu știm când a trecut vremea. Mai responsabili și mai disciplinați, ne încolonăm din nou pentru a merge la masă.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "După prânz (supă-cremă de legume cu crutoane și piure cu șnițel de porc, apoi o delicioasă porție de cheese cake), am început ",
+        "after": "După prânz (supă-cremă de legume cu crutoane și piure cu șnițel de porc, apoi o delicioasă porție de cheesecake), am început ",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": ". Până la ora 15.00 știam deja fiecare în ce grupă este și care este sistemul de rotire al profesorilor în așa fel încât fiecare grupa să lucreze cu toți profesorii de engleză: Blake din Statele Unite, Azka din Indonezia, Ola din Polonia și Dodi din România. La grupele de nivel 1 și 2 ultimul curs a fost cu profesoară de limba engleză din România pentru a ușura pe alocuri comunicarea întrucât este dificil să urmărești 4.5 ore explicații într-o limbă străină când ești la începutul învățării limbii engleze.",
+        "after": ". Până la ora 15.00 fiecare dintre noi își cunoștea deja grupa. Știam și cum se schimbau profesorii, astfel încât fiecare grupă să lucreze cu toți profesorii de engleză: Blake din Statele Unite, Azka din Indonezia, Ola din Polonia și Dodi din România. La grupele de nivel 1 și 2, ultimul curs a fost cu profesoara de limba engleză din România pentru a ușura comunicarea. Este dificil să urmărești timp de 4,5 ore explicații într-o limbă străină când ești la începutul învățării limbii engleze.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "A urmat cina (piept de pui la grătar cu paste cu cașcaval și parmezan și o nectarină) și mult așteptata discotecă.",
+        "after": "A urmat cina (piept de pui la grătar cu paste cu cașcaval și parmezan și o nectarină) și discoteca pe care o așteptam cu nerăbdare.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": " Am dansat, am cântat, am urmărit jocurile de lumini, baloanele de săpun și mașinile de fum. Am făcut trenuleț la “Joanna, give me hope” și “Follow the leader”, am trecut pe sub podul din mâini la “",
+        "after": " Am dansat, am cântat, am urmărit jocurile de lumini, baloanele de săpun și mașinile de fum. Am făcut trenuleț pe „Joanna, give me hope” și „Follow the leader”, am trecut pe sub podul din mâini pe „",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "”, am dansat în cerc, în perechi și individual. Cei mai mici s-au retras la somn puțin mai devreme, dar cei mai mari au rezistat până la sfârșit în ciuda oboselii acumulate peste zi.",
+        "after": "”, am dansat în cerc, în perechi și individual. Cei mai mici s-au retras la somn puțin mai devreme, dar cei mai mari au rezistat până la sfârșit, în ciuda oboselii acumulate peste zi.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "– Galerie foto completă",
+        "after": " – Galerie foto completă",
+        "reason": "Adaugă delimitarea necesară la îmbinarea fragmentelor JSX ale aceluiași titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "Share this...",
+        "after": "Distribuie articolul",
+        "reason": "Uniformizează eticheta de distribuire și grafia numelui platformei.",
+        "match": "literal"
+      },
+      {
+        "before": "Linkedin",
+        "after": "LinkedIn",
+        "reason": "Uniformizează eticheta de distribuire și grafia numelui platformei.",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabara English Adventure Camp 2015 – Ziua 7",
+        "after": "Jurnal de tabără English Adventure Camp 2015 – Ziua 7",
+        "reason": "Corectează diacritica din cuvântul «tabără».",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 7 Duminică, 30 august, Poiana Brașov 2015 – Ziua 7 În dimineață ultimei zile de tabăra copiii",
+        "after": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 7. Duminică, 30 august, Poiana Brașov 2015 – Ziua 7. Ultima dimineață de tabără.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabara English Adventure Camp 2015 – Ziua 6",
+        "after": "Jurnal de tabără English Adventure Camp 2015 – Ziua 6",
+        "reason": "Corectează diacritica din cuvântul «tabără».",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabara English Adventure Camp 2015 – Ziua 5",
+        "after": "Jurnal de tabără English Adventure Camp 2015 – Ziua 5",
+        "reason": "Corectează diacritica din cuvântul «tabără».",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 5 Vineri, 28 august, Poiana Brașov 2015 – Ziua 5 A venit în sfârșit ziua a",
+        "after": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 5. Vineri, 28 august, Poiana Brașov 2015 – Ziua 5. În această zi am plecat în excursie.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabara English Adventure Camp 2015 – Ziua 4",
+        "after": "Jurnal de tabără English Adventure Camp 2015 – Ziua 4",
+        "reason": "Corectează diacritica din cuvântul «tabără».",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 4 Joi, 27 august, Poiana Brașov 2015 – Ziua 4 Ne-am trezit în dimineață zilei",
+        "after": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 4. Joi, 27 august, Poiana Brașov 2015 – Ziua 4. În această dimineață ne aștepta o activitate de tras la țintă.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabara English Adventure Camp 2015 – Ziua 3",
+        "after": "Jurnal de tabără English Adventure Camp 2015 – Ziua 3",
+        "reason": "Corectează diacritica din cuvântul «tabără».",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 3 Miercuri, 26 august, Poiana Brașov 2015 O nouă zi, o nouă aventură. După trezirea",
+        "after": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 3. Miercuri, 26 august, Poiana Brașov 2015. O nouă zi, o nouă aventură.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabara English Adventure Camp 2015 – Ziua 1",
+        "after": "Jurnal de tabără English Adventure Camp 2015 – Ziua 1",
+        "reason": "Corectează diacritica din cuvântul «tabără».",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 1 Luni, 24 august, Poiana Brașov 2015 După o călătorie cu microbuzul de aproape 4",
+        "after": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 1. Luni, 24 august, Poiana Brașov 2015. După aproape 4 ore cu microbuzul, am ajuns la Poiana Brașov.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      }
+    ],
+    "flags": [
+      "Titlul piesei redat «Joanna, give me hope» este transcris în jurnal. Fără verificarea piesei exacte, s-au păstrat cuvintele autorului.",
+      "Textele alternative din atribute conțin nume tehnice de fișiere. Verificați fotografiile și redactați descrieri specifice: tabara_poiana_brasov_atgr_oldline-0124-150x150."
+    ]
+  },
+  {
+    "file": "migration/camp-archive/jurnal-de-tabara-english-adventure-camp-2015-ziua-3/index.tsx",
+    "edits": [
+      {
+        "before": "Jurnal de tabara English Adventure Camp 2015 – Ziua 3",
+        "after": "Jurnal de tabără English Adventure Camp 2015 – Ziua 3",
+        "reason": "Corectează diacritica din cuvântul «tabără».",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabără",
+        "after": "Jurnal de tabără ",
+        "reason": "Adaugă delimitarea necesară la îmbinarea fragmentelor JSX ale aceluiași titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "– Ziua",
+        "after": "– ziua ",
+        "reason": "Adaugă delimitarea necesară la îmbinarea fragmentelor JSX ale aceluiași titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "O nouă zi, o nouă aventură. După trezirea pe ritm de “Eu vara nu dorm” și înviorarea în dans de ‘Choco Choco Latte’, am luat micul dejun și ne-am încolonat pentru plecarea la piscină. Odată ajunși acolo unii dintre noi au realizat că nu au echipament potrivit, așa că am plecat într-o nouă aventură: ‘vânătoarea de slipi’. Ceilalți s-au dezechipat și s-au aruncat în apa cristalină. Colacii de diferite dimensiuni, aripioarele, plăcile de înot și tuburile divers colorate au făcut deliciul ieșirii la piscină. Mai mult, ghizii ne-au aruncat câteva mingi și ne-au provocat la un joc de polo. Pe unii dintre cei mai mici i-au alergat ‘monștrii mâncători de piciorușe și degețele’ în timp ce alții s-au bălăcit în voie în apă puțin adâncă. La ora 12.00 fetele cu părul lung au ieșit primele din apă ca să aibă timp să se usuce, apoi toată lumea rând pe rând. Veseli, dar obosiți după atâta bălăceală am fost cei mai cuminți copii pe drumul înapoi spre hotel.",
+        "after": "O nouă zi, o nouă aventură. După trezirea pe ritmurile piesei „Eu vara nu dorm” și înviorarea pe „Choco Choco Latte”, am luat micul dejun și ne-am încolonat pentru plecarea la piscină. Odată ajunși acolo, unii dintre noi au realizat că nu au echipament potrivit, așa că am plecat într-o nouă aventură: „vânătoarea de slipi”. Ceilalți s-au dezechipat și s-au aruncat în apa cristalină. Colacii de diferite dimensiuni, aripioarele, plăcile de înot și tuburile divers colorate au făcut deliciul ieșirii la piscină. Mai mult, ghizii ne-au aruncat câteva mingi și ne-au provocat la un joc de polo. Pe unii dintre cei mai mici i-au alergat „monștrii mâncători de piciorușe și degețele” în timp ce alții s-au bălăcit în voie în apa puțin adâncă. La ora 12.00 fetele cu părul lung au ieșit primele din apă ca să aibă timp să se usuce, apoi au ieșit și ceilalți, pe rând. Veseli, dar obosiți după atâta bălăceală, am fost cei mai cuminți copii pe drumul de întoarcere spre hotel.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "După prânz (supă de pui cu fidea, pește pane cu cartofi nature și prăjitură cu vanilie) au urmat ",
+        "after": "După prânz (supă de pui cu fidea, pește pane cu cartofi natur și prăjitură cu vanilie) au urmat ",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": " și a scris o pagină, urmând ca în celelalte zile să completeze jurnalul de tabără. Altă a învățat despre corpul omenesc și au avut o activitate de proiect pe grupe în care trebuia să deseneze un personaj. Alții au jucat “The Bomb” în care treceau bomba de la unul la celălalt, iar copilul la care exploda bomba trebuia să răspundă la o întrebare de pe un cartonaș. Distracția a fost maximă.",
+        "after": " și a scris o pagină, urmând ca în celelalte zile să completeze jurnalul de tabără. Altă grupă a învățat despre corpul omenesc. Copiii au lucrat în echipe și au desenat un personaj. Alții au jucat „The Bomb”, un joc în care treceau bomba de la unul la celălalt, iar copilul la care exploda bomba trebuia să răspundă la o întrebare de pe un cartonaș. Distracția a fost maximă.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": " Partea interesantă este că sistemul de recompense și pedepse se păstrează și în cadrul cursurilor, iar genuflexiunile se împart și se primesc fără proteste. Altă grupă a discutat despre alfabet și au făcut un concurs în care trebuia să găsească cât mai multe cuvinte, desigur în ",
+        "after": " Partea interesantă este că sistemul de recompense și pedepse se păstrează și în cadrul cursurilor, iar genuflexiunile se împart și se primesc fără proteste. Altă grupă a discutat despre alfabet și a făcut un concurs în care trebuia să găsească cât mai multe cuvinte, desigur, în ",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": ", care să înceapă cu litera respectivă. În altă grupa s-a discutat despre texturile din natură și au exersat o mulțime de adjective să le descrie, apoi au făcut un colaj cu elemente din natură găsite în jurul hotelului și le-au notat denumirea în limba engleză. În alt curs au identificat după imagini sentimente și le-au denumit în limba engleză, apoi au declarat cum se simt, au ales mărgeluțe de culori potrivite stării lor de spirit și au confecționat brățări.",
+        "after": ", care să înceapă cu litera respectivă. În altă grupă, copiii au discutat despre texturile din natură și au exersat o mulțime de adjective pentru a le descrie. Apoi au făcut un colaj cu elemente din natură găsite în jurul hotelului și le-au notat denumirea în limba engleză. În alt curs au identificat după imagini sentimente și le-au denumit în limba engleză, apoi au declarat cum se simt, au ales mărgeluțe de culori potrivite stării lor de spirit și au confecționat brățări.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "La cină am mâncat cașcaval pane, cartofi prăjiți, salată de varză și o banană la desert. Pentru activitatea de seară am încins o sesiune de karaoke. Am cântat pe echipe și am primit puncte pentru performanță, au urmat doar fetele cu o piesă dedicată băieților, apoi doar băieții o piesă dedicată fetelor. Am cântat în grupuri mai mici, dar și individual, iar ghizii ne-au susținut de fiecare dată când am avut nevoie. Câțiva dintre cei mici, nepasionați de ",
+        "after": "La cină am mâncat cașcaval pane, cartofi prăjiți, salată de varză și o banană la desert. Pentru activitatea de seară am încins o sesiune de karaoke. Am cântat pe echipe și am primit puncte pentru performanță. Au urmat doar fetele cu o piesă dedicată băieților, apoi doar băieții, cu o piesă dedicată fetelor. Am cântat în grupuri mai mici, dar și individual, iar ghizii ne-au susținut de fiecare dată când am avut nevoie. Câțiva dintre cei mici, nepasionați de ",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": ", s-au jucat jocuri în limba engleză cu Aura în recepție.",
+        "after": ", au jucat cu Aura jocuri în limba engleză, la recepție.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "– Galerie foto completă",
+        "after": " – Galerie foto completă",
+        "reason": "Adaugă delimitarea necesară la îmbinarea fragmentelor JSX ale aceluiași titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "Share this...",
+        "after": "Distribuie articolul",
+        "reason": "Uniformizează eticheta de distribuire și grafia numelui platformei.",
+        "match": "literal"
+      },
+      {
+        "before": "Linkedin",
+        "after": "LinkedIn",
+        "reason": "Uniformizează eticheta de distribuire și grafia numelui platformei.",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabara English Adventure Camp 2015 – Ziua 7",
+        "after": "Jurnal de tabără English Adventure Camp 2015 – Ziua 7",
+        "reason": "Corectează diacritica din cuvântul «tabără».",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 7 Duminică, 30 august, Poiana Brașov 2015 – Ziua 7 În dimineață ultimei zile de tabăra copiii",
+        "after": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 7. Duminică, 30 august, Poiana Brașov 2015 – Ziua 7. Ultima dimineață de tabără.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabara English Adventure Camp 2015 – Ziua 6",
+        "after": "Jurnal de tabără English Adventure Camp 2015 – Ziua 6",
+        "reason": "Corectează diacritica din cuvântul «tabără».",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabara English Adventure Camp 2015 – Ziua 5",
+        "after": "Jurnal de tabără English Adventure Camp 2015 – Ziua 5",
+        "reason": "Corectează diacritica din cuvântul «tabără».",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 5 Vineri, 28 august, Poiana Brașov 2015 – Ziua 5 A venit în sfârșit ziua a",
+        "after": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 5. Vineri, 28 august, Poiana Brașov 2015 – Ziua 5. În această zi am plecat în excursie.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabara English Adventure Camp 2015 – Ziua 4",
+        "after": "Jurnal de tabără English Adventure Camp 2015 – Ziua 4",
+        "reason": "Corectează diacritica din cuvântul «tabără».",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 4 Joi, 27 august, Poiana Brașov 2015 – Ziua 4 Ne-am trezit în dimineață zilei",
+        "after": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 4. Joi, 27 august, Poiana Brașov 2015 – Ziua 4. În această dimineață ne aștepta o activitate de tras la țintă.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabara English Adventure Camp 2015 – Ziua 2",
+        "after": "Jurnal de tabără English Adventure Camp 2015 – Ziua 2",
+        "reason": "Corectează diacritica din cuvântul «tabără».",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 2 Marți, 25 August, Poiana Brașov 2015 Bună dimineața! Suntem în a două zi de",
+        "after": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 2. Marți, 25 august, Poiana Brașov 2015. Bună dimineața! Suntem în a doua zi de tabără.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabara English Adventure Camp 2015 – Ziua 1",
+        "after": "Jurnal de tabără English Adventure Camp 2015 – Ziua 1",
+        "reason": "Corectează diacritica din cuvântul «tabără».",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 1 Luni, 24 august, Poiana Brașov 2015 După o călătorie cu microbuzul de aproape 4",
+        "after": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 1. Luni, 24 august, Poiana Brașov 2015. După aproape 4 ore cu microbuzul, am ajuns la Poiana Brașov.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      }
+    ],
+    "flags": [
+      "Textele alternative din atribute conțin nume tehnice de fișiere. Verificați fotografiile și redactați descrieri specifice: tabara_poiana_brasov_atgr_oldline-0027-150x150."
+    ]
+  },
+  {
+    "file": "migration/camp-archive/jurnal-de-tabara-english-adventure-camp-2015-ziua-4/index.tsx",
+    "edits": [
+      {
+        "before": "Jurnal de tabara English Adventure Camp 2015 – Ziua 4",
+        "after": "Jurnal de tabără English Adventure Camp 2015 – Ziua 4",
+        "reason": "Corectează diacritica din cuvântul «tabără».",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabără",
+        "after": "Jurnal de tabără ",
+        "reason": "Adaugă delimitarea necesară la îmbinarea fragmentelor JSX ale aceluiași titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "– Ziua",
+        "after": "– ziua ",
+        "reason": "Adaugă delimitarea necesară la îmbinarea fragmentelor JSX ale aceluiași titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "Ne-am trezit în dimineața zilei a patra de tabără pe fundalul melodiei ‘Bună dimineața’, plini de entuziasm deoarece am fost anunțați cu o seară înainte la ce să ne așteptăm pentru activitățile de dimineață: trasul la țintă!",
+        "after": "Ne-am trezit în dimineața zilei a patra de tabără pe fundalul melodiei „Bună dimineața”, plini de entuziasm deoarece am fost anunțați cu o seară înainte la ce să ne așteptăm la activitățile de dimineață: trasul la țintă!",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "Coordonarea și acuratețea, puterea de concentrare și lucrul în echipă, toate acestea ne vor fi puse la încercare. Ne-am aliniat, ca de obicei, pe echipe și am fost repartizați pe diferite stații. Au fost două stații pentru tirul cu arcul, unde am fost instruiți de un ghid în privința tehnicii de tragere, dar mai ales referitor la regulile de siguranță. Pe rând, am venit în fața țintei și am avut ocazia să exersăm, apoi să tragem trei săgeți pentru a strânge puncte. Restul echipei a așteptat cuminte în spatele zonei de ‘foc’.",
+        "after": "Coordonarea și acuratețea, puterea de concentrare și lucrul în echipă, toate acestea ne vor fi puse la încercare. Ne-am aliniat, ca de obicei, pe echipe și am fost repartizați la diferite stații. Au fost două stații pentru tirul cu arcul, unde am fost instruiți de un ghid în privința tehnicii de tragere, și mai ales în privința regulilor de siguranță. Pe rând, am venit în fața țintei și am avut ocazia să exersăm, apoi să tragem trei săgeți pentru a strânge puncte. Restul echipei a așteptat cuminte în spatele zonei de „foc”.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "-ul (una dintre cele mai vechi și mai primitive arme consistând dintr-un tub subțire din care se proiectează prin suflare o săgeata mică) am așteptat în formație să ne vină rândul. În față am fost instruiți cu privire la țintire și la tehnică de suflare, apoi am avut tot trei șanse să câștigăm puncte pentru echipa noastră.",
+        "after": "-ul (una dintre cele mai vechi și mai primitive arme constând dintr-un tub subțire din care se proiectează prin suflare o săgeată mică) am așteptat în formație să ne vină rândul. În față am fost instruiți cu privire la țintire și la tehnica de suflare, apoi am avut tot trei șanse să câștigăm puncte pentru echipa noastră.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "La stațiile de tir cu pușca Airsoft ne-am simțit că într-un film cu spioni, fiind întinși pe burtă pentru a trage la țintă că niște lunetiști. Desigur, inamicii noștri erau cutii goale de suc așezate în șir, dar satisfacția de a le doborî a fost nemărginită. Echipa a așteptat la o distanță sigură până când fiecare a avut ocazia să tragă. Trei ‘gloanțe’, trei șanse de câștig.",
+        "after": "La stațiile de tir cu pușca de airsoft ne-am simțit ca într-un film cu spioni, fiind întinși pe burtă pentru a trage la țintă ca niște lunetiști. Desigur, inamicii noștri erau cutii goale de suc așezate în șir, dar satisfacția de a le doborî a fost nemărginită. Echipa a așteptat la o distanță sigură până când fiecare a avut ocazia să tragă. Trei „gloanțe”, trei șanse de câștig.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": " printr-un joc: Castelul. O echipă apăra castelul (un turnuleț format din 7 pietre suprapuse), iar o echipă încerca să-l distrugă. Armă disponibilă: o minge. După prima lovitură trimisă de atacatori, echipa apărătorilor trebuie să scoată adversarii din joc prin a-i atinge cu mingea. Coordonarea este cuvânt de ordine, iar noi ne-am străduit să profităm de încă o șansă pentru a câștiga puncte.",
+        "after": " printr-un joc: Castelul. O echipă apăra castelul (un turnuleț format din 7 pietre suprapuse), iar o echipă încerca să-l distrugă. Arma disponibilă: o minge. După prima lovitură trimisă de atacatori, echipa apărătorilor trebuie să scoată adversarii din joc prin a-i atinge cu mingea. Coordonarea este cuvântul de ordine, iar noi ne-am străduit să profităm de încă o șansă pentru a câștiga puncte.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": " de după masă am continuat să scriem în jurnale, am discutat despre muzică, dar am făcut și măști pentru activitatea de seară: carnavalul.",
+        "after": " de după-amiază am continuat să scriem în jurnale, am discutat despre muzică, dar am făcut și măști pentru activitatea de seară: carnavalul.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "La ora 9.00 toate creaturile pământului s-au prezentat la carnaval: iepuri, vulpi, lupi și urși, tigri, bufnițe și broscuțe, minioni și supereroi. Fiecare mască a venit în față să se prezinte și să prezinte o « super mișcare » sau un « super dans », iar ghizii noștri au făcut tot posibilul să îi imite îndeaproape în hohotele de râs ale publicului. Iată că a mai trecut o « superzi » în « supertabăra «",
+        "after": "La ora 9.00 toate creaturile pământului s-au prezentat la carnaval: iepuri, vulpi, lupi și urși, tigri, bufnițe și broscuțe, minioni și supereroi. Fiecare mască a venit în față să se prezinte și să prezinte o „supermișcare” sau un „superdans”, iar ghizii noștri au făcut tot posibilul să îi imite îndeaproape în hohotele de râs ale publicului. Iată că a mai trecut o „superzi” în „supertabăra”",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "– Galerie foto completă",
+        "after": " – Galerie foto completă",
+        "reason": "Adaugă delimitarea necesară la îmbinarea fragmentelor JSX ale aceluiași titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "Share this...",
+        "after": "Distribuie articolul",
+        "reason": "Uniformizează eticheta de distribuire și grafia numelui platformei.",
+        "match": "literal"
+      },
+      {
+        "before": "Linkedin",
+        "after": "LinkedIn",
+        "reason": "Uniformizează eticheta de distribuire și grafia numelui platformei.",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabara English Adventure Camp 2015 – Ziua 7",
+        "after": "Jurnal de tabără English Adventure Camp 2015 – Ziua 7",
+        "reason": "Corectează diacritica din cuvântul «tabără».",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 7 Duminică, 30 august, Poiana Brașov 2015 – Ziua 7 În dimineață ultimei zile de tabăra copiii",
+        "after": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 7. Duminică, 30 august, Poiana Brașov 2015 – Ziua 7. Ultima dimineață de tabără.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabara English Adventure Camp 2015 – Ziua 6",
+        "after": "Jurnal de tabără English Adventure Camp 2015 – Ziua 6",
+        "reason": "Corectează diacritica din cuvântul «tabără».",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabara English Adventure Camp 2015 – Ziua 5",
+        "after": "Jurnal de tabără English Adventure Camp 2015 – Ziua 5",
+        "reason": "Corectează diacritica din cuvântul «tabără».",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 5 Vineri, 28 august, Poiana Brașov 2015 – Ziua 5 A venit în sfârșit ziua a",
+        "after": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 5. Vineri, 28 august, Poiana Brașov 2015 – Ziua 5. În această zi am plecat în excursie.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabara English Adventure Camp 2015 – Ziua 3",
+        "after": "Jurnal de tabără English Adventure Camp 2015 – Ziua 3",
+        "reason": "Corectează diacritica din cuvântul «tabără».",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 3 Miercuri, 26 august, Poiana Brașov 2015 O nouă zi, o nouă aventură. După trezirea",
+        "after": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 3. Miercuri, 26 august, Poiana Brașov 2015. O nouă zi, o nouă aventură.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabara English Adventure Camp 2015 – Ziua 2",
+        "after": "Jurnal de tabără English Adventure Camp 2015 – Ziua 2",
+        "reason": "Corectează diacritica din cuvântul «tabără».",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 2 Marți, 25 August, Poiana Brașov 2015 Bună dimineața! Suntem în a două zi de",
+        "after": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 2. Marți, 25 august, Poiana Brașov 2015. Bună dimineața! Suntem în a doua zi de tabără.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabara English Adventure Camp 2015 – Ziua 1",
+        "after": "Jurnal de tabără English Adventure Camp 2015 – Ziua 1",
+        "reason": "Corectează diacritica din cuvântul «tabără».",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 1 Luni, 24 august, Poiana Brașov 2015 După o călătorie cu microbuzul de aproape 4",
+        "after": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 1. Luni, 24 august, Poiana Brașov 2015. După aproape 4 ore cu microbuzul, am ajuns la Poiana Brașov.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      }
+    ],
+    "flags": [
+      "«La ora 9.00» apare la carnavalul de seară. Ora a rămas exact ca în jurnal.",
+      "Textele alternative din atribute conțin nume tehnice de fișiere. Verificați fotografiile și redactați descrieri specifice: English-Adventure-Camp-2015-Ziua-4_043-150x150, English-Adventure-Camp-2015-Ziua-4_072-150x150."
+    ]
+  },
+  {
+    "file": "migration/camp-archive/jurnal-de-tabara-english-adventure-camp-2015-ziua-5/index.tsx",
+    "edits": [
+      {
+        "before": "Jurnal de tabara English Adventure Camp 2015 – Ziua 5",
+        "after": "Jurnal de tabără English Adventure Camp 2015 – Ziua 5",
+        "reason": "Corectează diacritica din cuvântul «tabără».",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabără",
+        "after": "Jurnal de tabără ",
+        "reason": "Adaugă delimitarea necesară la îmbinarea fragmentelor JSX ale aceluiași titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "– Ziua",
+        "after": "– ziua ",
+        "reason": "Adaugă delimitarea necesară la îmbinarea fragmentelor JSX ale aceluiași titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "Ziua",
+        "after": "Ziua ",
+        "reason": "Adaugă delimitarea necesară la îmbinarea fragmentelor JSX ale aceluiași titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "și mult așteptata excursie! După micul dejun, ne-am pregătit rucsacurile pentru plecare: pelerine de ploaie, o haină mai groasă, apă și eventual o șapcă și Jerry, unul dintre ghizi, ne-a făcut o prezentare scurtă a obiectivelor pe care le vom vizita și a regulilor de comportament pe durata excursiei. Ne-am pus toți bandanele colorate pe cap pentru a ne feri de soare și a fi ușor de recunoscut și numărat. Siguranța este desigur prioritară.",
+        "after": "și excursia pe care o așteptam cu nerăbdare! După micul dejun, ne-am pregătit rucsacurile pentru plecare: pelerine de ploaie, o haină mai groasă, apă și eventual o șapcă. Jerry, unul dintre ghizi, ne-a făcut o prezentare scurtă a obiectivelor pe care le vom vizita și a regulilor de comportament pe durata excursiei. Ne-am pus toți bandanele colorate pe cap pentru a ne feri de soare și pentru a fi ușor de recunoscut și numărat. Siguranța este, desigur, prioritară.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "Ne-am îmbarcat în autocar alături de patru ghizi și, evident, doamnele profesoare însoțitoare, apoi am pornit la drum spre prima destinație: ",
+        "after": "Ne-am îmbarcat în autocar alături de patru ghizi și, evident, de doamnele profesoare însoțitoare, apoi am pornit la drum spre prima destinație: ",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": ". În autocar ghizii ne-au provocat să împărtășim informații despre zona în care ne aflăm cu colegii noștri în schimbul unor puncte pentru echipa. Ne-au pus și întrebări acolo unde informațiile erau incomplete și am fost recompensați pe măsura răspunsurilor. Autocarul ne-a lăsat la vreo 20 de minute de mers pe jos de cetate, apoi am înfruntat urcușul pe picioarele noastre. La intrarea în cetate ne-am oprit pentru ca unul dintre ghizi să ne povestească despre istoria cetății și să ne pună câteva întrebări despre motivele pentru care cetatea a fost construită atât de sus, avantajele și dezavantajele acestei amplasări, precum și importanța ei. În ‘camera slăninii’ ne-a întâmpinat un domn în vârstă costumat și înarmat că în secolul XV, pesemne gardianul cetății. Ne-a povestit despre acea încăpere cu dublu rol : în vreme de pace cămară pentru provizii și în vreme de război punct strategic de supraveghere a cetății și împrejurimilor. Am urcat și în cel mai înalt punct al Cetății Râșnov de unde se pot vedea masivii ce o înconjoară: Munții Piatră Craiului, Munții Bucegi, Masivul Postăvarul și Măgura Codlei.",
+        "after": ". În autocar ghizii ne-au provocat să împărtășim informații despre zona în care ne aflăm cu colegii noștri în schimbul unor puncte pentru echipă. Ne-au pus și întrebări acolo unde informațiile erau incomplete și am fost recompensați pe măsura răspunsurilor. Autocarul ne-a lăsat la vreo 20 de minute de mers pe jos de cetate, apoi am înfruntat urcușul pe picioarele noastre. La intrarea în cetate ne-am oprit pentru ca unul dintre ghizi să ne povestească despre istoria cetății și să ne pună câteva întrebări despre motivele pentru care cetatea a fost construită atât de sus, avantajele și dezavantajele acestei amplasări, precum și importanța ei. În „camera slăninii” ne-a întâmpinat un domn în vârstă costumat și înarmat ca în secolul al XV-lea, pesemne gardianul cetății. Ne-a povestit despre acea încăpere cu dublu rol: cămară pentru provizii în vreme de pace și punct strategic de supraveghere a cetății și a împrejurimilor în vreme de război. Am urcat și în cel mai înalt punct al Cetății Râșnov, de unde se pot vedea masivele ce o înconjoară: Munții Piatra Craiului, Munții Bucegi, Masivul Postăvarul și Măgura Codlei.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "A urmat în itinerarul nostru o incursiune în lumea de mult apusă a Jurasicului: Dino Park. Un ghid ne-a condus pe traseul amenajat și ne-a povestit câte ceva despre fiecare dinozaur. Am văzut un vulcan pregătit să erupă, am învățat despre dinozauri ierbivori și carnivori, despre caracteristicile lor și modul de viață, am văzut strămoșul broaștei țestoase și pe cel al crocodilului, am văzut o sumedenie de dinozauri mai puțin cunoscuți, dar și câțiva pe care i-am putut numi chiar noi: Diplodocus, Triceratops și Tiranozaur.",
+        "after": "A urmat în itinerarul nostru o incursiune în lumea de mult apusă a Jurasicului: Dino Park. Un ghid ne-a condus pe traseul amenajat și ne-a povestit câte ceva despre fiecare dinozaur. Am văzut un vulcan pregătit să erupă, am învățat despre dinozauri ierbivori și carnivori, despre caracteristicile și modul lor de viață. Am văzut strămoșul broaștei țestoase și pe cel al crocodilului, am văzut o sumedenie de dinozauri mai puțin cunoscuți, dar și câțiva pe care i-am putut numi chiar noi: Diplodocus, Triceratops și Tiranozaur.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": " Am făcut poze cu unii dintre ei, iar pe unii i-am admirat de la distanță. Până la sfârșitul turului cei mai mulți dintre noi eram deja flămânzi, așa că următoarea oprire a fost într-o poieniță pentru masă de prânz.",
+        "after": " Am făcut poze cu unii dintre ei, iar pe unii i-am admirat de la distanță. Până la sfârșitul turului cei mai mulți dintre noi eram deja flămânzi, așa că următoarea oprire a fost într-o poieniță pentru masa de prânz.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "După ce ne-am potolit foamea, a venit momentul îmbarcării pentru a porni spre Brașov. Ghizii ne-au întreținut tot drumul verificând dacă am fost atenți la ce ni s-a povestit despre locațiile vizitate și nici nu ne-am dat seama când am ajuns la destinație. Am avut ceva de mers pe jos până la prima oprire din Brașov, însă a meritat tot efortul. La Muzeul ‘Prima Școală Românească’ am fost întâmpinați de dl. Profesor Teolog Vasile Oltean, director al muzeului. Ne-a așezat în băncile din sala ‘Anton Pann’, bănci în care a stat chiar marele scriitor, și ne-a povestit despre școală ‘de atunci’, despre elevi și învățătură care se oferea în școli, despre modalitatea de disciplinare – binecunoscutul « Sfântul Nicolae » din poveștile lui Ion Creangă, despre manuale și tot felul de documente unice și extrem de valoroase pentru istoria noastră, cum ar fi o hartă a Daciei, o serie de manuscrise, pergamente din piele de ied nenăscut și ediții princeps ale unor cărți de mare importanță istorică, prima Biblie tipărită în România, steagul de la încoronarea Regelui Ferdinand al ÎI-lea și multe altele. Ne-a arătat cum funcționează tiparnița folosită de Diaconul Coresi, precum și o parte din cărțile tipărite chiar de el în secolul al XVI-lea.",
+        "after": "După ce ne-am potolit foamea, a venit momentul îmbarcării pentru a porni spre Brașov. Ghizii ne-au întreținut tot drumul verificând dacă am fost atenți la ce ni s-a povestit despre locațiile vizitate și nici nu ne-am dat seama când am ajuns la destinație. Am avut ceva de mers pe jos până la prima oprire din Brașov, însă a meritat tot efortul. La Muzeul „Prima Școală Românească” am fost întâmpinați de profesorul teolog Vasile Oltean, director al muzeului. Ne-a așezat în băncile din sala „Anton Pann”, bănci în care a stat chiar marele scriitor, și ne-a povestit despre școala de atunci, despre elevi și învățătura care se oferea în școli, despre modalitatea de disciplinare – binecunoscutul „Sfântul Nicolae” din poveștile lui Ion Creangă, despre manuale și tot felul de documente unice și extrem de valoroase pentru istoria noastră, cum ar fi o hartă a Daciei, o serie de manuscrise, pergamente din piele de ied nenăscut și ediții princeps ale unor cărți de mare importanță istorică, prima Biblie tipărită în România, steagul de la încoronarea Regelui Ferdinand al ÎI-lea și multe altele. Ne-a arătat cum funcționează tiparnița folosită de diaconul Coresi, precum și o parte din cărțile tipărite chiar de el în secolul al XVI-lea.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "Următoarea destinație: Strada Sforii. Am aflat că a fost construită pentru a ușura accesul pompierilor în centrul Brașovului și am făcut câteva poze, apoi ne-am îndreptat către Biserica Neagră și Piața Sfatului unde am avut 20 de minute pentru a cumpără suveniruri. După expirarea timpului stabilit ne-am întors cu toții la locul de întâlnire, ne-am încolonat, ne-am numărat și am pornit din nou spre autocar.",
+        "after": "Următoarea destinație: Strada Sforii. Am aflat că a fost construită pentru a ușura accesul pompierilor în centrul Brașovului și am făcut câteva poze, apoi ne-am îndreptat către Biserica Neagră și Piața Sfatului, unde am avut 20 de minute pentru a cumpăra suveniruri. După expirarea timpului stabilit ne-am întors cu toții la locul de întâlnire, ne-am încolonat, ne-am numărat și am pornit din nou spre autocar.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "Ultima destinație a fost Grădina Zoologică din Brașov care a fost, spre norocul nostru, destul de liberă și am putut privi toate animalele fără a ne înghesui sau a sta la coadă. Primele animale cu care am dat ochii au fost leii și tigrii, apoi am văzut un jaguar, babuini, cerbi, o vulpe, porci mistreți, castori, urși, lame, cai sălbatici, lebede, rațe și gâște sălbatice, păuni, broaște țestoase și o sumedenie de reptile exotice.",
+        "after": "Ultima destinație a fost Grădina Zoologică din Brașov, care a fost, spre norocul nostru, destul de liberă și am putut privi toate animalele fără a ne înghesui sau a sta la coadă. Primele animale cu care am dat ochii au fost leii și tigrii, apoi am văzut un jaguar, babuini, cerbi, o vulpe, porci mistreți, castori, urși, lame, cai sălbatici, lebede, rațe și gâște sălbatice, păuni, broaște țestoase și o sumedenie de reptile exotice.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "Obosiți, dar veseli, am plecat spre hotel dansând și ovaționând culorile echipelor noastre. Și această zi a fost presărată cu momente în care puteam câștiga puncte, iar ‘cât de tare ne distrăm’ pe drum înapoi a fost unul din ele. Când am ajuns, ne aștepta cină : supă crema de ciuperci cu crutoane, o porție zdravănă de cartofi prăjiți cu un mușchiuleț umplut și salată de varză, iar la desert o prăjitură. Ca activitate de seară am avut programată seara filmului și ne-am uitat la ’The Croods’, apoi ne-am retras în camere și am dormit mai adânc că niciodată.",
+        "after": "Obosiți, dar veseli, am plecat spre hotel dansând și ovaționând culorile echipelor noastre. Și această zi a fost presărată cu momente în care puteam câștiga puncte, iar „cât de tare ne distrăm” pe drumul de întoarcere a fost unul dintre ele. Când am ajuns, ne aștepta cina: supă-cremă de ciuperci cu crutoane, o porție zdravănă de cartofi prăjiți cu un mușchiuleț umplut și salată de varză, iar la desert o prăjitură. Ca activitate de seară am avut programată seara filmului și ne-am uitat la „The Croods”, apoi ne-am retras în camere și am dormit mai adânc ca niciodată.",
+        "reason": "Corectează în context flexiunea, acordul, delimitarea frazei sau grafia, păstrând relatarea și detaliile ediției istorice.",
+        "match": "literal"
+      },
+      {
+        "before": "– Galerie foto completă",
+        "after": " – Galerie foto completă",
+        "reason": "Adaugă delimitarea necesară la îmbinarea fragmentelor JSX ale aceluiași titlu.",
+        "match": "literal"
+      },
+      {
+        "before": "Share this...",
+        "after": "Distribuie articolul",
+        "reason": "Uniformizează eticheta de distribuire și grafia numelui platformei.",
+        "match": "literal"
+      },
+      {
+        "before": "Linkedin",
+        "after": "LinkedIn",
+        "reason": "Uniformizează eticheta de distribuire și grafia numelui platformei.",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabara English Adventure Camp 2015 – Ziua 7",
+        "after": "Jurnal de tabără English Adventure Camp 2015 – Ziua 7",
+        "reason": "Corectează diacritica din cuvântul «tabără».",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 7 Duminică, 30 august, Poiana Brașov 2015 – Ziua 7 În dimineață ultimei zile de tabăra copiii",
+        "after": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 7. Duminică, 30 august, Poiana Brașov 2015 – Ziua 7. Ultima dimineață de tabără.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabara English Adventure Camp 2015 – Ziua 6",
+        "after": "Jurnal de tabără English Adventure Camp 2015 – Ziua 6",
+        "reason": "Corectează diacritica din cuvântul «tabără».",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabara English Adventure Camp 2015 – Ziua 4",
+        "after": "Jurnal de tabără English Adventure Camp 2015 – Ziua 4",
+        "reason": "Corectează diacritica din cuvântul «tabără».",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 4 Joi, 27 august, Poiana Brașov 2015 – Ziua 4 Ne-am trezit în dimineață zilei",
+        "after": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 4. Joi, 27 august, Poiana Brașov 2015 – Ziua 4. În această dimineață ne aștepta o activitate de tras la țintă.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabara English Adventure Camp 2015 – Ziua 3",
+        "after": "Jurnal de tabără English Adventure Camp 2015 – Ziua 3",
+        "reason": "Corectează diacritica din cuvântul «tabără».",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 3 Miercuri, 26 august, Poiana Brașov 2015 O nouă zi, o nouă aventură. După trezirea",
+        "after": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 3. Miercuri, 26 august, Poiana Brașov 2015. O nouă zi, o nouă aventură.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabara English Adventure Camp 2015 – Ziua 2",
+        "after": "Jurnal de tabără English Adventure Camp 2015 – Ziua 2",
+        "reason": "Corectează diacritica din cuvântul «tabără».",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 2 Marți, 25 August, Poiana Brașov 2015 Bună dimineața! Suntem în a două zi de",
+        "after": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 2. Marți, 25 august, Poiana Brașov 2015. Bună dimineața! Suntem în a doua zi de tabără.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabara English Adventure Camp 2015 – Ziua 1",
+        "after": "Jurnal de tabără English Adventure Camp 2015 – Ziua 1",
+        "reason": "Corectează diacritica din cuvântul «tabără».",
+        "match": "literal"
+      },
+      {
+        "before": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 1 Luni, 24 august, Poiana Brașov 2015 După o călătorie cu microbuzul de aproape 4",
+        "after": "Jurnal de tabără ENGLISH ADVENTURE CAMP – Ziua 1. Luni, 24 august, Poiana Brașov 2015. După aproape 4 ore cu microbuzul, am ajuns la Poiana Brașov.",
+        "reason": "Înlocuiește rezumatul importat, repetitiv sau tăiat la mijloc, cu o propoziție completă bazată pe jurnal.",
+        "match": "literal"
+      }
+    ],
+    "flags": [
+      "«steagul de la încoronarea Regelui Ferdinand al ÎI-lea» este o atribuire istorică alterată. Numărul nu trebuie normalizat mecanic la «al II-lea». Verificați obiectul și evenimentul în sursa muzeului.",
+      "«prima Biblie tipărită în România» și afirmația despre băncile ocupate de Anton Pann sunt afirmații istorice ale jurnalului. Verificarea lor documentară rămâne separată de corectura lingvistică.",
+      "Textele alternative din atribute conțin nume tehnice de fișiere. Verificați fotografiile și redactați descrieri specifice: tabara_poiana_brasov_atgr_oldline-7791-150x150, tabara_poiana_brasov_atgr_oldline-7845-150x150, tabara_poiana_brasov_atgr_oldline-7899-150x150, tabara_poiana_brasov_atgr_oldline-7947-150x150."
+    ]
+  }
+]

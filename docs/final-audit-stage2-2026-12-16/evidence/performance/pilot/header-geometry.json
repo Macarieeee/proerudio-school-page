@@ -1,0 +1,199 @@
+{
+  "url": "http://127.0.0.1:4173/file-de-poveste/",
+  "version": "159.0.4402.55",
+  "javaScript": false,
+  "copy": "Program cursuri: luni–vineri, 08:00–20:00",
+  "rows": [
+    {
+      "width": 320,
+      "height": 153,
+      "strip": 88,
+      "row": 64,
+      "mainTopPadding": "88px",
+      "heroY": 88
+    },
+    {
+      "width": 360,
+      "height": 153,
+      "strip": 88,
+      "row": 64,
+      "mainTopPadding": "88px",
+      "heroY": 88
+    },
+    {
+      "width": 375,
+      "height": 129,
+      "strip": 64,
+      "row": 64,
+      "mainTopPadding": "88px",
+      "heroY": 88
+    },
+    {
+      "width": 390,
+      "height": 129,
+      "strip": 64,
+      "row": 64,
+      "mainTopPadding": "88px",
+      "heroY": 88
+    },
+    {
+      "width": 412,
+      "height": 129,
+      "strip": 64,
+      "row": 64,
+      "mainTopPadding": "88px",
+      "heroY": 88
+    },
+    {
+      "width": 430,
+      "height": 129,
+      "strip": 64,
+      "row": 64,
+      "mainTopPadding": "88px",
+      "heroY": 88
+    },
+    {
+      "width": 480,
+      "height": 129,
+      "strip": 64,
+      "row": 64,
+      "mainTopPadding": "88px",
+      "heroY": 88
+    },
+    {
+      "width": 600,
+      "height": 129,
+      "strip": 64,
+      "row": 64,
+      "mainTopPadding": "88px",
+      "heroY": 88
+    },
+    {
+      "width": 639,
+      "height": 129,
+      "strip": 64,
+      "row": 64,
+      "mainTopPadding": "88px",
+      "heroY": 88
+    },
+    {
+      "width": 640,
+      "height": 137,
+      "strip": 64,
+      "row": 72,
+      "mainTopPadding": "88px",
+      "heroY": 88
+    },
+    {
+      "width": 767,
+      "height": 109,
+      "strip": 36,
+      "row": 72,
+      "mainTopPadding": "88px",
+      "heroY": 88
+    },
+    {
+      "width": 768,
+      "height": 109,
+      "strip": 36,
+      "row": 72,
+      "mainTopPadding": "88px",
+      "heroY": 88
+    },
+    {
+      "width": 900,
+      "height": 109,
+      "strip": 36,
+      "row": 72,
+      "mainTopPadding": "88px",
+      "heroY": 88
+    },
+    {
+      "width": 1024,
+      "height": 109,
+      "strip": 36,
+      "row": 72,
+      "mainTopPadding": "88px",
+      "heroY": 88
+    },
+    {
+      "width": 1279,
+      "height": 109,
+      "strip": 36,
+      "row": 72,
+      "mainTopPadding": "88px",
+      "heroY": 88
+    },
+    {
+      "width": 1280,
+      "height": 109,
+      "strip": 36,
+      "row": 72,
+      "mainTopPadding": "88px",
+      "heroY": 88
+    },
+    {
+      "width": 1350,
+      "height": 109,
+      "strip": 36,
+      "row": 72,
+      "mainTopPadding": "88px",
+      "heroY": 88
+    },
+    {
+      "width": 1440,
+      "height": 109,
+      "strip": 36,
+      "row": 72,
+      "mainTopPadding": "88px",
+      "heroY": 88
+    },
+    {
+      "width": 1920,
+      "height": 109,
+      "strip": 36,
+      "row": 72,
+      "mainTopPadding": "88px",
+      "heroY": 88
+    },
+    {
+      "width": 2560,
+      "height": 109,
+      "strip": 36,
+      "row": 72,
+      "mainTopPadding": "88px",
+      "heroY": 88
+    }
+  ],
+  "breakpoints": [
+    {
+      "from": 375,
+      "height": 129
+    },
+    {
+      "from": 640,
+      "height": 137
+    },
+    {
+      "from": 644,
+      "height": 109
+    }
+  ],
+  "enlarged": [
+    {
+      "width": 320,
+      "height": 481,
+      "topPadding": "88px"
+    },
+    {
+      "width": 412,
+      "height": 401,
+      "topPadding": "88px"
+    },
+    {
+      "width": 1350,
+      "height": 273,
+      "topPadding": "88px"
+    }
+  ]
+}

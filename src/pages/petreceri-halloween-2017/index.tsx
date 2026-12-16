@@ -1,3 +1,7 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import ConsentEmbed from '@/components/ConsentEmbed';
+import { ArticleIntroduction, ContentHeading } from '@/components/ContentPresentation';
+import { BookOpen as ContentBookOpenIcon, UsersRound as ContentUsersRoundIcon } from 'lucide-react';
 import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 
@@ -5,7 +9,7 @@ import ContentPageLayout from '@/components/ContentPageLayout';
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={"https://www.proerudio.ro/wp-content/uploads/2017/11/Petreceri-Halloween-2017.jpg"} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={"/media/c8937453e614ca7fe550.webp"} srcSet={`${import.meta.env.BASE_URL}media/fd2be360f7f223dc3756.webp 640w, ${import.meta.env.BASE_URL}media/c8937453e614ca7fe550.webp 1200w`} sizes="100vw" alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/articole-pro-erudio/"}>
@@ -15,7 +19,7 @@ export default function Page() {
           </svg>
           {"Toate articolele"}
         </a>
-        <p className={"mb-4 flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.2em] text-background/75"}>
+        {" "}<p className={"mb-4 flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.2em] text-background/75"}>
           <svg xmlns={"http://www.w3.org/2000/svg"} width={"24"} height={"24"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"} className={"lucide lucide-book-open h-4 w-4"}>
             <path d={"M12 7v14"}></path>
             <path d={"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"}></path>
@@ -45,9 +49,9 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-blue">
       <section className={"mobile-page-intro"} aria-label={"Petreceri Halloween 2017"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2017/11/Petreceri-Halloween-2017.jpg"} alt={"Petreceri Halloween 2017"} decoding={"async"} />
+        <img loading="lazy" src={"/media/c8937453e614ca7fe550.webp"} alt={"Petreceri Halloween 2017"} decoding={"async"} />
         <h1>
           {"Petreceri Halloween 2017"}
         </h1>
@@ -66,7 +70,7 @@ export default function Page() {
                 <div>
                   <div>
                     <div>
-                      <img alt={""} decoding={"async"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2017/11/Petreceri-Halloween-2017.jpg 1200w, https://www.proerudio.ro/wp-content/uploads/2017/11/Petreceri-Halloween-2017-300x157.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2017/11/Petreceri-Halloween-2017-768x402.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2017/11/Petreceri-Halloween-2017-1024x536.jpg 1024w, https://www.proerudio.ro/wp-content/uploads/2017/11/Petreceri-Halloween-2017-260x136.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2017/11/Petreceri-Halloween-2017-50x26.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2017/11/Petreceri-Halloween-2017-143x75.jpg 143w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"https://www.proerudio.ro/wp-content/uploads/2017/11/Petreceri-Halloween-2017-1200x628.jpg"} className={"original-intro-image"} />
+                      <img loading="lazy" alt={""} decoding={"async"} srcSet={"/media/c8937453e614ca7fe550.webp 1200w, /media/e55d0028e3922dee1b4a.webp 300w, /media/120ad6c64dc7d1a4ecfb.webp 768w, /media/dfbe24d60524b3d546a0.webp 1024w, /media/60a8b0ca03e543771834.webp 260w, /media/fadb29223950201e38ff.webp 50w, /media/e55f965dc8e472708b9d.webp 143w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"/media/f6e7a80d16e02eed829f.webp"} className={"original-intro-image"} />
                     </div>
                   </div>
                 </div>
@@ -85,40 +89,35 @@ export default function Page() {
                           <div>
                             <div>
                               <div>
-                                <h2>
-                                  <span>
-                                    {"PETRECERI HALLOWEEN "}
-                                  </span>
-                                  {"2017"}
-                                </h2>
+
                               </div>
                             </div>
                             <div>
                               <div>
-                                <div data-href={"https://www.proerudio.ro/halloween-party-2016/"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"true"}></div>
+                                <div data-href={"/halloween-party-2016/"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"true"}></div>
                               </div>
                             </div>
                             <div>
                               <div>
-                                <p>
+                                <ArticleIntroduction title={"Petreceri Halloween 2017"} label={"Idei și povești Pro Erudio"} icon={ContentBookOpenIcon}><p>
                                   <span>
                                     {"Anul acesta pentru petrecerea de Halloween am avut mai multe serii, în urma cererilor numeroase de participare. Mulțumim tuturor participanților! Am avut patru petreceri separate:"}
                                   </span>
-                                </p>
+                                </p></ArticleIntroduction>
                               </div>
                             </div>
                             <div>
                               <div>
-                                <h4>
+                                <ContentHeading as="p" data-heading-style="h4" icon={ContentBookOpenIcon}>
                                   {"În Festivity Hall a avut loc petrecerea cu invitați copii între 4 și 7 ani în intervalul 17.00 – 18.20, iar în același interval copiii de 8 ani s-au distrat în Great Minds Room."}
-                                </h4>
+                                </ContentHeading>
                               </div>
                             </div>
                             <div>
                               <div>
                                 <p>
                                   <span>
-                                    {"Ce am facut?"}
+                                    {"Ce am făcut?"}
                                   </span>
                                 </p>
                                 <ul>
@@ -134,8 +133,8 @@ export default function Page() {
                                   </li>
                                   <li>
                                     <span>
-                                      {"Dupa ce au spus traditionalul"}
-                                      <strong>
+                                      {"După ce au spus tradiționalul"}
+                                      {" "}<strong>
                                         <em>
                                           {"Trick or Treat"}
                                         </em>
@@ -164,7 +163,7 @@ export default function Page() {
                                     <div>
                                       <div>
                                         <p>
-                                          <iframe loading={"lazy"} frameBorder={"0"} scrolling={"no"} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmedia%2Fset%2F%3Fset%3Da.1235290296572476.1073741926.114304442004406%26type%3D1%26l%3D06564348c7&width=500&show_text=true&appId=158920904467507&height=684"}></iframe>
+                                          <ConsentEmbed loading={"lazy"} frameBorder={"0"} scrolling={"no"} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmedia%2Fset%2F%3Fset%3Da.1235290296572476.1073741926.114304442004406%26type%3D1%26l%3D06564348c7&width=500&show_text=true&appId=158920904467507&height=684"}></ConsentEmbed>
                                         </p>
                                       </div>
                                     </div>
@@ -177,7 +176,7 @@ export default function Page() {
                                     <div>
                                       <div>
                                         <p>
-                                          <iframe loading={"lazy"} frameBorder={"0"} scrolling={"no"} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmedia%2Fset%2F%3Fset%3Da.1236649319769907.1073741927.114304442004406%26type%3D1%26l%3D7749e35def&width=500&show_text=true&appId=158920904467507&height=684"}></iframe>
+                                          <ConsentEmbed loading={"lazy"} frameBorder={"0"} scrolling={"no"} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmedia%2Fset%2F%3Fset%3Da.1236649319769907.1073741927.114304442004406%26type%3D1%26l%3D7749e35def&width=500&show_text=true&appId=158920904467507&height=684"}></ConsentEmbed>
                                         </p>
                                       </div>
                                     </div>
@@ -195,27 +194,27 @@ export default function Page() {
                           <div>
                             <div>
                               <div>
-                                <div data-href={"https://www.proerudio.ro/halloween-party-2016/"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"true"}></div>
+                                <div data-href={"/halloween-party-2016/"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"true"}></div>
                               </div>
                             </div>
                             <div>
                               <div>
-                                <h4>
+                                <ContentHeading as="p" data-heading-style="h4" icon={ContentUsersRoundIcon}>
                                   {"Între 18.30 și 20.00 s-au mai desfășurat alte două petreceri: în Festivity Hall pentru copii între 8 și 10 ani, iar în Great Minds pentru copii de 11 și 12 ani."}
-                                </h4>
+                                </ContentHeading>
                               </div>
                             </div>
                             <div>
                               <div>
-                                <p>
+                                <ContentHeading as="h3" icon={ContentBookOpenIcon}>
                                   <span>
                                     {"Dintre activități:"}
                                   </span>
-                                </p>
+                                </ContentHeading>
                                 <ul>
                                   <li>
                                     <span>
-                                      {"Prezentarea costumelor amuzante sau înfricoșătoare, copii mai mari – prezentări mai detaliate, desigur în limba engleză;"}
+                                      {"Prezentarea costumelor amuzante sau înfricoșătoare, copiii mai mari – prezentări mai detaliate, desigur în limba engleză;"}
                                     </span>
                                   </li>
                                   <li>
@@ -225,18 +224,18 @@ export default function Page() {
                                   </li>
                                   <li>
                                     <span>
-                                      {"Activitati pe echipe: păianjenii saltareti, fotbal cu păianjenii suflați cu paie, înfășurarea mumiilor, cursa cu bombonele în lingurițe; concurs “Mută bobițele Skittles cu paiul”, cutia misterelor etc."}
+                                      {"Activități pe echipe: păianjenii săltăreți, fotbal cu păianjenii suflați cu paie, înfășurarea mumiilor, cursa cu bombonele în lingurițe; concurs “Mută bobițele Skittles cu paiul”, cutia misterelor etc."}
                                     </span>
                                   </li>
                                   <li>
                                     <span>
-                                      {"Dupa traditionalul"}
-                                      <strong>
+                                      {"După tradiționalul"}
+                                      {" "}<strong>
                                         <em>
                                           {"Trick or Treat"}
                                         </em>
                                       </strong>
-                                      {"(noi am ales Treat de teamă să nu supărăm spiritele), a urmat tratatia: dulciuri în forme înspăimântătoare, jeleuri în formă de dinți de vampir, de scheleți, de păianjeni și alte arătări, ochi de ciocolată, bezele în formă de fantome etc și suc, desigur;"}
+                                      {"(noi am ales Treat de teamă să nu supărăm spiritele), a urmat tratația: dulciuri în forme înspăimântătoare, jeleuri în formă de dinți de vampir, de scheleți, de păianjeni și alte arătări, ochi de ciocolată, bezele în formă de fantome etc și suc, desigur;"}
                                     </span>
                                   </li>
                                   <li>
@@ -248,7 +247,7 @@ export default function Page() {
                                 </ul>
                                 <p>
                                   <span>
-                                    {"Cum pozele sunt mai grăitoare decât 1000 de cuvinte, va invităm să parcurgeți ambele albume pentru a intră în atmosfera de sărbătoare."}
+                                    {"Cum pozele sunt mai grăitoare decât 1000 de cuvinte, vă invităm să parcurgeți ambele albume pentru a intra în atmosfera de sărbătoare."}
                                   </span>
                                 </p>
                               </div>
@@ -260,7 +259,7 @@ export default function Page() {
                                     <div>
                                       <div>
                                         <p>
-                                          <iframe loading={"lazy"} frameBorder={"0"} scrolling={"no"} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmedia%2Fset%2F%3Fset%3Da.1237788339656005.1073741928.114304442004406%26type%3D1%26l%3Db49ceeb704&width=500&show_text=false&appId=158920904467507&height=747"}></iframe>
+                                          <ConsentEmbed loading={"lazy"} frameBorder={"0"} scrolling={"no"} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmedia%2Fset%2F%3Fset%3Da.1237788339656005.1073741928.114304442004406%26type%3D1%26l%3Db49ceeb704&width=500&show_text=false&appId=158920904467507&height=747"}></ConsentEmbed>
                                         </p>
                                       </div>
                                     </div>
@@ -273,7 +272,7 @@ export default function Page() {
                                     <div>
                                       <div>
                                         <p>
-                                          <iframe loading={"lazy"} frameBorder={"0"} scrolling={"no"} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmedia%2Fset%2F%3Fset%3Da.1238200979614741.1073741929.114304442004406%26type%3D1%26l%3Df2ce81a1b2&width=500&show_text=false&appId=158920904467507&height=754"}></iframe>
+                                          <ConsentEmbed loading={"lazy"} frameBorder={"0"} scrolling={"no"} data-rocket-lazyload={"fitvidscompatible"} src={"https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fmedia%2Fset%2F%3Fset%3Da.1238200979614741.1073741929.114304442004406%26type%3D1%26l%3Df2ce81a1b2&width=500&show_text=false&appId=158920904467507&height=754"}></ConsentEmbed>
                                         </p>
                                       </div>
                                     </div>
@@ -285,7 +284,7 @@ export default function Page() {
                               <div>
                                 <p>
                                   <span>
-                                    {"Mai austere decât în alți ani (fără lumânărelele tradiționale, fără dovleci sculptati, fără arme de orice fel și cu costume decent de înfricoșătoare, mai degrabă amuzante), petrecerile de anul acesta au bucurat aproximativ 130 de copii și au transformat o sărbătoare a fricii în oportunități de a comunica în limba engleză într-un cadru prietenos, dar și posibilitatea de se juca, dansa și cânta alături de prieteni, de a se prosti chiar în pielea personajului pe care îl întruchipează. E petrecere, deci e permis!!!"}
+                                    {"Mai austere decât în alți ani (fără lumânărelele tradiționale, fără dovleci sculptați, fără arme de orice fel și cu costume decent de înfricoșătoare, mai degrabă amuzante), petrecerile de anul acesta au bucurat aproximativ 130 de copii și au transformat o sărbătoare a fricii în oportunități de a comunica în limba engleză într-un cadru prietenos, dar și posibilitatea de a se juca, dansa și cânta alături de prieteni, de a se prosti chiar în pielea personajului pe care îl întruchipează. E petrecere, deci e permis!!!"}
                                   </span>
                                 </p>
                                 <p>
@@ -319,7 +318,7 @@ export default function Page() {
                                 <div>
                                   <div className={"course-share"}>
                                     <span>
-                                      {"Share this..."}
+                                      {"Distribuie"}
                                     </span>
                                     <br />
                                     <ul className={"course-share-links"}>
@@ -394,8 +393,8 @@ export default function Page() {
                                               </g>
                                             </svg>
                                           </span>
-                                          <div title={"Linkedin"}>
-                                            {"Linkedin"}
+                                          <div title={"LinkedIn"}>
+                                            {"LinkedIn"}
                                           </div>
                                         </a>
                                       </li>
@@ -422,7 +421,8 @@ export default function Page() {
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
         <a className={"related-content-card"} href={"/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/")} />
             <h3>
               {"Atelierele lui Moș Crăciun (9 și 10 decembrie 2017)"}
             </h3>
@@ -431,9 +431,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Atelierele lui Moș Crăciun (9 și 10 decembrie 2017) Distracția din Atelierul lui Moș Crăciun, alături de Rudolph și spiridușul Ioana,"}
-            </p>
+            <p>{"Galerie foto de la atelierele lui Moș Crăciun din decembrie 2017, cu globuri pictate și activități de sărbători."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -443,7 +441,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/halloween-party-2016/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/halloween-party-2016/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/halloween-party-2016/")} />
             <h3>
               {"Halloween Party 2016"}
             </h3>
@@ -452,9 +451,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"În atmosfera mai mohorâtă de inceput de toamna, o petrecere tematică de Halloween este alegerea perfectă pentru o dupa-amiaza de sambata. Sarbatoarea de Halloween"}
-            </p>
+            <p>{"Revino în atmosfera petrecerii tematice de Halloween din 2016 prin fotografii și impresii de la eveniment."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -464,7 +461,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/halloween-party-2015/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/halloween-party-2015/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/halloween-party-2015/")} />
             <h3>
               {"Halloween Party 2015"}
             </h3>
@@ -473,9 +471,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Halloween Party– 2015 Sâmbătă, 31 octombrie 2015 M-am trezit de dimineață cu gândul la petrecerea ce urmează, după o săptămâna întreagă"}
-            </p>
+            <p>{"Privește imagini de la petrecerea de Halloween din 2015: costume, dovleci, fantome și jocuri pentru copii."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -484,29 +480,10 @@ export default function Page() {
             </span>
           </div>
         </a>
-        <a className={"related-content-card"} href={"/tabara-in-anglia-2018/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/tabara-in-anglia-2018/")}")`}}>
-            <h3>
-              {"Tabără în Anglia 2018"}
-            </h3>
-          </div>
-          <div className={"related-content-body"}>
-            <span className={"related-content-badge"}>
-              {"Articole"}
-            </span>
-            <p>
-              {"Jurnal de tabără în Marea Britanie WINCHESTER 2018 Ziua I Imediat ce am aterizat pe aeroportul din Londra, am trecut"}
-            </p>
-            <span className={"related-content-action"}>
-              {"Citește articolul"}
-              <span aria-hidden={"true"}>
-                {"→"}
-              </span>
-            </span>
-          </div>
-        </a>
+
         <a className={"related-content-card"} href={"/distractie-la-caldurica/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/distractie-la-caldurica/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/distractie-la-caldurica/")} />
             <h3>
               {"Distracție la căldurică"}
             </h3>
@@ -515,9 +492,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Distracție la căldurică Deși iarnă cu zăpadă se lasă așteptată, “Distracția la căldurică” nu a avut nimic de pierdut. Ne-am"}
-            </p>
+            <p>{"Arhiva foto a întâlnirii Distracție la căldurică, cu activități și jocuri pentru copii într-o zi de iarnă."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -527,7 +502,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/christmas-is-coming/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/christmas-is-coming/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/christmas-is-coming/")} />
             <h3>
               {"Christmas is coming…"}
             </h3>
@@ -536,9 +512,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Christmas is coming… Vine Crăciunul și ca în fiecare an, ne pregătim intens pentru sărbătoarea cea mai iubită de copii."}
-            </p>
+            <p>{"Arhivă de Crăciun cu pregătirile copiilor pentru sărbătoare, de la brad și decorațiuni la activitățile de grup."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>

@@ -1,10 +1,15 @@
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import image0640w from "@/assets/optimized/478d7dff10d3d4-640w.webp";
+import image01280w from "@/assets/optimized/478d7dff10d3d4-1280w.webp";
+import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
+import { Gift as ContentGiftIcon } from 'lucide-react';
 import ContentPageLayout from '@/components/ContentPageLayout';
-import image0 from "@/assets/Fa-o-Fapta-Buna-Pro-Erudio-fundal.png";
+import image0 from "@/assets/optimized/478d7dff10d3d4-1920w.webp";
 
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body py-16 md:py-20" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground"}>
-      <img src={image0 + ""} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" srcSet={`${image0640w} 640w, ${image01280w} 1280w, ${image0} 1920w`} sizes="100vw" src={image0 + ""} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto px-4 py-20 md:py-24"}>
         <div className={"max-w-4xl text-background"}>
@@ -28,9 +33,9 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 text-card-foreground shadow-sm md:p-10"}>
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 text-card-foreground shadow-sm md:p-10 structured-content content-theme-green">
       <section className={"mobile-page-intro"} aria-label={"Fă o faptă bună"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2021/10/Fa-o-fapta-buna.jpg"} alt={"Fă o faptă bună"} decoding={"async"} />
+        <img loading="lazy" src={"/media/a4a78ad1bddeda32d3c3.webp"} alt={"Fă o faptă bună"} decoding={"async"} />
         <h1>
           {"Fă o faptă bună"}
         </h1>
@@ -39,15 +44,15 @@ export default function Page() {
         </p>
       </section>
       <div>
-        <h2>
+        <ContentHeading as="h2" icon={ContentGiftIcon}>
           {"O ȘANSĂ LA UN VIITOR MAI BUN"}
-        </h2>
+        </ContentHeading>
         <p>
           {"Uneori, un gest mic poate schimba un destin."}
         </p>
-        <p>
+        <ArticleIntroduction title={"Fă o faptă bună"} label={"Bucuria de a dărui"} icon={ContentGiftIcon}><p>
           {"Există copii care visează să învețe, să descopere lumea și să își construiască un viitor frumos, dar pentru care posibilitățile financiare ale familiei reprezintă un obstacol."}
-        </p>
+        </p></ArticleIntroduction>
         <p>
           {"Noi credem că "}
           <strong>

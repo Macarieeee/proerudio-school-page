@@ -1,11 +1,16 @@
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import heroImage640w from '@/assets/optimized/0bf537be440946-640w.webp';
+import heroImage1280w from '@/assets/optimized/0bf537be440946-1280w.webp';
+import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
+import { Sun as ContentSunIcon } from 'lucide-react';
 import { getPageImage } from "@/lib/page-images";
-import heroImage from '@/assets/cursuri-de-vara.png';
+import heroImage from '@/assets/optimized/0bf537be440946-1800w.webp';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={heroImage} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" srcSet={`${heroImage640w} 640w, ${heroImage1280w} 1280w, ${heroImage} 1800w`} sizes="100vw" src={heroImage} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -28,9 +33,9 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
       <section className={"mobile-page-intro"} aria-label={"Cursuri de vară"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2026/05/Scoala-de-vara-2026.png"} alt={"Cursuri de vară"} decoding={"async"} />
+        <img loading="lazy" src={"/media/2a73b8fc66200edd2401.webp"} alt={"Cursuri de vară"} decoding={"async"} />
         <h1>
           {"Cursuri de vară"}
         </h1>
@@ -85,20 +90,20 @@ export default function Page() {
                                 <div>
                                   <div>
                                     <div>
-                                      <h2>
+                                      <ContentHeading as="h2" icon={ContentSunIcon}>
                                         {"Cursuri de vară "}
                                         <span>
                                           {"Pro Erudio"}
                                         </span>
-                                      </h2>
-                                      <h4>
+                                      </ContentHeading>
+                                      <ContentHeading as="h3" icon={ContentSunIcon} style={{ fontSize: "1.125rem" }}>
                                         {"MAKE THE MOST OF YOUR SUMMER"}
-                                      </h4>
-                                      <p>
+                                      </ContentHeading>
+                                      <ArticleIntroduction title={"Cursuri de vară"} label={"Experiențe de vacanță"} icon={ContentSunIcon}><p>
                                         <span>
-                                          {"Pentru copiii care nu și-au făcut încă planuri de vacanță, dar și pentru copiii care vor o vacanță activă alături de noi, vă invităm la cursuri de vară intensive. Ne vom distra, ne vom face prieteni noi, vom afla informații diverse despre ceea ce ne interesează și mai presus de toate, nu vom lasă lunile de vară să șteargă nimic din ce am acumulat cu spor în timpul cursurilor de an."}
+                                          {"Pentru copiii care nu și-au făcut încă planuri de vacanță, dar și pentru copiii care vor o vacanță activă alături de noi, vă invităm la cursuri de vară intensive. Ne vom distra, ne vom face prieteni noi, vom afla informații diverse despre ceea ce ne interesează și, mai presus de toate, nu vom lăsa lunile de vară să șteargă nimic din ce am acumulat cu spor în timpul cursurilor de an."}
                                         </span>
-                                      </p>
+                                      </p></ArticleIntroduction>
                                       <p>
                                         <span>
                                           <strong>
@@ -111,7 +116,7 @@ export default function Page() {
                                       </p>
                                       <p>
                                         <strong>
-                                          {"Vara se preconizează plină de activițăți și nu găsiți o perioadă în care copilul să fie disponibil toată săptămâna sau două săptămâni consecutiv? Nicio problemă! Puteți achiziona pachete de 5 sau 10 ședințe și copilul va participa la ce cursuri sunt în derulare la momentul în care este în oraș, important este să păstreze legătura cu activitățile academice și în timpul verii, chit că într-o manieră mai jucăușă."}
+                                          {"Vara se preconizează plină de activități și nu găsiți o perioadă în care copilul să fie disponibil toată săptămâna sau două săptămâni consecutive? Nicio problemă! Puteți achiziona pachete de 5 sau 10 ședințe și copilul va participa la ce cursuri sunt în derulare atunci când este în oraș. Important este să păstreze legătura cu activitățile academice și în timpul verii, chit că într-o manieră mai jucăușă."}
                                         </strong>
                                       </p>
                                       <p>
@@ -123,9 +128,9 @@ export default function Page() {
                                           </strong>
                                         </span>
                                       </p>
-                                      <h3>
+                                      <ContentHeading as="h3" icon={ContentSunIcon}>
                                         {"Nou! Avem și cursuri de vară disponibile online."}
-                                      </h3>
+                                      </ContentHeading>
                                     </div>
                                   </div>
                                 </div>
@@ -145,11 +150,11 @@ export default function Page() {
                                     <div className={"registration-course-grid summer-category-grid"}>
                                       <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/"} className={"registration-course-card"}>
                                         <div className={"registration-course-media"}>
-                                          <img decoding={"async"}   src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/")} loading={"lazy"} />
+                                          <ResponsivePhoto variant="card" alt="" decoding={"async"}   src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/")} loading={"lazy"} />
                                         </div>
                                         <div className={"registration-course-body"}>
                                           <h3>
-                                            {"Cursuri de vară de \nLIMBA ENGLEZĂ"}
+                                            {"Cursuri de vară de limba engleză"}
                                           </h3>
                                           <span className={"registration-course-action"}>
                                             {"Descoperă cursurile →"}
@@ -158,11 +163,11 @@ export default function Page() {
                                       </a>
                                       <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-germana/"} className={"registration-course-card"}>
                                         <div className={"registration-course-media"}>
-                                          <img decoding={"async"}   src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-germana/")} loading={"lazy"} />
+                                          <ResponsivePhoto variant="card" alt="" decoding={"async"}   src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-germana/")} loading={"lazy"} />
                                         </div>
                                         <div className={"registration-course-body"}>
                                           <h3>
-                                            {"Cursuri de vară de \nLIMBA GERMANĂ"}
+                                            {"Cursuri de vară de limba germană"}
                                           </h3>
                                           <span className={"registration-course-action"}>
                                             {"Descoperă cursurile →"}
@@ -171,11 +176,11 @@ export default function Page() {
                                       </a>
                                       <a href={"/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/"} className={"registration-course-card"}>
                                         <div className={"registration-course-media"}>
-                                          <img decoding={"async"}   src={getPageImage("/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/")} loading={"lazy"} />
+                                          <ResponsivePhoto variant="card" alt="" decoding={"async"}   src={getPageImage("/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/")} loading={"lazy"} />
                                         </div>
                                         <div className={"registration-course-body"}>
                                           <h3>
-                                            {"Cursuri de vară de \nDEZVOLTARE PERSONALĂ"}
+                                            {"Cursuri de vară de dezvoltare personală"}
                                           </h3>
                                           <span className={"registration-course-action"}>
                                             {"Descoperă cursurile →"}
@@ -212,23 +217,23 @@ export default function Page() {
                         <div>
                           <div>
                             <div>
-                              <h2>
+                              <ContentHeading as="h2" icon={ContentSunIcon}>
                                 {"Cursuri disponibile "}
                                 <span>
                                   {"online"}
                                 </span>
-                              </h2>
+                              </ContentHeading>
                             </div>
                           </div>
                           <div>
                             <div className={"registration-course-grid"} id={"card-grid-1"}>
                               <a className={"registration-course-card"} href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-4-7-ani/"}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-4-7-ani/")} alt={"Storytime! - Copii 4 - 7 ani"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-4-7-ani/")} alt={"Storytime! - Copii 4–7 ani"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
-                                    <strong>{"Storytime!"}</strong>{" – Copii 4 - 7 ani"}
+                                    <strong>{"Storytime!"}</strong>{" – Copii 4–7 ani"}
                                   </h3>
                                   <span className={"registration-course-action"}>
                                     {"Descoperă cursul"}
@@ -240,11 +245,11 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-8-11-ani/"}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-8-11-ani/")} alt={"Storytime! - Copii 8 - 11 ani"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-8-11-ani/")} alt={"Storytime! - Copii 8–11 ani"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
-                                    <strong>{"Storytime!"}</strong>{" – Copii 8 - 11 ani"}
+                                    <strong>{"Storytime!"}</strong>{" – Copii 8–11 ani"}
                                   </h3>
                                   <span className={"registration-course-action"}>
                                     {"Descoperă cursul"}
@@ -256,11 +261,11 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-through-songs-copii-9-12-ani/"}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-through-songs-copii-9-12-ani/")} alt={"English through Songs Copii 9 - 12 ani"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-through-songs-copii-9-12-ani/")} alt={"English through Songs Copii 9–12 ani"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
-                                    <strong>{"English through Songs"}</strong>{" Copii 9 - 12 ani"}
+                                    <strong>{"English through Songs"}</strong>{" Copii 9–12 ani"}
                                   </h3>
                                   <span className={"registration-course-action"}>
                                     {"Descoperă cursul"}
@@ -272,11 +277,11 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-over-a-glass-of-lemonade-copii-13-18-ani/"}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-over-a-glass-of-lemonade-copii-13-18-ani/")} alt={"Find Your Voice - Copii 13 - 18 ani"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-over-a-glass-of-lemonade-copii-13-18-ani/")} alt={"Find Your Voice - Copii 13–18 ani"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
-                                    <strong>{"Find Your Voice"}</strong>{" – Copii 13 - 18 ani"}
+                                    <strong>{"Find Your Voice"}</strong>{" – Copii 13–18 ani"}
                                   </h3>
                                   <span className={"registration-course-action"}>
                                     {"Descoperă cursul"}
@@ -288,11 +293,11 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/cinematics-copii-13-18-ani/"}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/cinematics-copii-13-18-ani/")} alt={"Cinematics - Copii 13 - 18 ani"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/cinematics-copii-13-18-ani/")} alt={"Cinematics - Copii 13–18 ani"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
-                                    <strong>{"Cinematics"}</strong>{" – Copii 13 - 18 ani"}
+                                    <strong>{"Cinematics"}</strong>{" – Copii 13–18 ani"}
                                   </h3>
                                   <span className={"registration-course-action"}>
                                     {"Descoperă cursul"}
@@ -304,11 +309,11 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-1-copii-8-11-ani/"}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-1-copii-8-11-ani/")} alt={"Deutsch durch Geschichten - Copii 6 - 9 ani"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-1-copii-8-11-ani/")} alt={"Deutsch durch Geschichten - Copii 6–9 ani"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
-                                    <strong>{"Deutsch durch Geschichten"}</strong>{" – Copii 6 - 9 ani"}
+                                    <strong>{"Deutsch durch Geschichten"}</strong>{" – Copii 6–9 ani"}
                                   </h3>
                                   <span className={"registration-course-action"}>
                                     {"Descoperă cursul"}
@@ -320,7 +325,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-vara/alte-cursuri-de-vara/hola-spaniola/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-vara/alte-cursuri-de-vara/hola-spaniola/")} alt={"Hola Spaniola!"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-vara/alte-cursuri-de-vara/hola-spaniola/")} alt={"Hola Spaniola!"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -336,7 +341,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/love-gaming-learn-english/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/love-gaming-learn-english/")} alt={"LOVE GAMING? Learn English!"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/love-gaming-learn-english/")} alt={"LOVE GAMING? Learn English!"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -352,7 +357,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/english-summer-courses/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/english-summer-courses/")} alt={"English Summer Courses"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/english-summer-courses/")} alt={"English Summer Courses"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -368,11 +373,11 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/apprendre-en-samusant/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/apprendre-en-samusant/")} alt={"Apprendre en s\\'amusant"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/apprendre-en-samusant/")} alt={"Apprendre en s\\'amusant"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
-                                    {"Apprendre en s\\’amusant"}
+                                    {"Apprendre en s’amusant"}
                                   </h3>
                                   <span className={"registration-course-action"}>
                                     {"Descoperă cursul"}
@@ -384,7 +389,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/be-your-own-kind-of-beautiful/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/be-your-own-kind-of-beautiful/")} alt={"Be your own kind of beautiful!"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/be-your-own-kind-of-beautiful/")} alt={"Be your own kind of beautiful!"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -400,7 +405,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/animal-kingdom/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/animal-kingdom/")} alt={"Animal Kingdom"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/animal-kingdom/")} alt={"Animal Kingdom"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -416,7 +421,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/tomorrows-leaders/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/tomorrows-leaders/")} alt={"Tomorrow’s Leaders"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/tomorrows-leaders/")} alt={"Tomorrow’s Leaders"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -432,7 +437,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-vara/alte-cursuri-de-vara/japonia-cool/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-vara/alte-cursuri-de-vara/japonia-cool/")} alt={"Japonia Cool - Introducere în limba și cultura japoneză"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-vara/alte-cursuri-de-vara/japonia-cool/")} alt={"Japonia Cool - Introducere în limba și cultura japoneză"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -448,7 +453,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-summer-boost/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-summer-boost/")} alt={"ENGLISH SUMMER BOOST - Pregătire pentru examenele Cambridge"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-summer-boost/")} alt={"ENGLISH SUMMER BOOST - Pregătire pentru examenele Cambridge"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -479,20 +484,20 @@ export default function Page() {
                         <div>
                           <div>
                             <div>
-                              <h2>
+                              <ContentHeading as="h2" icon={ContentSunIcon}>
                                 {"Toate cursurile de vară Pro Erudio"}
-                              </h2>
+                              </ContentHeading>
                             </div>
                           </div>
                           <div>
                             <div className={"registration-course-grid"} id={"card-grid-2"}>
                               <a className={"registration-course-card"} href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/puppet-theatre-copii-4-6-ani/"}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/puppet-theatre-copii-4-6-ani/")} alt={"Puppet Theatre - Copii 6 - 8 ani"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/puppet-theatre-copii-4-6-ani/")} alt={"Puppet Theatre - Copii 6–8 ani"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
-                                    <strong>{"Puppet Theatre"}</strong>{" – Copii 6 - 8 ani"}
+                                    <strong>{"Puppet Theatre"}</strong>{" – Copii 6–8 ani"}
                                   </h3>
                                   <span className={"registration-course-action"}>
                                     {"Descoperă cursul"}
@@ -504,11 +509,11 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-4-7-ani/"}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-4-7-ani/")} alt={"Storytime! - Copii 4 - 7 ani"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-4-7-ani/")} alt={"Storytime! - Copii 4–7 ani"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
-                                    <strong>{"Storytime!"}</strong>{" – Copii 4 - 7 ani"}
+                                    <strong>{"Storytime!"}</strong>{" – Copii 4–7 ani"}
                                   </h3>
                                   <span className={"registration-course-action"}>
                                     {"Descoperă cursul"}
@@ -520,11 +525,11 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-8-11-ani/"}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-8-11-ani/")} alt={"Storytime! - Copii 8 - 11 ani"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-8-11-ani/")} alt={"Storytime! - Copii 8–11 ani"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
-                                    <strong>{"Storytime!"}</strong>{" – Copii 8 - 11 ani"}
+                                    <strong>{"Storytime!"}</strong>{" – Copii 8–11 ani"}
                                   </h3>
                                   <span className={"registration-course-action"}>
                                     {"Descoperă cursul"}
@@ -536,11 +541,11 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/be-dramatic-copii-9-12-ani/"}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/be-dramatic-copii-9-12-ani/")} alt={"Be DRAMAtic! - Copii 9 - 12 ani"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/be-dramatic-copii-9-12-ani/")} alt={"Be DRAMAtic! - Copii 9–12 ani"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
-                                    <strong>{"Be DRAMAtic!"}</strong>{" – Copii 9 - 12 ani"}
+                                    <strong>{"Be DRAMAtic!"}</strong>{" – Copii 9–12 ani"}
                                   </h3>
                                   <span className={"registration-course-action"}>
                                     {"Descoperă cursul"}
@@ -552,11 +557,11 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-through-songs-copii-9-12-ani/"}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-through-songs-copii-9-12-ani/")} alt={"English through Songs Copii 9 - 12 ani"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-through-songs-copii-9-12-ani/")} alt={"English through Songs Copii 9–12 ani"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
-                                    <strong>{"English through Songs"}</strong>{" Copii 9 - 12 ani"}
+                                    <strong>{"English through Songs"}</strong>{" Copii 9–12 ani"}
                                   </h3>
                                   <span className={"registration-course-action"}>
                                     {"Descoperă cursul"}
@@ -568,11 +573,11 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-over-a-glass-of-lemonade-copii-13-18-ani/"}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-over-a-glass-of-lemonade-copii-13-18-ani/")} alt={"Find Your Voice - Copii 13 - 18 ani"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-over-a-glass-of-lemonade-copii-13-18-ani/")} alt={"Find Your Voice - Copii 13–18 ani"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
-                                    <strong>{"Find Your Voice"}</strong>{" – Copii 13 - 18 ani"}
+                                    <strong>{"Find Your Voice"}</strong>{" – Copii 13–18 ani"}
                                   </h3>
                                   <span className={"registration-course-action"}>
                                     {"Descoperă cursul"}
@@ -584,11 +589,11 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/cinematics-copii-13-18-ani/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/cinematics-copii-13-18-ani/")} alt={"Cinematics - Copii 13 - 18 ani"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/cinematics-copii-13-18-ani/")} alt={"Cinematics - Copii 13–18 ani"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
-                                    <strong>{"Cinematics"}</strong>{" – Copii 13 - 18 ani"}
+                                    <strong>{"Cinematics"}</strong>{" – Copii 13–18 ani"}
                                   </h3>
                                   <span className={"registration-course-action"}>
                                     {"Descoperă cursul"}
@@ -600,11 +605,11 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-1-copii-8-11-ani/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-1-copii-8-11-ani/")} alt={"Deutsch durch Geschichten - Copii 6 - 9 ani"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-1-copii-8-11-ani/")} alt={"Deutsch durch Geschichten - Copii 6–9 ani"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
-                                    <strong>{"Deutsch durch Geschichten"}</strong>{" – Copii 6 - 9 ani"}
+                                    <strong>{"Deutsch durch Geschichten"}</strong>{" – Copii 6–9 ani"}
                                   </h3>
                                   <span className={"registration-course-action"}>
                                     {"Descoperă cursul"}
@@ -616,11 +621,11 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-2-copii-8-11-ani/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-2-copii-8-11-ani/")} alt={"Deutsch durch Geschichten - Copii 9 - 11 ani"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-2-copii-8-11-ani/")} alt={"Deutsch durch Geschichten - Copii 9–11 ani"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
-                                    <strong>{"Deutsch durch Geschichten"}</strong>{" – Copii 9 - 11 ani"}
+                                    <strong>{"Deutsch durch Geschichten"}</strong>{" – Copii 9–11 ani"}
                                   </h3>
                                   <span className={"registration-course-action"}>
                                     {"Descoperă cursul"}
@@ -632,11 +637,11 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-5-8-ani/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-5-8-ani/")} alt={"Sprechen Sie Deutsch? - Copii 5 - 8 ani"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-5-8-ani/")} alt={"Sprechen Sie Deutsch? - Copii 5–8 ani"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
-                                    <strong>{"Sprechen Sie Deutsch?"}</strong>{" – Copii 5 - 8 ani"}
+                                    <strong>{"Sprechen Sie Deutsch?"}</strong>{" – Copii 5–8 ani"}
                                   </h3>
                                   <span className={"registration-course-action"}>
                                     {"Descoperă cursul"}
@@ -648,11 +653,11 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-9-13-ani/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-9-13-ani/")} alt={"Sprechen und Schreiben Sie Deutsch? - Copii 9 - 13 ani"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-9-13-ani/")} alt={"Sprechen und Schreiben Sie Deutsch? - Copii 9–13 ani"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
-                                    <strong>{"Sprechen und Schreiben Sie Deutsch?"}</strong>{" – Copii 9 - 13 ani"}
+                                    <strong>{"Sprechen und Schreiben Sie Deutsch?"}</strong>{" – Copii 9–13 ani"}
                                   </h3>
                                   <span className={"registration-course-action"}>
                                     {"Descoperă cursul"}
@@ -664,11 +669,11 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-vara/cursuri-de-vara-in-limba-romana-si-engleza/the-earth-is-alive-copii-6-10-ani/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-romana-si-engleza/the-earth-is-alive-copii-6-10-ani/")} alt={"The Earth Is Alive - Copii 6 - 10 ani"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-romana-si-engleza/the-earth-is-alive-copii-6-10-ani/")} alt={"The Earth Is Alive - Copii 6–10 ani"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
-                                    <strong>{"The Earth Is Alive"}</strong>{" – Copii 6 - 10 ani"}
+                                    <strong>{"The Earth Is Alive"}</strong>{" – Copii 6–10 ani"}
                                   </h3>
                                   <span className={"registration-course-action"}>
                                     {"Descoperă cursul"}
@@ -680,7 +685,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/british-games-cursuri-intensive-de-vara/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/british-games-cursuri-intensive-de-vara/")} alt={"british-games"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/british-games-cursuri-intensive-de-vara/")} alt={"british-games"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -696,7 +701,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/dig-into-reading/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/dig-into-reading/")} alt={"Dig into Reading"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/dig-into-reading/")} alt={"Dig into Reading"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -712,7 +717,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words-2/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words-2/")} alt={"A World Of Words 2"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words-2/")} alt={"A World Of Words 2"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -728,11 +733,11 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/head-for-exams-copii-13-18-ani/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/head-for-exams-copii-13-18-ani/")} alt={"Head for Exams - Copii 13 - 18 ani"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/head-for-exams-copii-13-18-ani/")} alt={"Head for Exams - Copii 13–18 ani"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
-                                    <strong>{"Head for Exams"}</strong>{" – Copii 13 - 18 ani"}
+                                    <strong>{"Head for Exams"}</strong>{" – Copii 13–18 ani"}
                                   </h3>
                                   <span className={"registration-course-action"}>
                                     {"Descoperă cursul"}
@@ -744,7 +749,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/summer-school-perfect-fit/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/summer-school-perfect-fit/")} alt={"Summer School PERFECT FIT"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/summer-school-perfect-fit/")} alt={"Summer School PERFECT FIT"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -760,7 +765,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/")} alt={"Arts and Crafts"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/")} alt={"Arts and Crafts"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -776,7 +781,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/love-gaming-learn-english/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/love-gaming-learn-english/")} alt={"LOVE GAMING? Learn English!"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/love-gaming-learn-english/")} alt={"LOVE GAMING? Learn English!"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -792,7 +797,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/english-summer-courses/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/english-summer-courses/")} alt={"English Summer Courses"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/english-summer-courses/")} alt={"English Summer Courses"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -808,11 +813,11 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/apprendre-en-samusant/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/apprendre-en-samusant/")} alt={"Apprendre en s\\'amusant"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/apprendre-en-samusant/")} alt={"Apprendre en s\\'amusant"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
-                                    {"Apprendre en s\\’amusant"}
+                                    {"Apprendre en s’amusant"}
                                   </h3>
                                   <span className={"registration-course-action"}>
                                     {"Descoperă cursul"}
@@ -824,7 +829,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/happy-confident-me/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/happy-confident-me/")} alt={"Happy Confident Me"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/happy-confident-me/")} alt={"Happy Confident Me"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -840,7 +845,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words/")} alt={"A World Of Words"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words/")} alt={"A World Of Words"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -856,7 +861,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-summer-boost/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-summer-boost/")} alt={"ENGLISH SUMMER BOOST - Pregătire pentru examenele Cambridge"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-summer-boost/")} alt={"ENGLISH SUMMER BOOST - Pregătire pentru examenele Cambridge"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -872,7 +877,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-vara/editors-club/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-vara/editors-club/")} alt={"Editors’ Club"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-vara/editors-club/")} alt={"Editors’ Club"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -888,7 +893,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/calatorie-in-pasi-de-dans/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/calatorie-in-pasi-de-dans/")} alt={"Călătorie în jurul lumii în pași de dans!"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/calatorie-in-pasi-de-dans/")} alt={"Călătorie în jurul lumii în pași de dans!"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>

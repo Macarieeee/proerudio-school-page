@@ -1,0 +1,694 @@
+{
+  "scope": "Browser TypeScript/JavaScript dependency graph from src/main.tsx, including literal dynamic imports for all generated active routes. Reachable means referenced anywhere in this graph; it does not mean transferred on the homepage. Build tooling and transitive dependencies are outside this source-level graph.",
+  "analyzedModules": 297,
+  "reachableModules": 235,
+  "declaredDirect": 46,
+  "reachableDirect": 9,
+  "otherSourceOnly": 35,
+  "noClientSourceReference": 2,
+  "unresolvedActiveImports": [],
+  "dependencies": [
+    {
+      "name": "@radix-ui/react-accordion",
+      "version": "^1.2.11",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/accordion.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-alert-dialog",
+      "version": "^1.1.14",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/alert-dialog.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-aspect-ratio",
+      "version": "^1.1.7",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/aspect-ratio.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-avatar",
+      "version": "^1.1.10",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/avatar.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-checkbox",
+      "version": "^1.3.2",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/checkbox.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-collapsible",
+      "version": "^1.1.11",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/collapsible.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-context-menu",
+      "version": "^2.2.15",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/context-menu.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-dialog",
+      "version": "^1.1.14",
+      "reachableSources": [
+        "src/components/ContentPageLayout.tsx",
+        "src/components/SchoolNavigation.tsx",
+        "src/components/ui/dialog.tsx"
+      ],
+      "otherSources": [
+        "src/components/ui/command.tsx",
+        "src/components/ui/sheet.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-dropdown-menu",
+      "version": "^2.1.15",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/dropdown-menu.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-hover-card",
+      "version": "^1.1.14",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/hover-card.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-label",
+      "version": "^2.1.7",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/form-view.tsx",
+        "src/components/ui/label.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-menubar",
+      "version": "^1.1.15",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/menubar.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-navigation-menu",
+      "version": "^1.2.13",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/navigation-menu-view.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-popover",
+      "version": "^1.1.14",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/popover.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-progress",
+      "version": "^1.1.7",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/progress.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-radio-group",
+      "version": "^1.3.7",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/radio-group.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-scroll-area",
+      "version": "^1.2.9",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/scroll-area.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-select",
+      "version": "^2.2.5",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/select.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-separator",
+      "version": "^1.1.7",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/separator.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-slider",
+      "version": "^1.3.5",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/slider.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-slot",
+      "version": "^1.2.3",
+      "reachableSources": [
+        "src/components/ui/button-view.tsx"
+      ],
+      "otherSources": [
+        "src/components/ui/breadcrumb.tsx",
+        "src/components/ui/form-view.tsx",
+        "src/components/ui/sidebar-view.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-switch",
+      "version": "^1.2.5",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/switch.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-tabs",
+      "version": "^1.1.12",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/tabs.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-toast",
+      "version": "^1.2.14",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/toast.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-toggle",
+      "version": "^1.1.9",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/toggle-view.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-toggle-group",
+      "version": "^1.1.10",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/toggle-group.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-tooltip",
+      "version": "^1.2.7",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/tooltip.tsx"
+      ]
+    },
+    {
+      "name": "class-variance-authority",
+      "version": "^0.7.1",
+      "reachableSources": [
+        "src/components/ui/button-utils.ts"
+      ],
+      "otherSources": [
+        "src/components/ui/alert.tsx",
+        "src/components/ui/badge-utils.ts",
+        "src/components/ui/label.tsx",
+        "src/components/ui/navigation-menu-utils.ts",
+        "src/components/ui/sheet.tsx",
+        "src/components/ui/sidebar-view.tsx",
+        "src/components/ui/toast.tsx",
+        "src/components/ui/toggle-group.tsx",
+        "src/components/ui/toggle-utils.ts"
+      ]
+    },
+    {
+      "name": "clsx",
+      "version": "^2.1.1",
+      "reachableSources": [
+        "src/lib/utils.ts"
+      ],
+      "otherSources": []
+    },
+    {
+      "name": "cmdk",
+      "version": "^1.1.1",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/command.tsx"
+      ]
+    },
+    {
+      "name": "date-fns",
+      "version": "^3.6.0",
+      "reachableSources": [],
+      "otherSources": []
+    },
+    {
+      "name": "embla-carousel-react",
+      "version": "^8.6.0",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/carousel.tsx"
+      ]
+    },
+    {
+      "name": "input-otp",
+      "version": "^1.4.2",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/input-otp.tsx"
+      ]
+    },
+    {
+      "name": "lucide-react",
+      "version": "^0.462.0",
+      "reachableSources": [
+        "src/pages/ziua-certificatelor-cambridge/index.tsx",
+        "src/pages/tomorrows-leaders/index.tsx",
+        "src/pages/titica-iasmina/index.tsx",
+        "src/pages/the-earth-is-alive-copii-6-10-ani/index.tsx",
+        "src/pages/test-de-plasare/index.tsx",
+        "src/pages/summer-school-perfect-fit/index.tsx",
+        "src/pages/summer-fun-with-my-favourite-teacher/index.tsx",
+        "src/pages/successful-writers-copii-9-12-ani/index.tsx",
+        "src/pages/structura-anului-scolar-2026-2027/index.tsx",
+        "src/pages/structura-anului-scolar-2024-2025/index.tsx",
+        "src/pages/structura-anului-scolar-2023-2024/index.tsx",
+        "src/pages/structura-anului-scolar-2021-2022/index.tsx",
+        "src/pages/structura-anului-scolar-2020-2021/index.tsx",
+        "src/pages/structura-anului-scolar-2018-2019/index.tsx",
+        "src/pages/structura-anului-scolar-2017-2018/index.tsx",
+        "src/pages/structura-anului-scolar-2016-2017/index.tsx",
+        "src/pages/structura-anului-scolar-2015-2016/index.tsx",
+        "src/pages/structura-anului-scolar/index.tsx",
+        "src/pages/storytime-copii-8-11-ani/index.tsx",
+        "src/pages/storytime-copii-4-7-ani/index.tsx",
+        "src/pages/storytime-6-8-ani-galerie-foto/index.tsx",
+        "src/pages/storytime-5-6-ani-galerie-foto/index.tsx",
+        "src/pages/storytime-13-24-iulie/index.tsx",
+        "src/pages/sprechen-sie-deutsch-copii-9-13-ani/index.tsx",
+        "src/pages/sprechen-sie-deutsch-copii-5-8-ani/index.tsx",
+        "src/pages/speranta-atasiei-2/index.tsx",
+        "src/pages/sorina-dumitru/index.tsx",
+        "src/pages/simulare-cambridge-english-exams/index.tsx",
+        "src/pages/simona-luncasu/index.tsx",
+        "src/pages/roxana-popescu/index.tsx",
+        "src/pages/regulament-de-ordine-interioara/index.tsx",
+        "src/pages/puppet-theatre-copii-4-6-ani/index.tsx",
+        "src/pages/puppet-theatre-13-24-iulie/index.tsx",
+        "src/pages/proiectul-arta/index.tsx",
+        "src/pages/playday-pro-erudio/index.tsx",
+        "src/pages/playday-la-pro-erudio/index.tsx",
+        "src/pages/planeta-animalelor-10618/index.tsx",
+        "src/pages/planeta-animalelor/index.tsx",
+        "src/pages/pictaaam/index.tsx",
+        "src/pages/petreceri-halloween-2017/index.tsx",
+        "src/pages/paula-vasii/index.tsx",
+        "src/pages/parler-francais-cest-cool/index.tsx",
+        "src/pages/parinti-informati-copii-motivati-galerie-foto/index.tsx",
+        "src/pages/o-lume-de-poveste/index.tsx",
+        "src/pages/niveluri-limba-engleza-a1-a2-b1-b2-c1-c2/index.tsx",
+        "src/pages/mos-nicolae-vine-cu-surprize-la-pro-erudio/index.tsx",
+        "src/pages/monica-arsenie/index.tsx",
+        "src/pages/modul-optional-de-pregatire-pentru-examenele-cambridge-english/index.tsx",
+        "src/pages/miguel-angel-villaescusa/index.tsx",
+        "src/pages/maria-mirabela-chirculete/index.tsx",
+        "src/pages/luis-fernandez/index.tsx",
+        "src/pages/love-gaming-learn-english/index.tsx",
+        "src/pages/loreta-neculai/index.tsx",
+        "src/pages/jocul-modul-perfect-de-a-pune-bazele-unei-educatii-solide/index.tsx",
+        "src/pages/japonia-cool/index.tsx",
+        "src/pages/its-funny-and-you-know-it/index.tsx",
+        "src/pages/ionela-alina-croitoru/index.tsx",
+        "src/pages/ioana-zabava/index.tsx",
+        "src/pages/ioana-marin/index.tsx",
+        "src/pages/inscriere-cursuri-pro-erudio/index.tsx",
+        "src/pages/inscriere-cursuri-pentru-copii-si-adolescenti/index.tsx",
+        "src/pages/hunter-wilson/index.tsx",
+        "src/pages/hola-spaniola/index.tsx",
+        "src/pages/head-for-exams-copii-13-18-ani/index.tsx",
+        "src/pages/happy-confident-me/index.tsx",
+        "src/pages/halloween-party-2016/index.tsx",
+        "src/pages/halloween-party-2015/index.tsx",
+        "src/pages/halloween-party/index.tsx",
+        "src/pages/georgeta-nedelcu/index.tsx",
+        "src/pages/galerii-foto/index.tsx",
+        "src/pages/fa-o-fapta-buna/index.tsx",
+        "src/pages/expresii-din-limbi-straine-folosite-in-viata-de-zi-cu-zi/index.tsx",
+        "src/pages/examen-cambridge-english-de-ce-sa-il-sustii/index.tsx",
+        "src/pages/english-through-songs-copii-9-12-ani/index.tsx",
+        "src/pages/english-summer-courses/index.tsx",
+        "src/pages/english-summer-boost/index.tsx",
+        "src/pages/english-over-a-glass-of-lemonade-copii-13-18-ani/index.tsx",
+        "src/pages/elena-marin/index.tsx",
+        "src/pages/editors-club/index.tsx",
+        "src/pages/echipa-pro-erudio/index.tsx",
+        "src/pages/distractie-la-caldurica/index.tsx",
+        "src/pages/dilan-yalcin/index.tsx",
+        "src/pages/dig-into-reading/index.tsx",
+        "src/pages/deutsch-durch-geschichten-2-copii-8-11-ani/index.tsx",
+        "src/pages/deutsch-durch-geschichten-1-copii-8-11-ani/index.tsx",
+        "src/pages/descopera-magia-dansului/index.tsx",
+        "src/pages/declaratie-de-consimtamant/index.tsx",
+        "src/pages/de-ce-limba-engleza/index.tsx",
+        "src/pages/da-valoare-diplomelor-tale/index.tsx",
+        "src/pages/cutiuta-magica/index.tsx",
+        "src/pages/cursuri-interactive-de-conversatie-cu-profesori-internationali/index.tsx",
+        "src/pages/cursuri-de-vara-in-limba-germana/index.tsx",
+        "src/pages/cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1/index.tsx",
+        "src/pages/cursuri-de-vara-in-limba-engleza/index.tsx",
+        "src/pages/cursuri-de-vara-de-dezvoltare-personala/index.tsx",
+        "src/pages/cursuri-de-vara/index.tsx",
+        "src/pages/cursuri-de-teatru-pentru-copii/index.tsx",
+        "src/pages/cursuri-de-sah-pentru-copii/index.tsx",
+        "src/pages/cursuri-de-pregatire-pentru-examene/index.tsx",
+        "src/pages/cursuri-de-limba-spaniola-pentru-copii/index.tsx",
+        "src/pages/cursuri-de-limba-japoneza-pentru-copii/index.tsx",
+        "src/pages/cursuri-de-limba-germana-pentru-copii-si-adolescenti/index.tsx",
+        "src/pages/cursuri-de-limba-engleza-pentru-copii-si-adolescenti/index.tsx",
+        "src/pages/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/index.tsx",
+        "src/pages/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/index.tsx",
+        "src/pages/curs-pentru-dezvoltarea-inteligentei-emotionale-la-copii/index.tsx",
+        "src/pages/curs-in-limba-engleza-speak-up/index.tsx",
+        "src/pages/curs-de-limba-engleza-style-up/index.tsx",
+        "src/pages/curs-de-limba-engleza-pentru-tineri-head-for-toefl/index.tsx",
+        "src/pages/curs-de-limba-engleza-join-us-in-englishland/index.tsx",
+        "src/pages/curs-de-limba-engleza-join-us-for-english/index.tsx",
+        "src/pages/curs-de-limba-engleza-head-for-ketpet/index.tsx",
+        "src/pages/curs-de-limba-engleza-head-for-ielts/index.tsx",
+        "src/pages/curs-de-limba-engleza-head-for-fce-cae-cpe/index.tsx",
+        "src/pages/curs-de-limba-engleza-act-out/index.tsx",
+        "src/pages/curs-de-dezvoltare-personala-cu-psiholog-3/index.tsx",
+        "src/pages/curs-de-dezvoltare-personala-cu-psiholog-2/index.tsx",
+        "src/pages/curs-de-dezvoltare-personala-cu-psiholog/index.tsx",
+        "src/pages/curs-de-dezvoltare-emotionala-cu-psiholog/index.tsx",
+        "src/pages/cum-sa-i-cultiv-copilului-meu-dragul-de-lectura/index.tsx",
+        "src/pages/cristina-raluca-oprea/index.tsx",
+        "src/pages/creioane-si-culori-10604/index.tsx",
+        "src/pages/creioane-si-culori/index.tsx",
+        "src/pages/corina-gugulus/index.tsx",
+        "src/pages/copilul-asculta-doar-daca-tipi-mit-sau-realitate/index.tsx",
+        "src/pages/copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite/index.tsx",
+        "src/pages/conversatie-cu-profesor-nativ-englez-cadoul-meu-de-mos-nicolae/index.tsx",
+        "src/pages/contact-2/index.tsx",
+        "src/pages/clubul-iubeste-arta/index.tsx",
+        "src/pages/cinematics-copii-13-18-ani/index.tsx",
+        "src/pages/cine-suntem/index.tsx",
+        "src/pages/christmas-is-coming/index.tsx",
+        "src/pages/catalina-irimia/index.tsx",
+        "src/pages/cambridge-mock-tests/index.tsx",
+        "src/pages/calatorie-in-pasi-de-dans/index.tsx",
+        "src/pages/british-games-cursuri-intensive-de-vara/index.tsx",
+        "src/pages/bring-a-friend-week/index.tsx",
+        "src/pages/be-your-own-kind-of-beautiful/index.tsx",
+        "src/pages/be-dramatic-copii-9-12-ani/index.tsx",
+        "src/pages/aura-taranu/index.tsx",
+        "src/pages/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/index.tsx",
+        "src/pages/ateliere-de-dezvoltare-emotionala-pentru-copii-2/index.tsx",
+        "src/pages/atelier-de-dansuri-populare/index.tsx",
+        "src/pages/arts-and-crafts/index.tsx",
+        "src/pages/articole-pro-erudio/index.tsx",
+        "src/pages/apprendre-en-samusant/index.tsx",
+        "src/pages/animal-kingdom/index.tsx",
+        "src/pages/andra-vasile/index.tsx",
+        "src/pages/anamaria-mihai/index.tsx",
+        "src/pages/ana-maria-barbu/index.tsx",
+        "src/pages/alte-cursuri-pentru-copii/index.tsx",
+        "src/pages/alexandru-lica/index.tsx",
+        "src/pages/alexandra-florina-matei/index.tsx",
+        "src/pages/adelinda-selaru/index.tsx",
+        "src/pages/adelina-gheorghe/index.tsx",
+        "src/pages/adelina-chirieci/index.tsx",
+        "src/pages/a-world-of-words-2/index.tsx",
+        "src/pages/a-world-of-words/index.tsx",
+        "src/pages/8-motive-sa-mi-trimit-copilul-tabara/index.tsx",
+        "src/pages/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta/index.tsx",
+        "src/components/AboutUsSection.tsx",
+        "src/components/ArticleCard.tsx",
+        "src/components/BlogSection.tsx",
+        "src/components/ContactDetails.tsx",
+        "src/components/ContentPageLayout.tsx",
+        "src/components/CourseComparison.tsx",
+        "src/components/CourseRegistrationForm.tsx",
+        "src/components/CoursesSection.tsx",
+        "src/components/DetailLayout.tsx",
+        "src/components/DiplomasFacebookPost.tsx",
+        "src/components/EnhancedHeader.tsx",
+        "src/components/EventWelcome.tsx",
+        "src/components/Footer.tsx",
+        "src/components/FriendlyDoodles.tsx",
+        "src/components/FriendlyHero.tsx",
+        "src/components/GermanCourseOptions.tsx",
+        "src/components/ImportantNotice.tsx",
+        "src/components/OptionalExamNotice.tsx",
+        "src/components/PersonalDevelopmentSection.tsx",
+        "src/components/PlaydayDetails.tsx",
+        "src/components/SchoolNavigation.tsx",
+        "src/components/SchoolYearArchive.tsx",
+        "src/components/SummerCampsSection.tsx",
+        "src/components/TestimonialsSection.tsx",
+        "src/components/WhyChooseSection.tsx",
+        "src/components/ui/dialog.tsx"
+      ],
+      "otherSources": [
+        "src/components/ui/accordion.tsx",
+        "src/components/ui/breadcrumb.tsx",
+        "src/components/ui/calendar.tsx",
+        "src/components/ui/carousel.tsx",
+        "src/components/ui/checkbox.tsx",
+        "src/components/ui/command.tsx",
+        "src/components/ui/context-menu.tsx",
+        "src/components/ui/dropdown-menu.tsx",
+        "src/components/ui/input-otp.tsx",
+        "src/components/ui/menubar.tsx",
+        "src/components/ui/navigation-menu-view.tsx",
+        "src/components/ui/pagination.tsx",
+        "src/components/ui/radio-group.tsx",
+        "src/components/ui/resizable.tsx",
+        "src/components/ui/select.tsx",
+        "src/components/ui/sheet.tsx",
+        "src/components/ui/sidebar-view.tsx",
+        "src/components/ui/toast.tsx"
+      ]
+    },
+    {
+      "name": "next-themes",
+      "version": "^0.3.0",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/sonner-view.tsx"
+      ]
+    },
+    {
+      "name": "react",
+      "version": "^18.3.1",
+      "reachableSources": [
+        "src/App.tsx",
+        "src/pages/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/ChristmasGallery.tsx",
+        "src/lib/consent.ts",
+        "src/lib/page-loader.ts",
+        "src/hooks/use-mobile.tsx",
+        "src/hooks/useFriendlyReveal.ts",
+        "src/components/ContentPageLayout.tsx",
+        "src/components/CourseComparison.tsx",
+        "src/components/CourseRegistrationForm.tsx",
+        "src/components/DetailLayout.tsx",
+        "src/components/EnhancedHeader.tsx",
+        "src/components/ExpandableCardGrid.tsx",
+        "src/components/GermanCourseOptions.tsx",
+        "src/components/ImportantNotice.tsx",
+        "src/components/PrivacyConsent.tsx",
+        "src/components/RouteErrorBoundary.tsx",
+        "src/components/SchoolNavigation.tsx",
+        "src/components/ScrollToPage.tsx",
+        "src/components/SiteRouting.tsx",
+        "src/components/ui/button-view.tsx",
+        "src/components/ui/dialog.tsx"
+      ],
+      "otherSources": [
+        "src/hooks/use-toast.ts",
+        "src/components/NavLink.tsx",
+        "src/components/ui/accordion.tsx",
+        "src/components/ui/alert-dialog.tsx",
+        "src/components/ui/alert.tsx",
+        "src/components/ui/avatar.tsx",
+        "src/components/ui/badge-view.tsx",
+        "src/components/ui/breadcrumb.tsx",
+        "src/components/ui/calendar.tsx",
+        "src/components/ui/card.tsx",
+        "src/components/ui/carousel.tsx",
+        "src/components/ui/chart.tsx",
+        "src/components/ui/checkbox.tsx",
+        "src/components/ui/command.tsx",
+        "src/components/ui/context-menu.tsx",
+        "src/components/ui/drawer.tsx",
+        "src/components/ui/dropdown-menu.tsx",
+        "src/components/ui/form-utils.ts",
+        "src/components/ui/form-view.tsx",
+        "src/components/ui/hover-card.tsx",
+        "src/components/ui/input-otp.tsx",
+        "src/components/ui/input.tsx",
+        "src/components/ui/label.tsx",
+        "src/components/ui/menubar.tsx",
+        "src/components/ui/navigation-menu-view.tsx",
+        "src/components/ui/pagination.tsx",
+        "src/components/ui/popover.tsx",
+        "src/components/ui/progress.tsx",
+        "src/components/ui/radio-group.tsx",
+        "src/components/ui/scroll-area.tsx",
+        "src/components/ui/select.tsx",
+        "src/components/ui/separator.tsx",
+        "src/components/ui/sheet.tsx",
+        "src/components/ui/sidebar-utils.ts",
+        "src/components/ui/sidebar-view.tsx",
+        "src/components/ui/slider.tsx",
+        "src/components/ui/switch.tsx",
+        "src/components/ui/table.tsx",
+        "src/components/ui/tabs.tsx",
+        "src/components/ui/textarea.tsx",
+        "src/components/ui/toast.tsx",
+        "src/components/ui/toggle-group.tsx",
+        "src/components/ui/toggle-view.tsx",
+        "src/components/ui/tooltip.tsx"
+      ]
+    },
+    {
+      "name": "react-day-picker",
+      "version": "^8.10.1",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/calendar.tsx"
+      ]
+    },
+    {
+      "name": "react-dom",
+      "version": "^18.3.1",
+      "reachableSources": [
+        "src/main.tsx"
+      ],
+      "otherSources": []
+    },
+    {
+      "name": "react-hook-form",
+      "version": "^7.61.1",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/form-utils.ts",
+        "src/components/ui/form-view.tsx"
+      ]
+    },
+    {
+      "name": "react-resizable-panels",
+      "version": "^2.1.9",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/resizable.tsx"
+      ]
+    },
+    {
+      "name": "react-router-dom",
+      "version": "^7.18.3",
+      "reachableSources": [
+        "src/App.tsx",
+        "src/pages/not-found/index.tsx",
+        "src/pages/miguel-angel-villaescusa/index.tsx",
+        "src/pages/articole-pro-erudio/index.tsx",
+        "src/pages/8-motive-sa-mi-trimit-copilul-tabara/index.tsx",
+        "src/components/AboutUsSection.tsx",
+        "src/components/ArticleCard.tsx",
+        "src/components/BlogSection.tsx",
+        "src/components/ContentPageLayout.tsx",
+        "src/components/CourseRegistrationForm.tsx",
+        "src/components/CoursesSection.tsx",
+        "src/components/DetailLayout.tsx",
+        "src/components/EnhancedHeader.tsx",
+        "src/components/Footer.tsx",
+        "src/components/FriendlyHero.tsx",
+        "src/components/GermanCourseOptions.tsx",
+        "src/components/PersonalDevelopmentSection.tsx",
+        "src/components/RetiredCampPage.tsx",
+        "src/components/RouteErrorBoundary.tsx",
+        "src/components/SchoolNavigation.tsx",
+        "src/components/ScrollToPage.tsx",
+        "src/components/SiteRouting.tsx",
+        "src/components/SummerCampsSection.tsx",
+        "src/components/TestimonialsSection.tsx",
+        "src/components/WhatsAppButton.tsx"
+      ],
+      "otherSources": [
+        "src/components/HeroSection.tsx",
+        "src/components/NavLink.tsx"
+      ]
+    },
+    {
+      "name": "recharts",
+      "version": "^2.15.4",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/chart.tsx"
+      ]
+    },
+    {
+      "name": "sonner",
+      "version": "^1.7.4",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/sonner-view.tsx",
+        "src/components/ui/sonner.ts"
+      ]
+    },
+    {
+      "name": "tailwind-merge",
+      "version": "^2.6.0",
+      "reachableSources": [
+        "src/lib/utils.ts"
+      ],
+      "otherSources": []
+    },
+    {
+      "name": "tailwindcss-animate",
+      "version": "^1.0.7",
+      "reachableSources": [],
+      "otherSources": []
+    },
+    {
+      "name": "vaul",
+      "version": "^0.9.9",
+      "reachableSources": [],
+      "otherSources": [
+        "src/components/ui/drawer.tsx"
+      ]
+    }
+  ]
+}

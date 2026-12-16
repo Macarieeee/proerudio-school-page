@@ -1,3 +1,5 @@
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import '@/styles/content-presentation.css';
 import EventWelcome from '@/components/EventWelcome';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
@@ -5,7 +7,7 @@ import ContentPageLayout from '@/components/ContentPageLayout';
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={"https://www.proerudio.ro/wp-content/uploads/2016/12/atelier-1.jpg"} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={"/media/064805e2548c403d40ff.webp"} srcSet={`${import.meta.env.BASE_URL}media/5943ed06c63a3687bfa5.webp 640w, ${import.meta.env.BASE_URL}media/064805e2548c403d40ff.webp 1200w`} sizes="100vw" alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/articole-pro-erudio/"}>
@@ -45,10 +47,10 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content event-page event-theme-winter min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content event-page event-theme-winter min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-green">
 <span id="post-9781" aria-hidden="true" />
 <section className={"mobile-page-intro"} aria-label={"Atelierul lui Moș Crăciun"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2016/12/atelier-1.jpg"} alt={"Atelierul lui Moș Crăciun"} decoding={"async"} />
+        <img loading="lazy" src={"/media/064805e2548c403d40ff.webp"} alt={"Atelierul lui Moș Crăciun"} decoding={"async"} />
         <h1>
           {"Atelierul lui Moș Crăciun"}
         </h1>
@@ -78,19 +80,19 @@ export default function Page() {
 <section className="event-section" id="event-content">
 <p className="event-partners">
                                   <span>
-                                    {"Sezonul sărbătorilor se apropie cu pași grăbiți. Așa cum v-am obișnuit, luna decembrie este luna cadourilor și la Pro Erudio. Astfel, îi invităm pe copilași"}
+                                    {"Sezonul sărbătorilor se apropie cu pași grăbiți. Așa cum v-am obișnuit, luna decembrie este luna cadourilor și la Pro Erudio. Astfel, îi invităm pe copii "}
                                     <strong>
                                       {"sâmbătă, 9 decembrie"}
                                     </strong>
                                     <strong>
                                       {","}
                                     </strong>
-                                    {"la un atelier de creație "}
+                                    {" la un atelier de creație "}
                                     <strong>
                                       {"Atelierul lui Moș Crăciun"}
                                     </strong>
-                                    {"începând cu ora 9.00. Atelierele arts and crafts sunt organizate în colaborare cu "}
-                                    <img decoding={"async"} src={"https://www.proerudio.ro/wp-content/uploads/2016/12/puideom.jpg"} />
+                                    {", începând cu ora 9.00. Atelierele arts and crafts sunt organizate în colaborare cu "}
+                                    <img alt="Pui de Om" loading="lazy" decoding={"async"} src={"/media/d4c8de47deb66a714e1b.webp"} />
                                     {", durează "}
                                     <strong>
                                       {"80 de minute"}
@@ -138,12 +140,12 @@ export default function Page() {
                                     <a href={"mailto:office@proerudio.ro"}>
                                       {"office@proerudio.ro"}
                                     </a>
-                                    {" sau un sms la 0771 753 323. La înscriere este necesar să specificați numele și vârsta copilului participant."}
+                                    {" sau un SMS la 0771 753 323. La înscriere este necesar să specificați numele și vârsta copilului participant."}
                                   </span>
                                 </p>
 <p className="event-participation">
                                   <span>
-                                    {"Termen limită pentru înscrieri: "}
+                                    {"Termen-limită pentru înscrieri: "}
                                     <span>
                                       {"30 noiembrie 2017"}
                                     </span>
@@ -155,7 +157,7 @@ export default function Page() {
                                     {"Un eveniment organizat de"}
                                   </span>
                                   <br />
-                                  <img decoding={"async"} alt={"Pro Erudio logo"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/proerudio.png"} />
+                                  <img loading="lazy" decoding={"async"} alt={"Pro Erudio logo"} src={"/media/24f9b73500845b203891.webp"} />
                                   <span>
                                     {"în parteneriat cu"}
                                   </span>

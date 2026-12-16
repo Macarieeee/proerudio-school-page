@@ -1,3 +1,7 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { getPageImage as getContentPageImage } from '@/lib/page-images';
+import { ArticleIntroduction, ContentHeading } from '@/components/ContentPresentation';
+import { Languages as ContentLanguagesIcon, UsersRound as ContentUsersRoundIcon, BookOpen as ContentBookOpenIcon, Wallet as ContentWalletIcon } from 'lucide-react';
 import ImportantNotice from '@/components/ImportantNotice';
 import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
@@ -8,7 +12,7 @@ import image0 from "@/assets/about-classroom.jpg";
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={heroImage} style={{ objectPosition: '50% 30%' }} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={heroImage} style={{ objectPosition: '50% 30%' }} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -18,7 +22,7 @@ export default function Page() {
           </svg>
           {"Pagina principală"}
         </a>
-        <p className={"mb-4 flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.2em] text-background/75"}>
+        {" "}<p className={"mb-4 flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.2em] text-background/75"}>
           <svg xmlns={"http://www.w3.org/2000/svg"} width={"24"} height={"24"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"} className={"lucide lucide-book-open h-4 w-4"}>
             <path d={"M12 7v14"}></path>
             <path d={"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"}></path>
@@ -36,9 +40,8 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
-      <section className={"mobile-page-intro"} aria-label={"Parler français, c’est cool!"}>
-        <img src={heroImage} style={{ objectPosition: '50% 30%' }} alt={"Parler français, c’est cool!"} decoding={"async"} />
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-blue">
+      <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"Parler français, c’est cool!"}>
         <h1>
           <strong>Parler français, c’est cool!</strong>
         </h1>
@@ -68,9 +71,9 @@ export default function Page() {
                           </div>
                           <div>
                             <div>
-                              <p>
-                                {"Descoperă limba franceza. Comunică cu încredere. Explorează o cultură fascinantă."}
-                              </p>
+                              <ArticleIntroduction title={"Parler français, c’est cool!"} label={"Cursuri Pro Erudio"} icon={ContentLanguagesIcon}><p>
+                                {"Descoperă limba franceză. Comunică cu încredere. Explorează o cultură fascinantă."}
+                              </p></ArticleIntroduction>
                             </div>
                           </div>
                           <div>
@@ -84,13 +87,13 @@ export default function Page() {
                                 <div>
                                   <div>
                                     <div>
-                                      <h5>
+                                      <ContentHeading as="p" data-heading-style="h5" icon={ContentUsersRoundIcon}>
                                         {"Pentru copii și adolescenți de 11 - 17 ani (nivel A1- B1)"}
-                                      </h5>
+                                      </ContentHeading>
                                       <div>
                                         <div>
                                           <p>
-                                            {"“Limba lui Molière” este o limbă de cultură (și nu doar din perspectiva aristocrației și burgheziei europene a secolului al XIX-lea ), recunoscută pentru îmbinarea melodioasă a sunetelor sale și bogăției vocabularului. Franceza este limbă oficială în peste 29 de țări și a doua cea mai vorbită limbă din Uniunea Europeană. Istoria colonială a Franței a ajutat la răspândirea acestei limbi în același fel ca și limba engleză, ajungând să existe la nivel internațional mai puțini vorbitori nativi decât vorbitori de limbă franceză ca limbă străină. Astfel, abilitățile de a vorbi limba franceză sunt importante atât pentru relații economice la nivel internațional, cât și din motive culturale (literatură, istorie, arte plastice, muzică)."}
+                                            {"“Limba lui Molière” este o limbă de cultură (și nu doar din perspectiva aristocrației și burgheziei europene a secolului al XIX-lea), recunoscută pentru îmbinarea melodioasă a sunetelor sale și bogăția vocabularului. Franceza este limbă oficială în peste 29 de țări și a doua cea mai vorbită limbă din Uniunea Europeană. Istoria colonială a Franței a ajutat la răspândirea acestei limbi în același fel ca și limba engleză, ajungând să existe la nivel internațional mai puțini vorbitori nativi decât vorbitori de limbă franceză ca limbă străină. Astfel, abilitățile de a vorbi limba franceză sunt importante atât pentru relații economice la nivel internațional, cât și din motive culturale (literatură, istorie, arte plastice, muzică)."}
                                           </p>
                                         </div>
                                       </div>
@@ -106,7 +109,7 @@ export default function Page() {
                                 {"Odată cu răspândirea limbii engleze în lume și dezvoltarea tehnologiei în această limbă, interesul pentru învățarea limbii franceze a scăzut. În aceste condiții, cunoașterea limbii franceze devine un avantaj, oferind o șansă în plus celor care o învață, mai precis numeroase perspective de dezvoltare, inclusiv căi de acces către universul de afaceri și cel cultural."}
                               </p>
                               <p>
-                                {"În plus, începând din anul scolar 2029-2030, competențele lingvistice la examenul de Bacalaureat se susțin la două limbi străine, iar învățarea limbii franceze este destul de facilă copiilor români datorită originilor comune în limba latină."}
+                                {"În plus, începând din anul școlar 2029-2030, competențele lingvistice la examenul de Bacalaureat se susțin la două limbi străine, iar învățarea limbii franceze este destul de facilă copiilor români datorită originilor comune în limba latină."}
                               </p>
                             </div>
                           </div>
@@ -118,9 +121,9 @@ export default function Page() {
                               <p>
                                 {"La Parler français, c’est cool!, aducem limba franceză aproape de interesele copiilor și adolescenților. Prin activități interactive și teme relevante pentru vârsta lor, îi încurajăm să participe, să își exprime ideile și să folosească ceea ce învață în situații concrete de comunicare."}
                               </p>
-                              <h4>
+                              <ContentHeading as="p" data-heading-style="h4" icon={ContentLanguagesIcon}>
                                 {"Trei niveluri, un parcurs adaptat fiecărui cursant."}
-                              </h4>
+                              </ContentHeading>
                               <p>
                                 {"Grupele se formează în funcție de vârstă și de cunoștințele de limba franceză, astfel încât fiecare participant să poată progresa pornind de la nivelul său."}
                               </p>
@@ -139,9 +142,9 @@ export default function Page() {
                           </div>
                           <div>
                             <div>
-                              <h4>
+                              <ContentHeading as="h3" data-heading-style="h4" icon={ContentBookOpenIcon}>
                                 {"Ce învățăm la curs?"}
-                              </h4>
+                              </ContentHeading>
                             </div>
                           </div>
                           <div>
@@ -166,9 +169,9 @@ export default function Page() {
                                   {"Folosirea practică a limbii: conectăm noțiunile învățate cu situații de comunicare apropiate de universul cursanților."}
                                 </li>
                               </ul>
-                              <h4>
+                              <ContentHeading as="h3" data-heading-style="h4" icon={ContentLanguagesIcon}>
                                 {"Franceza dincolo de manual"}
-                              </h4>
+                              </ContentHeading>
                               <p>
                                 {"Învățarea unei limbi înseamnă și descoperirea culturii care îi dă viață. Explorăm universul unor autori precum Alexandre Dumas, Jules Verne și Victor Hugo, prin texte selectate în funcție de nivelul grupei, și folosim cântece și secvențe de film pentru a exersa înțelegerea limbii."}
                               </p>
@@ -183,9 +186,9 @@ export default function Page() {
                                 <div>
                                   <div>
                                     <div>
-                                      <h2>
+                                      <ContentHeading as="h2" icon={ContentWalletIcon}>
                                         {"Program și tarif"}
-                                      </h2>
+                                      </ContentHeading>
                                     </div>
                                   </div>
                                   <div>
@@ -207,36 +210,24 @@ export default function Page() {
                             <div>
                               <div>
                                 <div>
-                                  <CourseDetailsCard>
-                                    <div className={"course-details-header"}>
-                                      <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
-
-                                      </div>
-                                      <h2>
-                                        {"Parler francais, c'est cool!"}
-                                      </h2>
-                                      <div className={"course-price"}>
-                                        <sup>
-                                          {"Lei"}
-                                        </sup>
-                                        <span>
-                                          {"130"}
-                                        </span>
-                                        <sup>
-                                          {"curs"}
-                                        </sup>
-                                      </div>
-                                      <hr />
-                                      <p>
+                                  <CourseDetailsCard
+  heading={<><h2>
+                                        {"Parler français, c'est cool!"}
+                                      </h2></>}
+  category={<><p>
                                         <big>
                                           {"CURS DE LIMBA FRANCEZĂ"}
                                         </big>
-                                      </p>
-                                    </div>
-                                    <div className={"course-details-facts"}>
+                                      </p></>}
+  image={{ src: getContentPageImage("/parler-francais-cest-cool/") }}
+  fallbackPhoto={<div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
+
+                                      </div>}
+  tariff={{ kind: 'standard', price: {"amount":"130","currency":"Lei","unit":"curs"} }}
+  facts={<>
                                       <span>
                                         <p></p>
-                                        <ul>
+                                        <ul className="course-facts-list">
                                           <li className={"course-fact"}>
                                             <span className={"course-fact-icon"}>
                                               <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
@@ -291,15 +282,15 @@ export default function Page() {
                                         </ul>
                                         <p></p>
                                       </span>
-                                    </div>
-                                    <div className={"course-details-footer"}>
-                                      <a href={"/inscriere-cursuri-pro-erudio/"} title={"Inscrie-te la acest curs"} className={"course-enroll-button"}>
+                                    </>}
+  action={<>
+                                      <a href="/inscriere-cursuri-pro-erudio/?course=parler-francais-cest-cool#inscriere" title={"Inscrie-te la acest curs"} className={"course-enroll-button"}>
                                         <span>
                                           {"Inscrie-te la acest curs"}
                                         </span>
                                       </a>
-                                    </div>
-                                  </CourseDetailsCard>
+                                    </>}
+/>
                                   <div>
                                     <div>
                                       <ImportantNotice title="Modalități de plată">
@@ -318,14 +309,14 @@ export default function Page() {
                                         </li>
                                       </ul>
                                       </ImportantNotice>
-                                      <h4>
+                                      <ContentHeading as="h3" data-heading-style="h4" icon={ContentLanguagesIcon}>
                                         {"Primul pas spre conversații în franceză începe aici"}
-                                      </h4>
+                                      </ContentHeading>
                                       <p>
                                         {"Oferă-i copilului tău ocazia să descopere limba franceză într-un mediu care îi încurajează curiozitatea, participarea și încrederea în propriile abilități."}
                                       </p>
                                       <p>
-                                        <a className={"course-enroll-button"} href={"/inscriere-cursuri-pro-erudio/"} title={"Înscrie-te la cursul de limbă franceză!"}>
+                                        <a className={"course-enroll-button"} href="/inscriere-cursuri-pro-erudio/?course=parler-francais-cest-cool#inscriere" title={"Înscrie-te la cursul de limbă franceză!"}>
                                           {"Înscrie-te la cursul de limbă franceză!"}
                                         </a>
                                       </p>
@@ -348,10 +339,10 @@ export default function Page() {
                         <div>
                           <div>
                             <div>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentUsersRoundIcon}>
                                 {"Alte cursuri "}
                                 {"pentru copii:"}
-                              </h3>
+                              </ContentHeading>
                             </div>
                           </div>
                           <div>
@@ -365,7 +356,8 @@ export default function Page() {
                           <div>
                             <div className={"related-content-grid"} id={"card-grid-0"}>
                               <a href={"/alte-cursuri-pentru-copii/cursuri-de-limba-germana-pentru-copii-si-adolescenti/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/cursuri-de-limba-germana-pentru-copii-si-adolescenti/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/alte-cursuri-pentru-copii/cursuri-de-limba-germana-pentru-copii-si-adolescenti/")} />
                                   <h3>
                                     {"Cursuri de limba germană pentru copii și adolescenți"}
                                   </h3>
@@ -374,9 +366,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"Cursuri de limba germană Wieso nicht? pentru copii și adolescenți de 5 - 17 ani, niveluri Pre-A1–B1, la sediu și online. Grupe de maximum 9 participanți."}
-                                  </p>
+                                  <p>{"Cunoaște cursurile de germană la Pro Erudio, unde poveștile, cântecele și exercițiile îi ajută pe copii să descopere limba."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -386,7 +376,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/alte-cursuri-pentru-copii/cursuri-de-limba-spaniola-pentru-copii/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/cursuri-de-limba-spaniola-pentru-copii/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/alte-cursuri-pentru-copii/cursuri-de-limba-spaniola-pentru-copii/")} />
                                   <h3>
                                     {"Cursuri de limba spaniolă pentru copii"}
                                   </h3>
@@ -395,9 +386,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"Cursuri de limba spaniolă pentru copii cu profesori nativi spanioli. Spaniola nu este numai limba telenovelelor, dar și a exprimarii pasiunii, limba iubirii"}
-                                  </p>
+                                  <p>{"Descoperă motive pentru a învăța spaniola și află cum sunt organizate cursurile pentru copii la Pro Erudio."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -407,7 +396,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-teatru-pentru-copii/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-teatru-pentru-copii/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-teatru-pentru-copii/")} />
                                   <h3>
                                     {"Cursuri de teatru pentru copii – Cursuri actorie Pro Erudio"}
                                   </h3>
@@ -416,9 +406,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"Teatru pentru copii - Cursuri in care dezvoltam expresivitatea copiilor prin exercitii de respiratie, mimica, controlarea expresiilor de mirare, fericire"}
-                                  </p>
+                                  <p>{"Cursuri de teatru pentru copii, cu jocuri de improvizație, dicție, pantomimă și exerciții de expresivitate."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -428,7 +416,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-sah-pentru-copii/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-sah-pentru-copii/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-sah-pentru-copii/")} />
                                   <h3>
                                     {"Cursuri de șah pentru copii"}
                                   </h3>
@@ -437,9 +426,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"Cursuri de șah pentru copii. Practicand jocul de sah, copilul dezvolta notiuni de strategie, planificare, competitie, anticipare, amenintare, autocontrol."}
-                                  </p>
+                                  <p>{"Descoperă cursurile de șah și cum jocul îi ajută pe copii să exerseze strategia, anticiparea și autocontrolul."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -449,7 +436,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/creioane-si-culori/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/creioane-si-culori/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/creioane-si-culori/")} />
                                   <h3>
                                     {"Creioane și culori"}
                                   </h3>
@@ -458,9 +446,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"Creioane și culori (pentru copii de 5-7 si 8 - 10 ani) Prezentare generală Desenul este"}
-                                  </p>
+                                  <p>{"Descoperă cursul de desen și pictură în care copiii învață tehnici de lucru și își exprimă ideile și emoțiile prin imagini."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -470,7 +456,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/planeta-animalelor/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/planeta-animalelor/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/planeta-animalelor/")} />
                                   <h3>
                                     {"Planeta animalelor"}
                                   </h3>
@@ -479,9 +466,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"Planeta animalelor (pentru copii de 5-7 și 8 - 10 ani) Prezentare generală Lumea animalelor"}
-                                  </p>
+                                  <p>{"Copiii explorează lumea animalelor și își dezvoltă curiozitatea și abilitățile de colaborare prin activități de grup."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -491,7 +476,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/alte-cursuri-pentru-copii/proiectul-arta/clubul-iubeste-arta/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/clubul-iubeste-arta/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/clubul-iubeste-arta/")} />
                                   <h3>
                                     {"Clubul Iubeste ARTA"}
                                   </h3>
@@ -500,9 +486,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"De ce arta? Arta are o multitudine de forme și toate ajută la dezvoltarea copiilor: dansul, muzica, teatrul și nu în ultimul rând, artele plastice."}
-                                  </p>
+                                  <p>{"Citește despre clubul în care copiii descoperă arta, experimentează tehnici de lucru și își prezintă proiectele proprii."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -512,7 +496,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/alte-cursuri-pentru-copii/proiectul-arta/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/")} />
                                   <h3>
                                     {"Proiectul ARTA"}
                                   </h3>
@@ -521,9 +506,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"Proiectul ARTA COLABORARE De această dată, nu arta în sine este cea care dezvoltă abilitățile"}
-                                  </p>
+                                  <p>{"Descoperă activitățile Proiectului ARTA, unde copiii lucrează cu materiale și tehnici creative și învață să colaboreze."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -533,7 +516,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/alte-cursuri-pentru-copii/proiectul-arta/cutiuta-magica/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/cutiuta-magica/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/cutiuta-magica/")} />
                                   <h3>
                                     {"Cutiuța magică"}
                                   </h3>
@@ -542,9 +526,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"Este un curs proiectat să încurajeze imaginația copiilor. Ce poți crea din hârtie, lipici, sfoară și câteva culori? O câmpie cu flori, desigur! Sau niște fluturași!"}
-                                  </p>
+                                  <p>{"Un curs în care copiii își folosesc imaginația și creează obiecte din hârtie, lipici, sfoară și alte materiale."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -554,7 +536,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/alte-cursuri-pentru-copii/proiectul-arta/pictaaam/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/pictaaam/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/alte-cursuri-pentru-copii/proiectul-arta/pictaaam/")} />
                                   <h3>
                                     {"Pictăăăm"}
                                   </h3>
@@ -563,9 +546,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"Când ne gândim la pictură ne gândim la marii artiști ai trecutului și prezentului, la tablouri care se vând cu milioane de dolari, la picturi murale și mulți ani de exercițiu pentru a dobândi abilitățile și cunoștințele necesare pentru a stăpâni această formă de artă… sau nu?"}
-                                  </p>
+                                  <p>{"Află cum cursul Pictăăăm îi invită pe copii să exploreze pictura, să folosească materiale diferite și să își exprime ideile artistic."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>

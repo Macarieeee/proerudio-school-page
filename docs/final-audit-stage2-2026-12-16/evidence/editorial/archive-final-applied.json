@@ -1,0 +1,613 @@
+{
+  "mode": "apply",
+  "reviewed": 41,
+  "changed": 40,
+  "edits": 774,
+  "replacements": 925,
+  "unmatched": [],
+  "status": "PASS",
+  "files": [
+    {
+      "file": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-1/index.tsx",
+      "edits": 7,
+      "replacements": 7,
+      "changed": true,
+      "numericCardSummaries": [],
+      "bodyNumericSequencePreserved": true,
+      "beforeSha256": "7429864155945c19c0bdaadeb321e3c8fd13799a90b34fe783df6bcba2dcf506",
+      "afterSha256": "f2bb9f7f962fb19972223ad27f6b643f1db5c171c50f0220c3c621e5221597c3",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-2/index.tsx",
+      "edits": 22,
+      "replacements": 26,
+      "changed": true,
+      "numericCardSummaries": [
+        {
+          "before": "British Camps 2015 – Jurnal de tabara – Ziua 7 Ziua despărțirii. Toată lumea este tristă că tot începutul are și un sfarșit,",
+          "after": "Ziua despărțirii. Copiii și-au promis să păstreze legătura și să se revadă anul viitor.",
+          "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+        },
+        {
+          "before": "British Camps 2015 – Jurnal de tabara – Ziua 6 După cursurile de dimineață am început pregătirile pentru petrecerea de bun-rămas. Am confecționat",
+          "after": "După cursurile de dimineață, copiii s-au pregătit pentru petrecerea de bun-rămas și au confecționat măști de carnaval.",
+          "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+        },
+        {
+          "before": "British Camps 2015 – Jurnal de tabara – Ziua 5 Ziua a cincea a fost plină de evenimente: am jucat strategic, pe echipe,",
+          "after": "Copiii au jucat paintball pe echipe și au făcut brățările prieteniei și poduri din hârtie.",
+          "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+        },
+        {
+          "before": "British Camps 2015 – Jurnal de tabara – Ziua 4 Începem ziua cu soare. Ne energizăm cu un joc muzical, apoi mergem la",
+          "after": "Începem ziua cu soare și un joc muzical, apoi mergem la cursurile de engleză în aer liber.",
+          "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+        }
+      ],
+      "bodyNumericSequencePreserved": false,
+      "beforeSha256": "4ab42948fdb79fdf4b27f87367b135c3004e2dfe1fe195bd638ac028d10dd887",
+      "afterSha256": "f116a024d2506419bd2a05859f9736fd0fac1140c84a3b72175c61ca68cbfe93",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-3/index.tsx",
+      "edits": 21,
+      "replacements": 36,
+      "changed": true,
+      "numericCardSummaries": [
+        {
+          "before": "British Camps 2015 – Jurnal de tabara – Ziua 7 Ziua despărțirii. Toată lumea este tristă că tot începutul are și un sfarșit,",
+          "after": "Ziua despărțirii. Copiii și-au promis să păstreze legătura și să se revadă anul viitor.",
+          "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+        },
+        {
+          "before": "British Camps 2015 – Jurnal de tabara – Ziua 6 După cursurile de dimineață am început pregătirile pentru petrecerea de bun-rămas. Am confecționat",
+          "after": "După cursurile de dimineață, copiii s-au pregătit pentru petrecerea de bun-rămas și au confecționat măști de carnaval.",
+          "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+        },
+        {
+          "before": "British Camps 2015 – Jurnal de tabara – Ziua 5 Ziua a cincea a fost plină de evenimente: am jucat strategic, pe echipe,",
+          "after": "Copiii au jucat paintball pe echipe și au făcut brățările prieteniei și poduri din hârtie.",
+          "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+        },
+        {
+          "before": "British Camps 2015 – Jurnal de tabara – Ziua 4 Începem ziua cu soare. Ne energizăm cu un joc muzical, apoi mergem la",
+          "after": "Începem ziua cu soare și un joc muzical, apoi mergem la cursurile de engleză în aer liber.",
+          "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+        },
+        {
+          "before": "British Camps 2015 – Jurnal de tabara – Ziua 2 Incepem o zi minunata de vara dupa toamna de ieri. Facem cursurile de",
+          "after": "După cursurile de dimineață, copiii au mers la piscină. La atelierul de colaj au creat opere de artă din flori culese de ei.",
+          "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+        }
+      ],
+      "bodyNumericSequencePreserved": false,
+      "beforeSha256": "bcf925977540fb94a03cbf2492dfff751e7f35d8e63308e19d44538f10fbdadb",
+      "afterSha256": "ca541e1138bf617e96054c0de8d4b6d4b5251371c7d6f999d8414c57761f5779",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-4/index.tsx",
+      "edits": 20,
+      "replacements": 24,
+      "changed": true,
+      "numericCardSummaries": [
+        {
+          "before": "British Camps 2015 – Jurnal de tabara – Ziua 7 Ziua despărțirii. Toată lumea este tristă că tot începutul are și un sfarșit,",
+          "after": "Ziua despărțirii. Copiii și-au promis să păstreze legătura și să se revadă anul viitor.",
+          "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+        },
+        {
+          "before": "British Camps 2015 – Jurnal de tabara – Ziua 6 După cursurile de dimineață am început pregătirile pentru petrecerea de bun-rămas. Am confecționat",
+          "after": "După cursurile de dimineață, copiii s-au pregătit pentru petrecerea de bun-rămas și au confecționat măști de carnaval.",
+          "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+        },
+        {
+          "before": "British Camps 2015 – Jurnal de tabara – Ziua 5 Ziua a cincea a fost plină de evenimente: am jucat strategic, pe echipe,",
+          "after": "Copiii au jucat paintball pe echipe și au făcut brățările prieteniei și poduri din hârtie.",
+          "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+        },
+        {
+          "before": "British Camps 2015 – Jurnal de tabara – Ziua 2 Incepem o zi minunata de vara dupa toamna de ieri. Facem cursurile de",
+          "after": "După cursurile de dimineață, copiii au mers la piscină. La atelierul de colaj au creat opere de artă din flori culese de ei.",
+          "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+        }
+      ],
+      "bodyNumericSequencePreserved": false,
+      "beforeSha256": "130994202ced1f4d3a903d538e0205d0c4fa886f092b132a3415b6f1c0609f6a",
+      "afterSha256": "d086a51ae5eed04336e2b074fe49d471ed39d90d86e9f43e7e0daf14612f6bf3",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-5/index.tsx",
+      "edits": 15,
+      "replacements": 19,
+      "changed": true,
+      "numericCardSummaries": [
+        {
+          "before": "British Camps 2015 – Jurnal de tabara – Ziua 7 Ziua despărțirii. Toată lumea este tristă că tot începutul are și un sfarșit,",
+          "after": "Ziua despărțirii. Copiii și-au promis să păstreze legătura și să se revadă anul viitor.",
+          "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+        },
+        {
+          "before": "British Camps 2015 – Jurnal de tabara – Ziua 6 După cursurile de dimineață am început pregătirile pentru petrecerea de bun-rămas. Am confecționat",
+          "after": "După cursurile de dimineață, copiii s-au pregătit pentru petrecerea de bun-rămas și au confecționat măști de carnaval.",
+          "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+        },
+        {
+          "before": "British Camps 2015 – Jurnal de tabara – Ziua 4 Începem ziua cu soare. Ne energizăm cu un joc muzical, apoi mergem la",
+          "after": "Începem ziua cu soare și un joc muzical, apoi mergem la cursurile de engleză în aer liber.",
+          "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+        },
+        {
+          "before": "British Camps 2015 – Jurnal de tabara – Ziua 2 Incepem o zi minunata de vara dupa toamna de ieri. Facem cursurile de",
+          "after": "După cursurile de dimineață, copiii au mers la piscină. La atelierul de colaj au creat opere de artă din flori culese de ei.",
+          "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+        }
+      ],
+      "bodyNumericSequencePreserved": false,
+      "beforeSha256": "7389355720a3edcf8843682d4708e20368c750a05e303e1247576bfeb5f34872",
+      "afterSha256": "407554d0b713d976f218253a462d3a9bb1a1a7af01d01446ebb5d097c26e881b",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-6/index.tsx",
+      "edits": 16,
+      "replacements": 20,
+      "changed": true,
+      "numericCardSummaries": [
+        {
+          "before": "British Camps 2015 – Jurnal de tabara – Ziua 7 Ziua despărțirii. Toată lumea este tristă că tot începutul are și un sfarșit,",
+          "after": "Ziua despărțirii. Copiii și-au promis să păstreze legătura și să se revadă anul viitor.",
+          "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+        },
+        {
+          "before": "British Camps 2015 – Jurnal de tabara – Ziua 5 Ziua a cincea a fost plină de evenimente: am jucat strategic, pe echipe,",
+          "after": "Copiii au jucat paintball pe echipe și au făcut brățările prieteniei și poduri din hârtie.",
+          "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+        },
+        {
+          "before": "British Camps 2015 – Jurnal de tabara – Ziua 4 Începem ziua cu soare. Ne energizăm cu un joc muzical, apoi mergem la",
+          "after": "Începem ziua cu soare și un joc muzical, apoi mergem la cursurile de engleză în aer liber.",
+          "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+        },
+        {
+          "before": "British Camps 2015 – Jurnal de tabara – Ziua 2 Incepem o zi minunata de vara dupa toamna de ieri. Facem cursurile de",
+          "after": "După cursurile de dimineață, copiii au mers la piscină. La atelierul de colaj au creat opere de artă din flori culese de ei.",
+          "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+        }
+      ],
+      "bodyNumericSequencePreserved": false,
+      "beforeSha256": "23853eb4f7789555edf19c59890609a512a22d33b1594336b965bdf1a1e733be",
+      "afterSha256": "34803f8cbf5175a25bb53a9e7437c150df2a0a68509bee276c4750f49201863c",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2015-jurnal-de-tabara-ziua-7/index.tsx",
+      "edits": 15,
+      "replacements": 19,
+      "changed": true,
+      "numericCardSummaries": [
+        {
+          "before": "British Camps 2015 – Jurnal de tabara – Ziua 6 După cursurile de dimineață am început pregătirile pentru petrecerea de bun-rămas. Am confecționat",
+          "after": "După cursurile de dimineață, copiii s-au pregătit pentru petrecerea de bun-rămas și au confecționat măști de carnaval.",
+          "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+        },
+        {
+          "before": "British Camps 2015 – Jurnal de tabara – Ziua 5 Ziua a cincea a fost plină de evenimente: am jucat strategic, pe echipe,",
+          "after": "Copiii au jucat paintball pe echipe și au făcut brățările prieteniei și poduri din hârtie.",
+          "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+        },
+        {
+          "before": "British Camps 2015 – Jurnal de tabara – Ziua 4 Începem ziua cu soare. Ne energizăm cu un joc muzical, apoi mergem la",
+          "after": "Începem ziua cu soare și un joc muzical, apoi mergem la cursurile de engleză în aer liber.",
+          "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+        },
+        {
+          "before": "British Camps 2015 – Jurnal de tabara – Ziua 2 Incepem o zi minunata de vara dupa toamna de ieri. Facem cursurile de",
+          "after": "După cursurile de dimineață, copiii au mers la piscină. La atelierul de colaj au creat opere de artă din flori culese de ei.",
+          "reason": "Descrierea cardului era trunchiată și relua titlul. Un rezumat integral păstrează informațiile verificabile din însemnare."
+        }
+      ],
+      "bodyNumericSequencePreserved": false,
+      "beforeSha256": "9c3bee5630eae0538b7ba419a12b9242479a8d57c60d60d0bdf12ce25a849acc",
+      "afterSha256": "fea37da0a5cce02f5e855e8f80e7a68e7c95740ab31f4adc4e1b325421183a44",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-1/index.tsx",
+      "edits": 14,
+      "replacements": 20,
+      "changed": true,
+      "numericCardSummaries": [],
+      "bodyNumericSequencePreserved": true,
+      "beforeSha256": "822cabc0808a62e67eddec452ba8c0f7ee17fb0cda24fdf3c269512eaf3b2172",
+      "afterSha256": "37916284f7e66f0e30fc5a9db3887d4c38f335d47848c961980566e9d42b9479",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-2/index.tsx",
+      "edits": 14,
+      "replacements": 32,
+      "changed": true,
+      "numericCardSummaries": [],
+      "bodyNumericSequencePreserved": true,
+      "beforeSha256": "d555364ac4fd97dee0fbdd7a3b4ca064cb6e64b902a32c1bf16561dacba4a195",
+      "afterSha256": "3f037e2ca9d3fe9ebf90bce7f3fbea10b5304f550254dea25bc8cb4cdc192d6e",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-3/index.tsx",
+      "edits": 16,
+      "replacements": 34,
+      "changed": true,
+      "numericCardSummaries": [],
+      "bodyNumericSequencePreserved": true,
+      "beforeSha256": "4f9ad473dcbe7aa65ac37b388f6ad2a9d5a8001c076e14e7f7c99cdce06b4836",
+      "afterSha256": "b927c46bae0890cf35f37bbfc5ca76766b2346640a8c9d2fd2a5249410edc5e4",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-4/index.tsx",
+      "edits": 15,
+      "replacements": 32,
+      "changed": true,
+      "numericCardSummaries": [],
+      "bodyNumericSequencePreserved": true,
+      "beforeSha256": "4ca5f0c4e840bf839a8f788aac34eedcb36785ea18351cf6954a8bc3c34d63ad",
+      "afterSha256": "49d9ee26aac7925b504e32e9e78cbb0e531065ae47a731bbc40a93ab7741f9ca",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-5/index.tsx",
+      "edits": 18,
+      "replacements": 19,
+      "changed": true,
+      "numericCardSummaries": [],
+      "bodyNumericSequencePreserved": true,
+      "beforeSha256": "545a6645ee62ee3a904b3f13a2ccadf62f7fccc414f1cd619547bae09e87ce2c",
+      "afterSha256": "a92c7c60a10ddc37688971e7917ef1ce1ad765d6520aa18e54db1daad5920f9a",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-6/index.tsx",
+      "edits": 16,
+      "replacements": 17,
+      "changed": true,
+      "numericCardSummaries": [],
+      "bodyNumericSequencePreserved": true,
+      "beforeSha256": "177774ae86b5e7b1c55e128cc3fe233b3d119cb0b75196c4f335e4fafc36517a",
+      "afterSha256": "d49f319ac5643567e89182b446f2b9ee435d10b152c4975d57cde18beb7c3634",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/british-camps-2016-jurnal-de-tabara-ziua-7/index.tsx",
+      "edits": 18,
+      "replacements": 19,
+      "changed": true,
+      "numericCardSummaries": [],
+      "bodyNumericSequencePreserved": true,
+      "beforeSha256": "624962347bcc9d958d642f0b16fc0fef265217102bea5a6616590ec0c79949ad",
+      "afterSha256": "d77c8fdd81f74595debd98551ebd558dd75a1018736100e8495994fdc2c99f83",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/jurnal-de-tabara-british-camps-2015-seria-1/index.tsx",
+      "edits": 8,
+      "replacements": 8,
+      "changed": true,
+      "numericCardSummaries": [],
+      "bodyNumericSequencePreserved": true,
+      "beforeSha256": "53bd7391a0b3c8820f3a16ca1455d163d6758f0ddaa66e385953d68df8579531",
+      "afterSha256": "eeb600ad6c98813815fe29190e656bd6e30e5815e0fbe55f87c1238b775cb4ed",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/jurnal-de-tabara-british-camps-2015-seria-2/index.tsx",
+      "edits": 15,
+      "replacements": 15,
+      "changed": true,
+      "numericCardSummaries": [],
+      "bodyNumericSequencePreserved": true,
+      "beforeSha256": "d3c7a19ef5f7a720806b6c1694ad81f7d5d94da6cd19a717293319d3272129e9",
+      "afterSha256": "38ecd932e48dd11c0662fa72be213c518a06d65bded3ad3bc5cb4a5e0474ca19",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/jurnal-de-tabara-british-camps-2016/index.tsx",
+      "edits": 8,
+      "replacements": 8,
+      "changed": true,
+      "numericCardSummaries": [],
+      "bodyNumericSequencePreserved": true,
+      "beforeSha256": "19ba62f32b356622dbbff2205017d75787a329c0e7e677ff19633ebc958dd574",
+      "afterSha256": "44023448eff840509ae1f167c120dc10b0306ce2e9f20ccd38cccf6f267cc6eb",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/jurnal-de-tabara-english-adventure-camp-2015-ziua-1/index.tsx",
+      "edits": 14,
+      "replacements": 16,
+      "changed": true,
+      "numericCardSummaries": [],
+      "bodyNumericSequencePreserved": true,
+      "beforeSha256": "3ba26bc3161f7ddd69a3ee8b5afbdaadbee6a60402b7b723ee3d23415aa76fb8",
+      "afterSha256": "8ae8b49e21c069e5ffb932182f35503c8bc0d3dcea4b31328d9fccfbf62b2b46",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/jurnal-de-tabara-english-adventure-camp-2015-ziua-2/index.tsx",
+      "edits": 32,
+      "replacements": 36,
+      "changed": true,
+      "numericCardSummaries": [],
+      "bodyNumericSequencePreserved": true,
+      "beforeSha256": "944ce4492559d644b58d8de02bf2938617269dccee1e67b4f51498c6bd247d8c",
+      "afterSha256": "7e07ea4d344d5dbb043377df453c4f268ab66327c25a57ab07dcb17707c59ed8",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/jurnal-de-tabara-english-adventure-camp-2015-ziua-3/index.tsx",
+      "edits": 24,
+      "replacements": 28,
+      "changed": true,
+      "numericCardSummaries": [],
+      "bodyNumericSequencePreserved": true,
+      "beforeSha256": "6543fab4de1cca34d9c1940dd5560ea3e87ae5f5c2d7cfc998df5376a551291c",
+      "afterSha256": "b2ca4dd1ad8fe0e92645b20979736014f8d1a0d208536b0d5073dd83bd60bf65",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/jurnal-de-tabara-english-adventure-camp-2015-ziua-4/index.tsx",
+      "edits": 24,
+      "replacements": 28,
+      "changed": true,
+      "numericCardSummaries": [],
+      "bodyNumericSequencePreserved": true,
+      "beforeSha256": "b0b72ee556ccb8c5a5c4d5bccba261a351c5090be6ebad41d7e3c3125a7b7981",
+      "afterSha256": "9505a13acc9799decad792c50ee7198152fdf762457a66329d2c1128c6021988",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/jurnal-de-tabara-english-adventure-camp-2015-ziua-5/index.tsx",
+      "edits": 27,
+      "replacements": 31,
+      "changed": true,
+      "numericCardSummaries": [],
+      "bodyNumericSequencePreserved": true,
+      "beforeSha256": "4ee2cef33d0b2c5f2e9d6d1cf377d25acb39aee8f248496126674f5d2000a8d0",
+      "afterSha256": "a85ca69520cb8de362757c5ba1a429a13a50e5dfae391dd45bbebfd9836e693e",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/jurnal-de-tabara-english-adventure-camp-2015-ziua-6/index.tsx",
+      "edits": 26,
+      "replacements": 30,
+      "changed": true,
+      "numericCardSummaries": [],
+      "bodyNumericSequencePreserved": true,
+      "beforeSha256": "6a4547b79903e915087111ba8fdcbcf0b8ec85995e7108099f39d5756fc13d5a",
+      "afterSha256": "a0f4293137e4683e479428ff23ba72af12282b99abf6cf396190d5d84cfb689a",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/jurnal-de-tabara-english-adventure-camp-2015-ziua-7/index.tsx",
+      "edits": 24,
+      "replacements": 28,
+      "changed": true,
+      "numericCardSummaries": [],
+      "bodyNumericSequencePreserved": true,
+      "beforeSha256": "bef0fa355269e2a49712af48e7726afb1708d3377195b96f87d1c867a468e466",
+      "afterSha256": "a32b61e90c6d539fe0fd6a5b9f82c363c3b214b773fe382e3a28173c38529d70",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/jurnal-de-tabara-english-explorers-camp-2021/index.tsx",
+      "edits": 34,
+      "replacements": 35,
+      "changed": true,
+      "numericCardSummaries": [],
+      "bodyNumericSequencePreserved": true,
+      "beforeSha256": "20deab8fef3f3724eb36f10274d5e497d09cdc55253d492badf3fd21c3ce7c26",
+      "afterSha256": "46dc0d9c0f757e8874cc672a400e9a9a215bff94ee4136c0615f7998d1fb3b66",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/scoala-de-vara-de-limba-engleza-la-dublin/index.tsx",
+      "edits": 24,
+      "replacements": 27,
+      "changed": true,
+      "numericCardSummaries": [],
+      "bodyNumericSequencePreserved": true,
+      "beforeSha256": "88a8ee0ac137412d893e8ad97bd9bf0aa73af1d9218c26d27d9dd848cb1fc656",
+      "afterSha256": "3d8e188c99ef517745ca95c4a852bf9a6e195a162e8376098e2b8efa2ca2a7f7",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/tabara-de-limba-engleza-british-camps-seria-2-ziua-1/index.tsx",
+      "edits": 20,
+      "replacements": 21,
+      "changed": true,
+      "numericCardSummaries": [],
+      "bodyNumericSequencePreserved": true,
+      "beforeSha256": "08d233560575c1e5919d522c2bf2c341c4ea187035642e07cc9fcd356e721d1b",
+      "afterSha256": "8007f798f0e5708ca4f5cd3f88bc25c4d4e025e855f6d010ef807f0bffd57a86",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/tabara-de-limba-engleza-british-camps-seria-2-ziua-2/index.tsx",
+      "edits": 21,
+      "replacements": 22,
+      "changed": true,
+      "numericCardSummaries": [],
+      "bodyNumericSequencePreserved": true,
+      "beforeSha256": "be5563eaf7847d94723b8a66528ac63730decd38228b5a150449600e8d85594b",
+      "afterSha256": "ac02ebe6f1726208594f5fc7a0e546dd4c6efa30386a0d962b42debd62e54895",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/tabara-de-limba-engleza-british-camps-seria-2-ziua-3/index.tsx",
+      "edits": 24,
+      "replacements": 25,
+      "changed": true,
+      "numericCardSummaries": [],
+      "bodyNumericSequencePreserved": true,
+      "beforeSha256": "70585a1179c8b0d6c60e12d4fbd0454e6d8ecfb29ce34392206acd89e5725bbc",
+      "afterSha256": "29fa8198fefb561711d7ea5d23572796a420eb071561510a03272d6a0dcec442",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/tabara-de-limba-engleza-british-camps-seria-2-ziua-4/index.tsx",
+      "edits": 23,
+      "replacements": 24,
+      "changed": true,
+      "numericCardSummaries": [],
+      "bodyNumericSequencePreserved": true,
+      "beforeSha256": "769b1c141727cf0e43b353e0eea56768a3611e7480ff8856fc8613081c28fd63",
+      "afterSha256": "f063e461ef6e9db125e159239f820fd52bd3485d4edf71c156b5acf1fcacbcd2",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/tabara-de-limba-engleza-british-camps-seria-2-ziua-5/index.tsx",
+      "edits": 20,
+      "replacements": 21,
+      "changed": true,
+      "numericCardSummaries": [],
+      "bodyNumericSequencePreserved": true,
+      "beforeSha256": "0b4714541550080baa0bed29cb4b54de0a09dfee5424486197f89991e46e258a",
+      "afterSha256": "05e3073339714e2de9535b10ff9a8445088f14679902ffad20827debd612cf4f",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/tabara-de-limba-engleza-british-camps-seria-2-ziua-6/index.tsx",
+      "edits": 22,
+      "replacements": 23,
+      "changed": true,
+      "numericCardSummaries": [],
+      "bodyNumericSequencePreserved": true,
+      "beforeSha256": "f4dc12a3ab6f089d503876c31c539fdfc79b4e6a47eee642db0127ee3ecb66e9",
+      "afterSha256": "54c678ae792c9613e252a98e5b27f287588ff0051adbef80b5c0442fa404981f",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/tabara-de-limba-engleza-british-camps-seria-2-ziua-7/index.tsx",
+      "edits": 19,
+      "replacements": 20,
+      "changed": true,
+      "numericCardSummaries": [],
+      "bodyNumericSequencePreserved": true,
+      "beforeSha256": "688494d2af09286e5eeb5070029d917c714c2c67bd6dd1d363804fe24083041f",
+      "afterSha256": "3eef7a72bfa3a1b81be0e9afa52b8fc01340282e44a3743978d9478c6c58b48a",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/tabara-de-limba-engleza-si-aventura-in-romania-moinesti/index.tsx",
+      "edits": 18,
+      "replacements": 21,
+      "changed": true,
+      "numericCardSummaries": [],
+      "bodyNumericSequencePreserved": true,
+      "beforeSha256": "a7684be57d18dfaf56982f9a8f4b99d2b4afd69d6cc9b198bd005e5f045d1376",
+      "afterSha256": "4f5f9a7fc79b701d09fd71420715a05fda6f16be04e4a215e8a5b9748d4db9e8",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/tabara-de-limba-engleza-si-aventura-in-romania-moinesti-2026/index.tsx",
+      "edits": 18,
+      "replacements": 21,
+      "changed": true,
+      "numericCardSummaries": [],
+      "bodyNumericSequencePreserved": true,
+      "beforeSha256": "0a851653b5b68b33047b28e8f85d7f43b15e3ae00a74b5c0e0ce8b0f71219390",
+      "afterSha256": "f0d09dab5397275d6cccec478fed994620fa0b30cb96feb3266dfc152033e421",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/tabara-de-limba-engleza-si-aventura-in-romania-poiana-marului-2025/index.tsx",
+      "edits": 18,
+      "replacements": 21,
+      "changed": true,
+      "numericCardSummaries": [],
+      "bodyNumericSequencePreserved": true,
+      "beforeSha256": "543aecddf17c0006f6ec9fcadf38786bd5d7b0b6d04dedc8c1e2883ab7304626",
+      "afterSha256": "d522f6fbdc446bc4640f52460ac2c4d68b9733063a2d86a252b896f9bc64be02",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/tabara-de-limba-engleza-si-aventura-in-romania-poiana-marului-2026/index.tsx",
+      "edits": 18,
+      "replacements": 21,
+      "changed": true,
+      "numericCardSummaries": [],
+      "bodyNumericSequencePreserved": true,
+      "beforeSha256": "52546bc6bef05c9791d358d8b5e8427fa31c7bbf2a2af0800d7c672be8d96b9a",
+      "afterSha256": "f7d46690212a94a26b0fd68c7be4370ed6baf79ca98f497b433c540234ccd24f",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/tabara-in-anglia-2018/index.tsx",
+      "edits": 27,
+      "replacements": 28,
+      "changed": true,
+      "numericCardSummaries": [
+        {
+          "before": "Atelierele lui Moș Crăciun (9 și 10 decembrie 2017) Distracția din Atelierul lui Moș Crăciun, alături de Rudolph și spiridușul Ioana,",
+          "after": "Distracție la Atelierul lui Moș Crăciun, alături de Rudolph și spiridușul Ioana.",
+          "reason": "Descriere de card neterminată, cu titlu repetat.",
+          "match": "literal"
+        },
+        {
+          "before": "PETRECERI HALLOWEEN 2017 Anul acesta pentru petrecerea de Halloween am avut mai multe serii, în urma cererilor numeroase de participare. Mulțumim",
+          "after": "Anul acesta am organizat mai multe serii pentru petrecerea de Halloween, în urma numeroaselor cereri de participare. Mulțumim!",
+          "reason": "Descriere de card și punctuație.",
+          "match": "literal"
+        }
+      ],
+      "bodyNumericSequencePreserved": false,
+      "beforeSha256": "931239f54b1d9cd95dfacea1c650668ea6d033c90fa6b9202b7ab1d0aebc3811",
+      "afterSha256": "1e1847b4c1f681b0a1cb938616c83201b8eecefc0f804d14958129e61b680b86",
+      "unmatched": []
+    },
+    {
+      "file": "migration/camp-archive/tabara-in-marea-britanie-grosvenor-hall-activity-centre/index.tsx",
+      "edits": 18,
+      "replacements": 21,
+      "changed": true,
+      "numericCardSummaries": [],
+      "bodyNumericSequencePreserved": true,
+      "beforeSha256": "cf1dd14f2bf9ae84eb918d17b84407a36ce38a5366a917a699548e9479e18084",
+      "afterSha256": "b4085658150085406719a0b17fc110fe7f01b372f4b1372077afff58476c03ac",
+      "unmatched": []
+    },
+    {
+      "file": "migration/inactive-pages/8-motive-sa-mi-trimit-copilul-in-tabara/index.tsx",
+      "edits": 21,
+      "replacements": 22,
+      "changed": true,
+      "numericCardSummaries": [
+        {
+          "before": "10 motive pentru a învăța o limbă străină indiferent de vârstă Ne străduim să învățăm o limbă străină dintr-o multitudine",
+          "after": "Ne străduim să învățăm o limbă străină din mai multe motive.",
+          "reason": "Descriere de card neterminată și titlu repetat. Formulare bazată pe același sens.",
+          "match": "literal"
+        }
+      ],
+      "bodyNumericSequencePreserved": false,
+      "beforeSha256": "a7416740907d124cad4d94b12f32b078d94395167a794fe95764537f68b281ad",
+      "afterSha256": "3becc28943371a5519001e64d465dbd0c9c4dc5283b0de4ce7c17a34d2700825",
+      "unmatched": []
+    },
+    {
+      "file": "migration/inactive-pages/join-us-in-englishland-2/index.tsx",
+      "edits": 0,
+      "replacements": 0,
+      "changed": false,
+      "numericCardSummaries": [],
+      "bodyNumericSequencePreserved": true,
+      "beforeSha256": "60d1cf480e3db0adb4a7fbb817ab294d7442a4939e7607b526e1fdd2ab052f87",
+      "afterSha256": "60d1cf480e3db0adb4a7fbb817ab294d7442a4939e7607b526e1fdd2ab052f87",
+      "unmatched": []
+    }
+  ]
+}

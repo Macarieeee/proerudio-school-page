@@ -1,0 +1,1840 @@
+{
+  "verification": "source-level execution of manifest generator with in-memory writes; production HTML build pending",
+  "count": 166,
+  "changedTitles": 166,
+  "changedDescriptions": 166,
+  "truncatedDescriptions": 0,
+  "uniqueTitles": 166,
+  "uniqueDescriptions": 166,
+  "minDescriptionLength": 95,
+  "maxDescriptionLength": 142,
+  "externalImages": 0,
+  "entries": [
+    {
+      "path": "/",
+      "before": {
+        "title": "Engleză pentru copii | Cursuri Pro Erudio - School of English",
+        "description": "Engleză pentru copii si adolescenti. Cursuri de limba germana, limba spaniola, teatru, dezvoltare personala. Engleză pentru copii - pregatire pentru examene"
+      },
+      "after": {
+        "title": "Cursuri de engleză pentru copii și adolescenți | Pro Erudio",
+        "description": "Descoperă cursurile de engleză și activitățile de vară pentru copii și adolescenți la Pro Erudio, în București."
+      }
+    },
+    {
+      "path": "/echipa-pro-erudio/",
+      "before": {
+        "title": "Echipa Pro Erudio – Pro Erudio",
+        "description": "Cine suntem? Suntem o echipă formată din profesori tineri și pasionați de meseria noastră. Având cel puțin 10 […]"
+      },
+      "after": {
+        "title": "Echipa Pro Erudio",
+        "description": "Cunoaște profesorii Pro Erudio, povestea școlii și abordarea ei în predarea limbilor străine pentru copii și adolescenți."
+      }
+    },
+    {
+      "path": "/cine-suntem/roxana-popescu/",
+      "before": {
+        "title": "Roxana Popescu - Pro Erudio - School of English",
+        "description": "Licențiată în filologie - Facultatea de Litere, Universitatea din Craiova Specializare: limba și literatura engleză - limba și literatura franceză, 2001Bursă universitară (2000), Universitatea din Corsica \"Pascal Paoli\", FranțaLicențiată în filosofie/sociologie - Facultatea de Istorie, Filosofie și Geografie, Universitatea din Craiova, Specializare: filosofie – sociologie, 2006"
+      },
+      "after": {
+        "title": "Roxana Popescu | Pro Erudio",
+        "description": "Citește despre formarea în filologie a Roxanei Popescu și despre activitatea ei didactică la Pro Erudio."
+      }
+    },
+    {
+      "path": "/cine-suntem/elena-marin/",
+      "before": {
+        "title": "Elena Marin - Pro Erudio - School of English",
+        "description": "Elena Marin Formare profesională Licențiată în jurnalism și științele comunicării, Universitatea București, 2010 Absolventă a Cursului de formator, GS Consulting, […]"
+      },
+      "after": {
+        "title": "Elena Marin | Pro Erudio",
+        "description": "Profilul Elenei Marin prezintă formarea în jurnalism și comunicare, activitatea didactică și proiectele sale educaționale."
+      }
+    },
+    {
+      "path": "/speranta-atasiei-2/",
+      "before": {
+        "title": "Speranța Atasiei - Pro Erudio - School of English",
+        "description": "Speranța Atasiei Formare profesională Facultatea de Limbi și Literaturi Străine, Universitatea București, 2004-2008 Absolventă a Cursului postuniversitar psiho-pedagogic (Modulul 1), Universitatea București, 2016 Experiență profesională Profesor de limba engleză pentru copii și adulți – Internațional House, București Profesor de limba engleză pentru copii și adulți – Britanica Learning Centre, București Profesor de limba engleză pentru copii – Fundația Chance for […]"
+      },
+      "after": {
+        "title": "Speranța Atasiei | Pro Erudio",
+        "description": "Află mai multe despre studiile în limbi străine, formarea psihopedagogică și experiența didactică a Speranței Atasiei."
+      }
+    },
+    {
+      "path": "/cine-suntem/ioana-marin/",
+      "before": {
+        "title": "Ioana Marin - Pro Erudio - School of English",
+        "description": "Ioana Marin Formare profesională A absolvit Liceul Teoretic Callatis, intensiv engleză, 2006 A urmat cursurile Facultății de Arhitectură […]"
+      },
+      "after": {
+        "title": "Ioana Marin | Pro Erudio",
+        "description": "Descoperă parcursul Ioanei Marin, de la studiile cu profil intensiv de engleză la experiența ei în educație."
+      }
+    },
+    {
+      "path": "/cine-suntem/paula-vasii/",
+      "before": {
+        "title": "Paula Văsii - Pro Erudio - School of English",
+        "description": "Paula Văsii Formare profesională Absolventă a Colegiului Național Gheorghe Lazăr, București, Filologie, 2001-2005; Licențiată în Filologie, Facultatea […]"
+      },
+      "after": {
+        "title": "Paula Văsii | Pro Erudio",
+        "description": "Paula Văsii predă limba engleză și germană. Descoperă formarea sa profesională și cursurile de dezvoltare pe care le-a urmat."
+      }
+    },
+    {
+      "path": "/simona-luncasu/",
+      "before": {
+        "title": "Simona Luncașu - Pro Erudio - School of English",
+        "description": "Simona Luncașu Formare profesională Certificat Cambridge Advanced English, nivel C1 – limba engleză, iunie 2010 Licențiată […]"
+      },
+      "after": {
+        "title": "Simona Luncașu | Pro Erudio",
+        "description": "Profilul Simonei Luncașu prezintă formarea, certificarea de limba engleză și experiența ei ca profesor."
+      }
+    },
+    {
+      "path": "/cristina-raluca-oprea/",
+      "before": {
+        "title": "Cristina Raluca Oprea - Pro Erudio - School of English",
+        "description": "Cristina Raluca Oprea Formare profesională Absolventă a Școlii Naționale de Antrenori București, Specializarea Dans Sportiv Licențiată […]"
+      },
+      "after": {
+        "title": "Cristina Raluca Oprea | Pro Erudio",
+        "description": "Descoperă parcursul Cristinei Raluca Oprea în predarea limbii engleze și formarea sa în dans sportiv."
+      }
+    },
+    {
+      "path": "/corina-gugulus/",
+      "before": {
+        "title": "Corina Guguluș - Pro Erudio - School of English",
+        "description": "“`html Corina Guguluș Formare profesională Bursă […]"
+      },
+      "after": {
+        "title": "Corina Guguluș | Pro Erudio",
+        "description": "Află mai multe despre formarea profesională, bursa de studii și experiența didactică a Corinei Guguluș."
+      }
+    },
+    {
+      "path": "/adelina-gheorghe/",
+      "before": {
+        "title": "Adelina Gheorghe - Pro Erudio - School of English",
+        "description": "Adelina Gheorghe Responsabilități Încasări taxă cursuri Evidență plăți Corespondență părinți pentru anunțarea absențelor din motive medicale (sms și poză scutire […]"
+      },
+      "after": {
+        "title": "Adelina Gheorghe | Pro Erudio",
+        "description": "Profilul Adelinei Gheorghe prezintă activitatea de secretariat, evidența plăților și comunicarea cu părinții."
+      }
+    },
+    {
+      "path": "/alexandra-florina-matei/",
+      "before": {
+        "title": "Alexandra Florina Matei - Pro Erudio - School of English",
+        "description": "Alexandra Florina Matei Formare profesională 2006 – 2009 Facultate de Litere, specializarea limba și literatură română – engleză, Universitatea […]"
+      },
+      "after": {
+        "title": "Alexandra Florina Matei | Pro Erudio",
+        "description": "Află mai multe despre formarea și experiența Alexandrei Florina Matei în predarea limbii engleze, jurnalism și proiecte educaționale."
+      }
+    },
+    {
+      "path": "/cine-suntem/sorina-dumitru/",
+      "before": {
+        "title": "Sorina Dumitru - Pro Erudio - School of English",
+        "description": "Sorina Dumitru Formare profesională Licențiată în filologie și absolventă a modulului pedagogic, Facultatea de Limbi și Literaturi Străine, București, specializarea […]"
+      },
+      "after": {
+        "title": "Sorina Dumitru | Pro Erudio",
+        "description": "Descoperă formarea în filologie a Sorinei Dumitru și activitatea ei în predarea limbilor străine și pregătirea pentru examene."
+      }
+    },
+    {
+      "path": "/andra-vasile/",
+      "before": {
+        "title": "Andra Vasile - Pro Erudio - School of English",
+        "description": "Andra Vasile Formare profesională Studii Postuniversitare de Masterat Lingvistica limbii engleze. Metode și aplicații, Facultatea de […]"
+      },
+      "after": {
+        "title": "Andra Vasile | Pro Erudio",
+        "description": "Profilul Andrei Vasile, cu studii postuniversitare în lingvistica limbii engleze și experiență didactică."
+      }
+    },
+    {
+      "path": "/dilan-yalcin/",
+      "before": {
+        "title": "Dilan Yalçin - Pro Erudio - School of English",
+        "description": "Dilan Yalçin Formare profesională 2019 – 2023 Faculty of Education, specializarea Teaching English as a Second and […]"
+      },
+      "after": {
+        "title": "Dilan Yalçin | Pro Erudio",
+        "description": "Citește despre studiile lui Dilan Yalçin în predarea limbii engleze ca limbă străină și despre experiența sa profesională."
+      }
+    },
+    {
+      "path": "/maria-mirabela-chirculete/",
+      "before": {
+        "title": "Maria-Mirabela Chirculete - Pro Erudio - School of English",
+        "description": "Maria-Mirabela Chirculete Formare profesională Facultatea de Limbi și Literaturi Străine, Universitatea din București – Școală Doctorală […]"
+      },
+      "after": {
+        "title": "Maria-Mirabela Chirculete | Pro Erudio",
+        "description": "Descoperă formarea universitară în limbi străine și experiența didactică a Mariei-Mirabela Chirculete."
+      }
+    },
+    {
+      "path": "/test-de-plasare/",
+      "before": {
+        "title": "Test de plasare - Pro Erudio - School of English",
+        "description": "Test de plasare la Pro Erudio School of English."
+      },
+      "after": {
+        "title": "Test de plasare la limba engleză | Pro Erudio",
+        "description": "Alege testul de engleză potrivit vârstei tale pentru a-ți evalua vocabularul, gramatica și exprimarea scrisă."
+      }
+    },
+    {
+      "path": "/inscriere-cursuri-pro-erudio/",
+      "before": {
+        "title": "Înscriere cursuri Pro Erudio - Pro Erudio - School of English",
+        "description": "Gasiti in aceasta pagina formularul de inscriere la toate cursurile noastre desfasurate in timpul anului scolar. Va puteti inscrie ca si cursant sau parintii isi pot inscrie copiii"
+      },
+      "after": {
+        "title": "Înscriere la cursurile Pro Erudio",
+        "description": "Trimite o solicitare pentru cursul dorit. Consultă formularul și pașii pentru confirmarea grupei de către secretariat."
+      }
+    },
+    {
+      "path": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+      "before": {
+        "title": "Înscriere cursuri de vară - Pro Erudio - School of English",
+        "description": "Înscriere cursuri de vară la Pro Erudio School of English."
+      },
+      "after": {
+        "title": "Înscriere la cursurile de vară pentru copii și adolescenți | Pro Erudio",
+        "description": "Alege cursul de vară care îl interesează pe copilul tău și trimite o solicitare de înscriere la Pro Erudio."
+      }
+    },
+    {
+      "path": "/fa-o-fapta-buna/",
+      "before": {
+        "title": "Ajută un copil! - Pro Erudio - School of English",
+        "description": "Cunoști un copil fără posibilități financiare,dar cu mare drag de învățătură? Consideri că învățarea limbii engleze îl va ajuta să reușească în viață?"
+      },
+      "after": {
+        "title": "Fă o faptă bună | Pro Erudio",
+        "description": "Descoperă inițiativa Pro Erudio care sprijină accesul la educație al copiilor care întâmpină dificultăți financiare."
+      }
+    },
+    {
+      "path": "/da-valoare-diplomelor-tale/",
+      "before": {
+        "title": "Dă valoare diplomelor tale - Pro Erudio - School of English",
+        "description": "“Dă valoare diplomelor tale” Așa cum te-am obișnuit deja, vara îți recompensăm dragul de limbă engleză 🎉. Dacă frecventezi cursurile […]"
+      },
+      "after": {
+        "title": "Dă valoare diplomelor tale | Pro Erudio",
+        "description": "Află condițiile programului pentru cursanții care au urmat mai mulți ani de cursuri și cum pot cere verificarea diplomelor în privat."
+      }
+    },
+    {
+      "path": "/file-de-poveste/",
+      "before": {
+        "title": "File de poveste - Pro Erudio - School of English",
+        "description": "Galeria foto contine imagini de la activitatile Pro Erudio. Imagini de la cursurile de limba engleza sau arte, teatru si dezvoltare personala"
+      },
+      "after": {
+        "title": "File de poveste – galerii foto | Pro Erudio",
+        "description": "Descoperă imagini de la cursurile de engleză și de la atelierele de artă, teatru și dezvoltare personală Pro Erudio."
+      }
+    },
+    {
+      "path": "/articole-pro-erudio/",
+      "before": {
+        "title": "Articole Pro Erudio - Pro Erudio - School of English",
+        "description": "Articolele Pro Erudio sunt scrise pe baza unor cercetari - research-uri facute international. Cumuleaza concluziile cercetatorilor si aplicatiile din experienta noastra"
+      },
+      "after": {
+        "title": "Articole Pro Erudio",
+        "description": "Citește articole despre învățarea limbilor străine, examenele Cambridge English, educație și activități pentru copii."
+      }
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-si-adolescenti/",
+      "before": {
+        "title": "Engleză pentru copii și adolescenți | Cursuri - Pro Erudio",
+        "description": "Engleză pentru copii de diverse vârste. De la copii de 4 ani pana la adolescenti. Cursuri de pregatire examene si simulari examene"
+      },
+      "after": {
+        "title": "Engleză pentru copii și adolescenți – cursurile școlii | Pro Erudio",
+        "description": "Explorează cursurile de limba engleză pentru copii și adolescenți, de la învățarea prin joc la conversație și pregătirea pentru examene."
+      }
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+      "before": {
+        "title": "Curs de limba engleza - JOIN US IN ENGLISHLAND - Pro Erudio - School of English",
+        "description": "Cursul de limba engleză JOIN US IN ENGLISHLAND se adreseaza copiilor de 4 - 7 ani. Acest curs urmărește să trezească interesul și plăcerea copiilor pentru învățarea limbii engleze și pune accent pe întelegerea mesajului audiat și dezvoltarea abilităților de comunicare verbală."
+      },
+      "after": {
+        "title": "Join Us in Englishland – engleză prin joc | Pro Erudio",
+        "description": "Un curs introductiv în care copiii descoperă limba engleză prin joc, povești și activități creative."
+      }
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-for-english/",
+      "before": {
+        "title": "Curs de limba engleza - JOIN US FOR ENGLISH - Pro Erudio - School of English",
+        "description": "Această propunere de curs vine în continuarea cursului de limba engleză Join Us in Englishland și urmărește, pe langa obiectivele enumerate anterior, și dezvoltarea unor abilități mai complexe"
+      },
+      "after": {
+        "title": "Join Us for English – curs de limba engleză | Pro Erudio",
+        "description": "Descoperă cursul care continuă programul Englishland și îi ajută pe copii să își dezvolte comunicarea, citirea și scrierea în engleză."
+      }
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/",
+      "before": {
+        "title": "Curs de limba engleza Head For Key/Preliminary - Pro Erudio - School of English",
+        "description": "Promovarea unui astfel de examen este o victorie de etapă: te antrenează pentru susținerea altor examene mai importante și mai grele, iți dă încredere în tine și în propriile forțe, îți semnalează din timp anumite puncte slabe (timiditate excesivă la proba de speaking, lentoare în parcurgerea sarcinilor la probele de reading sau writing, etc.) și știi unde mai ai de lucrat."
+      },
+      "after": {
+        "title": "Head for Key/Preliminary – pregătire Cambridge English | Pro Erudio",
+        "description": "Pregătire pentru A2 Key for Schools și B1 Preliminary for Schools. Află cum exersează cursanții competențele și formatul examenului."
+      }
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-fce-cae-cpe/",
+      "before": {
+        "title": "Curs de limba engleza HEAD FOR FCE/CAE/CPE - Pro Erudio - School of English",
+        "description": "Cursurile Head for FCE/CAE urmează aceeași structura și au un scop bine-definit: să te ghideze către obținerea acestui certificat prin antrenarea tuturor abilităților: scris, citit, vorbit și întelegerea mesajului audiat pentru creșterea nivelului de cunoștințe la limba engleză."
+      },
+      "after": {
+        "title": "Head for FCE/CAE/CPE – pregătire Cambridge English | Pro Erudio",
+        "description": "Explorează programul de pregătire pentru examenele Cambridge English B2 First, C1 Advanced și C2 Proficiency."
+      }
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ielts/",
+      "before": {
+        "title": "Curs de limba engleza HEAD FOR IELTS - Pro Erudio - School of English",
+        "description": "Testul IELTS /ˈaɪ.ɛlts/ sau International English Language Testing System este un test standardizat internațional pentru a evalua competențele lingvistice de limba engleză. Este organizat de University of Cambridge ESOL Examinations, Consiliul Britanic și IDP Education."
+      },
+      "after": {
+        "title": "Head for IELTS – curs de pregătire | Pro Erudio",
+        "description": "Află cum programul Head for IELTS îi ajută pe cursanți să își organizeze pregătirea pentru probele IELTS în funcție de obiectiv."
+      }
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-pentru-tineri-head-for-toefl/",
+      "before": {
+        "title": "Curs de limba engleza pentru tineri HEAD FOR TOEFL - Pro Erudio - School of English",
+        "description": "Testul TOEFL iBT® (Test of English as a Foreign Language – Internet Based Testing) se administrează prin intermediul Internetului și este o etapă importantă în călătoria ta către o universitate dintr-o țara în care se vorbește limba engleză."
+      },
+      "after": {
+        "title": "Head for TOEFL – curs de pregătire | Pro Erudio",
+        "description": "Descoperă cursul de engleză pentru tinerii care vor să își consolideze competențele și să se pregătească pentru examenul TOEFL."
+      }
+    },
+    {
+      "path": "/modul-optional-de-pregatire-pentru-examenele-cambridge-english/",
+      "before": {
+        "title": "Modul opțional de pregătire pentru examenele Cambridge English - Pro Erudio - School of English",
+        "description": "Modul de pregătire pentru participanții la EXAMENELE CAMBRIDGE ENGLISH"
+      },
+      "after": {
+        "title": "Modul opțional de pregătire Cambridge English | Pro Erudio",
+        "description": "Află ce presupune modulul opțional de pregătire pentru examenele Cambridge English și cum poți cere detalii despre înscriere."
+      }
+    },
+    {
+      "path": "/cambridge-mock-tests/",
+      "before": {
+        "title": "Cambridge Mock Tests - Pro Erudio - School of English",
+        "description": "Cambridge Mock Tests Pregătirea pentru un examen Cambridge devine mult mai eficientă atunci când elevii pot exersa într-un […]"
+      },
+      "after": {
+        "title": "Cambridge Mock Tests – simulări digitale | Pro Erudio",
+        "description": "Exersează pentru Cambridge English cu simulări digitale pentru B1 Preliminary, B2 First și C1 Advanced."
+      }
+    },
+    {
+      "path": "/cursuri-de-weekend-in-limba-engleza/cursuri-interactive-de-conversatie-cu-profesori-internationali/",
+      "before": {
+        "title": "Cursuri interactive/de conversație cu profesori internaționali - Pro Erudio - School of English",
+        "description": "Optica părinților și cea a profesorilor cu privire la modul în care ar trebui învățată o limbă străină în zilele noastre diferă extrem de mult: de la părerea că tot ce ai nevoie este să petreci timp într-o țară în care limba maternă este limba țintă a cursantului, până la părerea că așa cum noi am învățat totul din cărți, copiii noștri trebuie să procedeze la fel, ajutați fiind de toate resursele tehnologiei moderne de care noi, evident, nu ne-am bucurat în anii școlii."
+      },
+      "after": {
+        "title": "Conversație în engleză cu profesori internaționali | Pro Erudio",
+        "description": "Citește despre cursurile interactive cu profesori internaționali, în care cursanții exersează engleza prin conversație."
+      }
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/",
+      "before": {
+        "title": "Alte cursuri pentru copii - Pro Erudio - School of English",
+        "description": "Alte cursuri Pro Erudio pentru copii. Cursuri de șah,cursuri de limba germana, Cursuri de dezvoltare emotionala, cursuri de limba spaniola"
+      },
+      "after": {
+        "title": "Alte cursuri pentru copii | Pro Erudio",
+        "description": "Descoperă activități pentru copii dincolo de cursurile de engleză, inclusiv limbi străine, dans, arte și dezvoltare personală."
+      }
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-limba-germana-pentru-copii-si-adolescenti/",
+      "before": {
+        "title": "Cursuri de limba germana pentru copii si adolescenti",
+        "description": "Cursuri de limba germană Wieso nicht? pentru copii și adolescenți de 5 - 17 ani, niveluri Pre-A1–B1, la sediu și online. Grupe de maximum 9 participanți."
+      },
+      "after": {
+        "title": "Cursuri de germană pentru copii și adolescenți | Pro Erudio",
+        "description": "Cunoaște cursurile de germană la Pro Erudio, unde poveștile, cântecele și exercițiile îi ajută pe copii să descopere limba."
+      }
+    },
+    {
+      "path": "/parler-francais-cest-cool/",
+      "before": {
+        "title": "Parler français, c\\'est cool! - Pro Erudio - School of English",
+        "description": "Parler français, c’est cool! Cursuri pentru copii de peste 10 ani “Limba lui Molière” […]"
+      },
+      "after": {
+        "title": "Parler français, c’est cool! – curs de franceză | Pro Erudio",
+        "description": "Descoperă cursul de franceză pentru copii, cu activități pentru comunicare și explorarea culturii francofone."
+      }
+    },
+    {
+      "path": "/descopera-magia-dansului/",
+      "before": {
+        "title": "Descoperă Magia Dansului! - Pro Erudio - School of English",
+        "description": "🎉 Descoperă Magia Dansului! 🎉 […]"
+      },
+      "after": {
+        "title": "Descoperă magia dansului! – curs pentru copii | Pro Erudio",
+        "description": "Curs de dans la sediul Pro Erudio Orizont pentru copii, cu jocuri ritmice, exerciții de coordonare și coregrafii."
+      }
+    },
+    {
+      "path": "/cursuri-de-limba-japoneza-pentru-copii/",
+      "before": {
+        "title": "Haide să învățăm limba japoneză! - Pro Erudio - School of English",
+        "description": "Haide să învățăm limba japoneză! 日本語を勉強しましょう！ Nihongo wo benkyō shimashō!"
+      },
+      "after": {
+        "title": "Haide să învățăm limba japoneză! | Pro Erudio",
+        "description": "Descoperă cursul de japoneză pentru copii și felul în care învățarea unei limbi îi apropie de cultura Japoniei."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/",
+      "before": {
+        "title": "Cursuri de vară pentru copii | Pro Erudio",
+        "description": "Au început înscrierile pentru cursurile de vară pentru copii organizate de Pro Erudio. Cursuri de vară de engleză, germană, dezvoltare personală, jonglerie."
+      },
+      "after": {
+        "title": "Cursuri de vară pentru copii și adolescenți | Pro Erudio",
+        "description": "Explorează cursurile de vară Pro Erudio, cu activități în limbi străine, jocuri, proiecte creative și dezvoltare personală."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-4-7-ani/",
+      "before": {
+        "title": "Storytime! - Copii 4 - 7 ani - Pro Erudio - School of English",
+        "description": "Storytime este mijlocul magic de transport cu ajutorul caruia putem sa ne deplasam in timp si spatiu si sa traim aventuri de neuitat. Limba engleza va fi doar mijlocul de comunicare pentru dezlegarea misterelor, iar noi vom invata prin joc la fiecare ora o alta poveste. (“The Princess and the Frog”; “Archie’s pet”; “What’s the matter, Tiger?”; “I’m very hungry!”; “Gerry the Giant”; “Puss in boots” etc)."
+      },
+      "after": {
+        "title": "Storytime! – engleză prin povești pentru copii de 4–7 ani | Pro Erudio",
+        "description": "La Storytime!, copiii de 4–7 ani descoperă engleza prin povești, dialoguri, cântece și jocuri de rol."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-8-11-ani/",
+      "before": {
+        "title": "Storytime! - Copii 8 - 11 ani - Pro Erudio - School of English",
+        "description": "Vom citi, vom privi, vom canta, vom interpreta roluri, vom participa la intreceri distractive si vom invata o gramada de lucruri noi in limba engleza. Sunteti gata sa inceapa distractia? La sfarsitul cursului copiii:Vor descoperi placerea de a citi si de a asculta povesti in limba engleza"
+      },
+      "after": {
+        "title": "Storytime! – engleză prin povești pentru copii de 8–11 ani | Pro Erudio",
+        "description": "Copiii de 8–11 ani citesc și ascultă povești, interpretează roluri și exersează comunicarea în engleză."
+      }
+    },
+    {
+      "path": "/animal-kingdom/",
+      "before": {
+        "title": "Animal Kingdom - Pro Erudio - School of English",
+        "description": "Animal Kingdom Curs de vară de limba engleză Disponibil la sediu și online! Pentru copii de 8 - 11 ani […]"
+      },
+      "after": {
+        "title": "Animal Kingdom – curs de engleză despre animale | Pro Erudio",
+        "description": "Animal Kingdom este un curs de engleză pentru copii, cu jocuri, prezentări și provocări despre animale și habitatele lor."
+      }
+    },
+    {
+      "path": "/english-summer-courses/",
+      "before": {
+        "title": "English Summer Courses - Pro Erudio - School of English",
+        "description": "Disponibil la sediu și online! Doriți să vă înscrieți copilul la un curs de engleză în anul școlar următor? Copilul […]"
+      },
+      "after": {
+        "title": "English Summer Courses – cursuri de vară în engleză | Pro Erudio",
+        "description": "Află cum cursurile de engleză din vacanță îi ajută pe copii să exerseze limba și să se pregătească pentru anul școlar următor."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words/",
+      "before": {
+        "title": "A World Of Words - Pro Erudio - School of English",
+        "description": "A World Of Words | Cursuri de vară la Pro Erudio School of English."
+      },
+      "after": {
+        "title": "A World of Words – comunicare în limba engleză | Pro Erudio",
+        "description": "Un curs de vară în care copiii își dezvoltă exprimarea verbală și învață să comunice mai clar în limba engleză."
+      }
+    },
+    {
+      "path": "/summer-fun-with-my-favourite-teacher/",
+      "before": {
+        "title": "Summer Fun with My Favourite Teacher - Pro Erudio - School of English",
+        "description": "Am lansat programul de vară Summer Fun with My Favourite Teacher, ce se va desfășura între 30 iunie și 1 august."
+      },
+      "after": {
+        "title": "Summer Fun with My Favourite Teacher | Pro Erudio",
+        "description": "Descoperă programul de vară în care copiii continuă să exerseze engleza alături de profesorul preferat."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-through-songs-copii-9-12-ani/",
+      "before": {
+        "title": "English through Songs Copii 9 - 12 ani - Pro Erudio - School of English",
+        "description": "Cu totii stim ca atunci cand ne place un cantec il ascultam pana il invatam pe dinafara, atunci de ce sa nu exploatam aceasta placere si acest obicei intr-o metoda de invatare a limbii engleze."
+      },
+      "after": {
+        "title": "English through Songs – engleză prin cântece | Pro Erudio",
+        "description": "La English through Songs, copiii folosesc cântecele pentru a exersa vocabularul, pronunția și înțelegerea limbii engleze."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/be-dramatic-copii-9-12-ani/",
+      "before": {
+        "title": "Be DRAMAtic! - Copii 9 - 12 ani - Pro Erudio - School of English",
+        "description": "inscrie-te la cursurile de vara Be DRAMAtic si invata sa transpui textul in replici, apoi etaleaza-ti talentele actoricesti. Te vom initia in tainele dulcelui grai englezesc, iti vei exersa intonatia si dezvolta prezenta scenica."
+      },
+      "after": {
+        "title": "Be DRAMAtic! – engleză prin teatru | Pro Erudio",
+        "description": "La Be DRAMAtic!, copiii adaptează texte pentru scenă, improvizează și exersează pronunția și intonația în engleză."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words-2/",
+      "before": {
+        "title": "A World Of Words 2 - Pro Erudio - School of English",
+        "description": "A World Of Words 2 | Cursuri de vară la Pro Erudio School of English."
+      },
+      "after": {
+        "title": "A World of Words 2 – comunicare verbală și nonverbală | Pro Erudio",
+        "description": "Explorează cursul de vară despre transmiterea mesajelor, exprimarea intențiilor și comunicarea verbală și nonverbală în engleză."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/editors-club/",
+      "before": {
+        "title": "Editors’ Club - Pro Erudio - School of English",
+        "description": "Editors’ Club - Împreună vom descoperi diferite unghiuri și încadrări, compoziții și efecte speciale pentru a crea imaginea perfectă."
+      },
+      "after": {
+        "title": "Editors’ Club – fotografie și video în engleză | Pro Erudio",
+        "description": "Descoperă Editors’ Club, cursul în care copiii explorează fotografia, compoziția vizuală și realizarea de materiale video."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-summer-boost/",
+      "before": {
+        "title": "ENGLISH SUMMER BOOST - Pregătire pentru examenele Cambridge - Pro Erudio - School of English",
+        "description": "ENGLISH SUMMER BOOST Curs de vară de limba engleză pentru copii și adolescenți Pregătire pentru examenele Cambridge 🌟 Transformă vara într-un […]"
+      },
+      "after": {
+        "title": "English Summer Boost – pregătire Cambridge de vară | Pro Erudio",
+        "description": "Află cum poți folosi vacanța pentru a exersa engleza și a te pregăti pentru examenele Cambridge English."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-over-a-glass-of-lemonade-copii-13-18-ani/",
+      "before": {
+        "title": "Find Your Voice - Copii 13 - 18 ani - Pro Erudio - School of English",
+        "description": "Cursuri de vară de limba engleză Find Your Voice Disponibil la sediu și online! Cursuri pentru copii de 13 – 18 […]"
+      },
+      "after": {
+        "title": "Find Your Voice – conversație în engleză | Pro Erudio",
+        "description": "Curs de vară în care adolescenții exersează comunicarea spontană, argumentarea și susținerea ideilor în limba engleză."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/cinematics-copii-13-18-ani/",
+      "before": {
+        "title": "Cinematics - Copii 13 - 18 ani - Pro Erudio - School of English",
+        "description": "Vom descoperi tematici si motive comune, proiectarea societatii in film si, desigur, implicarea noastra ca indivizi in povestile de pe marile ecrane. Vom discuta despre influenta filmului in vietile noastre si puterea realitatii in lumea filmului."
+      },
+      "after": {
+        "title": "Cinematics – curs de engleză prin film | Pro Erudio",
+        "description": "Explorează lumea filmului în limba engleză la cursul Cinematics: istoria cinematografiei, genuri de film și discuții despre adaptări."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-5-8-ani/",
+      "before": {
+        "title": "Sprechen Sie Deutsch? - Copii 5 - 8 ani - Pro Erudio - School of English",
+        "description": "Motivarea pentru invatarea limbii germane va fi deplina fiindca copiii vor avea ocazia sa faca ce le place: sa se joace, sa deseneze, sa confectioneze obiecte, sa puna intrebari, sa cante, sa faca miscare, sa vizioneze episoade de film animat (“Muzzy”), sa invete cantece si sa se prefaca pentru a intra in rolul personajului preferat."
+      },
+      "after": {
+        "title": "Sprechen Sie Deutsch? – germană pentru copii | Pro Erudio",
+        "description": "Copiii descoperă limba germană prin cântece, jocuri, desen și alte activități adaptate celor aflați la început."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-9-13-ani/",
+      "before": {
+        "title": "Sprechen und Schreiben Sie Deutsch? - Copii 9 - 13 ani - Pro Erudio - School of English",
+        "description": "Curs de vară de limba germană Sprechen und Schreiben Sie Deutsch? Cursuri pentru copii de 9 - 13 ani. […]"
+      },
+      "after": {
+        "title": "Sprechen und Schreiben Sie Deutsch? – curs de vară | Pro Erudio",
+        "description": "Exersează expresii de zi cu zi, vorbirea și scrierea în limba germană în cadrul unui curs intensiv de vară."
+      }
+    },
+    {
+      "path": "/apprendre-en-samusant/",
+      "before": {
+        "title": "Apprendre en s\\'amusant - Pro Erudio - School of English",
+        "description": "Îți place limba franceză și știi că în societatea contemporană cunoașterea a cel puțin două limbi străine a devenit o necesitate? Atunci de ce să nu profiți de timpul liber din vară și să urmezi un curs intensiv de limbă franceză?"
+      },
+      "after": {
+        "title": "Apprendre en s’amusant – franceză prin joacă | Pro Erudio",
+        "description": "Descoperă cursul intensiv de vară care îi ajută pe copii să învețe și să exerseze limba franceză într-un cadru prietenos."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/alte-cursuri-de-vara/hola-spaniola/",
+      "before": {
+        "title": "Hola Spaniola! - Pro Erudio - School of English",
+        "description": "Curs de vară de limba spaniolă Hola Spaniola! Disponibil la sediu și online! Cursuri pentru copii de 9 – […]"
+      },
+      "after": {
+        "title": "Hola, spaniolă! – curs intensiv de vară | Pro Erudio",
+        "description": "Descoperă cursul intensiv pentru copii care vor să folosească vacanța ca să învețe și să exerseze limba spaniolă."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/alte-cursuri-de-vara/japonia-cool/",
+      "before": {
+        "title": "Japonia Cool - Introducere în limba și cultura japoneză - Pro Erudio - School of English",
+        "description": "Curs de vară pentru copii și adolescenți Japonia Cool – Introducere în limba și cultura japoneză De ce cultura japoneză? […]"
+      },
+      "after": {
+        "title": "Japonia Cool – limba și cultura japoneză | Pro Erudio",
+        "description": "Japonia Cool este un curs de vară despre limba și cultura japoneză, cu dialoguri, ateliere de origami și activități tematice."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/happy-confident-me/",
+      "before": {
+        "title": "Happy Confident Me - Pro Erudio - School of English",
+        "description": "HAPPY CONFIDENT ME Curs de vară de dezvoltare personală prin limba […]"
+      },
+      "after": {
+        "title": "Happy Confident Me – dezvoltare personală în engleză | Pro Erudio",
+        "description": "Un curs de vară în care copiii explorează încrederea în sine, empatia și lucrul în echipă prin activități în limba engleză."
+      }
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-de-dezvoltare-emotionala-cu-psiholog/",
+      "before": {
+        "title": "Curs de dezvoltare emoțională cu psiholog - Pro Erudio - School of English",
+        "description": "EMOȚIILE CONTEAZĂ! Cursul de dezvoltare a inteligenței emoționale la copii le oferă acestora posibilitatea de a se cunoaște mai bine […]"
+      },
+      "after": {
+        "title": "Emoțiile contează – curs de dezvoltare emoțională | Pro Erudio",
+        "description": "Află cum cursul de dezvoltare emoțională cu psiholog îi sprijină pe copii să își înțeleagă emoțiile și relațiile cu ceilalți."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/",
+      "before": {
+        "title": "Arts and Crafts - Pro Erudio - School of English",
+        "description": "Arts and Crafts"
+      },
+      "after": {
+        "title": "Arts and Crafts – curs de vară creativ | Pro Erudio",
+        "description": "Copiii pasionați de lucrul manual încearcă materiale și tehnici noi și își dezvoltă creativitatea prin proiecte practice."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/calatorie-in-pasi-de-dans/",
+      "before": {
+        "title": "Călătorie în jurul lumii în pași de dans! - Pro Erudio - School of English",
+        "description": "☀️ VARA ACEASTA CĂLĂTORIM ÎN JURUL LUMII… ÎN PAȘI DE DANS! 🌍💃🕺 Cursuri de vară pentru copii În perioada 22 iunie […]"
+      },
+      "after": {
+        "title": "Călătorie în jurul lumii în pași de dans | Pro Erudio",
+        "description": "Copiii descoperă lumi și tradiții diferite prin dans, muzică și activități de vară la Pro Erudio."
+      }
+    },
+    {
+      "path": "/evenimente/",
+      "before": {
+        "title": "Evenimente - Pro Erudio - School of English",
+        "description": "Evenimente la Pro Erudio School of English."
+      },
+      "after": {
+        "title": "Evenimente Pro Erudio",
+        "description": "Descoperă evenimentele Pro Erudio: ateliere, Cambridge Day, Halloween Party, simulări Cambridge English și activități Playday."
+      }
+    },
+    {
+      "path": "/atelier-de-dansuri-de-craciun/",
+      "before": {
+        "title": "Atelierul de dansuri de Craciun - Pro Erudio - School of English",
+        "description": "🎄 Atelier de Sărbători Zurgălăi pe Beat și HaHaHa pe Repeat! Ho-ho-ho! Duminică, 7 decembrie 2026, spiridușii cu vârste cuprinse între 5 și 11 ani, înscriși la cursurile noastre, sunt invitați […]"
+      },
+      "after": {
+        "title": "Atelierul de dansuri de Crăciun | Pro Erudio",
+        "description": "Citește despre atelierul de sărbători pentru copii, cu cântece de Crăciun, coregrafii, dans și jocuri."
+      }
+    },
+    {
+      "path": "/atelier-de-dansuri-populare/",
+      "before": {
+        "title": "Atelierul de dansuri populare - Pro Erudio - School of English",
+        "description": "De Ziua Unirii, ne prindem de mâini și jucăm românește! 💃🕺 🎶 Atelier GRATUIT de dansuri tradiționale pentru copii În spiritul acestei zile pline de semnificație, te invităm gratuit la un atelier de dansuri tradiționale românești – un prilej de bucurie, tradiție și comuniune prin mișcare și muzică populară. ✨ De ce este special acest atelier? Pentru că este gândit ca o activitate distractivă și accesibilă copiilor neinițiați în dansurile populare. Așadar, vino fără teamă să „dăm mână cu mână” într-o horă a prieteniei și a tradiției! 📅 Când: Sâmbătă, 24 ianuarie 2026 📍 Unde: Sediul Pro Erudio Orizont (https://maps.app.goo.gl/naCZdCYF6gEhfKmQ7) ⏰ Ora: Va fi anunțată prin email în data de 22 ianuarie 👧 Vârste: copii 5–12 ani (grupe de vârste apropiate) 🎵 Ce facem la atelier? • Învățăm dansuri populare românești prin demonstrații și explicații pas cu pas • […]"
+      },
+      "after": {
+        "title": "Atelierul de dansuri populare pentru copii | Pro Erudio",
+        "description": "Descoperă atelierul de dansuri tradiționale românești, cu demonstrații, exerciții de mișcare și o horă a prieteniei."
+      }
+    },
+    {
+      "path": "/evenimente/halloween-party/",
+      "before": {
+        "title": "Halloween Party - Pro Erudio - School of English",
+        "description": "NO TRICKS! JUST TREATS! @ Pro Erudio Join us for a Spooktacular HALLOWEEN Costume Party!* Te invităm la cea […]"
+      },
+      "after": {
+        "title": "Halloween Party la Pro Erudio",
+        "description": "Află ce presupune petrecerea de Halloween a școlii, cu jocuri, muzică, costume și provocări pentru copii."
+      }
+    },
+    {
+      "path": "/evenimente/bring-a-friend-week/",
+      "before": {
+        "title": "Bring a friend week - Pro Erudio - School of English",
+        "description": "Bring a friend week Prietenii prietenilor noștri sunt și prietenii noștri Ai prieteni care vor să ne cunoască? Minunat! În […]"
+      },
+      "after": {
+        "title": "Bring a Friend Week | Pro Erudio",
+        "description": "Citește despre săptămâna în care cursanții pot invita un prieten la lecție pentru a-i arăta cum se învață la Pro Erudio."
+      }
+    },
+    {
+      "path": "/evenimente/atelierul-lui-mos-craciun/",
+      "before": {
+        "title": "Atelierul lui Moș Crăciun - Pro Erudio - School of English",
+        "description": "Sezonul sărbătorilor se apropie cu pași grăbiți. Așa cum v-am obișnuit, luna decembrie este luna cadourilor și la Pro Erudio. Astfel, îi invităm pe copilași sâmbătă, 9 […]"
+      },
+      "after": {
+        "title": "Atelierul lui Moș Crăciun – ediția 2017 | Pro Erudio",
+        "description": "Prezentarea atelierului de creație Atelierul lui Moș Crăciun, organizat la Pro Erudio în decembrie 2017, cu activități pe grupe de vârstă."
+      }
+    },
+    {
+      "path": "/evenimente/simulare-cambridge-english-exams/",
+      "before": {
+        "title": "Simulare Cambridge English Exams - Pro Erudio - School of English",
+        "description": "Simularea de examen urmează formatul de examen și rezultatele obținute oferă informații foarte valoroase candidatului și profesorului care îl pregătește"
+      },
+      "after": {
+        "title": "Simulare pentru examenele Cambridge English | Pro Erudio",
+        "description": "Descoperă cum o simulare Cambridge English îi ajută pe cursanți să se familiarizeze cu formatul examenului și să își evalueze pregătirea."
+      }
+    },
+    {
+      "path": "/mos-nicolae-vine-cu-surprize-la-pro-erudio/",
+      "before": {
+        "title": "Moș Nicolae vine cu surprize la Pro Erudio - Pro Erudio - School of English",
+        "description": "Moș Nicolae vine cu surprize la Pro Erudio Dragi părinți, Sărbătorile de iarnă încep cu Sfântul Nicolae, iar noi, la Pro Erudio, ne […]"
+      },
+      "after": {
+        "title": "Moș Nicolae vine cu surprize la Pro Erudio",
+        "description": "Cadourile de Moș Nicolae se întâlnesc cu bucuria conversației în limba engleză, într-o activitate de sărbătoare pentru cursanți."
+      }
+    },
+    {
+      "path": "/evenimente/playday-pro-erudio/",
+      "before": {
+        "title": "Playday @ Pro Erudio - Pro Erudio - School of English",
+        "description": "În cadrul acestei sesiuni de joacă micuții vor avea ocazia să-și pună în valoare talentele și să cunoască alți copii cu interese comune. Vor lega prietenii, vor învăța unii de la alții și se vor distra de minune în tot acest timp."
+      },
+      "after": {
+        "title": "Playday la Pro Erudio – program și participare",
+        "description": "Află cum sunt organizate activitățile Playday, în care copiii se joacă, învață și petrec timp împreună în vacanță."
+      }
+    },
+    {
+      "path": "/contact/",
+      "before": {
+        "title": "Contact - Pro Erudio - School of English",
+        "description": "Datele de contact și programul secretariatului Pro Erudio. Găsește adresele sediilor Coșbuc și Orizont din București."
+      },
+      "after": {
+        "title": "Contact Pro Erudio – sedii și secretariat",
+        "description": "Găsește numerele de telefon, programul secretariatului și adresele sediilor Coșbuc și Orizont din București."
+      }
+    },
+    {
+      "path": "/cine-suntem/",
+      "before": {
+        "title": "Cine suntem - Pro Erudio - School of English",
+        "description": "Cine suntem? Suntem o echipa formata din profesori tineri și pasionati de meseria noastra. Avand cel putin […]"
+      },
+      "after": {
+        "title": "Cine suntem – școala Pro Erudio",
+        "description": "Vezi cum predăm limbile străine la Pro Erudio și cum îi ajutăm pe copii să se exprime cu mai multă încredere."
+      }
+    },
+    {
+      "path": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+      "before": {
+        "title": "Examen Cambridge English - De ce să îl susții? - Pro Erudio - School of English",
+        "description": "Un examen Cambridge English are ca scop testarea cunoștințelor de limbă engleză. În urma rezultatelor obținute la examen, candidatul primește un certificat"
+      },
+      "after": {
+        "title": "Examenul Cambridge English: de ce să îl susții? | Pro Erudio",
+        "description": "Află ce evaluează examenele Cambridge English, cum alegi nivelul potrivit și la ce poate fi util un certificat."
+      }
+    },
+    {
+      "path": "/8-motive-sa-mi-trimit-copilul-tabara/",
+      "before": {
+        "title": "8 motive să-mi trimit copilul în tabără - Pro Erudio - School of English",
+        "description": "8 motive să-mi trimit copilul într-o tabără Când vă gândiți la dezvoltarea copilului dumneavoastră și plănuiți cu atâta grijă educația […]"
+      },
+      "after": {
+        "title": "8 motive să-mi trimit copilul în tabără | Pro Erudio",
+        "description": "Descoperă cum activitățile de tabără le oferă copiilor ocazia să devină mai autonomi, să își facă prieteni și să încerce lucruri noi."
+      }
+    },
+    {
+      "path": "/expresii-din-limbi-straine-folosite-in-viata-de-zi-cu-zi/",
+      "before": {
+        "title": "Expresii din limbi străine folosite în viața de zi cu zi - Pro Erudio - School of English",
+        "description": "Tu știi exact ce înseamnă? Expresii internaționale folosite în mod curent atât în limba română, cât și în limba engleză Am […]"
+      },
+      "after": {
+        "title": "Expresii din limbi străine folosite în viața de zi cu zi | Pro Erudio",
+        "description": "Află sensul unor expresii împrumutate din limbi străine și descoperă în ce contexte le poți folosi."
+      }
+    },
+    {
+      "path": "/copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite/",
+      "before": {
+        "title": "Copii fericiți versus copii de succes - secretele unei copilării fericite - Pro Erudio - School of English",
+        "description": "Copii fericiți versus copii de succes – secretele unei copilării fericite – Când vine vorba de copii, părinții din zilele […]"
+      },
+      "after": {
+        "title": "Copii fericiți versus copii de succes | Pro Erudio",
+        "description": "Un articol despre echilibrul dintre performanță și fericire în copilărie, cu reflecții despre așteptările părinților."
+      }
+    },
+    {
+      "path": "/structura-anului-scolar-2026-2027/",
+      "before": {
+        "title": "Structura anului școlar 2026-2027 - Pro Erudio - School of English",
+        "description": "Structura anului școlar 2026-2027 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro Erudio […]"
+      },
+      "after": {
+        "title": "Structura anului școlar 2026–2027 | Pro Erudio",
+        "description": "Consultă structura anului școlar 2026–2027 la Pro Erudio: module, vacanțe, zile libere, teste de progres și evenimente."
+      }
+    },
+    {
+      "path": "/cursuri-de-weekend-in-limba-engleza/curs-de-limba-engleza-style-up/",
+      "before": {
+        "title": "Curs de creație în limba engleză Style Up! - Pro Erudio - School of English",
+        "description": "Cursul de creație în limba engleză Style Up! este o combinație de stiluri și tehnici, teorie și practică, materiale și resurse creative. Participarea la acest curs nu necesită experiență, ci doar entuziasm și dorința de a descoperi lucruri noi folosind în același timp pentru comunicare cunoștințele de limba engleză."
+      },
+      "after": {
+        "title": "Style Up! – curs de creație în engleză | Pro Erudio",
+        "description": "Îmbină tehnici, materiale și resurse creative cu exersarea limbii engleze, în cadrul unui curs de creație prin proiecte."
+      }
+    },
+    {
+      "path": "/cursuri-de-weekend-in-limba-engleza/curs-de-limba-engleza-act-out/",
+      "before": {
+        "title": "Curs în limba engleză \"Act Out!\" - Pro Erudio - School of English",
+        "description": "Poeziile și cântecelele englezești clasice pentru copii (celebrele nursery rhymes și chants), îi vor ajută pe copiii dumneavoastă să învețe primele cuvinte și noțiuni în limba engleză într-un mod plăcut. Elementul nou constă în dramatizarea textelor, fiecare poezie fiind transpusă de grupul de copii în scurte scenete jucate chiar de ei."
+      },
+      "after": {
+        "title": "Act Out! – engleză prin cântece și poezii | Pro Erudio",
+        "description": "Copiii descoperă primele cuvinte în engleză prin poezii, cântece și activități de interpretare."
+      }
+    },
+    {
+      "path": "/cursuri-de-weekend-in-limba-engleza/curs-in-limba-engleza-speak-up/",
+      "before": {
+        "title": "Curs în limba engleză Speak Up! - Pro Erudio - School of English",
+        "description": "Cursul pe care vi-l propunem este o inițiere în artă retoricii fiindcă nu este niciodată prea devreme să înveți cum să-ți argumentezi propriul punct de vedere, cum să-ți organizezi un discurs, cum să improvizezi pe o tema dată, cum să iei un interviu și să răspunzi la întrebări incomode fără să clipești."
+      },
+      "after": {
+        "title": "Speak Up! – vorbire în public în engleză | Pro Erudio",
+        "description": "Află cum cursanții învață să își organizeze ideile și să se exprime liber și convingător în fața unui public."
+      }
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-limba-spaniola-pentru-copii/",
+      "before": {
+        "title": "Cursuri de limba spaniolă pentru copii | Pro Erudio",
+        "description": "Cursuri de limba spaniolă pentru copii cu profesori nativi spanioli. Spaniola nu este numai limba telenovelelor, dar și a exprimarii pasiunii, limba iubirii"
+      },
+      "after": {
+        "title": "Cursuri de spaniolă pentru copii | Pro Erudio",
+        "description": "Descoperă motive pentru a învăța spaniola și află cum sunt organizate cursurile pentru copii la Pro Erudio."
+      }
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-teatru-pentru-copii/",
+      "before": {
+        "title": "Cursuri de teatru pentru copii | Cursuri Pro Erudio",
+        "description": "Teatru pentru copii - Cursuri in care dezvoltam expresivitatea copiilor prin exercitii de respiratie, mimica, controlarea expresiilor de mirare, fericire"
+      },
+      "after": {
+        "title": "Cursuri de teatru pentru copii | Pro Erudio",
+        "description": "Cursuri de teatru pentru copii, cu jocuri de improvizație, dicție, pantomimă și exerciții de expresivitate."
+      }
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-sah-pentru-copii/",
+      "before": {
+        "title": "Cursuri de șah pentru copii | Inițiere în șah - Pro Erudio",
+        "description": "Cursuri de șah pentru copii. Practicand jocul de sah, copilul dezvolta notiuni de strategie, planificare, competitie, anticipare, amenintare, autocontrol."
+      },
+      "after": {
+        "title": "Cursuri de șah pentru copii | Pro Erudio",
+        "description": "Descoperă cursurile de șah și cum jocul îi ajută pe copii să exerseze strategia, anticiparea și autocontrolul."
+      }
+    },
+    {
+      "path": "/parinti-informati-copii-motivati-galerie-foto/",
+      "before": {
+        "title": "Părinți informați, copii motivați - Galerie foto - Pro Erudio - School of English",
+        "description": "Atelier “Părinți informați, copii motivați” Mulțumim tuturor participanților la atelierul PĂRINȚI INFORMAȚI, COPII MOTIVAȚI, atelier organizat de Pro […]"
+      },
+      "after": {
+        "title": "Părinți informați, copii motivați – galerie foto | Pro Erudio",
+        "description": "Vezi imagini de la atelierul pentru părinți organizat de Pro Erudio împreună cu Train Your Mind."
+      }
+    },
+    {
+      "path": "/storytime-5-6-ani-galerie-foto/",
+      "before": {
+        "title": "Storytime (5 - 6 ani) - Galerie foto - Pro Erudio - School of English",
+        "description": "Curs de vară de limba engleză – Storytime (5 - 6 ani) Am fost un grup plin de energie și […]"
+      },
+      "after": {
+        "title": "Storytime 5–6 ani – galerie foto | Pro Erudio",
+        "description": "Imagini de la cursul Storytime, unde copiii de 5–6 ani au ascultat povești și au învățat engleza prin joc."
+      }
+    },
+    {
+      "path": "/playday-la-pro-erudio/",
+      "before": {
+        "title": "Playday la Pro Erudio - Pro Erudio - School of English",
+        "description": "Playday – Prima sesiune Prima sesiune Playday a fost o petrecere în toată regula, după spusele copiilor participanți. Chiar dacă […]"
+      },
+      "after": {
+        "title": "Playday – prima sesiune în imagini | Pro Erudio",
+        "description": "Retrăiește în fotografii prima sesiune Playday, cu activități, jocuri și momente de petrecere pentru copii."
+      }
+    },
+    {
+      "path": "/storytime-13-24-iulie/",
+      "before": {
+        "title": "Curs de vara de limba engleza STORYTIME – (8 - 10 ani) - Pro Erudio - School of English",
+        "description": "Storytime – seria 13-24 iulie (8 - 10 ani) Poveștile sunt o mare parte din viața noastră, fie că e vorba de […]"
+      },
+      "after": {
+        "title": "Storytime 8–10 ani – seria din iulie | Pro Erudio",
+        "description": "Arhivă Storytime pentru copii de 8–10 ani: povești în engleză, jocuri de vocabular, teatru și o galerie foto."
+      }
+    },
+    {
+      "path": "/jurnalul-unui-pusti/",
+      "before": {
+        "title": "Jurnalul unui pusti - Pro Erudio - School of English",
+        "description": "Jurnalul unui puști (The Diary of a Wimpy Kid) Întâlnire de gradul trei pentru copiii din grupul nostru de teatru […]"
+      },
+      "after": {
+        "title": "Jurnalul unui puști – întâlnirea grupului de teatru | Pro Erudio",
+        "description": "Citește povestea întâlnirii copiilor din grupul de teatru Pro Erudio cu autorul seriei Jurnalul unui puști."
+      }
+    },
+    {
+      "path": "/distractie-la-caldurica/",
+      "before": {
+        "title": "Distracție la căldurică - Pro Erudio - School of English",
+        "description": "Distracție la căldurică Deși iarnă cu zăpadă se lasă așteptată, “Distracția la căldurică” nu a avut nimic de pierdut. Ne-am […]"
+      },
+      "after": {
+        "title": "Distracție la căldurică – galerie foto | Pro Erudio",
+        "description": "Arhiva foto a întâlnirii Distracție la căldurică, cu activități și jocuri pentru copii într-o zi de iarnă."
+      }
+    },
+    {
+      "path": "/halloween-party-2015/",
+      "before": {
+        "title": "Halloween Party 2015 - Pro Erudio - School of English",
+        "description": "Halloween Party– 2015 Sâmbătă, 31 octombrie 2015 M-am trezit de dimineață cu gândul la petrecerea ce urmează, după o săptămâna întreagă […]"
+      },
+      "after": {
+        "title": "Halloween Party 2015 – galerie foto | Pro Erudio",
+        "description": "Privește imagini de la petrecerea de Halloween din 2015: costume, dovleci, fantome și jocuri pentru copii."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1/",
+      "before": {
+        "title": "Cursuri de vara in limba engleza Cinematics – sesiunea 1 - Pro Erudio - School of English",
+        "description": "Cursuri de vară în limba engleză Cinematics – Sesiunea 1 5, 4, 3, 2, 1 START! Începe incursiunea în lumea filmului. […]"
+      },
+      "after": {
+        "title": "Cinematics – prima sesiune de vară | Pro Erudio",
+        "description": "Citește despre prima sesiune Cinematics, dedicată începuturilor filmului, primelor proiecții și discuțiilor în limba engleză."
+      }
+    },
+    {
+      "path": "/puppet-theatre-13-24-iulie/",
+      "before": {
+        "title": "Curs de vară de limba engleză PUPPET THEATRE (4 - 6 ani) - Pro Erudio - School of English",
+        "description": "PUPPET THEATRE – seria 13 – 24 iulie (4 - 6 ani) Vara este momentul cel mai potrivit să încercăm ceva nou. […]"
+      },
+      "after": {
+        "title": "Puppet Theatre 4–6 ani – seria din iulie | Pro Erudio",
+        "description": "Arhivă Puppet Theatre: copiii de 4–6 ani au exersat engleza prin jocuri, cântece și reprezentații cu marionete."
+      }
+    },
+    {
+      "path": "/storytime-6-8-ani-galerie-foto/",
+      "before": {
+        "title": "Curs de vara de limba engleza STORYTIME (6 - 8 ani) - Pro Erudio - School of English",
+        "description": "Curs de vară de limba engleză Storytime (6-8) ani Am citit, ascultat și vizionat povești în limba engleză, am interpretat […]"
+      },
+      "after": {
+        "title": "Storytime 6–8 ani – galerie foto | Pro Erudio",
+        "description": "Descoperă imagini cu copiii de 6–8 ani de la Storytime, unde au citit povești, au interpretat roluri și s-au jucat în engleză."
+      }
+    },
+    {
+      "path": "/christmas-is-coming/",
+      "before": {
+        "title": "Christmas is coming... - Pro Erudio - School of English",
+        "description": "Christmas is coming… Vine Crăciunul și ca în fiecare an, ne pregătim intens pentru sărbătoarea cea mai iubită de copii. […]"
+      },
+      "after": {
+        "title": "Christmas Is Coming – pregătiri de sărbători | Pro Erudio",
+        "description": "Arhivă de Crăciun cu pregătirile copiilor pentru sărbătoare, de la brad și decorațiuni la activitățile de grup."
+      }
+    },
+    {
+      "path": "/halloween-party-2016/",
+      "before": {
+        "title": "Halloween Party 2016 - Pro Erudio - School of English",
+        "description": "În atmosfera mai mohorâtă de inceput de toamna, o petrecere tematică de Halloween este alegerea perfectă pentru o dupa-amiaza de sambata. Sarbatoarea de Halloween"
+      },
+      "after": {
+        "title": "Halloween Party 2016 – galerie foto | Pro Erudio",
+        "description": "Revino în atmosfera petrecerii tematice de Halloween din 2016 prin fotografii și impresii de la eveniment."
+      }
+    },
+    {
+      "path": "/petreceri-halloween-2017/",
+      "before": {
+        "title": "Petreceri Halloween 2017 - Pro Erudio - School of English",
+        "description": "PETRECERI HALLOWEEN 2017 Anul acesta pentru petrecerea de Halloween am avut mai multe serii, în urma cererilor numeroase de participare. Mulțumim […]"
+      },
+      "after": {
+        "title": "Petreceri Halloween 2017 – galerie foto | Pro Erudio",
+        "description": "Descoperă imagini și momente de la cele patru petreceri de Halloween organizate de Pro Erudio în 2017."
+      }
+    },
+    {
+      "path": "/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/",
+      "before": {
+        "title": "Atelierele lui Moș Crăciun (9 și 10 decembrie 2017) - Pro Erudio - School of English",
+        "description": "Atelierele lui Moș Crăciun (9 și 10 decembrie 2017) Distracția din Atelierul lui Moș Crăciun, alături de Rudolph și spiridușul Ioana, […]"
+      },
+      "after": {
+        "title": "Atelierele lui Moș Crăciun – galerie foto 2017 | Pro Erudio",
+        "description": "Galerie foto de la atelierele lui Moș Crăciun din decembrie 2017, cu globuri pictate și activități de sărbători."
+      }
+    },
+    {
+      "path": "/conversatie-cu-profesor-nativ-englez-cadoul-meu-de-mos-nicolae/",
+      "before": {
+        "title": "Conversație cu profesor nativ englez - Cadoul meu de Moș Nicolae - Pro Erudio - School of English",
+        "description": "Conversație cu profesor nativ englez – Cadoul meu de Moș Nicolae De unde o fi știut Moș […]"
+      },
+      "after": {
+        "title": "Cadoul de Moș Nicolae – conversație în engleză | Pro Erudio",
+        "description": "Citește povestea primei conversații cu un profesor nativ de engleză, primită în dar de Moș Nicolae."
+      }
+    },
+    {
+      "path": "/copilul-asculta-doar-daca-tipi-mit-sau-realitate/",
+      "before": {
+        "title": "Copilul ascultă doar dacă țipi. Mit sau realitate? - Pro Erudio - School of English",
+        "description": "Copilul ascultă doar dacă țipi. Mit sau realitate? Ți se întâmplă adeseori să îi ceri copilului tău să […]"
+      },
+      "after": {
+        "title": "Copilul ascultă doar dacă țipi. Mit sau realitate? | Pro Erudio",
+        "description": "Un articol despre momentele în care părinții ridică vocea și despre alternative pentru comunicarea cu copiii."
+      }
+    },
+    {
+      "path": "/structura-anului-scolar/",
+      "before": {
+        "title": "Structura anului școlar 2025-2026 - Pro Erudio - School of English",
+        "description": "Structura anului școlar 2025-2026 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro Erudio […]"
+      },
+      "after": {
+        "title": "Structura anului școlar 2025–2026 | Pro Erudio",
+        "description": "Arhiva calendarului Pro Erudio pentru 2025–2026, cu module, vacanțe, zile libere și activități ale școlii."
+      }
+    },
+    {
+      "path": "/structura-anului-scolar-2024-2025/",
+      "before": {
+        "title": "Structura anului școlar 2024-2025 - Pro Erudio - School of English",
+        "description": "Structura anului școlar 2024-2025 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro […]"
+      },
+      "after": {
+        "title": "Structura anului școlar 2024–2025 | Pro Erudio",
+        "description": "Consultă arhiva anului școlar 2024–2025 la Pro Erudio, cu perioadele de curs, vacanțele și activitățile planificate."
+      }
+    },
+    {
+      "path": "/structura-anului-scolar-2023-2024/",
+      "before": {
+        "title": "Structura anului școlar 2023-2024 - Pro Erudio - School of English",
+        "description": "Structura anului școlar 2023-2024 și cele mai importante activități Structura anului școlar la Pro Erudio o urmează […]"
+      },
+      "after": {
+        "title": "Structura anului școlar 2023–2024 | Pro Erudio",
+        "description": "Arhivă pentru anul școlar 2023–2024 la Pro Erudio: perioade de curs, vacanțe, teste de progres și evenimente."
+      }
+    },
+    {
+      "path": "/ateliere-de-dezvoltare-emotionala-pentru-copii-2/",
+      "before": {
+        "title": "Ateliere de dezvoltare emoțională cu psiholog pentru copii - Pro Erudio - School of English",
+        "description": "Ateliere de dezvoltare emoțională cu psiholog Pentru copii de 9 - 12 ani"
+      },
+      "after": {
+        "title": "Ateliere de dezvoltare emoțională cu psiholog | Pro Erudio",
+        "description": "Descoperă atelierele care îi ajută pe copii să își identifice emoțiile și să exerseze moduri de a le gestiona."
+      }
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/proiectul-arta/pictaaam/",
+      "before": {
+        "title": "Pictăăăm - Pro Erudio - School of English",
+        "description": "Când ne gândim la pictură ne gândim la marii artiști ai trecutului și prezentului, la tablouri care se vând cu milioane de dolari, la picturi murale și mulți ani de exercițiu pentru a dobândi abilitățile și cunoștințele necesare pentru a stăpâni această formă de artă… sau nu?"
+      },
+      "after": {
+        "title": "Pictăăăm – curs de pictură pentru copii | Pro Erudio",
+        "description": "Află cum cursul Pictăăăm îi invită pe copii să exploreze pictura, să folosească materiale diferite și să își exprime ideile artistic."
+      }
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/proiectul-arta/cutiuta-magica/",
+      "before": {
+        "title": "Cutiuța magică - Pro Erudio - School of English",
+        "description": "Este un curs proiectat să încurajeze imaginația copiilor. Ce poți crea din hârtie, lipici, sfoară și câteva culori? O câmpie cu flori, desigur! Sau niște fluturași!"
+      },
+      "after": {
+        "title": "Cutiuța magică – lucru manual pentru copii | Pro Erudio",
+        "description": "Un curs în care copiii își folosesc imaginația și creează obiecte din hârtie, lipici, sfoară și alte materiale."
+      }
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/proiectul-arta/",
+      "before": {
+        "title": "Proiectul ARTA - Pro Erudio - School of English",
+        "description": "Proiectul ARTA COLABORARE De această dată, nu arta în sine este cea care dezvoltă abilitățile […]"
+      },
+      "after": {
+        "title": "Proiectul ARTA – creativitate pentru copii | Pro Erudio",
+        "description": "Descoperă activitățile Proiectului ARTA, unde copiii lucrează cu materiale și tehnici creative și învață să colaboreze."
+      }
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/proiectul-arta/clubul-iubeste-arta/",
+      "before": {
+        "title": "Clubul Iubeste ARTA - Pro Erudio - School of English",
+        "description": "De ce arta? Arta are o multitudine de forme și toate ajută la dezvoltarea copiilor: dansul, muzica, teatrul și nu în ultimul rând, artele plastice."
+      },
+      "after": {
+        "title": "Clubul iubește ARTA | Pro Erudio",
+        "description": "Citește despre clubul în care copiii descoperă arta, experimentează tehnici de lucru și își prezintă proiectele proprii."
+      }
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/planeta-animalelor/",
+      "before": {
+        "title": "Planeta animalelor – Pro Erudio",
+        "description": "Planeta animalelor (pentru copii de 5-7 și 8 - 10 ani) Prezentare generală Lumea animalelor […]"
+      },
+      "after": {
+        "title": "Planeta animalelor – curs de dezvoltare personală | Pro Erudio",
+        "description": "Copiii explorează lumea animalelor și își dezvoltă curiozitatea și abilitățile de colaborare prin activități de grup."
+      }
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/o-lume-de-poveste/",
+      "before": {
+        "title": "O lume de poveste - Pro Erudio - School of English",
+        "description": "O lume de poveste Poveștile sunt foarte importante în dezvoltarea copiilor și au fost […]"
+      },
+      "after": {
+        "title": "O lume de poveste – dezvoltare prin lectură | Pro Erudio",
+        "description": "Află cum poveștile le oferă copiilor ocazii să își exerseze imaginația, exprimarea și înțelegerea emoțiilor."
+      }
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/creioane-si-culori/",
+      "before": {
+        "title": "Creioane și culori – Pro Erudio",
+        "description": "Creioane și culori (pentru copii de 5-7 si 8 - 10 ani) Prezentare generală Desenul este […]"
+      },
+      "after": {
+        "title": "Creioane și culori – curs de desen pentru copii | Pro Erudio",
+        "description": "Descoperă cursul de desen și pictură în care copiii învață tehnici de lucru și își exprimă ideile și emoțiile prin imagini."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/puppet-theatre-copii-4-6-ani/",
+      "before": {
+        "title": "Puppet Theatre - Copii 6 - 8 ani - Pro Erudio - School of English",
+        "description": "Cursuri de vara de limba engleza Puppet Theatre In timp ce se joaca cu marioneta copilul devine un alt personaj si chiar un copil timid se poate exprima fara inhibitii cand vorbeste marioneta, nu el insusi. In plus, in lumea papusilor totul devine posibil,"
+      },
+      "after": {
+        "title": "Puppet Theatre – curs de engleză prin marionete | Pro Erudio",
+        "description": "Copiii inventează dialoguri și interpretează roluri cu marionete, exersând limba engleză prin povești și joc."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-1-copii-8-11-ani/",
+      "before": {
+        "title": "Deutsch durch Geschichten - Copii 6 - 9 ani - Pro Erudio - School of English",
+        "description": "În cadrul cursului de vară de limba germană, vă propunem un curs de învățare prin povești. Mai întâi copiilor li se prezintă vocabularul necesar înțelegerii poveștii, învață un cântec sau participă la un joc pentru consolidarea vocabularului, după care ascultă povestea, o citesc,"
+      },
+      "after": {
+        "title": "Deutsch durch Geschichten 1 – germană prin povești | Pro Erudio",
+        "description": "Curs de vară de limba germană prin povești, cântece, jocuri și interpretare pe roluri, pentru înțelegerea textelor și exersarea vocabularului."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-2-copii-8-11-ani/",
+      "before": {
+        "title": "Deutsch durch Geschichten - Copii 9 - 11 ani - Pro Erudio - School of English",
+        "description": "Prin exerciții distractive, jocuri și fișe de lucru copiii vor fi provocați să își exerseze scrierea, înțelegerea și formarea conexiunilor între diferite concepte. Se urmărește extinderea vocabularului și introducerea unor contexte mai complexe, precum și sedimentarea vocabularului de bază prin utilizarea lui în contexte inedite."
+      },
+      "after": {
+        "title": "Deutsch durch Geschichten 2 – lectură în germană | Pro Erudio",
+        "description": "Curs de vară pentru copii care au deja cunoștințe de germană și vor să își dezvolte vocabularul și înțelegerea prin povești."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-romana-si-engleza/the-earth-is-alive-copii-6-10-ani/",
+      "before": {
+        "title": "The Earth Is Alive - Copii 6 - 10 ani - Pro Erudio - School of English",
+        "description": "Cursuri intensive de vară The Earth Is Alive Cursuri bilingve (română-engleză) pentru copii de 9 - 12 ani amântul are o istorie fascinantă, […]"
+      },
+      "after": {
+        "title": "The Earth Is Alive – curs bilingv despre natură | Pro Erudio",
+        "description": "Explorează istoria Pământului și apariția vieții într-un curs pentru copii, cu activități despre natură în română și engleză."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/british-games-cursuri-intensive-de-vara/",
+      "before": {
+        "title": "British Games - cursuri intensive de vară - Pro Erudio - School of English",
+        "description": "Vă propunem să explorăm cele mai populare jocuri din Marea Britanie în limba engleză. La acest curs Vom învață jocuri noi, încurajând jocul creativ și dinamic în locul celui electronic"
+      },
+      "after": {
+        "title": "British Games – jocuri britanice în engleză | Pro Erudio",
+        "description": "Învață jocuri populare din Marea Britanie și exersează limba engleză prin activități în echipă și jocuri de mișcare."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/dig-into-reading/",
+      "before": {
+        "title": "Dig into Reading - Pro Erudio - School of English",
+        "description": "Cursuri intensive de vară pentru copii Dig into Reading Disponibil la sediu și online! Cluburi de lectură în limba engleză […]"
+      },
+      "after": {
+        "title": "Dig into Reading – club de lectură în engleză | Pro Erudio",
+        "description": "Descoperă clubul de lectură de vară, cu texte, discuții și activități pentru copiii care vor să citească în limba engleză."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/head-for-exams-copii-13-18-ani/",
+      "before": {
+        "title": "Head for Exams - Copii 13 - 18 ani - Pro Erudio - School of English",
+        "description": "Cursuri de vară de limba engleza Head for Exams Cursuri pentru copii de 13 - 18 ani. Pregătire pentru examenele de limba engleză. […]"
+      },
+      "after": {
+        "title": "Head for Exams – pregătire intensivă de vară | Pro Erudio",
+        "description": "Un curs de vară pentru adolescenți care vor să își consolideze engleza și să se pregătească pentru un examen de limbă."
+      }
+    },
+    {
+      "path": "/summer-school-perfect-fit/",
+      "before": {
+        "title": "Summer School PERFECT FIT - Pro Erudio - School of English",
+        "description": "Cursuri de vară Summer School PERFECT FIT Engleză pentru copii de 6 - 11 ani În sfârșit, după o […]"
+      },
+      "after": {
+        "title": "Summer School Perfect Fit | Pro Erudio",
+        "description": "Descoperă programul de vară în care copiii își exersează engleza și învață alături de colegi prin activități de grup."
+      }
+    },
+    {
+      "path": "/love-gaming-learn-english/",
+      "before": {
+        "title": "LOVE GAMING? Learn English! - Pro Erudio - School of English",
+        "description": "LOVE GAMING? Learn English! Disponibil la sediu și online! Curs de vară pentru copii Ești pasionat de jocurile video? […]"
+      },
+      "after": {
+        "title": "Love Gaming? Learn English! – engleză pentru pasionații de jocuri | Pro Erudio",
+        "description": "Un curs de vară pentru copii pasionați de jocuri video, în care experiențele din joc devin subiecte de conversație în engleză."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/",
+      "before": {
+        "title": "Cursuri de vară în limba engleză - Pro Erudio - School of English",
+        "description": "Cursuri de vară în limba engleză - puppet theatre, Storytime, Dig into Reading, Be dramatic, English through Songs, English Over a Glass of Lemonade"
+      },
+      "after": {
+        "title": "Cursuri de vară în limba engleză | Pro Erudio",
+        "description": "Explorează cursurile de engleză din vacanță, cu jocuri și povești pentru începători și proiecte pentru cursanții mai avansați."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/",
+      "before": {
+        "title": "Cursuri de vara in limba germana - Pro Erudio - School of English",
+        "description": "Cursuri de vară în limba germană - pentru copii de 5 - 8 ani, pentru copii de 8 - 11 ani, pentru copii de 9 - 13 ani"
+      },
+      "after": {
+        "title": "Cursuri de vară în limba germană | Pro Erudio",
+        "description": "Alege un curs de vară din oferta de limba germană, cu activități de vocabular, lectură, conversație și joc."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/",
+      "before": {
+        "title": "Cursuri de vara de dezvoltare personala - Pro Erudio - School of English",
+        "description": "Cursuri de vară de dezvoltare personală - Cursuri de teatru pentru copii de 5 - 13 ani si Cursuri de sah pentru copii de 5 - 12 ani"
+      },
+      "after": {
+        "title": "Cursuri de vară de dezvoltare personală | Pro Erudio",
+        "description": "Explorează activitățile de dezvoltare personală din vacanță, cu jocuri de grup, ateliere creative și cursuri de educație emoțională."
+      }
+    },
+    {
+      "path": "/be-your-own-kind-of-beautiful/",
+      "before": {
+        "title": "Be your own kind of beautiful! - Pro Erudio - School of English",
+        "description": "Be your own kind of beautiful! Be yourself! Curs de vară de limba engleză pentru adolescenți Disponibil la sediu și online! […]"
+      },
+      "after": {
+        "title": "Be Your Own Kind of Beautiful! – dezvoltare personală | Pro Erudio",
+        "description": "Un curs care îi invită pe copii să reflecteze la percepția frumuseții, la felul în care se văd și la încrederea în sine."
+      }
+    },
+    {
+      "path": "/tomorrows-leaders/",
+      "before": {
+        "title": "Tomorrow’s Leaders - Pro Erudio - School of English",
+        "description": "Tomorrow’s Leaders Curs intensiv de vară – limba engleză în context Cursul este disponibil la sediu și online! Before people […]"
+      },
+      "after": {
+        "title": "Tomorrow’s Leaders – inițiativă și lucru în echipă | Pro Erudio",
+        "description": "Află cum programul Tomorrow’s Leaders îi ajută pe copii să își exerseze inițiativa, comunicarea și lucrul în echipă."
+      }
+    },
+    {
+      "path": "/ziua-certificatelor-cambridge/",
+      "before": {
+        "title": "ZIUA CERTIFICATELOR CAMBRIDGE! - Pro Erudio - School of English",
+        "description": "### **ZIUA CERTIFICATELOR CAMBRIDGE!** Fiecare examen Cambridge reprezintă mult mai mult decât un rezultat. În spatele fiecărui certificat se află luni de învățare, exercițiu, […]"
+      },
+      "after": {
+        "title": "Ziua certificatelor Cambridge | Pro Erudio",
+        "description": "Citește despre festivitatea din cadrul căreia Pro Erudio recunoaște efortul cursanților și le înmânează certificatele Cambridge English."
+      }
+    },
+    {
+      "path": "/cine-suntem/adelinda-selaru/",
+      "before": {
+        "title": "Adelinda Selaru - Pro Erudio - School of English",
+        "description": "Licențiată în filologie – Facultatea de Litere, Universitatea din Craiova, Specializare: limba și literatura engleză – limba și literatura română, 2005 Studii postuniversitare, Programul de Masterat “Unitate și diversitate culturală în studierea limbii și literaturii engleze”, Universitatea din Craiova, 2008 Studii postuniversitare, Programul de Masterat “Sociologia Comunicării și Jurnalism” din cadrul Facultății de Istorie-Filosofie-Geografie, Universitatea din Craiova, 2007"
+      },
+      "after": {
+        "title": "Adelinda Selaru | Pro Erudio",
+        "description": "Profil de arhivă: află mai multe despre formarea Adelindei Selaru în limba engleză și română și despre activitatea ei didactică."
+      }
+    },
+    {
+      "path": "/cine-suntem/ioana-zabava/",
+      "before": {
+        "title": "Ioana Zabava - Pro Erudio - School of English",
+        "description": "Absolventă a Facultății de Litere, secția engleză-germană, Universitatea din Craiova, 2014 Absolventă a Facultății de Drept și Științe Sociale, departamentul Istorie și RISE, secția istorie, Universitatea din Craiova, 2014 Absolventă a Modulului Psiho-pedagogic pentru limbile engleză și germană și istorie Bursă Erasmus în Innsbruck, Austria, 2012-2013"
+      },
+      "after": {
+        "title": "Ioana Zăbavă | Pro Erudio",
+        "description": "Profil de arhivă cu studiile Ioanei Zăbavă în germană, engleză și istorie și experiența predării limbilor străine."
+      }
+    },
+    {
+      "path": "/cine-suntem/monica-arsenie/",
+      "before": {
+        "title": "Monica Arsenie - Pro Erudio - School of English",
+        "description": "Licențiată în filologie, specializarea: limba și literatura română – limba și literatura engleză, Universitatea București, 2012 Absolventă a modulului psiho-pedagogic, nivelul I și II, Facultatea de Psihologie și Științele Educației, Universitatea din București, 2012 Absolventă a programului de master “Cultura și civilizația ebraică”, Universitatea București, 2014"
+      },
+      "after": {
+        "title": "Monica Arsenie | Pro Erudio",
+        "description": "Citește profilul de arhivă al Monicăi Arsenie, cu studii de filologie română și engleză și formare psihopedagogică."
+      }
+    },
+    {
+      "path": "/cine-suntem/adelina-chirieci/",
+      "before": {
+        "title": "Adelina Chirieci - Pro Erudio - School of English",
+        "description": "Licențiată în Jurnalism – Facultatea de Jurnalism, 2009 Licențiată în Științe Umaniste – Facultatea de Litere și Limbi Străine, specializare: limba și literatura engleză – limba și literatura română, 2012 Curs Postuniversitar pentru Pregătirea Personalului Didactic, 2013 Gradul didactic de definitivat (2015)"
+      },
+      "after": {
+        "title": "Adelina Chirieci | Pro Erudio",
+        "description": "Profil de arhivă al Adelinei Chirieci, cu studii în jurnalism, limbi străine și experiență în educație."
+      }
+    },
+    {
+      "path": "/cine-suntem/alexandru-lica/",
+      "before": {
+        "title": "Alexandru Lica - Pro Erudio - School of English",
+        "description": "Formare în circ; ateliere organizate în cadrul liceului de artă Dinu Lipatti din Pitești de către organizația The Serious Road Trip; 2002 Bursă universitară la Facultatea de Arte Plastice și Design Timișoara; 2009 Student la Facultatea de Teologie (secția Arta Sacră); 2013 – prezent Formator în circ; Certificat YOUTH PASS, 2014"
+      },
+      "after": {
+        "title": "Alexandru Lica | Pro Erudio",
+        "description": "Află mai multe despre formarea lui Alexandru Lica în artele circului, atelierele urmate și parcursul său profesional."
+      }
+    },
+    {
+      "path": "/cine-suntem/ana-maria-barbu/",
+      "before": {
+        "title": "Ana-Maria Barbu - Pro Erudio - School of English",
+        "description": "Licențiată în filologie, Facultatea de Limbi Străine, specializarea: limba engleză-limba spaniolă; Universitatea din București, 2007Absolventă Program de Masterat “Managementul Resurselor Umane”, 2009Gradul Definitiv în învățământ, Universitatea din București, 2009"
+      },
+      "after": {
+        "title": "Ana-Maria Barbu | Pro Erudio",
+        "description": "Profil de arhivă cu formarea Anei-Maria Barbu în limbile engleză și spaniolă și experiența ei în predare."
+      }
+    },
+    {
+      "path": "/cine-suntem/aura-taranu/",
+      "before": {
+        "title": "Aura Taranu - Pro Erudio - School of English",
+        "description": "Absolventă a Facultății de Limbi Moderne Aplicate, specializarea engleză- spaniolă, Universitatea din București, 2012 (temă licență “Biomaterials/Materials Applied in Medicine and Dentistry”) Cambridge Advanced Certificate, obținut în urma examenului susținut la Consiliul Britanic și organizat de Cambridge ESOL Examinations, 2008"
+      },
+      "after": {
+        "title": "Aura Țăranu | Pro Erudio",
+        "description": "Descoperă profilul de arhivă al Aurei Țăranu, cu studii de limbi moderne aplicate, cursuri Cambridge și activitate didactică."
+      }
+    },
+    {
+      "path": "/cine-suntem/ionela-alina-croitoru/",
+      "before": {
+        "title": "Ionela-Alina Croitoru - Pro Erudio - School of English",
+        "description": "icențiată în filologie : Facultatea de Litere, Universitatea din Craiova, specializare: limba și literatura română – limba și literatura engleză, 2011 Licențiată în Comunicare și relații publice: Facultatea de Litere, Universitatea din Craiova, specializare: Comunicare și relații publice, 2012 Absolventa a Modulului psiho-pedagogic, Nivelul I (2011), Nivelul II (2013), Departamentului pentru pregatirea personalului didactic"
+      },
+      "after": {
+        "title": "Ionela-Alina Croitoru | Pro Erudio",
+        "description": "Profilul Ionelei-Alina Croitoru prezintă studiile în filologie română și engleză și parcursul ei profesional."
+      }
+    },
+    {
+      "path": "/cine-suntem/luis-fernandez/",
+      "before": {
+        "title": "Luis Fernandez - Pro Erudio - School of English",
+        "description": "Facultatea de filosofie și litere, Universitatea Alcala de Henares, Madrid, 1995 Master “cu specializare “Profesor de limba spaniolă pentru străini”, Universidad Nacional De Educacion a Distancia, Madrid, 2011 Doctorat (în curs), Facultatea de Științe Politice și Sociologie, Computense Madrid"
+      },
+      "after": {
+        "title": "Luis Fernandez | Pro Erudio",
+        "description": "Citește despre formarea lui Luis Fernandez în filologie și în predarea limbii spaniole pentru vorbitori de alte limbi."
+      }
+    },
+    {
+      "path": "/cine-suntem/loreta-neculai/",
+      "before": {
+        "title": "Loreta Neculai - Pro Erudio - School of English",
+        "description": "2014 – Master în Psihologie, Specializarea – Consilierea și educația familiei 2005 – Doctorat în Teatrologie, UNATC, București 1996-2000 – Universitatea de Arte “G. Enescu”, Iași, Facultatea: Compoziție, Muzicologie și Teatru, Specializarea – actorie, profesor – D.Vitcu 1990-1995 – școala de Arte Populare “V. Poleacov”, Chișinău"
+      },
+      "after": {
+        "title": "Loreta Neculai | Pro Erudio",
+        "description": "Descoperă parcursul Loretei Neculai în teatru, pedagogie teatrală și studiile de consiliere și educație a familiei."
+      }
+    },
+    {
+      "path": "/cine-suntem/titica-iasmina/",
+      "before": {
+        "title": "Iasmina-Valeria Titică - Pro Erudio - School of English",
+        "description": "Iasmina-Valeria Titică Formare profesională Școala doctorală “Limbi și Identități Culturale”, Facultatea de Limbi și Literaturi Străine, Universitatea din […]"
+      },
+      "after": {
+        "title": "Iasmina-Valeria Titică | Pro Erudio",
+        "description": "Descoperă profilul profesional al Iasminei-Valeria Titică și rolul său în echipa pentru cursurile de engleză și franceză."
+      }
+    },
+    {
+      "path": "/cine-suntem/hunter-wilson/",
+      "before": {
+        "title": "Hunter Wilson - Pro Erudio - School of English",
+        "description": "Hunter Wilson Formare profesională Absolvent al Facultatii de Lingvistică, Co-major REES (Russian and East European Studies, Studii ale limbilor Rusa si Est Europene), Universitatea din […]"
+      },
+      "after": {
+        "title": "Hunter Wilson | Pro Erudio",
+        "description": "Profil de arhivă al lui Hunter Wilson, cu formare în lingvistică și experiență în predarea limbii engleze copiilor și adulților."
+      }
+    },
+    {
+      "path": "/cine-suntem/catalina-irimia/",
+      "before": {
+        "title": "Cătălina Irimia - Pro Erudio - School of English",
+        "description": "Cătălina Irimia Formare profesională Absolventă a Facultății de Litere și Științe, specializarea limbă și literatura română – limbă […]"
+      },
+      "after": {
+        "title": "Cătălina Irimia | Pro Erudio",
+        "description": "Profil de arhivă cu formarea universitară, experiența și activitatea educațională a Cătălinei Irimia."
+      }
+    },
+    {
+      "path": "/cine-suntem/miguel-angel-villaescusa/",
+      "before": {
+        "title": "Miguel Angel Villaescusa – Pro Erudio",
+        "description": "Miguel Angel Villaescusau Formare profesională Licențiat in filologie 2020, Secția Traducere și Interpretariat – limba engleză și limba rusă, Universitatea din Basque, Spania În timpul […]"
+      },
+      "after": {
+        "title": "Miguel Angel Villaescusa | Pro Erudio",
+        "description": "Citește despre studiile în traducere și interpretare ale lui Miguel Angel Villaescusa și despre parcursul său profesional."
+      }
+    },
+    {
+      "path": "/jocul-modul-perfect-de-a-pune-bazele-unei-educatii-solide/",
+      "before": {
+        "title": "JOCUL - modul perfect de a pune bazele unei educatii solide - Pro Erudio - School of English",
+        "description": "JOCUL – modul perfect de a pune bazele unei educații solide Orice părinte își dorește ca micuțul să se descurce […]"
+      },
+      "after": {
+        "title": "Jocul – modul de a pune bazele unei educații solide | Pro Erudio",
+        "description": "Află de ce jocul are un rol important în educația copiilor și cum le susține curiozitatea și învățarea."
+      }
+    },
+    {
+      "path": "/structura-anului-scolar-2021-2022/",
+      "before": {
+        "title": "Structura anului școlar 2021-2022 - Pro Erudio - School of English",
+        "description": "Structura anului școlar la Pro Erudio o urmează pe cea din învățământul de stat, așa cum este prezentată în Ordinul ministrului Educației și Cercetării"
+      },
+      "after": {
+        "title": "Structura anului școlar 2021–2022 | Pro Erudio",
+        "description": "Arhivă a calendarului Pro Erudio pentru 2021–2022, cu semestrele, vacanțele și activitățile din acel an școlar."
+      }
+    },
+    {
+      "path": "/structura-anului-scolar-2020-2021/",
+      "before": {
+        "title": "Structura anului școlar 2020-2021 - Pro Erudio - School of English",
+        "description": "Structura anului școlar 2020-2021 și cele mai importante activități Structura anului școlar la Pro Erudio urmează structura […]"
+      },
+      "after": {
+        "title": "Structura anului școlar 2020–2021 | Pro Erudio",
+        "description": "Arhivă pentru anul școlar 2020–2021 la Pro Erudio: semestre, vacanțe, zile libere, teste și simulări Cambridge."
+      }
+    },
+    {
+      "path": "/structura-anului-scolar-2018-2019/",
+      "before": {
+        "title": "Structura anului școlar 2018-2019 - Pro Erudio - School of English",
+        "description": "Structura anului școlar 2018-2019 și cele mai importante activități Structura anului școlar la Pro Erudio urmează structura anului școlar din învățământul […]"
+      },
+      "after": {
+        "title": "Structura anului școlar 2018–2019 | Pro Erudio",
+        "description": "Vezi calendarul arhivat al Pro Erudio pentru 2018–2019, cu perioadele de curs, vacanțele și principalele activități."
+      }
+    },
+    {
+      "path": "/cine-suntem/georgeta-nedelcu/",
+      "before": {
+        "title": "Georgeta Nedelcu - Pro Erudio - School of English",
+        "description": "Georgeta Nedelcu Formare profesională 2010-2013, Universitatea “ Dunarea de Jos”, specializarea actorie 2013-2015, Universitatea “ Dunarea de Jos”, masterat teatrul-muzical Experiență artistică “ […]"
+      },
+      "after": {
+        "title": "Georgeta Nedelcu | Pro Erudio",
+        "description": "Profilul Georgetei Nedelcu prezintă formarea în teatru, activitatea scenică și experiența în lucrul cu copiii."
+      }
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/",
+      "before": {
+        "title": "Cursuri de limba engleza pentru copii de 12 - 19 ani - Pro Erudio - School of English",
+        "description": "Cursuri de limba engleza pentru copii de 12 - 19 ani, cursuri de pregatire pentru examene. Structurate pe programe internationale si pe categorii de varsta"
+      },
+      "after": {
+        "title": "Engleză pentru copii și adolescenți de 12–19 ani | Pro Erudio",
+        "description": "Descoperă programele de engleză pentru vârstele de 12–19 ani, de la comunicare la pregătirea pentru examene internaționale."
+      }
+    },
+    {
+      "path": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligentei-emotionale-la-copii/",
+      "before": {
+        "title": "Curs pentru dezvoltarea INTELIGENTEI EMOTIONALE la copii - Pro Erudio - School of English",
+        "description": "Cursul de dezvoltare a inteligentei emotionale la copii le ofera acestora posibilitatea de a se cunoaste mai bine pe sine, de a-si descoperi resursele personale si de a le valorifica in interactiunea cu ceilalti, astfel incat aceasta sa fie productiva pentru fiecare."
+      },
+      "after": {
+        "title": "Curs de inteligență emoțională pentru copii | Pro Erudio",
+        "description": "Citește despre un program care îi ajută pe copii să își recunoască emoțiile și să exerseze comunicarea și autonomia."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/its-funny-and-you-know-it/",
+      "before": {
+        "title": "It’s Funny and You Know It - Pro Erudio - School of English",
+        "description": "Cursuri intensive de vară It’s Funny and You Know It! Limba engleză pentru copii haioși de 12 - 16 ani […]"
+      },
+      "after": {
+        "title": "It’s Funny and You Know It! – curs de engleză despre umor | Pro Erudio",
+        "description": "Curs de engleză cu jocuri de cuvinte, comedie și activități despre umorul în film și literatură. Pagina include programul istoric."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/successful-writers-copii-9-12-ani/",
+      "before": {
+        "title": "Successful Writers - Copii 9 - 12 ani - Pro Erudio - School of English",
+        "description": "Iti place sa citesti, dar ai si talent la scris? Vrei sa-ti imbunatatesti abilitatile de redactare, dar si cele de interpretare a unui text literar si nu numai? Cursul propus de noi se desfasoara pe doua coordonate: mai intai se analizeaza in detaliu un fragment literar sau chiar un text functional, iar apoi se “incearca mana”, adica sunteti invitati sa urmati modelul… Mult succes!"
+      },
+      "after": {
+        "title": "Successful Writers – curs de scriere în engleză | Pro Erudio",
+        "description": "Copiii citesc și interpretează texte literare, apoi își exersează scrierea în limba engleză pornind de la exemple."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/planeta-animalelor/",
+      "before": {
+        "title": "Planeta animalelor | Cursuri de vară – Pro Erudio",
+        "description": "Planeta animalelor (pentru copii de 5-7 și 8 - 10 ani) Pentru prezentarea completă a cursului […]"
+      },
+      "after": {
+        "title": "Planeta animalelor – curs de vară | Pro Erudio",
+        "description": "Descoperă ediția de vară a cursului Planeta animalelor, cu joacă și activități prin care copiii explorează lumea viețuitoarelor."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/creioane-si-culori/",
+      "before": {
+        "title": "Creioane și culori | Cursuri de vară – Pro Erudio",
+        "description": "Creioane și culori (pentru copii de 5-7 si 8 - 10 ani) Desenul este o activitate […]"
+      },
+      "after": {
+        "title": "Creioane și culori – curs de vară | Pro Erudio",
+        "description": "Ediția de vară a cursului Creioane și culori le oferă copiilor ocazia să exerseze desenul și să experimenteze cu materiale și culori."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog-3/",
+      "before": {
+        "title": "Curs de dezvoltare personală cu psiholog (11–15 ani) | Cursuri de vară – Pro Erudio",
+        "description": "Curs de dezvoltare personală cu psiholog Dezvoltarea inteligenței sociale la copii de 11 - 15 ani “ Inteligență socială este un garant […]"
+      },
+      "after": {
+        "title": "Dezvoltarea inteligenței sociale – curs cu psiholog | Pro Erudio",
+        "description": "Descoperă cursul de vară despre inteligența socială, relațiile dintre copii și gestionarea situațiilor din viața de zi cu zi."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog-2/",
+      "before": {
+        "title": "Curs de dezvoltare personală cu psiholog (7–11 ani) | Cursuri de vară – Pro Erudio",
+        "description": "Curs de dezvoltare personală cu psiholog Dezvoltare emoțională pentru copii de 7 - 11 ani nteligența emoțională este acea abilitate a omului de […]"
+      },
+      "after": {
+        "title": "Dezvoltare emoțională cu psiholog – 7–11 ani | Pro Erudio",
+        "description": "Curs de dezvoltare emoțională pentru copii de 7–11 ani, cu jocuri de rol, activități creative și exerciții de gestionare a emoțiilor."
+      }
+    },
+    {
+      "path": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog/",
+      "before": {
+        "title": "Curs de dezvoltare personală cu psiholog (4–7 ani) | Cursuri de vară – Pro Erudio",
+        "description": "Curs de dezvoltare personală cu psiholog Dezvoltare emoțională pentru copii de 4 - 7 ani ezvoltare emoțională înseamnă faptul de a […]"
+      },
+      "after": {
+        "title": "Dezvoltare emoțională cu psiholog – 4–7 ani | Pro Erudio",
+        "description": "Activități de vară care îi ajută pe copiii de 4–7 ani să își recunoască și să își exprime sentimentele prin joacă."
+      }
+    },
+    {
+      "path": "/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta/",
+      "before": {
+        "title": "10 motive pentru a invata o limba straina indiferent de varsta - Pro Erudio - School of English",
+        "description": "10 motive pentru a învăța o limbă străină indiferent de vârstă Ne străduim să învățăm o limbă străină dintr-o multitudine […]"
+      },
+      "after": {
+        "title": "10 motive să înveți o limbă străină la orice vârstă | Pro Erudio",
+        "description": "Descoperă zece motive pentru a învăța o limbă străină, de la comunicarea în contexte noi la perspective culturale și personale."
+      }
+    },
+    {
+      "path": "/cursuri-de-pregatire-pentru-examene/",
+      "before": {
+        "title": "Cursuri de pregatire pentru examene - Pro Erudio - School of English",
+        "description": "Cursuri de pregatire pentru examenepentru copii de 12 - 19 ani.Ket, Pet, FCE, CAE, IELTS si TOEFL"
+      },
+      "after": {
+        "title": "Cursuri de pregătire pentru examene | Pro Erudio",
+        "description": "Explorează cursurile de pregătire pentru examenele de limba engleză și alege programul potrivit nivelului și obiectivelor cursantului."
+      }
+    },
+    {
+      "path": "/cine-suntem/anamaria-mihai/",
+      "before": {
+        "title": "Anamaria Mihai - Pro Erudio - School of English",
+        "description": "Anamaria Mihai Formare profesională 2015 – prezent – specializare în curs: PSIHOTERAPIE COPIL, CUPLU, FAMILIE, Centrul de Formare și Terapie pentru Copil, Cuplu și Familie […]"
+      },
+      "after": {
+        "title": "Anamaria Mihai – profil de psiholog | Pro Erudio",
+        "description": "Citește profilul Anamariei Mihai, cu informații despre formarea profesională, practica în psihologie și lucrul cu copiii."
+      }
+    },
+    {
+      "path": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/",
+      "before": {
+        "title": "Cursuri de limba engleza pentru copii de 4 - 11 ani - Pro Erudio - School of English",
+        "description": "Join us in Englishland si Join us for English sunt cursuri de limba engleză pentru copii de 4 - 11 ani. Cursuri de initiere in limba engleza"
+      },
+      "after": {
+        "title": "Cursuri de engleză pentru copii de 4–11 ani | Pro Erudio",
+        "description": "Compară Join Us in Englishland și Join Us for English pentru a alege cursul potrivit etapei de învățare a copilului tău."
+      }
+    },
+    {
+      "path": "/de-ce-limba-engleza/",
+      "before": {
+        "title": "De ce limba engleza? - Pro Erudio - School of English",
+        "description": "De ce limba engleză? Într-o lume dominată de internet și tehnologie – care avansează mai repede decât putem noi ține […]"
+      },
+      "after": {
+        "title": "De ce limba engleză? | Pro Erudio",
+        "description": "Citește despre rolul limbii engleze în accesul la informație, comunicare și oportunități de învățare într-o lume conectată."
+      }
+    },
+    {
+      "path": "/structura-anului-scolar-2017-2018/",
+      "before": {
+        "title": "Structura anului școlar 2017-2018 - Pro Erudio - School of English",
+        "description": "Structura anului școlar 2017-2018 și cele mai importante activități Structura anului școlar la Pro Erudio urmează structura anului școlar din învățământul […]"
+      },
+      "after": {
+        "title": "Structura anului școlar 2017–2018 | Pro Erudio",
+        "description": "Arhivă a calendarului Pro Erudio pentru 2017–2018, cu perioadele de curs, vacanțele și activitățile din acel an."
+      }
+    },
+    {
+      "path": "/structura-anului-scolar-2016-2017/",
+      "before": {
+        "title": "Structura anului școlar 2016-2017 - Pro Erudio - School of English",
+        "description": "Structura anului școlar 2016-2017 Structura anului școlar la Pro Erudio, urmează structura anului școlar din învățământul de stat, așa cum […]"
+      },
+      "after": {
+        "title": "Structura anului școlar 2016–2017 | Pro Erudio",
+        "description": "Consultă calendarul arhivat al Pro Erudio pentru 2016–2017, cu reperele semestrelor, vacanțelor și zilelor libere."
+      }
+    },
+    {
+      "path": "/structura-anului-scolar-2015-2016/",
+      "before": {
+        "title": "Structura anului scolar 2015-2016 - Pro Erudio - School of English",
+        "description": "Structura anului școlar 2015-2016 A) Învățământul de stat Ordinul […]"
+      },
+      "after": {
+        "title": "Structura anului școlar 2015–2016 | Pro Erudio",
+        "description": "Citește arhiva pentru 2015–2016, care prezintă calendarul școlar și principalele repere ale cursurilor Pro Erudio."
+      }
+    },
+    {
+      "path": "/cum-sa-i-cultiv-copilului-meu-dragul-de-lectura/",
+      "before": {
+        "title": "Cum sa-i cultiv copilului meu dragul de lectura - Pro Erudio - School of English",
+        "description": "Cum să-i cultiv copilului meu dragul de lectură Școala s-a terminat, vara a sosit și ultimul lucru care ar trebui […]"
+      },
+      "after": {
+        "title": "Cum să-i cultiv copilului meu dragul de lectură? | Pro Erudio",
+        "description": "Idei pentru a cultiva plăcerea lecturii la copii în vacanță, de la alegerea cărților la activități de familie și vizite la bibliotecă."
+      }
+    },
+    {
+      "path": "/declaratie-de-consimtamant/",
+      "before": {
+        "title": "Declaraţie de consimţământ - Pro Erudio - School of English",
+        "description": "Declar prin aceasta că sunt de acord cu participarea copilului meu/minorului aflat sub tutela mea la cursurile organizate de Centrul Pro Erudio SRL. Îmi exprim în mod expres și neechivoc acordul privind prelucrarea următoarelor date cu caracter personal ale Minorului aflat sub tutela mea: nume și prenume, vârstă, școala de proveniență, de către Organizator pe întreaga durată a desfășurării cursurilor."
+      },
+      "after": {
+        "title": "Declarație de consimțământ | Pro Erudio",
+        "description": "Consultă declarația Pro Erudio privind participarea minorilor la cursuri, prelucrarea datelor personale și retragerea consimțământului."
+      }
+    },
+    {
+      "path": "/regulament-de-ordine-interioara/",
+      "before": {
+        "title": "REGULAMENT DE ORDINE INTERIOARĂ - Pro Erudio - School of English",
+        "description": "Regulamentul centrului cuprinde un set de normative elaborate cu scopul implementării unei activități educaționale de calitate."
+      },
+      "after": {
+        "title": "Regulamentul de ordine interioară Pro Erudio",
+        "description": "Consultă regulile centrului privind punctualitatea, prezența, conduita, comunicarea cu părinții și politica de plată."
+      }
+    },
+    {
+      "path": "/niveluri-limba-engleza-a1-a2-b1-b2-c1-c2/",
+      "before": {
+        "title": "Nivelurile de limba engleză A1–C2: ce înseamnă și cum îți dai seama la ce nivel te afli? - Pro Erudio",
+        "description": "Atunci când înveți limba engleză, probabil ai întâlnit denumiri precum A1, A2, B1, B2, C1 sau C2. Dar ce reprezintă aceste niveluri, ce ar trebui să știi la fiecare etapă și cât timp este necesar pentru a progresa?"
+      },
+      "after": {
+        "title": "Nivelurile de limba engleză A1–C2 | Pro Erudio",
+        "description": "Află ce înseamnă nivelurile CEFR de la A1 la C2, ce abilități presupun și cum îți poți evalua cunoștințele de engleză."
+      }
+    },
+    {
+      "path": "/termeni-si-conditii-de-utilizare/",
+      "before": {
+        "title": "Termeni și condiții - Pro Erudio",
+        "description": "Documentul original privind utilizarea site-ului Pro Erudio."
+      },
+      "after": {
+        "title": "Termeni și condiții de utilizare | Pro Erudio",
+        "description": "Consultă termenii și condițiile de utilizare a site-ului Pro Erudio și responsabilitățile descrise pentru utilizatori."
+      }
+    }
+  ]
+}

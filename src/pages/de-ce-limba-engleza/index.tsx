@@ -1,3 +1,6 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { ArticleIntroduction, ContentHeading } from '@/components/ContentPresentation';
+import { BookOpen as ContentBookOpenIcon, Languages as ContentLanguagesIcon } from 'lucide-react';
 import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 
@@ -5,7 +8,7 @@ import ContentPageLayout from '@/components/ContentPageLayout';
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/de-ce-limba-engleza.jpg"} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={"/media/6990a188467e65494d01.webp"} srcSet={`${import.meta.env.BASE_URL}media/defefd1b925b88ec3857.webp 640w, ${import.meta.env.BASE_URL}media/6990a188467e65494d01.webp 1200w`} sizes="100vw" alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/articole-pro-erudio/"}>
@@ -23,7 +26,7 @@ export default function Page() {
           {"Resurse Pro Erudio"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          {"De ce limba engleza?"}
+          {"De ce limba engleză?"}
         </h1>
         <p className={"mt-6 flex items-center gap-2 text-sm text-background/80"}>
           <svg xmlns={"http://www.w3.org/2000/svg"} width={"24"} height={"24"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"} className={"lucide lucide-calendar-days h-4 w-4"}>
@@ -45,11 +48,11 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
-      <section className={"mobile-page-intro"} aria-label={"De ce limba engleza?"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/de-ce-limba-engleza.jpg"} alt={"De ce limba engleza?"} decoding={"async"} />
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-blue">
+      <section className={"mobile-page-intro"} aria-label={"De ce limba engleză?"}>
+        <img loading="lazy" src={"/media/6990a188467e65494d01.webp"} alt={"De ce limba engleză?"} decoding={"async"} />
         <h1>
-          {"De ce limba engleza?"}
+          {"De ce limba engleză?"}
         </h1>
       </section>
       <div>
@@ -66,7 +69,7 @@ export default function Page() {
                 <div>
                   <div>
                     <div>
-                      <img alt={""} decoding={"async"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/de-ce-limba-engleza.jpg 1200w, https://www.proerudio.ro/wp-content/uploads/2016/01/de-ce-limba-engleza-300x120.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2016/01/de-ce-limba-engleza-768x307.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2016/01/de-ce-limba-engleza-1024x410.jpg 1024w, https://www.proerudio.ro/wp-content/uploads/2016/01/de-ce-limba-engleza-260x104.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2016/01/de-ce-limba-engleza-50x20.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/de-ce-limba-engleza-150x60.jpg 150w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/de-ce-limba-engleza.jpg"} className={"original-intro-image"} />
+                      <img loading="lazy" alt={""} decoding={"async"} srcSet={"/media/6990a188467e65494d01.webp 1200w, /media/0d95cb6795c906fb0c0b.webp 300w, /media/c2c1a975173ecff0c6da.webp 768w, /media/64f407c6e2c7825d8d67.webp 1024w, /media/e0a3373e52cbd8be3beb.webp 260w, /media/8d49ab7f591f3f8e6154.webp 50w, /media/ca31079409144d5ae555.webp 150w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"/media/6990a188467e65494d01.webp"} className={"original-intro-image"} />
                     </div>
                   </div>
                 </div>
@@ -85,25 +88,19 @@ export default function Page() {
                           <div>
                             <div>
                               <div>
-                                <h2>
-                                  <span>
-                                    <span>
-                                      {"De ce"}
-                                    </span>
-                                    {" limba engleză?"}
-                                  </span>
-                                </h2>
+
                               </div>
                             </div>
                             <div>
                               <div>
-                                <div data-href={"http://www.proerudio.ro/de-ce-limba-engleza/"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"true"}></div>
+                                <div data-href={"/de-ce-limba-engleza/"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"true"}></div>
                               </div>
                             </div>
                             <div>
                               <div>
-                                <p>
-                                  {"Într-o lume dominată de internet și tehnologie – care avansează mai repede decât putem noi ține pasul – limba engleză se dovedește a fi o necesitate, nu un avantaj. Dacă acum doar două decenii cunoștințele de limba engleză, franceză, germană etc ne ofereau un important avantaj competitiv pe piața muncii și în viață, în general, în ziua de astăzi a devenit « normalitate » să cunoaștem limba engleză și un avantaj cunoașterea unei alte limbi străine. Cine și-ar fi imaginat acum 20 de ani că limba engleză va acapara lumea în detrimentul altor limbi de “cultură” cum ar fi franceză, italiană, spaniolă? Cine și-ar fi imaginat ce amploare va lua această limba de origine germanică după ce secole de-a rândul lumea a fost condusă de popoare vorbitoare de limbi de origine latină?"}
+                                <ArticleIntroduction title={"De ce limba engleză?"} label={"Idei și povești Pro Erudio"} icon={ContentBookOpenIcon}><p>{"Într-o lume dominată de internet și tehnologie – care avansează mai repede decât putem noi ține pasul – limba engleză se dovedește a fi o necesitate, nu un avantaj."}</p></ArticleIntroduction>
+<p>
+                                  {"Dacă acum doar două decenii cunoștințele de limba engleză, franceză, germană etc ne ofereau un important avantaj competitiv pe piața muncii și în viață, în general, în ziua de astăzi a devenit « normalitate » să cunoaștem limba engleză și un avantaj cunoașterea unei alte limbi străine. Cine și-ar fi imaginat acum 20 de ani că limba engleză va acapara lumea în detrimentul altor limbi de “cultură” cum ar fi franceză, italiană, spaniolă? Cine și-ar fi imaginat ce amploare va lua această limbă de origine germanică după ce secole de-a rândul lumea a fost condusă de popoare vorbitoare de limbi de origine latină?"}
                                 </p>
                               </div>
                             </div>
@@ -112,15 +109,15 @@ export default function Page() {
                                 <i></i>
                               </div>
                               <p>
-                                {"Surprinzător sau nu, limba engleză este acum atât de mult folosită în toate mediile încât nu mai putem imagina un scenariu în care să fie “detronată” de o altă limba. Astfel, am ajuns să ne mirăm când întâlnim tineri care nu vorbesc fluent limba engleză și, mai mult decât orice, lipsa unor noțiuni elementare de limba engleză reprezintă un mare dezavantaj pentru oricine, chiar și pentru bunici când"}
-                                {" se plimbă prin “mall” și au dificultăți în pronunțarea numelor de firme în limba engleză. Această limba este atât de adânc infiltrată în cultură tinerilor din ziua de astăzi (muzică, filme, jocuri pe calculator etc) încât folosesc frecvent expresii și cuvinte englezești în mijlocul unei conversații în limba română. Poate bunicii s-au obișnuit să nu înțeleagă tot ce spun nepoții, dar pentru tineri este devastator să nu înțeleagă o glumă sau o aluzie făcută în limba engleză în grupul de prieteni."}
+                                {"Surprinzător sau nu, limba engleză este acum atât de mult folosită în toate mediile încât nu ne mai putem imagina un scenariu în care să fie “detronată” de o altă limbă. Astfel, am ajuns să ne mirăm când întâlnim tineri care nu vorbesc fluent limba engleză și, mai mult decât orice, lipsa unor noțiuni elementare de limba engleză reprezintă un mare dezavantaj pentru oricine, chiar și pentru bunici când"}
+                                {" se plimbă prin “mall” și au dificultăți în pronunțarea numelor de firme în limba engleză. Această limbă este atât de adânc infiltrată în cultura tinerilor din ziua de astăzi (muzică, filme, jocuri pe calculator etc) încât folosesc frecvent expresii și cuvinte englezești în mijlocul unei conversații în limba română. Poate bunicii s-au obișnuit să nu înțeleagă tot ce spun nepoții, dar pentru tineri este devastator să nu înțeleagă o glumă sau o aluzie făcută în limba engleză în grupul de prieteni."}
                               </p>
                             </div>
                             <div>
                               <div>
-                                <h3>
+                                <ContentHeading as="h3" icon={ContentLanguagesIcon}>
                                   {"Limba engleză – ușor de învățat!"}
-                                </h3>
+                                </ContentHeading>
                               </div>
                             </div>
                             <div>
@@ -134,22 +131,22 @@ export default function Page() {
                                           <a href={"/cursuri-de-limba-engleza-pentru-copii-si-adolescenti/"}>
                                             {"limbi străine"}
                                           </a>
-                                          {" la nivel global (după încercarea nereușită de a inventa una – Esperanto – care să satisfacă cerințele unei limbi perfecte, fără excepții, cu reguli ușor de aplicat și vocabular împrumutat din limbile de circulație internațională), l-a avut și ușurință cu care se învață limba engleză. Limba engleză are cel mai simplu alfabet, fără simboluri speciale, fără virgulițe, pălăriuțe sau liniuțe, formă de plural este foarte simplă adăugând un “s”"}
-                                          {" la sfârșitul cuvintelor (cu câteva excepții, desigur) substantivul nu are gen, adjectivele nu se acordă, verbul nu se conjugă după persoană (cu extrem de puține excepții), altfel spus, cuvintele nu își schimbă formă, nu există pronume de politețe sau o formă distinctă pentru plural, astfel încât ne adresăm tuturor, atât unui singur interlocutor, cât și unui grup de oameni, prin același pronume: “you“, cuvintele sunt scurte, ușor de reținut, iar limba engleză pe de-a-ntregul este muzicală și logică."}
+                                          {" la nivel global (după încercarea nereușită de a inventa una – Esperanto – care să satisfacă cerințele unei limbi perfecte, fără excepții, cu reguli ușor de aplicat și vocabular împrumutat din limbile de circulație internațională), l-a avut și ușurința cu care se învață limba engleză. Limba engleză are cel mai simplu alfabet, fără simboluri speciale, fără virgulițe, pălăriuțe sau liniuțe, forma de plural este foarte simplă adăugând un “s”"}
+                                          {" la sfârșitul cuvintelor (cu câteva excepții, desigur) substantivul nu are gen, adjectivele nu se acordă, verbul nu se conjugă după persoană (cu extrem de puține excepții), altfel spus, cuvintele nu își schimbă forma, nu există pronume de politețe sau o formă distinctă pentru plural, astfel încât ne adresăm tuturor, atât unui singur interlocutor, cât și unui grup de oameni, prin același pronume: “you“, cuvintele sunt scurte, ușor de reținut, iar limba engleză pe de-a-ntregul este muzicală și logică."}
                                         </p>
                                       </div>
                                     </div>
                                     <div>
                                       <div>
                                         <p>
-                                          {"În imaginea de mai jos putem observă aria vastă a vorbitorilor de limba engleză, fie că este limba oficială, a două limba oficială sau prima limba străină învățată în școli. Cu evidențele excepții din Africa și cele câteva excepții din Eurasia, limba engleză se vorbește pe întregul Glob. Mai mult decât atât, mulți tineri ne-au mărturisit că se simt marginalizați în propriile grupuri de prieteni din cauza lipsei de cunoștințe de limba engleză."}
+                                          {"În imaginea de mai jos putem observa aria vastă a vorbitorilor de limba engleză, fie că este limba oficială, a doua limbă oficială sau prima limbă străină învățată în școli. Cu evidentele excepții din Africa și cele câteva excepții din Eurasia, limba engleză se vorbește pe întregul Glob. Mai mult decât atât, mulți tineri ne-au mărturisit că se simt marginalizați în propriile grupuri de prieteni din cauza lipsei de cunoștințe de limba engleză."}
                                         </p>
                                       </div>
                                     </div>
                                     <div>
                                       <figure>
                                         <div>
-                                          <img decoding={"async"} alt={""} title={"de-ce-engleza"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/de-ce-engleza.jpg 926w, https://www.proerudio.ro/wp-content/uploads/2016/01/de-ce-engleza-300x139.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2016/01/de-ce-engleza-768x357.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2016/01/de-ce-engleza-260x121.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2016/01/de-ce-engleza-50x23.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/de-ce-engleza-150x70.jpg 150w"} sizes={"(max-width:767px) 480px, (max-width:926px) 100vw, 926px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/de-ce-engleza.jpg"} />
+                                          <img loading="lazy" decoding={"async"} alt={""} title={"de-ce-engleza"} srcSet={"/media/3441d7b0bd348e6e3af4.webp 926w, /media/1de29e3324f32fb9f01c.webp 300w, /media/677f55866a1851f0f24b.webp 768w, /media/83e0b61edc27cb90c581.webp 260w, /media/3bb8e39ac868814871d2.webp 50w, /media/ea94082c6fb90ea2b40b.webp 150w"} sizes={"(max-width:767px) 480px, (max-width:926px) 100vw, 926px"} src={"/media/3441d7b0bd348e6e3af4.webp"} />
                                         </div>
                                       </figure>
                                     </div>
@@ -163,19 +160,19 @@ export default function Page() {
                                   <div>
                                     <div>
                                       <div>
-                                        <h3>
+                                        <ContentHeading as="h3" icon={ContentLanguagesIcon}>
                                           {"Limba engleză – "}
                                           <span>
                                             {"avantaje…"}
                                           </span>
                                           {"\n și NUMAI avantaje!"}
-                                        </h3>
+                                        </ContentHeading>
                                       </div>
                                     </div>
                                     <div>
                                       <div>
                                         <p>
-                                          {"Învățarea unei limbi străine – indiferent de vârstă – aduce după sine o mulțime de avantaje lingvistice, cognitive, de socializare, culturale etc., dar și legate de sănătatea creierului pe termen lung. Ajută la menținerea și dezvoltarea de noi legături neuronale, menține memoria alertă și îmbunătățește capacitatea de a analiză și a conecta informațiile noi, adesea învățarea unei limbi străine fiind comparată cu antrenamentul fizic pentru corp, de data aceasta aplicat creierului. Desigur că este indicat să începem studiul limbii engleze la o vârstă cât mai mică (îmbunătățește perfomanțele școlare în general prin exersarea memorie, atenției, asocierilor cu vocabularul din limba maternă, accentul este foarte apropiat de cel al nativilor, învățarea se face prin joacă, intuitiv, fără efort etc), însă niciodată nu este prea târziu. (mai multe informații găsiți in articolul:"}
+                                          {"Învățarea unei limbi străine – indiferent de vârstă – aduce după sine o mulțime de avantaje lingvistice, cognitive, de socializare, culturale etc., dar și legate de sănătatea creierului pe termen lung. Ajută la menținerea și dezvoltarea de noi legături neuronale, menține memoria alertă și îmbunătățește capacitatea de a analiza și a conecta informațiile noi, adesea învățarea unei limbi străine fiind comparată cu antrenamentul fizic pentru corp, de data aceasta aplicat creierului. Desigur că este indicat să începem studiul limbii engleze la o vârstă cât mai mică (îmbunătățește performanțele școlare în general prin exersarea memoriei, atenției, asocierilor cu vocabularul din limba maternă, accentul este foarte apropiat de cel al nativilor, învățarea se face prin joacă, intuitiv, fără efort etc), însă niciodată nu este prea târziu. (mai multe informații găsiți în articolul: "}
                                           <strong>
                                             <a href={"/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta/"} target={"_blank"}>
                                               {"10 motive pentru a învăța o limbă străină indiferent de vârstă"}
@@ -195,18 +192,18 @@ export default function Page() {
                                   <div>
                                     <div>
                                       <div>
-                                        <h3>
-                                          {"Limba engleză – abordare si metode de învățare"}
-                                        </h3>
+                                        <ContentHeading as="h3" icon={ContentLanguagesIcon}>
+                                          {"Limba engleză – abordare și metode de învățare"}
+                                        </ContentHeading>
                                       </div>
                                     </div>
                                     <div>
                                       <div>
                                         <p>
-                                          {"Există mai multe moduri de abordare a învățării limbii engleze. Putem achiziționa pachete de tipul « învață singur acasă » sau putem să apelăm la resursele gratuite ale internetului, însă nimic nu se compară cu îndrumarea unui profesor. Determinarea nivelului, lacunelor și personalizarea lecției în funcție de nevoile fiecăruia sunt aspecte pe care doar un profesor în carne și oase le poate face. Învățarea limbii engleze se poate face și la școală, cu mai mult timp dedicat acasă studiului individual, însă exersarea abilităților de exprimare orală este destul de greu de realizat într-o clasa de 30 de elevi. O altă varianta este cea a unui meditator personal sau chiar antrenarea abilităților ce necesită interacțiune cu membrii familiei, prieteni apropiați sau virtuali. O altă soluție ar fi participarea la cursuri de limba engleză organizate în centre specializate. Deși varintă studiului one-to-one are avantajele sale, lucrul într-un grup restrâns adună toate avantajele atenției individuale primite de la un meditator, dar și avantajele unui colectiv. Interacțiunea, comunicarea diversă și învățarea din greșelile altora sunt elemente greu de integrat în lucrul profesor-elev. Pe de altă parte, învățarea este mereu mai distractivă alături de un grup de oameni motivați și deschiși la nou."}
+                                          {"Există mai multe moduri de abordare a învățării limbii engleze. Putem achiziționa pachete de tipul « învață singur acasă » sau putem să apelăm la resursele gratuite ale internetului, însă nimic nu se compară cu îndrumarea unui profesor. Determinarea nivelului, lacunelor și personalizarea lecției în funcție de nevoile fiecăruia sunt aspecte pe care doar un profesor în carne și oase le poate face. Învățarea limbii engleze se poate face și la școală, cu mai mult timp dedicat acasă studiului individual, însă exersarea abilităților de exprimare orală este destul de greu de realizat într-o clasă de 30 de elevi. O altă variantă este cea a unui meditator personal sau chiar antrenarea abilităților ce necesită interacțiune cu membrii familiei, prieteni apropiați sau virtuali. O altă soluție ar fi participarea la cursuri de limba engleză organizate în centre specializate. Deși varianta studiului one-to-one are avantajele sale, lucrul într-un grup restrâns adună toate avantajele atenției individuale primite de la un meditator, dar și avantajele unui colectiv. Interacțiunea, comunicarea diversă și învățarea din greșelile altora sunt elemente greu de integrat în lucrul profesor-elev. Pe de altă parte, învățarea este mereu mai distractivă alături de un grup de oameni motivați și deschiși la nou."}
                                         </p>
                                         <p>
-                                          {"Concluzia noastră? Nu mai așteptați! Împreună putem ajută copiii să pășească în această viață siguri pe ei, plini de încredere și având o perspectiva largă asupra lumii."}
+                                          {"Concluzia noastră? Nu mai așteptați! Împreună putem ajuta copiii să pășească în această viață siguri pe ei, plini de încredere și având o perspectivă largă asupra lumii."}
                                         </p>
                                       </div>
                                     </div>
@@ -238,7 +235,7 @@ export default function Page() {
                                 <div>
                                   <div className={"course-share"}>
                                     <span>
-                                      {"Share this..."}
+                                      {"Distribuie"}
                                     </span>
                                     <br />
                                     <ul className={"course-share-links"}>
@@ -313,8 +310,8 @@ export default function Page() {
                                               </g>
                                             </svg>
                                           </span>
-                                          <div title={"Linkedin"}>
-                                            {"Linkedin"}
+                                          <div title={"LinkedIn"}>
+                                            {"LinkedIn"}
                                           </div>
                                         </a>
                                       </li>
@@ -341,7 +338,8 @@ export default function Page() {
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
         <a className={"related-content-card"} href={"/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta/")} />
             <h3>
               {"10 motive pentru a invata o limba straina indiferent de varsta"}
             </h3>
@@ -350,9 +348,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"10 motive pentru a învăța o limbă străină indiferent de vârstă Ne străduim să învățăm o limbă străină dintr-o multitudine"}
-            </p>
+            <p>{"Descoperă zece motive pentru a învăța o limbă străină, de la comunicarea în contexte noi la perspective culturale și personale."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -362,7 +358,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2026-2027/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2026-2027/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar-2026-2027/")} />
             <h3>
               {"Structura anului școlar 2026-2027"}
             </h3>
@@ -371,9 +368,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2026-2027 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro Erudio"}
-            </p>
+            <p>{"Consultă structura anului școlar 2026–2027 la Pro Erudio: module, vacanțe, zile libere, teste de progres și evenimente."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -383,7 +378,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/copilul-asculta-doar-daca-tipi-mit-sau-realitate/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/copilul-asculta-doar-daca-tipi-mit-sau-realitate/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/copilul-asculta-doar-daca-tipi-mit-sau-realitate/")} />
             <h3>
               {"Copilul ascultă doar dacă țipi. Mit sau realitate?"}
             </h3>
@@ -392,9 +388,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"O tabăra este un mod ideal de a experimenta activități noi (inclusiv exersarea limbii engleze cu trainer nativ),de a se distra și a-și face prieteni noi."}
-            </p>
+            <p>{"Un articol despre momentele în care părinții ridică vocea și despre alternative pentru comunicarea cu copiii."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -403,8 +397,9 @@ export default function Page() {
             </span>
           </div>
         </a>
-        <a className={"related-content-card"} href={"/8-motive-sa-mi-trimit-copilul-in-tabara/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/8-motive-sa-mi-trimit-copilul-in-tabara/")}")`}}>
+        <a className={"related-content-card"} href={"/8-motive-sa-mi-trimit-copilul-tabara/"}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/8-motive-sa-mi-trimit-copilul-tabara/")} />
             <h3>
               {"8 motive să-mi trimit copilul în tabără"}
             </h3>
@@ -413,9 +408,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"O tabăra este un mod ideal de a experimenta activități noi (inclusiv exersarea limbii engleze cu trainer nativ),de a se distra și a-și face prieteni noi."}
-            </p>
+            <p>{"Descoperă cum activitățile de tabără le oferă copiilor ocazia să devină mai autonomi, să își facă prieteni și să încerce lucruri noi."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -425,7 +418,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar/")} />
             <h3>
               {"Structura anului școlar 2025-2026"}
             </h3>
@@ -434,9 +428,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2025-2026 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro Erudio"}
-            </p>
+            <p>{"Arhiva calendarului Pro Erudio pentru 2025–2026, cu module, vacanțe, zile libere și activități ale școlii."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -446,7 +438,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2024-2025/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2024-2025/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar-2024-2025/")} />
             <h3>
               {"Structura anului școlar 2024-2025"}
             </h3>
@@ -455,9 +448,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2024-2025 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro"}
-            </p>
+            <p>{"Consultă arhiva anului școlar 2024–2025 la Pro Erudio, cu perioadele de curs, vacanțele și activitățile planificate."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>

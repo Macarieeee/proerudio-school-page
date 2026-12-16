@@ -4,6 +4,7 @@ const { parseHTML } = require('linkedom');
 const pages = require('../src/data/pages.json');
 let enhanced = 0;
 let icons = 0;
+let headingIcons = 0;
 let introductions = 0;
 
 for (const page of pages) {
@@ -17,10 +18,14 @@ for (const page of pages) {
   if (!article) continue;
   enhanced++;
   for (const icon of article.querySelectorAll('.content-section-icon')) {
+    const section = icon.parentElement;
+    const semanticHeading = /^H[23456]$/.test(section.tagName);
     assert.equal(icon.getAttribute('aria-hidden'), 'true');
-    assert(/^H[23456]$/.test(icon.parentElement.tagName));
-    assert(icon.parentElement.querySelector('.content-section-title').textContent.trim());
+    assert(section.classList.contains('content-section-heading'), `Unscoped section icon: ${page.path}`);
+    assert(semanticHeading || section.tagName === 'P', `Unexpected icon wrapper: ${page.path}`);
+    assert(section.querySelector('.content-section-title').textContent.trim());
     assert(!icon.closest('.related-content-card, .course-details-panel, .registration-section, table, .photo-gallery'));
+    if (semanticHeading) headingIcons++;
     icons++;
   }
   for (const heading of article.querySelectorAll('.content-section-heading')) {
@@ -34,9 +39,9 @@ for (const page of pages) {
     assert(!intro.parentElement.closest('p, ul, ol, table'));
   }
 }
-assert(enhanced >= 190, 'Expected presentation throughout the site');
-assert(icons >= 100, 'Expected contextual section icons');
-assert(introductions >= 150, 'Expected introduction cards throughout article and course pages');
+assert(enhanced >= Math.floor(pages.length * 0.8), 'Expected presentation throughout the active site');
+assert(headingIcons >= 100, 'Expected contextual section icons in semantic headings');
+assert(introductions >= Math.floor(pages.length * 0.65), 'Expected introduction cards throughout article and course pages');
 for (const folder of ['parler-francais-cest-cool', 'a-world-of-words-2', 'cursuri-de-pregatire-pentru-examene']) {
   const page = pages.find(entry => entry.folder === folder);
   const { document } = parseHTML(fs.readFileSync(`dist${page.path}index.html`, 'utf8'));
@@ -48,5 +53,6 @@ assert(calendarDocument.querySelector('.content-section-icon .lucide-calendar-da
 const words = pages.find(page => page.folder === 'a-world-of-words-2');
 const { document: wordsDocument } = parseHTML(fs.readFileSync(`dist${words.path}index.html`, 'utf8'));
 assert(wordsDocument.querySelector('.content-section-icon .lucide-message-circle'));
-assert(wordsDocument.querySelector('h5 .content-section-icon .lucide-users-round'));
-console.log(`Content presentation verified on ${enhanced} pages, with ${icons} contextual section icons.`);
+const ageSubtitle = wordsDocument.querySelector('p.content-section-heading .content-section-icon .lucide-users-round')?.closest('p');
+assert.match(ageSubtitle?.textContent || '', /Pentru copii de 9\s*[-–]\s*12 ani/);
+console.log(`Content presentation verified on ${enhanced} pages, with ${icons} contextual section icons, including ${headingIcons} in semantic headings.`);

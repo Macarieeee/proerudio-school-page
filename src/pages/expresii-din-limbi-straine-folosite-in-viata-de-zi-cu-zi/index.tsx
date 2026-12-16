@@ -1,3 +1,6 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
+import { BookOpen as ContentBookOpenIcon, Languages as ContentLanguagesIcon } from 'lucide-react';
 import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 
@@ -5,7 +8,7 @@ import ContentPageLayout from '@/components/ContentPageLayout';
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/tu-stii-ce-inseamna-1.jpg"} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={"/media/91b59f2b68ef37307f5a.webp"} srcSet={`${import.meta.env.BASE_URL}media/6f483bd6af195e655fda.webp 640w, ${import.meta.env.BASE_URL}media/91b59f2b68ef37307f5a.webp 1200w`} sizes="100vw" alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/articole-pro-erudio/"}>
@@ -45,9 +48,9 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-blue">
       <section className={"mobile-page-intro"} aria-label={"Expresii din limbi străine folosite în viața de zi cu zi"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/tu-stii-ce-inseamna-1.jpg"} alt={"Expresii din limbi străine folosite în viața de zi cu zi"} decoding={"async"} />
+        <img loading="lazy" src={"/media/91b59f2b68ef37307f5a.webp"} alt={"Expresii din limbi străine folosite în viața de zi cu zi"} decoding={"async"} />
         <h1>
           {"Expresii din limbi străine folosite în viața de zi cu zi"}
         </h1>
@@ -66,7 +69,7 @@ export default function Page() {
                 <div>
                   <div>
                     <div>
-                      <img alt={""} decoding={"async"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/tu-stii-ce-inseamna-1.jpg 1200w, https://www.proerudio.ro/wp-content/uploads/2016/01/tu-stii-ce-inseamna-1-300x120.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2016/01/tu-stii-ce-inseamna-1-768x307.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2016/01/tu-stii-ce-inseamna-1-1024x410.jpg 1024w, https://www.proerudio.ro/wp-content/uploads/2016/01/tu-stii-ce-inseamna-1-260x104.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2016/01/tu-stii-ce-inseamna-1-50x20.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/tu-stii-ce-inseamna-1-150x60.jpg 150w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/tu-stii-ce-inseamna-1.jpg"} className={"original-intro-image"} />
+                      <img loading="lazy" alt={""} decoding={"async"} srcSet={"/media/91b59f2b68ef37307f5a.webp 1200w, /media/faa32985c4ebfeeb1a4e.webp 300w, /media/2f6b8c094936f3b38622.webp 768w, /media/b3af4dd8d2def3c44194.webp 1024w, /media/76ed4a227e92166ae4c6.webp 260w, /media/fb5b221cdb33cc7ce965.webp 50w, /media/93bc3bf4837f7b5d11c0.webp 150w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"/media/91b59f2b68ef37307f5a.webp"} className={"original-intro-image"} />
                     </div>
                   </div>
                 </div>
@@ -85,19 +88,19 @@ export default function Page() {
                           <div>
                             <div>
                               <div>
-                                <h2>
+                                <ContentHeading as="h2" icon={ContentBookOpenIcon}>
                                   {"Tu știi exact ce înseamnă?"}
-                                </h2>
+                                </ContentHeading>
                               </div>
                             </div>
                             <div>
                               <div>
-                                <div data-href={"http://www.proerudio.ro/expresii-din-limbi-straine-folosite-in-viata-de-zi-cu-zi/"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"true"}></div>
+                                <div data-href={"/expresii-din-limbi-straine-folosite-in-viata-de-zi-cu-zi/"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"true"}></div>
                               </div>
                             </div>
                             <div>
                               <div>
-                                <h2>
+                                <ContentHeading as="h2" icon={ContentLanguagesIcon}>
                                   <span>
                                     {"Expresii "}
                                     <span>
@@ -111,9 +114,10 @@ export default function Page() {
                                     </span>
                                     <br />
                                   </span>
-                                </h2>
-                                <p>
-                                  {"Am ajuns să auzim tot mai des expresii care poate ne sună familiar, dar pe al căror sens nu îl cunoastem, doar îl intuim și ne temem să-l folosim în contexte noi pentru a nu cădea în ridicol. Folosirea cuvintelor sau a expresiilor care provin din alte limbi este adesea asociată cu o persoană cultivată, atentă la exprimare. Chiar dacă utilizarea acestora nu este obligatorie, este util să le cunoaștem sensul"}
+                                </ContentHeading>
+                                <ArticleIntroduction title={"Expresii din limbi străine folosite în viața de zi cu zi"} label={"Idei și povești Pro Erudio"} icon={ContentBookOpenIcon}><p>{"Descoperă ce înseamnă câteva dintre expresiile împrumutate din alte limbi pe care le auzi în conversații."}</p></ArticleIntroduction>
+<p>
+                                  {"Am ajuns să auzim tot mai des expresii care poate ne sună familiar, dar pe al căror sens nu îl cunoaștem, doar îl intuim și ne temem să-l folosim în contexte noi pentru a nu cădea în ridicol. Folosirea cuvintelor sau a expresiilor care provin din alte limbi este adesea asociată cu o persoană cultivată, atentă la exprimare. Chiar dacă utilizarea acestora nu este obligatorie, este util să le cunoaștem sensul"}
                                   {" și să le întrebuințăm corect în conversație pentru a face o impresie bună celor din jur. Se observă că multe expresii de acest tip provin din limba latină, dar și din alte limbi considerate „de cultură”. Este interesant să semnalăm faptul că sunt considerate expresii „internaționale”, adică se folosesc în majoritatea limbilor moderne: "}
                                   <a href={"/cursuri-de-limba-engleza-pentru-copii-si-adolescenti/"} target={"_blank"}>
                                     {"engleză"}
@@ -154,7 +158,7 @@ export default function Page() {
                                         {"Vis-à-vis"}
                                       </u>
                                     </strong>
-                                    {"– Este o expresie pe care o folosim în mod frecvent. Aceasta provine din limba franceză, iar sensul literar al acesteia este ʺfață în fațăʺ. Se folosește mai mult pentru a situa un obiect în spațiu, dar poate fi folosită și cu sensul de ʺîn relație cuʺ sau ʺreferitor laʺ."}
+                                    {"– Este o expresie pe care o folosim în mod frecvent. Aceasta provine din limba franceză, iar sensul literal al acesteia este ʺfață în fațăʺ. Se folosește mai mult pentru a situa un obiect în spațiu, dar poate fi folosită și cu sensul de ʺîn relație cuʺ sau ʺreferitor laʺ."}
                                   </li>
                                   <li>
                                     <strong>
@@ -164,7 +168,7 @@ export default function Page() {
                                         </a>
                                       </u>
                                     </strong>
-                                    {"– Faimoasă expresie latină face referire la „starea actuală a lucrurilor” și are adesea conotație negativă cu sensul că persoanele care doresc menținerea respectivei situații sunt reticente la schimbare, la progres."}
+                                    {"– Faimoasa expresie latină face referire la „starea actuală a lucrurilor” și are adesea conotație negativă cu sensul că persoanele care doresc menținerea respectivei situații sunt reticente la schimbare, la progres."}
                                   </li>
                                   <li>
                                     <strong>
@@ -172,7 +176,7 @@ export default function Page() {
                                         {"Cul-de-sac"}
                                       </u>
                                     </strong>
-                                    {"– Expresie preluată din limba franceză și inițial folosită de aristocrație, se referă la un capăt de drum. Sensul literar este ʺla fundul saculuiʺ, dar se poate folosi și metaforic atunci când ne referim la un impas de nedepășit sau la o situație care nu duce nicăieri."}
+                                    {"– Expresie preluată din limba franceză și inițial folosită de aristocrație, se referă la un capăt de drum. Sensul literal este ʺla fundul saculuiʺ, dar se poate folosi și metaforic atunci când ne referim la un impas de nedepășit sau la o situație care nu duce nicăieri."}
                                   </li>
                                   <li>
                                     <strong>
@@ -180,7 +184,7 @@ export default function Page() {
                                         {"Per se"}
                                       </u>
                                     </strong>
-                                    {"– Expresie provenită din limba latină, înseamnă ʺîn sineʺ, ʺde sine stătătorʺ sau ʺintrinsecʺ și este adesea folosit in argumentație pentru a delimita un element singular dintr-o mulțime sau dintr-un tot."}
+                                    {"– Expresie provenită din limba latină, înseamnă ʺîn sineʺ, ʺde sine stătătorʺ sau ʺintrinsecʺ și este adesea folosită în argumentație pentru a delimita un element singular dintr-o mulțime sau dintr-un tot."}
                                   </li>
                                   <li>
                                     <strong>
@@ -196,7 +200,7 @@ export default function Page() {
                                         {"Ad absurdum"}
                                       </u>
                                     </strong>
-                                    {"– provine tot din limba latină și face referire la ducerea la absurd a unei ipoteze sau chiar a unei discutii. Expresiile asociate sunt "}
+                                    {"– provine tot din limba latină și face referire la ducerea la absurd a unei ipoteze sau chiar a unei discuții. Expresiile asociate sunt "}
                                     <strong>
                                       <u>
                                         {"reductio ad absurdum"}
@@ -216,7 +220,7 @@ export default function Page() {
                                         {"Carpe diem "}
                                       </u>
                                     </strong>
-                                    {"– celebrul dicton din limba latină care ne îndeamnă să trăim clipa și să apreciem bucuriile momentul, ale prezentului."}
+                                    {"– celebrul dicton din limba latină care ne îndeamnă să trăim clipa și să apreciem bucuriile momentului, ale prezentului."}
                                   </li>
                                   <li>
                                     <strong>
@@ -224,7 +228,7 @@ export default function Page() {
                                         {"Comme il faut"}
                                       </u>
                                     </strong>
-                                    {"– expresie utilizată în limba franceză pentru a descrie starea ideală a unui lucru sau situații. Literar aceasta înseamnă ʺașa cum ar trebui să fieʺ."}
+                                    {"– expresie utilizată în limba franceză pentru a descrie starea ideală a unui lucru sau situații. Literal, aceasta înseamnă ʺașa cum ar trebui să fieʺ."}
                                   </li>
                                   <li>
                                     <strong>
@@ -232,7 +236,7 @@ export default function Page() {
                                         {"Dolce vita "}
                                       </u>
                                     </strong>
-                                    {"– expresie ce provine din limba italiană și descrie o viața ideală, plină de bucurii si fără griji sau dificultăți materiale."}
+                                    {"– expresie ce provine din limba italiană și descrie o viață ideală, plină de bucurii și fără griji sau dificultăți materiale."}
                                   </li>
                                   <li>
                                     <strong>
@@ -240,7 +244,7 @@ export default function Page() {
                                         {"Je ne sais quoi"}
                                       </u>
                                     </strong>
-                                    {"– Frecvent utilizată, această expresie face referire la o calitate greu de definit prin care cineva se face diferențiat. Literar ʺje ne sais quoiʺ se traduce prin un ʺnu știu ceʺ."}
+                                    {"– Frecvent utilizată, această expresie face referire la o calitate greu de definit prin care cineva se distinge. Literal, „je ne sais quoi” se traduce prin „nu știu ce”."}
                                   </li>
                                   <li>
                                     <strong>
@@ -248,12 +252,12 @@ export default function Page() {
                                         {"Mea culpa"}
                                       </u>
                                     </strong>
-                                    {"– expresie din limba latină folosită în contextul în care cineva își recunoaște greșeala. Se traduce literar ʺvina meaʺ."}
+                                    {"– expresie din limba latină folosită în contextul în care cineva își recunoaște greșeala. Se traduce literal ʺvina meaʺ."}
                                   </li>
                                   <li>
                                     <strong>
                                       <u>
-                                        {"A la carte"}
+                                        {"À la carte"}
                                       </u>
                                     </strong>
                                     {"– expresie din limba franceză, adesea folosită în restaurante cu sensul că fiecare fel de mâncare are preț separat și poate fi servit ca atare."}
@@ -267,7 +271,7 @@ export default function Page() {
                                     {"– creații vestimentare ce aparțin unor designeri faimoși, cei care creează trendurile în modă, adesea extrem de scumpe prin comparație cu colecțiile "}
                                     <strong>
                                       <u>
-                                        {"pret-a-porter"}
+                                        {"prêt-à-porter"}
                                       </u>
                                     </strong>
                                     {", special concepute pentru publicul larg, în măsuri standard."}
@@ -304,7 +308,7 @@ export default function Page() {
                                 <div>
                                   <div className={"course-share"}>
                                     <span>
-                                      {"Share this..."}
+                                      {"Distribuie"}
                                     </span>
                                     <br />
                                     <ul className={"course-share-links"}>
@@ -379,8 +383,8 @@ export default function Page() {
                                               </g>
                                             </svg>
                                           </span>
-                                          <div title={"Linkedin"}>
-                                            {"Linkedin"}
+                                          <div title={"LinkedIn"}>
+                                            {"LinkedIn"}
                                           </div>
                                         </a>
                                       </li>
@@ -407,7 +411,8 @@ export default function Page() {
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2026-2027/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2026-2027/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar-2026-2027/")} />
             <h3>
               {"Structura anului școlar 2026-2027"}
             </h3>
@@ -416,9 +421,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2026-2027 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro Erudio"}
-            </p>
+            <p>{"Consultă structura anului școlar 2026–2027 la Pro Erudio: module, vacanțe, zile libere, teste de progres și evenimente."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -428,7 +431,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/copilul-asculta-doar-daca-tipi-mit-sau-realitate/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/copilul-asculta-doar-daca-tipi-mit-sau-realitate/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/copilul-asculta-doar-daca-tipi-mit-sau-realitate/")} />
             <h3>
               {"Copilul ascultă doar dacă țipi. Mit sau realitate?"}
             </h3>
@@ -437,9 +441,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"O tabăra este un mod ideal de a experimenta activități noi (inclusiv exersarea limbii engleze cu trainer nativ),de a se distra și a-și face prieteni noi."}
-            </p>
+            <p>{"Un articol despre momentele în care părinții ridică vocea și despre alternative pentru comunicarea cu copiii."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -448,8 +450,9 @@ export default function Page() {
             </span>
           </div>
         </a>
-        <a className={"related-content-card"} href={"/8-motive-sa-mi-trimit-copilul-in-tabara/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/8-motive-sa-mi-trimit-copilul-in-tabara/")}")`}}>
+        <a className={"related-content-card"} href={"/8-motive-sa-mi-trimit-copilul-tabara/"}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/8-motive-sa-mi-trimit-copilul-tabara/")} />
             <h3>
               {"8 motive să-mi trimit copilul în tabără"}
             </h3>
@@ -458,9 +461,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"O tabăra este un mod ideal de a experimenta activități noi (inclusiv exersarea limbii engleze cu trainer nativ),de a se distra și a-și face prieteni noi."}
-            </p>
+            <p>{"Descoperă cum activitățile de tabără le oferă copiilor ocazia să devină mai autonomi, să își facă prieteni și să încerce lucruri noi."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -470,7 +471,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar/")} />
             <h3>
               {"Structura anului școlar 2025-2026"}
             </h3>
@@ -479,9 +481,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2025-2026 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro Erudio"}
-            </p>
+            <p>{"Arhiva calendarului Pro Erudio pentru 2025–2026, cu module, vacanțe, zile libere și activități ale școlii."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -491,7 +491,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2024-2025/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2024-2025/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar-2024-2025/")} />
             <h3>
               {"Structura anului școlar 2024-2025"}
             </h3>
@@ -500,9 +501,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2024-2025 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro"}
-            </p>
+            <p>{"Consultă arhiva anului școlar 2024–2025 la Pro Erudio, cu perioadele de curs, vacanțele și activitățile planificate."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -512,7 +511,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2023-2024/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2023-2024/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar-2023-2024/")} />
             <h3>
               {"Structura anului școlar 2023-2024"}
             </h3>
@@ -521,9 +521,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2023-2024 și cele mai importante activități Structura anului școlar la Pro Erudio o urmează"}
-            </p>
+            <p>{"Arhivă pentru anul școlar 2023–2024 la Pro Erudio: perioade de curs, vacanțe, teste de progres și evenimente."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>

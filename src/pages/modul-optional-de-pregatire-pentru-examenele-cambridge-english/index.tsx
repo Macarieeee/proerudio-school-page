@@ -1,12 +1,17 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import heroImage640w from '@/assets/optimized/5ce355f41494a7-640w.webp';
+import heroImage1280w from '@/assets/optimized/5ce355f41494a7-1280w.webp';
+import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
+import { CalendarDays as ContentCalendarDaysIcon, BookOpen as ContentBookOpenIcon, ClipboardCheck as ContentClipboardCheckIcon, PencilLine as ContentPencilLineIcon } from 'lucide-react';
 import { getPageImage } from "@/lib/page-images";
-import heroImage from '@/assets/modul-optional-de-pregatire-pentru-examenele-cambridge-english.jpg';
+import heroImage from '@/assets/optimized/5ce355f41494a7-1920w.webp';
 import ContentPageLayout from '@/components/ContentPageLayout';
 import '@/styles/exam-module-prices.css';
 
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body py-16 md:py-20" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground"}>
-      <img src={heroImage} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" srcSet={`${heroImage640w} 640w, ${heroImage1280w} 1280w, ${heroImage} 1920w`} sizes="100vw" src={heroImage} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto px-4 py-20 md:py-24"}>
         <div className={"max-w-4xl text-background"}>
@@ -17,7 +22,7 @@ export default function Page() {
             </svg>
             {" Înapoi la pagina principală"}
           </a>
-          <p className={"mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-background/75"}>
+          {" "}<p className={"mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-background/75"}>
             {"Pregătire examene Cambridge"}
           </p>
           <h1 className={"mb-6 text-4xl font-bold leading-tight md:text-6xl"}>
@@ -30,9 +35,9 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 text-card-foreground shadow-sm md:p-10"}>
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 text-card-foreground shadow-sm md:p-10 structured-content content-theme-blue">
       <section className={"mobile-page-intro"} aria-label={"Modul opțional de pregătire pentru examenele Cambridge English"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2019/02/Modul-de-pregatire-pentru-examenele-Cambridge-English.jpg"} alt={"Modul opțional de pregătire pentru examenele Cambridge English"} decoding={"async"} />
+        <img loading="lazy" src={"/media/908d043eaae783555328.webp"} alt={"Modul opțional de pregătire pentru examenele Cambridge English"} decoding={"async"} />
         <h1>
           {"Modul opțional de pregătire pentru examenele Cambridge English"}
         </h1>
@@ -41,14 +46,14 @@ export default function Page() {
         </p>
       </section>
       <div>
-        <h3>
+        <ContentHeading as="p" data-heading-style="h3" icon={ContentCalendarDaysIcon}>
           <span>
-            {"Modulele de pregătire pentru examene sunt special dedicate copiilor care vor susține examenele Cambridge English la sfârșitul anului scolar. "}
+            {"Modulele de pregătire pentru examene sunt special dedicate copiilor care vor susține examenele Cambridge English la sfârșitul anului școlar. "}
           </span>
-        </h3>
-        <h3>
+        </ContentHeading>
+        <ContentHeading as="h2" data-heading-style="h3" icon={ContentBookOpenIcon}>
           {"Ce vom face la cursuri?"}
-        </h3>
+        </ContentHeading>
         <ul>
           <li>
             <span>
@@ -76,11 +81,11 @@ export default function Page() {
             </span>
           </li>
         </ul>
-        <h3>
+        <ContentHeading as="h3" icon={ContentClipboardCheckIcon}>
           <span>
             {"De ce am hotărât să organizăm module de pregătire în loc să lucrăm teste la curs?"}
           </span>
-        </h3>
+        </ContentHeading>
         <ol>
           <li>
             <span>
@@ -94,7 +99,7 @@ export default function Page() {
           </li>
           <li>
             <span>
-              {"Programa cursului este oricum stufoasă, deci este aproape imposibil să predăm noțiuni noi, să le consolidăm prin exerciții (scris citit etc) și să lucrăm și structura examenului în timpul scurt pe care îl petrecem împreună."}
+              {"Programa cursului este oricum stufoasă, deci este aproape imposibil să predăm noțiuni noi, să le consolidăm prin exerciții (scris, citit etc.) și să lucrăm și structura examenului în timpul scurt pe care îl petrecem împreună."}
             </span>
           </li>
           <li>
@@ -103,11 +108,11 @@ export default function Page() {
             </span>
           </li>
         </ol>
-        <h1>
+        <h2>
           <span>
             {"Cursurile se vor desfășura sâmbăta în următoarele perioade:"}
           </span>
-        </h1>
+        </h2>
         <dl className="exam-module-schedule">
           <div className="exam-module-schedule-card">
             <dt>Modul 1 <span>Martie – Aprilie</span></dt>
@@ -118,7 +123,7 @@ export default function Page() {
             <dd><span>25 aprilie</span><span>9 mai</span><span>16 mai</span><span>23 mai</span></dd>
           </div>
         </dl>
-        <p>
+        <ArticleIntroduction title={"Modul opțional de pregătire pentru examenele Cambridge English"} label={"Pregătire și evaluare"} icon={ContentClipboardCheckIcon}><p>
           <span>
             {"Înscrierile "}
             {"pentru modulele de pregătire în vederea susținerii examenelor Cambridge English se fac direct "}
@@ -135,7 +140,7 @@ export default function Page() {
             </span>
             {" (0771 753 323)."}
           </span>
-        </p>
+        </p></ArticleIntroduction>
         <p>
           <span>
             <strong>
@@ -145,14 +150,14 @@ export default function Page() {
         </p>
         <p>
           <span>
-            {"Ne rezervăm dreptul de a anula cursul dacă nu se înscriu suficienți copii pentru o anumita serie sau de a forma mai multe serii dacă se înscriu mai mult de 10 copii pentru un anumit nivel."}
+            {"Ne rezervăm dreptul de a anula cursul dacă nu se înscriu suficienți copii pentru o anumită serie sau de a forma mai multe serii dacă se înscriu mai mult de 10 copii pentru un anumit nivel."}
           </span>
         </p>
-        <h4>
+        <ContentHeading as="p" data-heading-style="h4" icon={ContentPencilLineIcon}>
           <span>
-            {"Orarul cursurilor și profesorii care le vor susține se vor stabili în urma finalizarii înscrierilor. Înscrierile pentru oricare dintre cele două variante se fac imediat după primirea Raportului de evaluare în urma susținerii simulării."}
+            {"Orarul cursurilor și profesorii care le vor susține se vor stabili în urma finalizării înscrierilor. Înscrierile pentru oricare dintre cele două variante se fac imediat după primirea Raportului de evaluare în urma susținerii simulării."}
           </span>
-        </h4>
+        </ContentHeading>
         <p></p>
         <p>
           {"Plata modulului se face imediat după confirmarea grupelor și a orarului. Suportul de curs nu este inclus în preț. Prețul setului de teste variază între "}
@@ -193,13 +198,14 @@ export default function Page() {
           <p className={"mb-2 text-xs font-semibold uppercase tracking-[0.16em] text-primary"}>
             {"Continuă pregătirea"}
           </p>
-          <h2 className={"!m-0 !border-0 !p-0 !text-xl font-bold !text-foreground md:!text-2xl"}>
+          <ContentHeading as="h2" icon={ContentClipboardCheckIcon} className={"!m-0 !border-0 !p-0 !text-xl font-bold !text-foreground md:!text-2xl"}>
             {"Alte cursuri de pregătire pentru examene"}
-          </h2>
+          </ContentHeading>
         </div>
         <div id={":r0:"} className={"related-content-grid"}>
           <a className={"related-content-card"} href={"/cambridge-mock-tests/"}>
-            <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cambridge-mock-tests/")}")`}}>
+            <div className="related-content-media isolate">
+              <CardBackgroundPhoto src={getPageImage("/cambridge-mock-tests/")} />
               <h3>
                 {"Cambridge Mock Tests"}
               </h3>
@@ -208,9 +214,7 @@ export default function Page() {
               <span className={"related-content-badge"}>
                 {"Cursuri Pro Erudio"}
               </span>
-              <p>
-                {"Simulări în condiții de examen pentru evaluarea realistă a nivelului și a progresului."}
-              </p>
+              <p>{"Exersează pentru Cambridge English cu simulări digitale pentru B1 Preliminary, B2 First și C1 Advanced."}</p>
               <span className={"related-content-action"}>
                 {"Vezi cursul"}
                 <span aria-hidden={"true"}>
@@ -220,7 +224,8 @@ export default function Page() {
             </div>
           </a>
           <a className={"related-content-card"} href={"/cursuri-de-weekend-in-limba-engleza/cursuri-interactive-de-conversatie-cu-profesori-internationali/"}>
-            <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-weekend-in-limba-engleza/cursuri-interactive-de-conversatie-cu-profesori-internationali/")}")`}}>
+            <div className="related-content-media isolate">
+              <CardBackgroundPhoto src={getPageImage("/cursuri-de-weekend-in-limba-engleza/cursuri-interactive-de-conversatie-cu-profesori-internationali/")} />
               <h3>
                 {"Cursuri interactive cu profesori internaționali"}
               </h3>
@@ -229,9 +234,7 @@ export default function Page() {
               <span className={"related-content-badge"}>
                 {"Cursuri Pro Erudio"}
               </span>
-              <p>
-                {"Conversație autentică, fluență și încredere alături de traineri internaționali."}
-              </p>
+              <p>{"Citește despre cursurile interactive cu profesori internaționali, în care cursanții exersează engleza prin conversație."}</p>
               <span className={"related-content-action"}>
                 {"Vezi cursul"}
                 <span aria-hidden={"true"}>
@@ -241,7 +244,8 @@ export default function Page() {
             </div>
           </a>
           <a className={"related-content-card"} href={"/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-fce-cae-cpe/"}>
-            <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-fce-cae-cpe/")}")`}}>
+            <div className="related-content-media isolate">
+              <CardBackgroundPhoto src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-fce-cae-cpe/")} />
               <h3>
                 <strong>{"Head for FCE/CAE/CPE"}</strong>{" — engleză pentru noi perspective"}
               </h3>
@@ -250,9 +254,7 @@ export default function Page() {
               <span className={"related-content-badge"}>
                 {"14 - 19 ani"}
               </span>
-              <p>
-                {"Cursuri pentru adolescenți (14 - 19 ani), disponibile la sediu și online"}
-              </p>
+              <p>{"Explorează programul de pregătire pentru examenele Cambridge English B2 First, C1 Advanced și C2 Proficiency."}</p>
               <span className={"related-content-action"}>
                 {"Vezi cursul"}
                 <span aria-hidden={"true"}>

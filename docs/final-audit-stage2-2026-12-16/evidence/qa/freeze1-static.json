@@ -1,0 +1,30 @@
+{
+  "routes": 166,
+  "redirects": 116,
+  "retired": 33,
+  "links": 215,
+  "assets": 295,
+  "issues": [
+    {
+      "kind": "Link local fără destinație",
+      "value": "/%C3%AEnscriere-cursuri-pentru-copii-%C8%99i-adolescenti/",
+      "routes": [
+        "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligentei-emotionale-la-copii/"
+      ]
+    },
+    {
+      "kind": "Link local fără destinație",
+      "value": "/alte-cursuri-pentru-copii/cursuri-de-limba-germana-pentru-copii-%C8%99i-adolescenti/",
+      "routes": [
+        "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligentei-emotionale-la-copii/"
+      ]
+    },
+    {
+      "kind": "Link local fără destinație",
+      "value": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/creioane-%C8%99i-culori/",
+      "routes": [
+        "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligentei-emotionale-la-copii/"
+      ]
+    }
+  ]
+}

@@ -1,11 +1,38 @@
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { ArticleIntroduction } from '@/components/ContentPresentation';
+import { Camera as ContentCameraIcon } from 'lucide-react';
 import { getPageImage } from "@/lib/page-images";
 import SchoolYearArchive from '@/components/SchoolYearArchive';
 import ContentPageLayout from '@/components/ContentPageLayout';
+import heroImage from '@/assets/galerii-foto.jpg';
+
+type GalleryCardImageProps = {
+  path: string;
+  width: number;
+  height: number;
+  srcSet?: string;
+};
+
+function GalleryCardImage({ path, width, height, srcSet }: GalleryCardImageProps) {
+  return (
+    <ResponsivePhoto variant="card"
+      src={getPageImage(path)}
+      srcSet={srcSet?.replace(/\/media\//g, `${import.meta.env.BASE_URL}media/`)}
+      sizes={srcSet ? '(min-width: 1280px) 260px, (min-width: 768px) 38vw, calc(100vw - 48px)' : undefined}
+      width={width}
+      height={height}
+      alt=""
+      loading="lazy"
+      decoding="async"
+      className="absolute inset-0 -z-10 !m-0 !h-full w-full !rounded-none !border-0 object-cover !shadow-none"
+    />
+  );
+}
 
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
-    <section className={"desktop-page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-
+    <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
+      <ResponsivePhoto variant="hero" src={heroImage} alt="" className="absolute inset-0 h-full w-full object-cover" />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -23,18 +50,19 @@ export default function Page() {
           {"Pro Erudio · School of English"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          {"File de poveste"}
+          <strong>File de poveste</strong>
         </h1>
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-purple">
       <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"File de poveste"}>
 
         <h1>
           {"File de poveste"}
         </h1>
       </section>
+      <ArticleIntroduction title={"File de poveste"} label={"File de poveste"} icon={ContentCameraIcon}><p>Descoperă în imagini activitățile Pro Erudio: momente de la cursurile de limba engleză, ateliere de artă, teatru și dezvoltare personală, evenimente și tabere.</p></ArticleIntroduction>
       <div>
         <div itemProp={"mainContentOfPage"}>
           <div data-id={"703"}></div>
@@ -49,16 +77,15 @@ export default function Page() {
                           <div>
                             <div className={"related-content-grid"} id={"card-grid-0"}>
 <a href={"/atelier-de-dansuri-de-craciun/"} className={"related-content-card"}>
-                                        <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/atelier-de-dansuri-de-craciun/")}")`}}>
+                                        <div className="related-content-media isolate">
+                                          <GalleryCardImage path="/atelier-de-dansuri-de-craciun/" width={1920} height={1080} srcSet="/media/aa52d5e233b1b176a7d3.webp 300w, /media/c07c577b4a08ef8314df.webp 480w, /media/055044822be044695d88.webp 640w, /media/1a615c98ed0ba05b4f53.webp 768w" />
                                           <h3>
-                                            {"Atelierul de dansuri de Craciun"}
+                                            {"Atelierul de dansuri de Crăciun"}
                                           </h3>
                                         </div>
                                         <div className={"related-content-body"}>
                                           <span className={"related-content-badge"}>{"File de poveste"}</span>
-                                          <p>
-                                            {"🎄 Atelier de Sărbători Zurgălăi pe Beat și HaHaHa pe Repeat! Ho-ho-ho! Duminică, 7 decembrie 2026, spiridușii cu vârste cuprinse între 5 și 11 ani, înscriși la cursurile noastre, sunt invitați"}
-                                          </p>
+                                          <p>{"Citește despre atelierul de sărbători pentru copii, cu cântece de Crăciun, coregrafii, dans și jocuri."}</p>
                                           <span className={"related-content-action"}>
                                             {"Citește articolul"}
                                             <span aria-hidden={"true"}>
@@ -68,16 +95,15 @@ export default function Page() {
                                         </div>
                                       </a>
 <a href={"/mos-nicolae-vine-cu-surprize-la-pro-erudio/"} className={"related-content-card"}>
-                                        <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/mos-nicolae-vine-cu-surprize-la-pro-erudio/")}")`}}>
+                                        <div className="related-content-media isolate">
+                                          <GalleryCardImage path="/mos-nicolae-vine-cu-surprize-la-pro-erudio/" width={1200} height={628} srcSet="/media/3fdfa2640b4f6bc18c38.webp 640w" />
                                           <h3>
                                             {"Moș Nicolae vine cu surprize la Pro Erudio"}
                                           </h3>
                                         </div>
                                         <div className={"related-content-body"}>
                                           <span className={"related-content-badge"}>{"File de poveste"}</span>
-                                          <p>
-                                            {"Moș Nicolae vine cu surprize la Pro Erudio Dragi părinți, Sărbătorile de iarnă încep cu Sfântul Nicolae, iar noi, la Pro Erudio, ne"}
-                                          </p>
+                                          <p>{"Cadourile de Moș Nicolae se întâlnesc cu bucuria conversației în limba engleză, într-o activitate de sărbătoare pentru cursanți."}</p>
                                           <span className={"related-content-action"}>
                                             {"Vezi detaliile"}
                                             <span aria-hidden={"true"}>
@@ -87,16 +113,15 @@ export default function Page() {
                                         </div>
                                       </a>
 <a href={"/atelier-de-dansuri-populare/"} className={"related-content-card"}>
-                                        <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/atelier-de-dansuri-populare/")}")`}}>
+                                        <div className="related-content-media isolate">
+                                          <GalleryCardImage path="/atelier-de-dansuri-populare/" width={1920} height={1080} />
                                           <h3>
                                             {"Atelierul de dansuri populare"}
                                           </h3>
                                         </div>
                                         <div className={"related-content-body"}>
                                           <span className={"related-content-badge"}>{"File de poveste"}</span>
-                                          <p>
-                                            {"De Ziua Unirii, ne prindem de mâini și jucăm românește! 💃🕺 🎶 Atelier GRATUIT de dansuri tradiționale pentru copii În spiritul acestei zile pline de semnificație, te invităm gratuit la un atelier de dansuri tradiționale românești – un prilej de bucurie, tradiție și comuniune prin mișcare și muzică populară. ✨ De ce este special acest atelier? Pentru că este gândit ca o activitate distractivă și accesibilă copiilor neinițiați în dansurile populare. Așadar, vino fără teamă să „dăm mână cu mână” într-o horă a prieteniei și a tradiției! 📅 Când: Sâmbătă, 24 ianuarie 2026 📍 Unde: Sediul Pro Erudio Orizont (https://maps.app.goo.gl/naCZdCYF6gEhfKmQ7) ⏰ Ora: Va fi anunțată prin email în data de 22 ianuarie 👧 Vârste: copii 5–12 ani (grupe de vârste apropiate) 🎵 Ce facem la atelier? • Învățăm dansuri populare românești prin demonstrații și explicații pas cu pas •"}
-                                          </p>
+                                          <p>{"Descoperă atelierul de dansuri tradiționale românești, cu demonstrații, exerciții de mișcare și o horă a prieteniei."}</p>
                                           <span className={"related-content-action"}>
                                             {"Citește articolul"}
                                             <span aria-hidden={"true"}>
@@ -109,7 +134,8 @@ export default function Page() {
 
 
                               <a href={"/parinti-informati-copii-motivati-galerie-foto/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/parinti-informati-copii-motivati-galerie-foto/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <GalleryCardImage path="/parinti-informati-copii-motivati-galerie-foto/" width={1024} height={480} srcSet="/media/ad193ca82139fa649841.webp 300w, /media/8fe4950843e55f1afe31.webp 640w, /media/6e3995f28c46f6665fb0.webp 768w" />
                                   <h3>
                                     {"Părinți informați, copii motivați – Galerie foto"}
                                   </h3>
@@ -118,9 +144,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Articole"}
                                   </span>
-                                  <p>
-                                    {"Atelier “Părinți informați, copii motivați” Mulțumim tuturor participanților la atelierul PĂRINȚI INFORMAȚI, COPII MOTIVAȚI, atelier organizat de Pro"}
-                                  </p>
+                                  <p>{"Vezi imagini de la atelierul pentru părinți organizat de Pro Erudio împreună cu Train Your Mind."}</p>
                                   <span className={"related-content-action"}>
                                     {"Citește articolul"}
                                     <span aria-hidden={"true"}>
@@ -130,7 +154,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/storytime-5-6-ani-galerie-foto/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/storytime-5-6-ani-galerie-foto/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <GalleryCardImage path="/storytime-5-6-ani-galerie-foto/" width={1200} height={480} srcSet="/media/5eff1def71d1f5680135.webp 300w, /media/203784908d6b1f85181e.webp 640w, /media/793c117fb85ea81525e3.webp 768w" />
                                   <h3>
                                     <strong>{"Storytime"}</strong>{" (5 - 6 ani) – Galerie foto"}
                                   </h3>
@@ -139,9 +164,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Articole"}
                                   </span>
-                                  <p>
-                                    {"Curs de vară de limba engleză – "}<strong>{"Storytime"}</strong>{" (5 - 6 ani) Am fost un grup plin de energie și"}
-                                  </p>
+                                  <p>{"Imagini de la cursul Storytime, unde copiii de 5–6 ani au ascultat povești și au învățat engleza prin joc."}</p>
                                   <span className={"related-content-action"}>
                                     {"Citește articolul"}
                                     <span aria-hidden={"true"}>
@@ -151,7 +174,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/playday-la-pro-erudio/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/playday-la-pro-erudio/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <GalleryCardImage path="/playday-la-pro-erudio/" width={1200} height={480} srcSet="/media/863fd7ed46ca1c18b818.webp 300w, /media/ee5ecaf1c2f44d16f7d8.webp 640w, /media/cd311b890116ddce748f.webp 768w" />
                                   <h3>
                                     {"Playday la Pro Erudio"}
                                   </h3>
@@ -160,9 +184,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Articole"}
                                   </span>
-                                  <p>
-                                    {"Playday – Prima sesiune Prima sesiune Playday a fost o petrecere în toată regula, după spusele copiilor participanți. Chiar dacă"}
-                                  </p>
+                                  <p>{"Retrăiește în fotografii prima sesiune Playday, cu activități, jocuri și momente de petrecere pentru copii."}</p>
                                   <span className={"related-content-action"}>
                                     {"Citește articolul"}
                                     <span aria-hidden={"true"}>
@@ -172,18 +194,17 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/storytime-13-24-iulie/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/storytime-13-24-iulie/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <GalleryCardImage path="/storytime-13-24-iulie/" width={1200} height={480} srcSet="/media/dfa3f37a49ad1fd868d9.webp 300w, /media/adaa193dc4bbe8c1ab9b.webp 640w, /media/d07c19d70f1ca6c3ff22.webp 768w" />
                                   <h3>
-                                    {"Curs de vara de limba engleza "}<strong>{"STORYTIME"}</strong>{" – (8 - 10 ani)"}
+                                    {"Curs de vară de limba engleză "}<strong>{"STORYTIME"}</strong>{" – (8 - 10 ani)"}
                                   </h3>
                                 </div>
                                 <div className={"related-content-body"}>
                                   <span className={"related-content-badge"}>
                                     {"Articole"}
                                   </span>
-                                  <p>
-                                    <strong>{"Storytime"}</strong>{" – seria 13-24 iulie (8 - 10 ani) Poveștile sunt o mare parte din viața noastră, fie că e vorba de"}
-                                  </p>
+                                  <p>{"Arhivă Storytime pentru copii de 8–10 ani: povești în engleză, jocuri de vocabular, teatru și o galerie foto."}</p>
                                   <span className={"related-content-action"}>
                                     {"Citește articolul"}
                                     <span aria-hidden={"true"}>
@@ -193,18 +214,17 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/jurnalul-unui-pusti/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnalul-unui-pusti/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <GalleryCardImage path="/jurnalul-unui-pusti/" width={904} height={469} srcSet="/media/f906f6ced0aef6a013fb.webp 300w, /media/f8013df43911b4d75078.webp 640w, /media/d7e02a162c20e6df55b6.webp 768w" />
                                   <h3>
-                                    {"Jurnalul unui pusti"}
+                                    {"Jurnalul unui puști"}
                                   </h3>
                                 </div>
                                 <div className={"related-content-body"}>
                                   <span className={"related-content-badge"}>
                                     {"Articole"}
                                   </span>
-                                  <p>
-                                    {"Jurnalul unui puști (The Diary of a Wimpy Kid) Întâlnire de gradul trei pentru copiii din grupul nostru de teatru"}
-                                  </p>
+                                  <p>{"Citește povestea întâlnirii copiilor din grupul de teatru Pro Erudio cu autorul seriei Jurnalul unui puști."}</p>
                                   <span className={"related-content-action"}>
                                     {"Citește articolul"}
                                     <span aria-hidden={"true"}>
@@ -214,7 +234,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/distractie-la-caldurica/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/distractie-la-caldurica/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <GalleryCardImage path="/distractie-la-caldurica/" width={1200} height={480} srcSet="/media/cc551005b17a02c99ab6.webp 300w, /media/5b8b0b0239b4f4a970d5.webp 640w, /media/a0e399a4d89f531fcea4.webp 768w" />
                                   <h3>
                                     {"Distracție la căldurică"}
                                   </h3>
@@ -223,9 +244,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Articole"}
                                   </span>
-                                  <p>
-                                    {"Distracție la căldurică Deși iarnă cu zăpadă se lasă așteptată, “Distracția la căldurică” nu a avut nimic de pierdut. Ne-am"}
-                                  </p>
+                                  <p>{"Arhiva foto a întâlnirii Distracție la căldurică, cu activități și jocuri pentru copii într-o zi de iarnă."}</p>
                                   <span className={"related-content-action"}>
                                     {"Citește articolul"}
                                     <span aria-hidden={"true"}>
@@ -235,7 +254,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/halloween-party-2015/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/halloween-party-2015/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <GalleryCardImage path="/halloween-party-2015/" width={1200} height={480} srcSet="/media/994e43b662e1a9bdfe15.webp 300w, /media/b937d570280ff64b0965.webp 640w, /media/ccf113e834fb3fd12e8e.webp 768w" />
                                   <h3>
                                     {"Halloween Party 2015"}
                                   </h3>
@@ -244,9 +264,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Articole"}
                                   </span>
-                                  <p>
-                                    {"Halloween Party– 2015 Sâmbătă, 31 octombrie 2015 M-am trezit de dimineață cu gândul la petrecerea ce urmează, după o săptămâna întreagă"}
-                                  </p>
+                                  <p>{"Privește imagini de la petrecerea de Halloween din 2015: costume, dovleci, fantome și jocuri pentru copii."}</p>
                                   <span className={"related-content-action"}>
                                     {"Citește articolul"}
                                     <span aria-hidden={"true"}>
@@ -256,18 +274,17 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <GalleryCardImage path="/cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1/" width={1200} height={480} srcSet="/media/60868b44748bae195249.webp 300w, /media/f4279ec3e25970c15690.webp 640w, /media/024fd9dc2e52f4286e27.webp 768w" />
                                   <h3>
-                                    {"Cursuri de vara in limba engleza "}<strong>{"Cinematics"}</strong>{" – sesiunea 1"}
+                                    {"Cursuri de vară în limba engleză "}<strong>{"Cinematics"}</strong>{" – sesiunea 1"}
                                   </h3>
                                 </div>
                                 <div className={"related-content-body"}>
                                   <span className={"related-content-badge"}>
                                     {"Cursuri de vară"}
                                   </span>
-                                  <p>
-                                    {"Cursuri de vară în limba engleză "}<strong>{"Cinematics"}</strong>{" – Sesiunea 1 5, 4, 3, 2, 1 START! Începe incursiunea în lumea filmului."}
-                                  </p>
+                                  <p>{"Citește despre prima sesiune Cinematics, dedicată începuturilor filmului, primelor proiecții și discuțiilor în limba engleză."}</p>
                                   <span className={"related-content-action"}>
                                     {"Citește articolul"}
                                     <span aria-hidden={"true"}>
@@ -277,7 +294,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/puppet-theatre-13-24-iulie/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/puppet-theatre-13-24-iulie/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <GalleryCardImage path="/puppet-theatre-13-24-iulie/" width={1200} height={480} srcSet="/media/3ebb7b056471d9a5b9b1.webp 300w, /media/7f61766b89420c9b50f4.webp 640w, /media/be374abbf3860eaee485.webp 768w" />
                                   <h3>
                                     {"Curs de vară de limba engleză "}<strong>{"PUPPET THEATRE"}</strong>{" (4 - 6 ani)"}
                                   </h3>
@@ -286,9 +304,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Articole"}
                                   </span>
-                                  <p>
-                                    <strong>{"PUPPET THEATRE"}</strong>{" – seria 13 – 24 iulie (4 - 6 ani) Vara este momentul cel mai potrivit să încercăm ceva nou."}
-                                  </p>
+                                  <p>{"Arhivă Puppet Theatre: copiii de 4–6 ani au exersat engleza prin jocuri, cântece și reprezentații cu marionete."}</p>
                                   <span className={"related-content-action"}>
                                     {"Citește articolul"}
                                     <span aria-hidden={"true"}>
@@ -298,18 +314,17 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/storytime-6-8-ani-galerie-foto/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/storytime-6-8-ani-galerie-foto/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <GalleryCardImage path="/storytime-6-8-ani-galerie-foto/" width={1200} height={480} srcSet="/media/c27211a3db57b85d15ff.webp 300w, /media/ef9e18fefe5ba25c5c2c.webp 640w, /media/47c0d57dc6ee6fbc7f22.webp 768w" />
                                   <h3>
-                                    {"Curs de vara de limba engleza "}<strong>{"STORYTIME"}</strong>{" (6 - 8 ani)"}
+                                    {"Curs de vară de limba engleză "}<strong>{"STORYTIME"}</strong>{" (6 - 8 ani)"}
                                   </h3>
                                 </div>
                                 <div className={"related-content-body"}>
                                   <span className={"related-content-badge"}>
                                     {"Articole"}
                                   </span>
-                                  <p>
-                                    {"Curs de vară de limba engleză "}<strong>{"Storytime"}</strong>{" (6-8) ani Am citit, ascultat și vizionat povești în limba engleză, am interpretat"}
-                                  </p>
+                                  <p>{"Descoperă imagini cu copiii de 6–8 ani de la Storytime, unde au citit povești, au interpretat roluri și s-au jucat în engleză."}</p>
                                   <span className={"related-content-action"}>
                                     {"Citește articolul"}
                                     <span aria-hidden={"true"}>
@@ -319,7 +334,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/christmas-is-coming/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/christmas-is-coming/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <GalleryCardImage path="/christmas-is-coming/" width={1200} height={480} srcSet="/media/2d05d2500e5375c4fb64.webp 300w, /media/4fbb0f72b9c5912aa28e.webp 640w, /media/62bf3a3851df5052020b.webp 768w" />
                                   <h3>
                                     {"Christmas is coming…"}
                                   </h3>
@@ -328,9 +344,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Articole"}
                                   </span>
-                                  <p>
-                                    {"Christmas is coming… Vine Crăciunul și ca în fiecare an, ne pregătim intens pentru sărbătoarea cea mai iubită de copii."}
-                                  </p>
+                                  <p>{"Arhivă de Crăciun cu pregătirile copiilor pentru sărbătoare, de la brad și decorațiuni la activitățile de grup."}</p>
                                   <span className={"related-content-action"}>
                                     {"Citește articolul"}
                                     <span aria-hidden={"true"}>
@@ -340,7 +354,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/halloween-party-2016/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/halloween-party-2016/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <GalleryCardImage path="/halloween-party-2016/" width={1200} height={628} srcSet="/media/74e0e4c67be4ff3bba7d.webp 300w, /media/a537fbd17ea224f5bf07.webp 640w, /media/0d1e9f7ebbaf39041666.webp 768w" />
                                   <h3>
                                     {"Halloween Party 2016"}
                                   </h3>
@@ -349,9 +364,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Articole"}
                                   </span>
-                                  <p>
-                                    {"În atmosfera mai mohorâtă de inceput de toamna, o petrecere tematică de Halloween este alegerea perfectă pentru o dupa-amiaza de sambata. Sarbatoarea de Halloween"}
-                                  </p>
+                                  <p>{"Revino în atmosfera petrecerii tematice de Halloween din 2016 prin fotografii și impresii de la eveniment."}</p>
                                   <span className={"related-content-action"}>
                                     {"Citește articolul"}
                                     <span aria-hidden={"true"}>
@@ -361,7 +374,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/petreceri-halloween-2017/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/petreceri-halloween-2017/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <GalleryCardImage path="/petreceri-halloween-2017/" width={1200} height={628} srcSet="/media/e55d0028e3922dee1b4a.webp 300w, /media/fd2be360f7f223dc3756.webp 640w, /media/120ad6c64dc7d1a4ecfb.webp 768w" />
                                   <h3>
                                     {"Petreceri Halloween 2017"}
                                   </h3>
@@ -370,9 +384,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Articole"}
                                   </span>
-                                  <p>
-                                    {"PETRECERI HALLOWEEN 2017 Anul acesta pentru petrecerea de Halloween am avut mai multe serii, în urma cererilor numeroase de participare. Mulțumim"}
-                                  </p>
+                                  <p>{"Descoperă imagini și momente de la cele patru petreceri de Halloween organizate de Pro Erudio în 2017."}</p>
                                   <span className={"related-content-action"}>
                                     {"Citește articolul"}
                                     <span aria-hidden={"true"}>
@@ -382,7 +394,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <GalleryCardImage path="/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/" width={1200} height={628} srcSet="/media/499eb88dba002079d06c.webp 300w, /media/8bc244009b750158cbec.webp 640w, /media/6d6e90b662b1896d5b50.webp 768w" />
                                   <h3>
                                     {"Atelierele lui Moș Crăciun (9 și 10 decembrie 2017)"}
                                   </h3>
@@ -391,9 +404,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Articole"}
                                   </span>
-                                  <p>
-                                    {"Atelierele lui Moș Crăciun (9 și 10 decembrie 2017) Distracția din Atelierul lui Moș Crăciun, alături de Rudolph și spiridușul Ioana,"}
-                                  </p>
+                                  <p>{"Galerie foto de la atelierele lui Moș Crăciun din decembrie 2017, cu globuri pictate și activități de sărbători."}</p>
                                   <span className={"related-content-action"}>
                                     {"Citește articolul"}
                                     <span aria-hidden={"true"}>
@@ -403,7 +414,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/conversatie-cu-profesor-nativ-englez-cadoul-meu-de-mos-nicolae/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/conversatie-cu-profesor-nativ-englez-cadoul-meu-de-mos-nicolae/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <GalleryCardImage path="/conversatie-cu-profesor-nativ-englez-cadoul-meu-de-mos-nicolae/" width={1200} height={480} srcSet="/media/dad8e508ba453fb81ad9.webp 300w, /media/aedb07e4e59dbb552212.webp 640w, /media/ed482002ec0686179036.webp 768w" />
                                   <h3>
                                     {"Conversație cu profesor nativ englez – Cadoul meu de Moș Nicolae"}
                                   </h3>
@@ -412,9 +424,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Articole"}
                                   </span>
-                                  <p>
-                                    {"Conversație cu profesor nativ englez – Cadoul meu de Moș Nicolae De unde o fi știut Moș"}
-                                  </p>
+                                  <p>{"Citește povestea primei conversații cu un profesor nativ de engleză, primită în dar de Moș Nicolae."}</p>
                                   <span className={"related-content-action"}>
                                     {"Citește articolul"}
                                     <span aria-hidden={"true"}>
@@ -423,27 +433,7 @@ export default function Page() {
                                   </span>
                                 </div>
                               </a>
-                              <a href={"/tabara-in-anglia-2018/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/tabara-in-anglia-2018/")}")`}}>
-                                  <h3>
-                                    {"Tabără în Anglia 2018"}
-                                  </h3>
-                                </div>
-                                <div className={"related-content-body"}>
-                                  <span className={"related-content-badge"}>
-                                    {"Articole"}
-                                  </span>
-                                  <p>
-                                    {"Jurnal de tabără în Marea Britanie WINCHESTER 2018 Ziua I Imediat ce am aterizat pe aeroportul din Londra, am trecut"}
-                                  </p>
-                                  <span className={"related-content-action"}>
-                                    {"Citește articolul"}
-                                    <span aria-hidden={"true"}>
-                                      {"→"}
-                                    </span>
-                                  </span>
-                                </div>
-                              </a>
+
                             </div>
                             <div className={"card-grid-more"}>
                               <button type={"button"} className={"grid-more-button"} aria-controls={"card-grid-0"} aria-expanded={"false"} data-expand-card-grid={"true"}>
@@ -453,90 +443,10 @@ export default function Page() {
                           </div>
                           <div>
                             <div className={"related-content-grid"}>
-                              <a href={"/jurnal-de-tabara-english-explorers-camp-2021/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-english-explorers-camp-2021/")}")`}}>
-                                  <h3>
-                                    {"Jurnal de tabără English Explorers Camp 2021"}
-                                  </h3>
-                                </div>
-                                <div className={"related-content-body"}>
-                                  <span className={"related-content-badge"}>
-                                    {"Cursuri Pro Erudio"}
-                                  </span>
-                                  <p>
-                                    {"Jurnal de tabără English Explorers Camp 2021 Day 1 A inceput si cea de-a doua serie de tabara din vara aceasta!"}
-                                  </p>
-                                  <span className={"related-content-action"}>
-                                    {"Vezi cursul"}
-                                    <span aria-hidden={"true"}>
-                                      {"→"}
-                                    </span>
-                                  </span>
-                                </div>
-                              </a>
-                              <a href={"/jurnal-de-tabara-british-camps-2016/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-british-camps-2016/")}")`}}>
-                                  <h3>
-                                    {"Jurnal de tabara BRITISH CAMPS 2016"}
-                                  </h3>
-                                </div>
-                                <div className={"related-content-body"}>
-                                  <span className={"related-content-badge"}>
-                                    {"Pro Erudio"}
-                                  </span>
-                                  <p>
-                                    {"Jurnal de tabără BRITISH CAMPS 2016 galerii foto/video"}
-                                  </p>
-                                  <span className={"related-content-action"}>
-                                    {"Vezi detaliile"}
-                                    <span aria-hidden={"true"}>
-                                      {"→"}
-                                    </span>
-                                  </span>
-                                </div>
-                              </a>
-                              <a href={"/jurnal-de-tabara-british-camps-2015-seria-2/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-british-camps-2015-seria-2/")}")`}}>
-                                  <h3>
-                                    {"Jurnal de tabara BRITISH CAMPS 2015 (seria 2)"}
-                                  </h3>
-                                </div>
-                                <div className={"related-content-body"}>
-                                  <span className={"related-content-badge"}>
-                                    {"Pro Erudio"}
-                                  </span>
-                                  <p>
-                                    {"Jurnal de tabără BRITISH CAMPS 2015 (seria a II-a) galerii foto/video"}
-                                  </p>
-                                  <span className={"related-content-action"}>
-                                    {"Vezi detaliile"}
-                                    <span aria-hidden={"true"}>
-                                      {"→"}
-                                    </span>
-                                  </span>
-                                </div>
-                              </a>
-                              <a href={"/jurnal-de-tabara-british-camps-2015-seria-1/"} className={"related-content-card"} hidden={true}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jurnal-de-tabara-british-camps-2015-seria-1/")}")`}}>
-                                  <h3>
-                                    {"Jurnal de tabara BRITISH CAMPS 2015 (seria 1)"}
-                                  </h3>
-                                </div>
-                                <div className={"related-content-body"}>
-                                  <span className={"related-content-badge"}>
-                                    {"Pro Erudio"}
-                                  </span>
-                                  <p>
-                                    {"Jurnal de tabără BRITISH CAMPS 2015 (seria I) galerii foto/video"}
-                                  </p>
-                                  <span className={"related-content-action"}>
-                                    {"Vezi detaliile"}
-                                    <span aria-hidden={"true"}>
-                                      {"→"}
-                                    </span>
-                                  </span>
-                                </div>
-                              </a>
+
+
+
+
                             </div>
                           </div>
                         </div>

@@ -9,7 +9,7 @@ import {
 } from "@/components/ui/dialog";
 import { Search } from "lucide-react";
 import cambridgeGoldImage from "@/assets/CambridgeGold.png";
-import cambridgeGold2026Image from "@/assets/Pro-Erudio-Gold-Certificate-2026-2027.png";
+import cambridgeGold2026Image from "@/assets/optimized/b4928624b31ba4-1358w.webp";
 
 const certificates = [
   { image: cambridgeGoldImage, title: 'Cambridge GOLD 2025–2026' },
@@ -40,16 +40,17 @@ const AboutUsSection = () => {
             <DialogTrigger asChild>
               <button
                 className="group relative min-w-0 rounded-2xl border border-border bg-background px-3 pb-4 pt-16 shadow-xl transition-all duration-300 hover:-translate-y-1 hover:shadow-primary/20 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 sm:px-5"
-                aria-label={`Mărește certificatul ${certificate.title}`}
               >
                 <span className="absolute right-3 top-3 flex items-center gap-2 rounded-full bg-primary px-3 py-2 text-xs font-semibold text-primary-foreground shadow-lg">
-                  <Search className="h-4 w-4" />
+                  <Search className="h-4 w-4" aria-hidden="true" />
                   Mărește
                 </span>
                 <span className="flex aspect-[3/4] items-center justify-center">
                   <img
+                    loading="lazy"
+                    decoding="async"
                     src={certificate.image}
-                    alt={certificate.title}
+                    alt=""
                     className="h-full w-full object-contain transition-transform duration-300 group-hover:scale-[1.03]"
                   />
                 </span>

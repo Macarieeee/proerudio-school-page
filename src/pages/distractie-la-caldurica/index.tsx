@@ -1,3 +1,6 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { ArticleIntroduction, ContentHeading } from '@/components/ContentPresentation';
+import { BookOpen as ContentBookOpenIcon, Camera as ContentCameraIcon } from 'lucide-react';
 import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 
@@ -5,7 +8,7 @@ import ContentPageLayout from '@/components/ContentPageLayout';
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Distractia-la-caldurica.jpg"} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={"/media/9a40f5e1d843c8b706f5.webp"} srcSet={`${import.meta.env.BASE_URL}media/5b8b0b0239b4f4a970d5.webp 640w, ${import.meta.env.BASE_URL}media/9a40f5e1d843c8b706f5.webp 1200w`} sizes="100vw" alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/articole-pro-erudio/"}>
@@ -45,9 +48,10 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-blue">
+<aside role="note" className="mb-6 rounded-xl border p-4">Arhivă: informațiile de mai jos descriu o ofertă anterioară și nu confirmă disponibilitatea actuală.</aside>
       <section className={"mobile-page-intro"} aria-label={"Distracție la căldurică"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Distractia-la-caldurica.jpg"} alt={"Distracție la căldurică"} decoding={"async"} />
+        <img loading="lazy" src={"/media/9a40f5e1d843c8b706f5.webp"} alt={"Distracție la căldurică"} decoding={"async"} />
         <h1>
           {"Distracție la căldurică"}
         </h1>
@@ -66,7 +70,7 @@ export default function Page() {
                 <div>
                   <div>
                     <div>
-                      <img alt={""} decoding={"async"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/Distractia-la-caldurica.jpg 1200w, https://www.proerudio.ro/wp-content/uploads/2016/01/Distractia-la-caldurica-300x120.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2016/01/Distractia-la-caldurica-768x307.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2016/01/Distractia-la-caldurica-1024x410.jpg 1024w, https://www.proerudio.ro/wp-content/uploads/2016/01/Distractia-la-caldurica-260x104.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2016/01/Distractia-la-caldurica-50x20.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/Distractia-la-caldurica-150x60.jpg 150w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Distractia-la-caldurica.jpg"} className={"original-intro-image"} />
+                      <img loading="lazy" alt={""} decoding={"async"} srcSet={"/media/9a40f5e1d843c8b706f5.webp 1200w, /media/cc551005b17a02c99ab6.webp 300w, /media/a0e399a4d89f531fcea4.webp 768w, /media/f2739d52f05ec549b775.webp 1024w, /media/b83f8e1c0275c6113e31.webp 260w, /media/7f05b87f02691cb014f8.webp 50w, /media/0b18c0dbf831c0c5445e.webp 150w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"/media/9a40f5e1d843c8b706f5.webp"} className={"original-intro-image"} />
                     </div>
                   </div>
                 </div>
@@ -85,33 +89,29 @@ export default function Page() {
                           <div>
                             <div>
                               <div>
-                                <h2>
-                                  <span>
-                                    {"Distracție"}
-                                  </span>
-                                  {" la căldurică"}
-                                </h2>
+
                               </div>
                             </div>
                             <div>
                               <div>
-                                <div data-href={"https://www.proerudio.ro/distractie-la-caldurica/"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"true"}></div>
+                                <div data-href={"/distractie-la-caldurica/"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"true"}></div>
                               </div>
                             </div>
                             <div>
                               <div>
-                                <p>
-                                  {"Deși iarnă cu zăpadă se lasă așteptată, “Distracția la căldurică” nu a avut nimic de pierdut. Ne-am cunoscut mai bine luni, în prima sesiune, jucând un joc pe echipe. Am avut nevoie de doar câteva minute să ținem minte numele, vârstă și jucăria preferată a coechipierilor, apoi ne-am întrecut în răspunsuri referitoare la noii prieteni și am negociat jocul următor. Echipa câștigătoare a ales: Grădina zoologică. Ne-am maimuțărit și la propriu și la figurat, iar distracția a fost pe măsură."}
+                                <ArticleIntroduction title={"Distracție la căldurică"} label={"Idei și povești Pro Erudio"} icon={ContentBookOpenIcon}><p>{"Deși iarna cu zăpadă se lasă așteptată, “Distracția la căldurică” nu a avut nimic de pierdut."}</p></ArticleIntroduction>
+<p>
+                                  {"Ne-am cunoscut mai bine luni, în prima sesiune, jucând un joc pe echipe. Am avut nevoie de doar câteva minute să ținem minte numele, vârsta și jucăria preferată a coechipierilor, apoi ne-am întrecut în răspunsuri referitoare la noii prieteni și am negociat jocul următor. Echipa câștigătoare a ales: Grădina zoologică. Ne-am maimuțărit și la propriu, și la figurat, iar distracția a fost pe măsură."}
                                 </p>
                               </div>
                             </div>
                             <div>
                               <div>
                                 <p>
-                                  {"În a două sesiune ne-am întâlnit deja prieteni. Ne-am jucat mima, baba oarbă, am făcut avioane de hârtie, apoi am făcut piață, am pregătit mâncărurile preferate și am servit pe toată lumea cu bunătăți. Unii dintre noi au fugit de monștri, alții s-au luptat cu extratereștri. Câte lumi extraordinare într-un singur loc! Și pentru că spiritul Crăciunului este în toi, am învățat să facem o altă decorațiune pentru brăduț: un Moc Crăciun în stil origami. Cu degetele mici și nesigure, sau plini de încredere și siguranță, cu toții am confecționat câte un Moș de care să fim mândri."}
+                                  {"În a doua sesiune ne-am întâlnit deja prieteni. Ne-am jucat mima, baba oarbă, am făcut avioane de hârtie, apoi am făcut piață, am pregătit mâncărurile preferate și am servit pe toată lumea cu bunătăți. Unii dintre noi au fugit de monștri, alții s-au luptat cu extratereștri. Câte lumi extraordinare într-un singur loc! Și pentru că spiritul Crăciunului este în toi, am învățat să facem o altă decorațiune pentru brăduț: un Moș Crăciun în stil origami. Cu degetele mici și nesigure, sau plini de încredere și siguranță, cu toții am confecționat câte un Moș de care să fim mândri."}
                                 </p>
                                 <p>
-                                  {"La 1 fără 20 toată lumea s-a pus pe strâns. Jucăriile în cutiile lor, piesele de puzzle în ale lor, animalele magnetice în cărți, iar covorasele la perete. Toată lumea s-a descurcat de minune! Ne-am cerut scuze când am greșit, am împărțit jucăriile cu toată lumea și la sfârșit am lăsat locul de joacă în ordine, așa cum l-am găsit. Nu mai rămâne nimic de făcut decât să ne așteptăm părinții și bunicii liniștiți, savurând un desen animat cu Goofy sau Donald."}
+                                  {"La 1 fără 20 toată lumea s-a pus pe strâns. Jucăriile în cutiile lor, piesele de puzzle în ale lor, animalele magnetice în cărți, iar covorașele la perete. Toată lumea s-a descurcat de minune! Ne-am cerut scuze când am greșit, am împărțit jucăriile cu toată lumea și la sfârșit am lăsat locul de joacă în ordine, așa cum l-am găsit. Nu mai rămâne nimic de făcut decât să ne așteptăm părinții și bunicii liniștiți, savurând un desen animat cu Goofy sau Donald."}
                                 </p>
                                 <p>
                                   {"Sărbători fericite!"}
@@ -128,18 +128,16 @@ export default function Page() {
                           <div>
                             <div>
                               <div>
-                                <h2>
+                                <ContentHeading as="h2" icon={ContentCameraIcon}>
                                   <span>
                                     {"Distracție la căldurică "}
                                   </span>
                                   {"– Galerie foto completă"}
-                                </h2>
+                                </ContentHeading>
                                 <p></p>
-                                <p>
-                                  <a href={"https://www.proerudio.ro/distractie-la-caldurica/"} data-original-form={"true"} target={"_blank"} rel={"noopener noreferrer"}>
-                                    {"Vezi galeria foto pe site-ul original"}
-                                  </a>
-                                </p>
+
+                                  <p className="text-sm text-muted-foreground">Oferta prezentată este arhivată. Pentru programele disponibile, consultă <a href="/contact/">secretariatul</a>.</p>
+
                                 <p></p>
                               </div>
                             </div>
@@ -167,7 +165,7 @@ export default function Page() {
                                 <div>
                                   <div className={"course-share"}>
                                     <span>
-                                      {"Share this..."}
+                                      {"Distribuie"}
                                     </span>
                                     <br />
                                     <ul className={"course-share-links"}>
@@ -242,8 +240,8 @@ export default function Page() {
                                               </g>
                                             </svg>
                                           </span>
-                                          <div title={"Linkedin"}>
-                                            {"Linkedin"}
+                                          <div title={"LinkedIn"}>
+                                            {"LinkedIn"}
                                           </div>
                                         </a>
                                       </li>
@@ -269,29 +267,10 @@ export default function Page() {
         {"Alte articole"}
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
-        <a className={"related-content-card"} href={"/tabara-in-anglia-2018/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/tabara-in-anglia-2018/")}")`}}>
-            <h3>
-              {"Tabără în Anglia 2018"}
-            </h3>
-          </div>
-          <div className={"related-content-body"}>
-            <span className={"related-content-badge"}>
-              {"Articole"}
-            </span>
-            <p>
-              {"Jurnal de tabără în Marea Britanie WINCHESTER 2018 Ziua I Imediat ce am aterizat pe aeroportul din Londra, am trecut"}
-            </p>
-            <span className={"related-content-action"}>
-              {"Citește articolul"}
-              <span aria-hidden={"true"}>
-                {"→"}
-              </span>
-            </span>
-          </div>
-        </a>
+
         <a className={"related-content-card"} href={"/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/")} />
             <h3>
               {"Atelierele lui Moș Crăciun (9 și 10 decembrie 2017)"}
             </h3>
@@ -300,9 +279,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Atelierele lui Moș Crăciun (9 și 10 decembrie 2017) Distracția din Atelierul lui Moș Crăciun, alături de Rudolph și spiridușul Ioana,"}
-            </p>
+            <p>{"Galerie foto de la atelierele lui Moș Crăciun din decembrie 2017, cu globuri pictate și activități de sărbători."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -312,7 +289,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/petreceri-halloween-2017/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/petreceri-halloween-2017/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/petreceri-halloween-2017/")} />
             <h3>
               {"Petreceri Halloween 2017"}
             </h3>
@@ -321,9 +299,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"PETRECERI HALLOWEEN 2017 Anul acesta pentru petrecerea de Halloween am avut mai multe serii, în urma cererilor numeroase de participare. Mulțumim"}
-            </p>
+            <p>{"Descoperă imagini și momente de la cele patru petreceri de Halloween organizate de Pro Erudio în 2017."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -333,7 +309,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/halloween-party-2016/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/halloween-party-2016/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/halloween-party-2016/")} />
             <h3>
               {"Halloween Party 2016"}
             </h3>
@@ -342,9 +319,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"În atmosfera mai mohorâtă de inceput de toamna, o petrecere tematică de Halloween este alegerea perfectă pentru o dupa-amiaza de sambata. Sarbatoarea de Halloween"}
-            </p>
+            <p>{"Revino în atmosfera petrecerii tematice de Halloween din 2016 prin fotografii și impresii de la eveniment."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -354,7 +329,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/christmas-is-coming/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/christmas-is-coming/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/christmas-is-coming/")} />
             <h3>
               {"Christmas is coming…"}
             </h3>
@@ -363,9 +339,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Christmas is coming… Vine Crăciunul și ca în fiecare an, ne pregătim intens pentru sărbătoarea cea mai iubită de copii."}
-            </p>
+            <p>{"Arhivă de Crăciun cu pregătirile copiilor pentru sărbătoare, de la brad și decorațiuni la activitățile de grup."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -375,7 +349,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/conversatie-cu-profesor-nativ-englez-cadoul-meu-de-mos-nicolae/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/conversatie-cu-profesor-nativ-englez-cadoul-meu-de-mos-nicolae/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/conversatie-cu-profesor-nativ-englez-cadoul-meu-de-mos-nicolae/")} />
             <h3>
               {"Conversație cu profesor nativ englez – Cadoul meu de Moș Nicolae"}
             </h3>
@@ -384,9 +359,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Conversație cu profesor nativ englez – Cadoul meu de Moș Nicolae De unde o fi știut Moș"}
-            </p>
+            <p>{"Citește povestea primei conversații cu un profesor nativ de engleză, primită în dar de Moș Nicolae."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>

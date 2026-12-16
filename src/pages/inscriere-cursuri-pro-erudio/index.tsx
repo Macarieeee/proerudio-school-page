@@ -1,3 +1,6 @@
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
+import { MessageCircle as ContentMessageCircleIcon, PencilLine as ContentPencilLineIcon } from 'lucide-react';
 import { getPageImage } from "@/lib/page-images";
 import CourseRegistrationForm from '@/components/CourseRegistrationForm';
 import ContentPageLayout from '@/components/ContentPageLayout';
@@ -6,7 +9,7 @@ import heroImage from "@/assets/inscriere-cursuri-pro-erudio.webp";
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={heroImage} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={heroImage} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -24,21 +27,23 @@ export default function Page() {
           {"Pro Erudio · School of English"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          {"Înscriere cursuri Pro Erudio"}
+          {"Înscriere la cursurile Pro Erudio"}
         </h1>
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
-      <section className={"mobile-page-intro"} aria-label={"Înscriere cursuri Pro Erudio"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Inscriere-cursuri.jpg"} alt={"Înscriere cursuri Pro Erudio"} decoding={"async"} />
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-blue">
+      <section className={"mobile-page-intro"} aria-label={"Înscriere la cursurile Pro Erudio"}>
+        <img loading="lazy" src={"/media/cf939e77987b6d1e0fe1.webp"} alt={"Înscriere la cursurile Pro Erudio"} decoding={"async"} />
         <h1>
-          {"Înscriere cursuri Pro Erudio"}
+          {"Înscriere la cursurile Pro Erudio"}
         </h1>
       </section>
+<CourseRegistrationForm />
+
       <section aria-labelledby="registration-intro-title" className="mb-10">
-        <h2 id="registration-intro-title">Lumea se deschide prin comunicare.</h2>
-        <p>O prietenie nouă, o călătorie, un proiect de școală sau o idee împărtășită cu cineva din altă țară — toate încep cu dorința de a ne înțelege. În lumea de astăzi, cunoașterea unei limbi străine îi ajută pe copii să descopere alte culturi, să găsească informații și să își exprime ideile cu încredere.</p>
+        <ContentHeading as="h2" icon={ContentMessageCircleIcon} id="registration-intro-title">Lumea se deschide prin comunicare.</ContentHeading>
+        <ArticleIntroduction title={"Înscriere la cursurile Pro Erudio"} icon={ContentPencilLineIcon}><p>O prietenie nouă, o călătorie, un proiect de școală sau o idee împărtășită cu cineva din altă țară — toate încep cu dorința de a ne înțelege. În lumea de astăzi, cunoașterea unei limbi străine îi ajută pe copii să descopere alte culturi, să găsească informații și să își exprime ideile cu încredere.</p></ArticleIntroduction>
         <p>La <strong>Pro Erudio</strong>, oferim cursuri de <strong>engleză, germană, franceză și japoneză</strong>, prin care îi încurajăm pe copii să descopere bucuria de a comunica într-o limbă nouă.</p>
         <p>Învățarea unei limbi străine poate fi mai ușoară atunci când începe devreme: curiozitatea, joaca și dorința de a imita sunete noi îi ajută pe cei mici să învețe firesc. Dar nu este niciodată prea târziu pentru a începe. La orice vârstă, fiecare pas aduce noi posibilități de comunicare.</p>
         <p><strong>Punem accent pe comunicare</strong>, încurajând copiii să pună întrebări, să participe la conversații și să își exprime ideile cu încredere. În același timp, dezvoltăm echilibrat toate abilitățile lingvistice — ascultarea, vorbirea, citirea și scrierea — și acordăm atenție vocabularului, gramaticii și pronunției, pentru o comunicare clară, precisă și corectă.</p>
@@ -68,7 +73,7 @@ export default function Page() {
                                     <div>
                                     </div>
                                   </div>
-                                  <CourseRegistrationForm />
+
                                 </div>
                               </div>
                             </div>
@@ -94,9 +99,9 @@ export default function Page() {
                     <div>
                       <div>
                         <div>
-                          <h2>
+                          <ContentHeading as="h2" icon={ContentPencilLineIcon}>
                             {"Cursuri Pro Erudio"}
-                          </h2>
+                          </ContentHeading>
                           <div>
                             <span>
                               <span></span>
@@ -109,11 +114,11 @@ export default function Page() {
                             <div className={"registration-course-grid"} id={"card-grid-0"}>
                               <a className={"registration-course-card"} href={"/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/"}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/")} alt={"Curs de limba engleza - JOIN US IN ENGLISHLAND"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/")} alt={"Curs de limba engleză - JOIN US IN ENGLISHLAND"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
-                                    {"Curs de limba engleza – "}<strong>{"JOIN US IN ENGLISHLAND"}</strong>
+                                    {"Curs de limba engleză – "}<strong>{"JOIN US IN ENGLISHLAND"}</strong>
                                   </h3>
                                   <span className={"registration-course-action"}>
                                     {"Descoperă cursul"}
@@ -125,11 +130,11 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/"}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/")} alt={"Curs de limba engleza Head For Key/Preliminary"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/")} alt={"Curs de limba engleză Head For Key/Preliminary"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
-                                    {"Curs de limba engleza "}<strong>{"Head For Key/Preliminary"}</strong>
+                                    {"Curs de limba engleză "}<strong>{"Head For Key/Preliminary"}</strong>
                                   </h3>
                                   <span className={"registration-course-action"}>
                                     {"Descoperă cursul"}
@@ -141,11 +146,11 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-fce-cae-cpe/"}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-fce-cae-cpe/")} alt={"Curs de limba engleză HEAD FOR FCE/CAE/CPE"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-fce-cae-cpe/")} alt={"Curs de limba engleză HEAD FOR FCE/CAE/CPE"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
-                                    {"Curs de limba engleza "}<strong>{"HEAD FOR FCE/CAE/CPE"}</strong>
+                                    {"Curs de limba engleză "}<strong>{"HEAD FOR FCE/CAE/CPE"}</strong>
                                   </h3>
                                   <span className={"registration-course-action"}>
                                     {"Descoperă cursul"}
@@ -157,11 +162,11 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ielts/"}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ielts/")} alt={"Curs de limba engleză HEAD FOR IELTS"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ielts/")} alt={"Curs de limba engleză HEAD FOR IELTS"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
-                                    {"Curs de limba engleza "}<strong>{"HEAD FOR IELTS"}</strong>
+                                    {"Curs de limba engleză "}<strong>{"HEAD FOR IELTS"}</strong>
                                   </h3>
                                   <span className={"registration-course-action"}>
                                     {"Descoperă cursul"}
@@ -173,11 +178,11 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-pentru-tineri-head-for-toefl/"}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-pentru-tineri-head-for-toefl/")} alt={"Curs de limba engleză TOEFL iBT®"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-pentru-tineri-head-for-toefl/")} alt={"Curs de limba engleză TOEFL iBT®"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
-                                    {"Curs de limba engleza pentru tineri "}<strong>{"HEAD FOR TOEFL"}</strong>
+                                    {"Curs de limba engleză pentru tineri "}<strong>{"HEAD FOR TOEFL"}</strong>
                                   </h3>
                                   <span className={"registration-course-action"}>
                                     {"Descoperă cursul"}
@@ -189,7 +194,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-weekend-in-limba-engleza/curs-de-limba-engleza-style-up/"}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-weekend-in-limba-engleza/curs-de-limba-engleza-style-up/")} alt={"Curs de creație în limba engleză STYLE UP!"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-weekend-in-limba-engleza/curs-de-limba-engleza-style-up/")} alt={"Curs de creație în limba engleză STYLE UP!"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -205,7 +210,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-weekend-in-limba-engleza/curs-de-limba-engleza-act-out/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-weekend-in-limba-engleza/curs-de-limba-engleza-act-out/")} alt={"Curs în limba engleză ACT OUT!"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-weekend-in-limba-engleza/curs-de-limba-engleza-act-out/")} alt={"Curs în limba engleză ACT OUT!"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -221,7 +226,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-weekend-in-limba-engleza/curs-in-limba-engleza-speak-up/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-weekend-in-limba-engleza/curs-in-limba-engleza-speak-up/")} alt={"Curs în limba engleză SPEAK UP!"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-weekend-in-limba-engleza/curs-in-limba-engleza-speak-up/")} alt={"Curs în limba engleză SPEAK UP!"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -237,7 +242,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/alte-cursuri-pentru-copii/cursuri-de-limba-germana-pentru-copii-si-adolescenti/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/alte-cursuri-pentru-copii/cursuri-de-limba-germana-pentru-copii-si-adolescenti/")} alt={"Cursuri de limba germană pentru copii și adolescenți"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/alte-cursuri-pentru-copii/cursuri-de-limba-germana-pentru-copii-si-adolescenti/")} alt={"Cursuri de limba germană pentru copii și adolescenți"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -253,7 +258,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/alte-cursuri-pentru-copii/cursuri-de-limba-spaniola-pentru-copii/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/alte-cursuri-pentru-copii/cursuri-de-limba-spaniola-pentru-copii/")} alt={"Cursuri de limba spaniolă pentru copii"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/alte-cursuri-pentru-copii/cursuri-de-limba-spaniola-pentru-copii/")} alt={"Cursuri de limba spaniolă pentru copii"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -269,7 +274,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-teatru-pentru-copii/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-teatru-pentru-copii/")} alt={"Teatru pentru copii - Cursuri actorie Pro Erudio"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-teatru-pentru-copii/")} alt={"Teatru pentru copii - Cursuri actorie Pro Erudio"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -285,7 +290,7 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-sah-pentru-copii/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-sah-pentru-copii/")} alt={"Cursuri de șah pentru copii"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-sah-pentru-copii/")} alt={"Cursuri de șah pentru copii"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
@@ -301,11 +306,11 @@ export default function Page() {
                               </a>
                               <a className={"registration-course-card"} href={"/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-for-english/"} hidden={true}>
                                 <div className={"registration-course-media"}>
-                                  <img src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-for-english/")} alt={"Curs de limba engleză JOIN US FOR ENGLISH"} loading={"lazy"} decoding={"async"} />
+                                  <ResponsivePhoto variant="card" src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-for-english/")} alt={"Curs de limba engleză JOIN US FOR ENGLISH"} loading={"lazy"} decoding={"async"} />
                                 </div>
                                 <div className={"registration-course-body"}>
                                   <h3>
-                                    {"Curs de limba engleza – "}<strong>{"JOIN US FOR ENGLISH"}</strong>
+                                    {"Curs de limba engleză – "}<strong>{"JOIN US FOR ENGLISH"}</strong>
                                   </h3>
                                   <span className={"registration-course-action"}>
                                     {"Descoperă cursul"}

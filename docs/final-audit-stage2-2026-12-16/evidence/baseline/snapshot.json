@@ -1,0 +1,87 @@
+{
+    "previousReports":  [
+                            {
+                                "sha256":  "929F0C320FC76353ED3E11108799D74B823C1E0A8EC1FA66F60FCF11C987726E",
+                                "path":  "AUDIT_REMEDIATION_TRACKER.md"
+                            },
+                            {
+                                "sha256":  "64DB61CD280321703FF075CAED9D7A6C8A4EC0F4DAD5A9323C706DE5B974A8D5",
+                                "path":  "commercial-dates-inventory.json"
+                            },
+                            {
+                                "sha256":  "F31615391A14186246A7AEB77776BBAC9A6F43935E61C387647446682DD6EE88",
+                                "path":  "CONTENT_MODEL_REPORT.md"
+                            },
+                            {
+                                "sha256":  "99450A30139E0ED0CA92354C3F423C19935E8E6CA0E10C4B8EBBA11053F07237",
+                                "path":  "dependency-audit.json"
+                            },
+                            {
+                                "sha256":  "383667DA3D370872C83E182B96770AC57302222854623FC94365C589B0C5F7A9",
+                                "path":  "DEPLOYMENT_GUIDE.md"
+                            },
+                            {
+                                "sha256":  "B57E336CBC199340C32D0490A30063BCC0F6B80250939476FDFAD90209B55446",
+                                "path":  "FORMS_IMPLEMENTATION_REPORT.md"
+                            },
+                            {
+                                "sha256":  "E3566B3A06430868D71E9287DFD6C6C520A3DA027AABEA01951D407EE131DC2F",
+                                "path":  "media-migration-failures.json"
+                            },
+                            {
+                                "sha256":  "B9C68E0A331FA63491F8ECF206E4B7B776723D03685F44F896F7F2EA7083079D",
+                                "path":  "page-remediation-evidence.json"
+                            },
+                            {
+                                "sha256":  "C742F5C638259916C84CD5F63B069296A63094767FF72BD775E054FA7C383407",
+                                "path":  "PERFORMANCE_REPORT.md"
+                            },
+                            {
+                                "sha256":  "899C8D35450616BCDC6A677C1188A7903850F3873417549B0C6C1C75315FBE65",
+                                "path":  "PRIVACY_AND_ANALYTICS.md"
+                            },
+                            {
+                                "sha256":  "127C9F9F2E96ADAC3C988435B0FE7290D4D9E41493CFCBA744C464EA7022F422",
+                                "path":  "PRODUCTION_READINESS_REPORT.md"
+                            },
+                            {
+                                "sha256":  "FCDF2CE0C6D6E1EF20FB83C13EBCB11EA29282A091EF276BAF19B945170E8D2F",
+                                "path":  "QA_TEST_REPORT.md"
+                            },
+                            {
+                                "sha256":  "345039A40A2D72B0B0D2FDA03223F716AE9D5019A69CBA773AD88AFE3D0F94B0",
+                                "path":  "redirects-before.json"
+                            },
+                            {
+                                "sha256":  "3B3165D21339A4A4630D85079B8AA77E989940D6A441753E8D5BC375B7D4A425",
+                                "path":  "REMEDIATION_BRIEF.md"
+                            },
+                            {
+                                "sha256":  "AA13168BC79E6575AE2C5F0F19EB6B866EA6E3FE952F60CB572F52275DA20CFE",
+                                "path":  "SECURITY_REPORT.md"
+                            },
+                            {
+                                "sha256":  "306FBC47A944B94284CA885D91A804E08E24CD8B17B08BAE33C1164C302BBFE6",
+                                "path":  "SEO_IMPLEMENTATION_REPORT.md"
+                            },
+                            {
+                                "sha256":  "275660714FD301E480B89DA313FAD9CDC0550C6286C05C7B6D18681B7EA2BED9",
+                                "path":  "UI_IMPLEMENTATION_REPORT.md"
+                            },
+                            {
+                                "sha256":  "B9ED81654F1D7E63472348AD43A0429454588E53615ECDD82437969626E5605F",
+                                "path":  "url-inventory-before.json"
+                            },
+                            {
+                                "sha256":  "6ACB8DF4E9792B48196C4089DF4306A0157D92F0FEFB838041AF965D469FB876",
+                                "path":  "URL_REDIRECT_MAP.md"
+                            },
+                            {
+                                "sha256":  "E971E528EED14125594C441646F533E898D873316BE74AA4A16D396FCD4FA411",
+                                "path":  "WORDPRESS_MIGRATION_REPORT.md"
+                            }
+                        ],
+    "snapshot":  "C:\\Users\\Mihai\\AppData\\Local\\Temp\\proerudio-stage2-before-20261216-141102",
+    "workingDirectory":  "C:\\dextop\\WebDev\\ProErudio-NEW\\proerudio-school-page",
+    "capturedAt":  "2026-12-16T14:11:15.6311201+02:00"
+}

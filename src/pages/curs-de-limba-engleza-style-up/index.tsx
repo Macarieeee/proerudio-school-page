@@ -1,3 +1,7 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { getPageImage as getContentPageImage } from '@/lib/page-images';
+import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
+import { Languages as ContentLanguagesIcon, UsersRound as ContentUsersRoundIcon, Palette as ContentPaletteIcon, PencilLine as ContentPencilLineIcon, Info as ContentInfoIcon } from 'lucide-react';
 import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
@@ -6,7 +10,7 @@ import image0 from "@/assets/about-classroom.jpg";
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Curs-de-creatie-in-limba-engleza-STYLE-UP.jpg"} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={"/media/bd3ec7dfbfa63a1fcd78.webp"} srcSet={`${import.meta.env.BASE_URL}media/8de84b5732e3b7a70a31.webp 640w, ${import.meta.env.BASE_URL}media/bd3ec7dfbfa63a1fcd78.webp 870w`} sizes="100vw" alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -29,9 +33,8 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
-      <section className={"mobile-page-intro"} aria-label={"Curs de creație în limba engleză Style Up!"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Curs-de-creatie-in-limba-engleza-STYLE-UP.jpg"} alt={"Curs de creație în limba engleză Style Up!"} decoding={"async"} />
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-purple">
+      <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"Curs de creație în limba engleză Style Up!"}>
         <h1>
           {"Curs de creație în limba engleză "}<strong>{"Style Up!"}</strong>
         </h1>
@@ -50,18 +53,18 @@ export default function Page() {
                           <div>
                             <figure className={"original-intro-image"}>
                               <div>
-                                <img decoding={"async"} alt={"Curs de creație în limba engleză STYLE UP!"} title={"Curs de creație în limba engleză STYLE UP!"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/Curs-de-creatie-in-limba-engleza-STYLE-UP.jpg 870w, https://www.proerudio.ro/wp-content/uploads/2016/01/Curs-de-creatie-in-limba-engleza-STYLE-UP-300x157.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2016/01/Curs-de-creatie-in-limba-engleza-STYLE-UP-768x401.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2016/01/Curs-de-creatie-in-limba-engleza-STYLE-UP-260x136.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2016/01/Curs-de-creatie-in-limba-engleza-STYLE-UP-50x26.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/Curs-de-creatie-in-limba-engleza-STYLE-UP-144x75.jpg 144w"} sizes={"(max-width:767px) 480px, (max-width:870px) 100vw, 870px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Curs-de-creatie-in-limba-engleza-STYLE-UP.jpg"} />
+                                <img loading="lazy" decoding={"async"} alt={"Curs de creație în limba engleză STYLE UP!"} title={"Curs de creație în limba engleză STYLE UP!"} srcSet={"/media/bd3ec7dfbfa63a1fcd78.webp 870w, /media/2d1c3435a8639dab8dcb.webp 300w, /media/56394871dc48a2f0cd8f.webp 768w, /media/a2c33aebafdf683fc9e1.webp 260w, /media/e8a07886a67aab4683f1.webp 50w, /media/18c6b180cd0d1e8c83e4.webp 144w"} sizes={"(max-width:767px) 480px, (max-width:870px) 100vw, 870px"} src={"/media/bd3ec7dfbfa63a1fcd78.webp"} />
                               </div>
                             </figure>
                           </div>
                           <div>
                             <div>
-                              <h2>
+                              <ContentHeading as="h2" icon={ContentLanguagesIcon}>
                                 {"Curs de creație în limba engleză"}
                                 <span>
                                   <strong>{"STYLE UP!"}</strong>
                                 </span>
-                              </h2>
+                              </ContentHeading>
                             </div>
                           </div>
                           <div>
@@ -71,27 +74,27 @@ export default function Page() {
                           </div>
                           <div>
                             <div>
-                              <h5>
+                              <ContentHeading as="p" data-heading-style="h5" icon={ContentUsersRoundIcon}>
                                 <strong>
                                   {"Cursuri de weekend pentru copii."}
                                 </strong>
-                              </h5>
-                              <p>
+                              </ContentHeading>
+                              <ArticleIntroduction title={"Curs de creație în limba engleză Style Up!"} label={"Ateliere creative"} icon={ContentPaletteIcon}><p>
                                 {"Cursul de creație în limba engleză "}<strong>{"Style Up!"}</strong>{" este o combinație de stiluri și tehnici, teorie și practică, materiale și resurse creative. Participarea la acest curs nu necesită experiență, ci doar "}
                                 <strong>
                                   {"entuziasm și dorința de a descoperi lucruri noi"}
                                 </strong>
                                 {" folosind în același timp pentru comunicare cunoștințele de limba engleză."}
-                              </p>
+                              </p></ArticleIntroduction>
                               <p>
-                                {"Aici le vom arată copiilor cum să îmbine materialele și culorile pentru a crea modele unice pe care le pot lua cu ei acasă. Noutatea constă în faptul că profesorul va utiliza "}
+                                {"Aici le vom arăta copiilor cum să îmbine materialele și culorile pentru a crea modele unice pe care le pot lua cu ei acasă. Noutatea constă în faptul că profesorul va utiliza "}
                                 <strong>
                                   {"exclusiv limba engleză"}
                                 </strong>
                                 {" pentru a da explicații și sprijini copiii în timpul activităților, iar copiii vor fi încurajați prin recompense să folosească limba engleză și între ei."}
                               </p>
                               <p>
-                                {"Iată ce cuprinde fiecare din cele patru module propuse:"}
+                                {"Iată ce cuprinde fiecare dintre cele patru module propuse:"}
                               </p>
                               <p>
                                 {"1) Bijuterii din mărgele "}
@@ -99,7 +102,7 @@ export default function Page() {
                                   {"(Beading Passion)"}
                                 </strong>
                                 <br />
-                                {"\nÎnvață să creezi cercei, coliere, pandantive, broșe și brățări la modă pentru a-ți largi colecția cu accesorii pe gustul tău sau pentru a le oferi persoanelor dragi din jurul tău."}
+                                {"\nÎnvață să creezi cercei, coliere, pandantive, broșe și brățări la modă pentru a-ți lărgi colecția cu accesorii pe gustul tău sau pentru a le oferi persoanelor dragi din jurul tău."}
                               </p>
                               <p>
                                 {"2) Accesorii din hârtie "}
@@ -107,42 +110,42 @@ export default function Page() {
                                   {"(Paper Crafting Fans)"}
                                 </strong>
                                 <br />
-                                {"\nArtă împăturirii hârtiei poate fi o activitate distractivă atunci când obții accesorii, dar și practică atunci când înveți să împachetezi un cadou sau să confecționezi o coperta de carte."}
+                                {"\nArta împăturirii hârtiei poate fi o activitate distractivă atunci când obții accesorii, dar și practică atunci când înveți să împachetezi un cadou sau să confecționezi o copertă de carte."}
                               </p>
                               <p>
                                 {"3) Artizanat din obiecte reciclate "}
                                 <strong>
-                                  {"( Recycling Addict)"}
+                                  {"(Recycling Addict)"}
                                 </strong>
                                 <br />
-                                {"\nGândește-te de două ori înainte de a aruncă obiecte cum ar fi sticle de plastic, nasturi, cartoane, doze și alte ambalaje, sau chiar rochii, cămăși care ți-au rămas mici și eșarfe mai vechi. Vino la cursul nostru și vei află ce lucruri minunate pot ieși din “resturi” sau cât de simplu este să dai încă o șansă textilelor vechi."}
+                                {"\nGândește-te de două ori înainte de a arunca obiecte cum ar fi sticle de plastic, nasturi, cartoane, doze și alte ambalaje, sau chiar rochii, cămăși care ți-au rămas mici și eșarfe mai vechi. Vino la cursul nostru și vei afla ce lucruri minunate pot ieși din “resturi” sau cât de simplu este să dai încă o șansă textilelor vechi."}
                               </p>
                               <p>
                                 {"4) Secretele Quilling-ului "}
                                 <strong>
-                                  {"( Quilling Secrets)"}
+                                  {"(Quilling Secrets)"}
                                 </strong>
                                 <br />
-                                {"\nÎți place să migălești și te încânta combinațiile de culori? Atunci încearcă această activitate relaxantă și vei fi uimit ce obiecte de decor, accesorii și felicitări artizanat vor ieși din mâinile tale."}
+                                {"\nÎți place să migălești și te încântă combinațiile de culori? Atunci încearcă această activitate relaxantă și vei fi uimit ce obiecte de decor, accesorii și felicitări artizanale vor ieși din mâinile tale."}
                               </p>
-                              <h5>
+                              <ContentHeading as="h3" data-heading-style="h5" icon={ContentPencilLineIcon}>
                                 {"De ce v-ați înscrie copiii la cursul de creație "}<strong>{"Style Up!"}</strong>{"?"}
-                              </h5>
+                              </ContentHeading>
                               <p>
                                 {"• Fiindcă "}
                                 <strong>
                                   {"vor exersa folosirea limbii engleze într-un context inedi"}
                                 </strong>
-                                {"t. Dacă sunt începători, nu va faceți griji! Este suficient pentru început să asocieze explicația cu demonstrația și sigur vor pleca acasă și cu câteva cuvinte nou-achiziționate din limba engleză."}
+                                {"t. Dacă sunt începători, nu vă faceți griji! Este suficient pentru început să asocieze explicația cu demonstrația și sigur vor pleca acasă și cu câteva cuvinte nou-achiziționate din limba engleză."}
                                 <br />
                                 {"\n• Fiindcă "}
                                 <strong>
-                                  {"vor învață"}
+                                  {"vor învăța"}
                                 </strong>
                                 <strong>
-                                  {"tehnici de baza"}
+                                  {" tehnici de bază"}
                                 </strong>
-                                {" în rulare și împăturire, uneltele și accesoriile necesare acestor activități, cum să facă în mod corect bucle, cercei ciorchine, brățări pe fir elastic și pe sârmă cu memorie, brățări și cercei din ace cu buclă și cap, cercei din lanț, brățări și cercei din hârtie, inele pe baza de inel și pe sârmă cu memorie,cum să recicleze obiecte vechi din plastic și materialele textile, transformându-le în bijuterii și accesorii vestimentare la modă."}
+                                {" în rulare și împăturire, uneltele și accesoriile necesare acestor activități, cum să facă în mod corect bucle, cercei ciorchine, brățări pe fir elastic și pe sârmă cu memorie, brățări și cercei din ace cu buclă și cap, cercei din lanț, brățări și cercei din hârtie, inele pe bază de inel și pe sârmă cu memorie, cum să recicleze obiecte vechi din plastic și materialele textile, transformându-le în bijuterii și accesorii vestimentare la modă."}
                                 <br />
                                 {"\n• Fiindcă își vor îmbunătăți "}
                                 <strong>
@@ -156,7 +159,7 @@ export default function Page() {
                                   {"ne vom face prieteni."}
                                 </strong>
                                 <br />
-                                {"\n• Fiindcă vom învață să lucrăm în echipa, doar într-un curs nimeni nu e complet independent."}
+                                {"\n• Fiindcă vom învăța să lucrăm în echipă, doar într-un curs nimeni nu e complet independent."}
                                 <br />
                                 {"\n• Fiindcă vor obține niște informații pe care le pot folosi toată viață și aplică în cele mai diverse contexte, chiar și să se distreze cu prietenii lor acasă reluând tehnicile învățate la curs "}
                                 <strong>
@@ -171,9 +174,9 @@ export default function Page() {
                                 <div>
                                   <div>
                                     <div>
-                                      <h4>
+                                      <ContentHeading as="h3" data-heading-style="h4" icon={ContentInfoIcon}>
                                         {"Detalii organizatorice:"}
-                                      </h4>
+                                      </ContentHeading>
                                     </div>
                                   </div>
                                   <div>
@@ -184,36 +187,24 @@ export default function Page() {
                                       <span></span>
                                     </span>
                                   </div>
-                                  <CourseDetailsCard>
-                                    <div className={"course-details-header"}>
-                                      <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
-                                        <img decoding={"async"} alt={"Curs de creație în limba engleză STYLE UP!"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/style-up.jpg"} />
-                                      </div>
-                                      <h2>
+                                  <CourseDetailsCard
+  heading={<><h2>
                                         <strong>{"STYLE UP!"}</strong>
-                                      </h2>
-                                      <div className={"course-price"}>
-                                        <sup>
-                                          {"Lei"}
-                                        </sup>
-                                        <span>
-                                          {"70"}
-                                        </span>
-                                        <sup>
-                                          {"Modul"}
-                                        </sup>
-                                      </div>
-                                      <hr />
-                                      <p>
+                                      </h2></>}
+  category={<><p>
                                         <big>
                                           {"CURS DE CREAȚIE ÎN LIMBA ENGLEZĂ"}
                                         </big>
-                                      </p>
-                                    </div>
-                                    <div className={"course-details-facts"}>
+                                      </p></>}
+  image={{ src: getContentPageImage("/cursuri-de-weekend-in-limba-engleza/curs-de-limba-engleza-style-up/") }}
+  fallbackPhoto={<div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
+                                        <img loading="lazy" decoding={"async"} alt={"Curs de creație în limba engleză STYLE UP!"} src={"/media/26ebb8430a7f6208598b.webp"} />
+                                      </div>}
+  tariff={{ kind: 'standard', price: {"amount":"70","currency":"Lei","unit":"modul"} }}
+  facts={<>
                                       <span>
                                         <p></p>
-                                        <ul>
+                                        <ul className="course-facts-list">
                                           <li className={"course-fact"}>
                                             <span className={"course-fact-icon"}>
                                               <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
@@ -269,31 +260,31 @@ export default function Page() {
                                           {"O grupă cuprinde între 4 și 10 copii."}
                                         </p>
                                       </span>
-                                    </div>
-                                    <div className={"course-details-footer"}>
+                                    </>}
+  action={<>
                                       <a href={"/inscriere-cursuri-pro-erudio/"} title={"Înscrie-te la acest curs"} className={"course-enroll-button"}>
                                         <span>
                                           {"Înscrie-te la acest curs"}
                                         </span>
                                       </a>
-                                    </div>
-                                  </CourseDetailsCard>
+                                    </>}
+/>
                                   <div>
                                     <div>
-                                      <h4>
+                                      <ContentHeading as="h3" data-heading-style="h4" icon={ContentInfoIcon}>
                                         <strong>
                                           {"IMPORTANT:"}
                                         </strong>
-                                      </h4>
+                                      </ContentHeading>
                                       <p>
                                         <span>
-                                          {"Modulul include toate materialele cu care se lucreazăîn cadrul cursului. Se poate achiziționa tot pachetul odată sau fiecare modul pe rând. Nu este obligatorie participarea la toate modulele."}
+                                          {"Modulul include toate materialele cu care se lucrează în cadrul cursului. Se poate achiziționa tot pachetul odată sau fiecare modul pe rând. Nu este obligatorie participarea la toate modulele."}
                                         </span>
                                       </p>
                                       <p>
                                         <span>
                                           <em>
-                                            {"Este necesara înscrierea copilului cu cel puțin o săptămânăînainte."}
+                                            {"Este necesară înscrierea copilului cu cel puțin o săptămână înainte."}
                                           </em>
                                         </span>
                                       </p>
@@ -318,9 +309,9 @@ export default function Page() {
                         <div>
                           <div>
                             <div>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentPaletteIcon}>
                                 {"Alte cursuri de weekend:"}
-                              </h3>
+                              </ContentHeading>
                             </div>
                           </div>
                           <div>
@@ -334,7 +325,8 @@ export default function Page() {
                           <div>
                             <div className={"related-content-grid"}>
                               <a href={"/cursuri-de-weekend-in-limba-engleza/curs-de-limba-engleza-act-out/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-weekend-in-limba-engleza/curs-de-limba-engleza-act-out/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/cursuri-de-weekend-in-limba-engleza/curs-de-limba-engleza-act-out/")} />
                                   <h3>
                                     {"Curs în limba engleză "}<strong>{"Act Out!"}</strong>
                                   </h3>
@@ -343,9 +335,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"Poeziile și cântecelele englezești clasice pentru copii (celebrele nursery rhymes și chants), îi vor ajută pe copiii dumneavoastă să învețe primele cuvinte și noțiuni în limba engleză într-un mod plăcut. Elementul nou constă în dramatizarea textelor, fiecare poezie fiind transpusă de grupul de copii în scurte scenete jucate chiar de ei."}
-                                  </p>
+                                  <p>{"Copiii descoperă primele cuvinte în engleză prin poezii, cântece și activități de interpretare."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -355,7 +345,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-weekend-in-limba-engleza/curs-in-limba-engleza-speak-up/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-weekend-in-limba-engleza/curs-in-limba-engleza-speak-up/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/cursuri-de-weekend-in-limba-engleza/curs-in-limba-engleza-speak-up/")} />
                                   <h3>
                                     {"Curs în limba engleză "}<strong>{"Speak Up!"}</strong>
                                   </h3>
@@ -364,9 +355,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"Cursul pe care vi-l propunem este o inițiere în artă retoricii fiindcă nu este niciodată prea devreme să înveți cum să-ți argumentezi propriul punct de vedere, cum să-ți organizezi un discurs, cum să improvizezi pe o tema dată, cum să iei un interviu și să răspunzi la întrebări incomode fără să clipești."}
-                                  </p>
+                                  <p>{"Află cum cursanții învață să își organizeze ideile și să se exprime liber și convingător în fața unui public."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -376,7 +365,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-weekend-in-limba-engleza/cursuri-interactive-de-conversatie-cu-profesori-internationali/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-weekend-in-limba-engleza/cursuri-interactive-de-conversatie-cu-profesori-internationali/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/cursuri-de-weekend-in-limba-engleza/cursuri-interactive-de-conversatie-cu-profesori-internationali/")} />
                                   <h3>
                                     {"Cursuri interactive/de conversație cu profesori internaționali"}
                                   </h3>
@@ -385,9 +375,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"Cursuri Pro Erudio"}
                                   </span>
-                                  <p>
-                                    {"Optica părinților și cea a profesorilor cu privire la modul în care ar trebui învățată o limbă străină în zilele noastre diferă extrem de mult: de la părerea că tot ce ai nevoie este să petreci timp într-o țară în care limba maternă este limba țintă a cursantului, până la părerea că așa cum noi am învățat totul din cărți, copiii noștri trebuie să procedeze la fel, ajutați fiind de toate resursele tehnologiei moderne de care noi, evident, nu ne-am bucurat în anii școlii."}
-                                  </p>
+                                  <p>{"Citește despre cursurile interactive cu profesori internaționali, în care cursanții exersează engleza prin conversație."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>

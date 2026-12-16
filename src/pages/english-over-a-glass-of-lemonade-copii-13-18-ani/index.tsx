@@ -1,3 +1,7 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { getPageImage as getContentPageImage } from '@/lib/page-images';
+import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
+import { Languages as ContentLanguagesIcon, MapPin as ContentMapPinIcon, UsersRound as ContentUsersRoundIcon, MessageCircle as ContentMessageCircleIcon, Camera as ContentCameraIcon, Info as ContentInfoIcon } from 'lucide-react';
 import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/3afd7962e92217458ad4e0ec5e0e03f32e9d02ca_1600x1200.jpg';
@@ -7,7 +11,7 @@ import image0 from "@/assets/about-classroom.jpg";
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={heroImage} style={{ objectPosition: '50% 0%' }} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={heroImage} style={{ objectPosition: '50% 0%' }} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -17,7 +21,7 @@ export default function Page() {
           </svg>
           {"Pagina principală"}
         </a>
-        <p className={"mb-4 flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.2em] text-background/75"}>
+        {" "}<p className={"mb-4 flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.2em] text-background/75"}>
           <svg xmlns={"http://www.w3.org/2000/svg"} width={"24"} height={"24"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"} className={"lucide lucide-book-open h-4 w-4"}>
             <path d={"M12 7v14"}></path>
             <path d={"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"}></path>
@@ -35,9 +39,8 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
-      <section className={"mobile-page-intro"} aria-label={"Find Your Voice – Copii 13 - 18 ani"}>
-        <img src={heroImage} style={{ objectPosition: '50% 0%' }} alt={"Find Your Voice – Copii 13 - 18 ani"} decoding={"async"} />
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
+      <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"Find Your Voice – Copii 13 - 18 ani"}>
         <h1>
           <strong>Find Your Voice</strong>
         </h1>
@@ -67,17 +70,17 @@ export default function Page() {
                           </div>
                           <div>
                             <div>
-                              <h2>
+                              <ContentHeading as="h2" icon={ContentLanguagesIcon}>
                                 {"Cursuri de vară de limba engleză"}
                                 <span>
                                   <strong>{"Find Your Voice"}</strong>{" "}
                                 </span>
-                              </h2>
+                              </ContentHeading>
                             </div>
                           </div>
                           <div>
                             <div>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentMapPinIcon}>
                                 <span>
                                   {"Disponibil "}
                                 </span>
@@ -85,7 +88,7 @@ export default function Page() {
                                 <span>
                                   {" online!"}
                                 </span>
-                              </h3>
+                              </ContentHeading>
                             </div>
                           </div>
                           <div>
@@ -95,17 +98,18 @@ export default function Page() {
                           </div>
                           <div>
                             <div>
-                              <h5>
+                              <ContentHeading as="p" data-heading-style="h5" icon={ContentUsersRoundIcon}>
                                 <span>
                                   {"Cursuri pentru copii de 13 - 18 ani"}
                                 </span>
-                              </h5>
-                              <p>
+                              </ContentHeading>
+                              <ArticleIntroduction title={"Find Your Voice – Copii 13 - 18 ani"} label={"Conversație în limba engleză"} icon={ContentMessageCircleIcon}><p>
                                 {"Este vară, este cald și avem mult timp de pierdut, deci momentul cel mai potrivit să ne adunăm să depănăm amintiri, să intrăm în polemici prietenoase pe teme arzătoare și de ce nu, să ne răcorim sufletul cu un pahar de limonadă în față. Dar dacă e să fie petrecere, atunci să fie în limba engleză ca să și câștigăm câte ceva, de exemplu fluență în exprimare, coerență în organizarea discursului, rapiditate în procesarea întrebării și pregătirea răspunsului, spontaneitate și creativitate în argumentație etc."}
-                              </p>
-                              <h5>
+                              </p></ArticleIntroduction>
+
+                              <ContentHeading as="h3" data-heading-style="h5" icon={ContentMessageCircleIcon}>
                                 {"Dintre temele abordate amintim:"}
-                              </h5>
+                              </ContentHeading>
                             </div>
                           </div>
                           <div>
@@ -152,7 +156,7 @@ export default function Page() {
                                           {"Crime and punishment"}
                                         </li>
                                         <li>
-                                          {"The sale of human organs (cloning, donators, illegal sales etc)"}
+                                          {"The sale of human organs (cloning, donors, illegal sales etc)"}
                                         </li>
                                       </ul>
                                     </div>
@@ -166,7 +170,7 @@ export default function Page() {
                                   <div>
                                     <div>
                                       <p>
-                                        {"Dacă temele sugerate de noi nu vă inspiră, nici o problemă! Propuneți altele și ne vom conforma!"}
+                                        {"Dacă temele sugerate de noi nu vă inspiră, nicio problemă! Propuneți altele și ne vom conforma!"}
                                       </p>
                                       <p>
                                         {"Vara este momentul ideal pentru a ne întoarce atenția spre noi înșine, spre întrebări de care nu avem timp să ne ocupăm în timpul școlii și spre lucruri care ne frământă și pe care nu știm cum să le exprimăm sau nu avem cui."}
@@ -174,7 +178,7 @@ export default function Page() {
                                         {"\nInvită-ți prietenii să se alăture discuției!"}
                                       </p>
                                       <p>
-                                        {"Vara aceasta vrem să fiți mai vocali că niciodată!"}
+                                        {"Vara aceasta vrem să fiți mai vocali ca niciodată!"}
                                       </p>
                                     </div>
                                   </div>
@@ -188,9 +192,9 @@ export default function Page() {
                                 <div>
                                   <div>
                                     <div>
-                                      <h4>
+                                      <ContentHeading as="h4" icon={ContentCameraIcon}>
                                         {"Câteva imagini de la cursurile de vară:"}
-                                      </h4>
+                                      </ContentHeading>
                                       <div id={"jig1"} className={"photo-gallery"}>
                                         <div></div>
                                       </div>
@@ -213,9 +217,9 @@ export default function Page() {
                                 <div>
                                   <div>
                                     <div>
-                                      <h4>
+                                      <ContentHeading as="h3" data-heading-style="h4" icon={ContentInfoIcon}>
                                         {"Detalii organizatorice:"}
-                                      </h4>
+                                      </ContentHeading>
                                     </div>
                                   </div>
                                   <div>
@@ -232,36 +236,24 @@ export default function Page() {
                             <div>
                               <div>
                                 <div>
-                                  <CourseDetailsCard>
-                                    <div className={"course-details-header"}>
-                                      <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
-                                        <img decoding={"async"} alt={"find-your-voice-b"} src={"https://www.proerudio.ro/wp-content/uploads/2019/05/find-your-voice-b.jpg"} />
-                                      </div>
-                                      <h2>
+                                  <CourseDetailsCard
+  heading={<><h2>
                                         <strong>{"Find Your Voice"}</strong>
-                                      </h2>
-                                      <div className={"course-price"}>
-                                        <sup>
-                                          {"Lei"}
-                                        </sup>
-                                        <span>
-                                          {"450"}
-                                        </span>
-                                        <sup>
-                                          {"Modul de 5 ședințe"}
-                                        </sup>
-                                      </div>
-                                      <hr />
-                                      <p>
+                                      </h2></>}
+  category={<><p>
                                         <big>
-                                          {"CURS DE VARA DE LIMBA ENGLEZA"}
+                                          {"CURS DE VARĂ DE LIMBA ENGLEZĂ"}
                                         </big>
-                                      </p>
-                                    </div>
-                                    <div className={"course-details-facts"}>
+                                      </p></>}
+  image={{ src: getContentPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-over-a-glass-of-lemonade-copii-13-18-ani/") }}
+  fallbackPhoto={<div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
+                                        <img loading="lazy" decoding={"async"} alt={"find-your-voice-b"} src={"/media/6156a4b4c94f7063ddd4.webp"} />
+                                      </div>}
+  tariff={{ kind: 'standard', price: {"amount":"450","currency":"Lei","unit":"modul de 5 ședințe"} }}
+  facts={<>
                                       <span>
                                         <p></p>
-                                        <ul>
+                                        <ul className="course-facts-list">
                                           <li className={"course-fact"}>
                                             <span className={"course-fact-icon"}>
                                               <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
@@ -326,15 +318,15 @@ export default function Page() {
                                           </mark>
                                         </p>
                                       </span>
-                                    </div>
-                                    <div className={"course-details-footer"}>
-                                      <a href={"/inscriere-cursuri-pentru-copii-si-adolescenti/#vara"} title={"Inscrie-te la acest curs"} className={"course-enroll-button"}>
+                                    </>}
+  action={<>
+                                      <a href="/inscriere-cursuri-pentru-copii-si-adolescenti/?course=english-over-a-glass-of-lemonade-copii-13-18-ani#vara" title={"Inscrie-te la acest curs"} className={"course-enroll-button"}>
                                         <span>
                                           {"Inscrie-te la acest curs"}
                                         </span>
                                       </a>
-                                    </div>
-                                  </CourseDetailsCard>
+                                    </>}
+/>
                                 </div>
                               </div>
                             </div>
@@ -344,11 +336,11 @@ export default function Page() {
                                   <div>
                                     <div>
                                       <aside id={"block-2"} className={"course-schedule"}>
-                                        <h4>
+                                        <h3 data-heading-style="h4">
                                           <span>
                                             {"Program vară 2027:"}
                                           </span>
-                                        </h4>
+                                        </h3>
                                         <p>
                                           <span>
                                             <i aria-hidden={"true"}></i>
@@ -378,7 +370,7 @@ export default function Page() {
                                         <strong>
                                           {"vor susține un test înainte de plasarea în grupă"}
                                         </strong>
-                                        {". Grupele (maxim 10 participanți) vor fi formate ținând cont de vârsta, nivel de cunoștinte și disponibilitatea cursanților din timpul verii."}
+                                        {". Grupele (maxim 10 participanți) vor fi formate ținând cont de vârsta, nivelul de cunoștințe și disponibilitatea cursanților din timpul verii."}
                                       </p>
                                     </div>
                                   </div>
@@ -394,7 +386,7 @@ export default function Page() {
                                         <div>
                                           <div className={"course-share"}>
                                             <span>
-                                              {"Share this..."}
+                                              {"Distribuie"}
                                             </span>
                                             <br />
                                             <ul className={"course-share-links"}>
@@ -469,8 +461,8 @@ export default function Page() {
                                                       </g>
                                                     </svg>
                                                   </span>
-                                                  <div title={"Linkedin"}>
-                                                    {"Linkedin"}
+                                                  <div title={"LinkedIn"}>
+                                                    {"LinkedIn"}
                                                   </div>
                                                 </a>
                                               </li>
@@ -495,9 +487,9 @@ export default function Page() {
                                 <div>
                                   <div>
                                     <div>
-                                      <h3>
+                                      <ContentHeading as="h3" icon={ContentUsersRoundIcon}>
                                         {"Alte cursuri de vară pentru copii:"}
-                                      </h3>
+                                      </ContentHeading>
                                     </div>
                                   </div>
                                   <div>
@@ -511,7 +503,8 @@ export default function Page() {
                                   <div>
                                     <div className={"related-content-grid"} id={"card-grid-0"}>
                                       <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/puppet-theatre-copii-4-6-ani/"} className={"related-content-card"}>
-                                        <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/puppet-theatre-copii-4-6-ani/")}")`}}>
+                                        <div className="related-content-media isolate">
+                                          <CardBackgroundPhoto src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/puppet-theatre-copii-4-6-ani/")} />
                                           <h3>
                                             <strong>{"Puppet Theatre"}</strong>{" – Copii 6 - 8 ani"}
                                           </h3>
@@ -520,9 +513,7 @@ export default function Page() {
                                           <span className={"related-content-badge"}>
                                             {"Cursuri de vară"}
                                           </span>
-                                          <p>
-                                            {"Cursuri de vara de limba engleza "}<strong>{"Puppet Theatre"}</strong>{" In timp ce se joaca cu marioneta copilul devine un alt personaj si chiar un copil timid se poate exprima fara inhibitii cand vorbeste marioneta, nu el insusi. In plus, in lumea papusilor totul devine posibil,"}
-                                          </p>
+                                          <p>{"Copiii inventează dialoguri și interpretează roluri cu marionete, exersând limba engleză prin povești și joc."}</p>
                                           <span className={"related-content-action"}>
                                             {"Vezi cursul"}
                                             <span aria-hidden={"true"}>
@@ -532,7 +523,8 @@ export default function Page() {
                                         </div>
                                       </a>
                                       <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-4-7-ani/"} className={"related-content-card"}>
-                                        <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-4-7-ani/")}")`}}>
+                                        <div className="related-content-media isolate">
+                                          <CardBackgroundPhoto src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-4-7-ani/")} />
                                           <h3>
                                             <strong>{"Storytime!"}</strong>{" – Copii 4 - 7 ani"}
                                           </h3>
@@ -541,9 +533,7 @@ export default function Page() {
                                           <span className={"related-content-badge"}>
                                             {"Cursuri de vară"}
                                           </span>
-                                          <p>
-                                            <strong>{"Storytime"}</strong>{" este mijlocul magic de transport cu ajutorul caruia putem sa ne deplasam in timp si spatiu si sa traim aventuri de neuitat. Limba engleza va fi doar mijlocul de comunicare pentru dezlegarea misterelor, iar noi vom invata prin joc la fiecare ora o alta poveste. (“The Princess and the Frog”; “Archie’s pet”; “What’s the matter, Tiger?”; “I’m very hungry!”; “Gerry the Giant”; “Puss in boots” etc)."}
-                                          </p>
+                                          <p>{"La Storytime!, copiii de 4–7 ani descoperă engleza prin povești, dialoguri, cântece și jocuri de rol."}</p>
                                           <span className={"related-content-action"}>
                                             {"Vezi cursul"}
                                             <span aria-hidden={"true"}>
@@ -553,7 +543,8 @@ export default function Page() {
                                         </div>
                                       </a>
                                       <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-8-11-ani/"} className={"related-content-card"}>
-                                        <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-8-11-ani/")}")`}}>
+                                        <div className="related-content-media isolate">
+                                          <CardBackgroundPhoto src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-8-11-ani/")} />
                                           <h3>
                                             <strong>{"Storytime!"}</strong>{" – Copii 8 - 11 ani"}
                                           </h3>
@@ -562,9 +553,7 @@ export default function Page() {
                                           <span className={"related-content-badge"}>
                                             {"Cursuri de vară"}
                                           </span>
-                                          <p>
-                                            {"Vom citi, vom privi, vom canta, vom interpreta roluri, vom participa la intreceri distractive si vom invata o gramada de lucruri noi in limba engleza. Sunteti gata sa inceapa distractia? La sfarsitul cursului copiii:Vor descoperi placerea de a citi si de a asculta povesti in limba engleza"}
-                                          </p>
+                                          <p>{"Copiii de 8–11 ani citesc și ascultă povești, interpretează roluri și exersează comunicarea în engleză."}</p>
                                           <span className={"related-content-action"}>
                                             {"Vezi cursul"}
                                             <span aria-hidden={"true"}>
@@ -574,7 +563,8 @@ export default function Page() {
                                         </div>
                                       </a>
                                       <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/be-dramatic-copii-9-12-ani/"} className={"related-content-card"}>
-                                        <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/be-dramatic-copii-9-12-ani/")}")`}}>
+                                        <div className="related-content-media isolate">
+                                          <CardBackgroundPhoto src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/be-dramatic-copii-9-12-ani/")} />
                                           <h3>
                                             <strong>{"Be DRAMAtic!"}</strong>{" – Copii 9 - 12 ani"}
                                           </h3>
@@ -583,9 +573,7 @@ export default function Page() {
                                           <span className={"related-content-badge"}>
                                             {"Cursuri de vară"}
                                           </span>
-                                          <p>
-                                            {"inscrie-te la cursurile de vara Be DRAMAtic si invata sa transpui textul in replici, apoi etaleaza-ti talentele actoricesti. Te vom initia in tainele dulcelui grai englezesc, iti vei exersa intonatia si dezvolta prezenta scenica."}
-                                          </p>
+                                          <p>{"La Be DRAMAtic!, copiii adaptează texte pentru scenă, improvizează și exersează pronunția și intonația în engleză."}</p>
                                           <span className={"related-content-action"}>
                                             {"Vezi cursul"}
                                             <span aria-hidden={"true"}>
@@ -595,7 +583,8 @@ export default function Page() {
                                         </div>
                                       </a>
                                       <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-through-songs-copii-9-12-ani/"} className={"related-content-card"}>
-                                        <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-through-songs-copii-9-12-ani/")}")`}}>
+                                        <div className="related-content-media isolate">
+                                          <CardBackgroundPhoto src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-through-songs-copii-9-12-ani/")} />
                                           <h3>
                                             <strong>{"English through Songs"}</strong>{" Copii 9 - 12 ani"}
                                           </h3>
@@ -604,9 +593,7 @@ export default function Page() {
                                           <span className={"related-content-badge"}>
                                             {"Cursuri de vară"}
                                           </span>
-                                          <p>
-                                            {"Cu totii stim ca atunci cand ne place un cantec il ascultam pana il invatam pe dinafara, atunci de ce sa nu exploatam aceasta placere si acest obicei intr-o metoda de invatare a limbii engleze."}
-                                          </p>
+                                          <p>{"La English through Songs, copiii folosesc cântecele pentru a exersa vocabularul, pronunția și înțelegerea limbii engleze."}</p>
                                           <span className={"related-content-action"}>
                                             {"Vezi cursul"}
                                             <span aria-hidden={"true"}>
@@ -616,7 +603,8 @@ export default function Page() {
                                         </div>
                                       </a>
                                       <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/cinematics-copii-13-18-ani/"} className={"related-content-card"}>
-                                        <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/cinematics-copii-13-18-ani/")}")`}}>
+                                        <div className="related-content-media isolate">
+                                          <CardBackgroundPhoto src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/cinematics-copii-13-18-ani/")} />
                                           <h3>
                                             <strong>{"Cinematics"}</strong>{" – Copii 13 - 18 ani"}
                                           </h3>
@@ -625,9 +613,7 @@ export default function Page() {
                                           <span className={"related-content-badge"}>
                                             {"Cursuri de vară"}
                                           </span>
-                                          <p>
-                                            {"Vom descoperi tematici si motive comune, proiectarea societatii in film si, desigur, implicarea noastra ca indivizi in povestile de pe marile ecrane. Vom discuta despre influenta filmului in vietile noastre si puterea realitatii in lumea filmului."}
-                                          </p>
+                                          <p>{"Explorează lumea filmului în limba engleză la cursul Cinematics: istoria cinematografiei, genuri de film și discuții despre adaptări."}</p>
                                           <span className={"related-content-action"}>
                                             {"Vezi cursul"}
                                             <span aria-hidden={"true"}>
@@ -637,7 +623,8 @@ export default function Page() {
                                         </div>
                                       </a>
                                       <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-1-copii-8-11-ani/"} className={"related-content-card"} hidden={true}>
-                                        <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-1-copii-8-11-ani/")}")`}}>
+                                        <div className="related-content-media isolate">
+                                          <CardBackgroundPhoto src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-1-copii-8-11-ani/")} />
                                           <h3>
                                             <strong>{"Deutsch durch Geschichten"}</strong>{" – Copii 6 - 9 ani"}
                                           </h3>
@@ -646,9 +633,7 @@ export default function Page() {
                                           <span className={"related-content-badge"}>
                                             {"Cursuri de vară"}
                                           </span>
-                                          <p>
-                                            {"În cadrul cursului de vară de limba germană, vă propunem un curs de învățare prin povești. Mai întâi copiilor li se prezintă vocabularul necesar înțelegerii poveștii, învață un cântec sau participă la un joc pentru consolidarea vocabularului, după care ascultă povestea, o citesc,"}
-                                          </p>
+                                          <p>{"Curs de vară de limba germană prin povești, cântece, jocuri și interpretare pe roluri, pentru înțelegerea textelor și exersarea vocabularului."}</p>
                                           <span className={"related-content-action"}>
                                             {"Vezi cursul"}
                                             <span aria-hidden={"true"}>
@@ -658,7 +643,8 @@ export default function Page() {
                                         </div>
                                       </a>
                                       <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-2-copii-8-11-ani/"} className={"related-content-card"} hidden={true}>
-                                        <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-2-copii-8-11-ani/")}")`}}>
+                                        <div className="related-content-media isolate">
+                                          <CardBackgroundPhoto src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-2-copii-8-11-ani/")} />
                                           <h3>
                                             <strong>{"Deutsch durch Geschichten"}</strong>{" – Copii 9 - 11 ani"}
                                           </h3>
@@ -667,9 +653,7 @@ export default function Page() {
                                           <span className={"related-content-badge"}>
                                             {"Cursuri de vară"}
                                           </span>
-                                          <p>
-                                            {"Prin exerciții distractive, jocuri și fișe de lucru copiii vor fi provocați să își exerseze scrierea, înțelegerea și formarea conexiunilor între diferite concepte. Se urmărește extinderea vocabularului și introducerea unor contexte mai complexe, precum și sedimentarea vocabularului de bază prin utilizarea lui în contexte inedite."}
-                                          </p>
+                                          <p>{"Curs de vară pentru copii care au deja cunoștințe de germană și vor să își dezvolte vocabularul și înțelegerea prin povești."}</p>
                                           <span className={"related-content-action"}>
                                             {"Vezi cursul"}
                                             <span aria-hidden={"true"}>
@@ -679,7 +663,8 @@ export default function Page() {
                                         </div>
                                       </a>
                                       <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-5-8-ani/"} className={"related-content-card"} hidden={true}>
-                                        <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-5-8-ani/")}")`}}>
+                                        <div className="related-content-media isolate">
+                                          <CardBackgroundPhoto src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-5-8-ani/")} />
                                           <h3>
                                             <strong>{"Sprechen Sie Deutsch?"}</strong>{" – Copii 5 - 8 ani"}
                                           </h3>
@@ -688,9 +673,7 @@ export default function Page() {
                                           <span className={"related-content-badge"}>
                                             {"Cursuri de vară"}
                                           </span>
-                                          <p>
-                                            {"Motivarea pentru invatarea limbii germane va fi deplina fiindca copiii vor avea ocazia sa faca ce le place: sa se joace, sa deseneze, sa confectioneze obiecte, sa puna intrebari, sa cante, sa faca miscare, sa vizioneze episoade de film animat (“Muzzy”), sa invete cantece si sa se prefaca pentru a intra in rolul personajului preferat."}
-                                          </p>
+                                          <p>{"Copiii descoperă limba germană prin cântece, jocuri, desen și alte activități adaptate celor aflați la început."}</p>
                                           <span className={"related-content-action"}>
                                             {"Vezi cursul"}
                                             <span aria-hidden={"true"}>
@@ -700,7 +683,8 @@ export default function Page() {
                                         </div>
                                       </a>
                                       <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-9-13-ani/"} className={"related-content-card"} hidden={true}>
-                                        <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-9-13-ani/")}")`}}>
+                                        <div className="related-content-media isolate">
+                                          <CardBackgroundPhoto src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-9-13-ani/")} />
                                           <h3>
                                             <strong>{"Sprechen und Schreiben Sie Deutsch?"}</strong>{" – Copii 9 - 13 ani"}
                                           </h3>
@@ -709,9 +693,7 @@ export default function Page() {
                                           <span className={"related-content-badge"}>
                                             {"Cursuri de vară"}
                                           </span>
-                                          <p>
-                                            {"Curs de vară de limba germană "}<strong>{"Sprechen und Schreiben Sie Deutsch?"}</strong>{" Cursuri pentru copii de 9 - 13 ani."}
-                                          </p>
+                                          <p>{"Exersează expresii de zi cu zi, vorbirea și scrierea în limba germană în cadrul unui curs intensiv de vară."}</p>
                                           <span className={"related-content-action"}>
                                             {"Vezi cursul"}
                                             <span aria-hidden={"true"}>
@@ -721,7 +703,8 @@ export default function Page() {
                                         </div>
                                       </a>
                                       <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-romana-si-engleza/the-earth-is-alive-copii-6-10-ani/"} className={"related-content-card"} hidden={true}>
-                                        <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-romana-si-engleza/the-earth-is-alive-copii-6-10-ani/")}")`}}>
+                                        <div className="related-content-media isolate">
+                                          <CardBackgroundPhoto src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-romana-si-engleza/the-earth-is-alive-copii-6-10-ani/")} />
                                           <h3>
                                             <strong>{"The Earth Is Alive"}</strong>{" – Copii 6 - 10 ani"}
                                           </h3>
@@ -730,9 +713,7 @@ export default function Page() {
                                           <span className={"related-content-badge"}>
                                             {"Cursuri de vară"}
                                           </span>
-                                          <p>
-                                            {"Cursuri intensive de vară "}<strong>{"The Earth Is Alive"}</strong>{" Cursuri bilingve (română-engleză) pentru copii de 9 - 12 ani amântul are o istorie fascinantă,"}
-                                          </p>
+                                          <p>{"Explorează istoria Pământului și apariția vieții într-un curs pentru copii, cu activități despre natură în română și engleză."}</p>
                                           <span className={"related-content-action"}>
                                             {"Vezi cursul"}
                                             <span aria-hidden={"true"}>
@@ -742,7 +723,8 @@ export default function Page() {
                                         </div>
                                       </a>
                                       <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/british-games-cursuri-intensive-de-vara/"} className={"related-content-card"} hidden={true}>
-                                        <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/british-games-cursuri-intensive-de-vara/")}")`}}>
+                                        <div className="related-content-media isolate">
+                                          <CardBackgroundPhoto src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/british-games-cursuri-intensive-de-vara/")} />
                                           <h3>
                                             <strong>{"British Games"}</strong>{" – cursuri intensive de vară"}
                                           </h3>
@@ -751,9 +733,7 @@ export default function Page() {
                                           <span className={"related-content-badge"}>
                                             {"Cursuri de vară"}
                                           </span>
-                                          <p>
-                                            {"Vă propunem să explorăm cele mai populare jocuri din Marea Britanie în limba engleză. La acest curs Vom învață jocuri noi, încurajând jocul creativ și dinamic în locul celui electronic"}
-                                          </p>
+                                          <p>{"Învață jocuri populare din Marea Britanie și exersează limba engleză prin activități în echipă și jocuri de mișcare."}</p>
                                           <span className={"related-content-action"}>
                                             {"Vezi cursul"}
                                             <span aria-hidden={"true"}>
@@ -763,7 +743,8 @@ export default function Page() {
                                         </div>
                                       </a>
                                       <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/dig-into-reading/"} className={"related-content-card"} hidden={true}>
-                                        <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/dig-into-reading/")}")`}}>
+                                        <div className="related-content-media isolate">
+                                          <CardBackgroundPhoto src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/dig-into-reading/")} />
                                           <h3>
                                             <strong>{"Dig into Reading"}</strong>
                                           </h3>
@@ -772,9 +753,7 @@ export default function Page() {
                                           <span className={"related-content-badge"}>
                                             {"Cursuri de vară"}
                                           </span>
-                                          <p>
-                                            {"Cursuri intensive de vară pentru copii "}<strong>{"Dig into Reading"}</strong>{" Disponibil la sediu și online! Cluburi de lectură în limba engleză"}
-                                          </p>
+                                          <p>{"Descoperă clubul de lectură de vară, cu texte, discuții și activități pentru copiii care vor să citească în limba engleză."}</p>
                                           <span className={"related-content-action"}>
                                             {"Vezi cursul"}
                                             <span aria-hidden={"true"}>
@@ -784,7 +763,8 @@ export default function Page() {
                                         </div>
                                       </a>
                                       <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words-2/"} className={"related-content-card"} hidden={true}>
-                                        <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words-2/")}")`}}>
+                                        <div className="related-content-media isolate">
+                                          <CardBackgroundPhoto src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words-2/")} />
                                           <h3>
                                             <strong>{"A World Of Words"}</strong>{" 2"}
                                           </h3>
@@ -793,9 +773,7 @@ export default function Page() {
                                           <span className={"related-content-badge"}>
                                             {"Cursuri de vară"}
                                           </span>
-                                          <p>
-                                            <strong>{"A WORLD OF WORDS"}</strong>{" Curs de vară de limba engleză"}
-                                          </p>
+                                          <p>{"Explorează cursul de vară despre transmiterea mesajelor, exprimarea intențiilor și comunicarea verbală și nonverbală în engleză."}</p>
                                           <span className={"related-content-action"}>
                                             {"Vezi cursul"}
                                             <span aria-hidden={"true"}>
@@ -805,7 +783,8 @@ export default function Page() {
                                         </div>
                                       </a>
                                       <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/head-for-exams-copii-13-18-ani/"} className={"related-content-card"} hidden={true}>
-                                        <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/head-for-exams-copii-13-18-ani/")}")`}}>
+                                        <div className="related-content-media isolate">
+                                          <CardBackgroundPhoto src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/head-for-exams-copii-13-18-ani/")} />
                                           <h3>
                                             <strong>{"Head for Exams"}</strong>{" – Copii 13 - 18 ani"}
                                           </h3>
@@ -814,9 +793,7 @@ export default function Page() {
                                           <span className={"related-content-badge"}>
                                             {"Cursuri de vară"}
                                           </span>
-                                          <p>
-                                            {"Cursuri de vară de limba engleza "}<strong>{"Head for Exams"}</strong>{" Cursuri pentru copii de 13 - 18 ani. Pregătire pentru examenele de limba engleză."}
-                                          </p>
+                                          <p>{"Un curs de vară pentru adolescenți care vor să își consolideze engleza și să se pregătească pentru un examen de limbă."}</p>
                                           <span className={"related-content-action"}>
                                             {"Vezi cursul"}
                                             <span aria-hidden={"true"}>
@@ -826,7 +803,8 @@ export default function Page() {
                                         </div>
                                       </a>
                                       <a href={"/summer-school-perfect-fit/"} className={"related-content-card"} hidden={true}>
-                                        <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/summer-school-perfect-fit/")}")`}}>
+                                        <div className="related-content-media isolate">
+                                          <CardBackgroundPhoto src={getPageImage("/summer-school-perfect-fit/")} />
                                           <h3>
                                             <strong>{"Summer School PERFECT FIT"}</strong>
                                           </h3>
@@ -835,9 +813,7 @@ export default function Page() {
                                           <span className={"related-content-badge"}>
                                             {"Cursuri Pro Erudio"}
                                           </span>
-                                          <p>
-                                            {"Cursuri de vară "}<strong>{"Summer School PERFECT FIT"}</strong>{" Engleză pentru copii de 6 - 11 ani În sfârșit, după o"}
-                                          </p>
+                                          <p>{"Descoperă programul de vară în care copiii își exersează engleza și învață alături de colegi prin activități de grup."}</p>
                                           <span className={"related-content-action"}>
                                             {"Vezi cursul"}
                                             <span aria-hidden={"true"}>
@@ -847,7 +823,8 @@ export default function Page() {
                                         </div>
                                       </a>
                                       <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/"} className={"related-content-card"} hidden={true}>
-                                        <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/")}")`}}>
+                                        <div className="related-content-media isolate">
+                                          <CardBackgroundPhoto src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/")} />
                                           <h3>
                                             {"Arts and Crafts"}
                                           </h3>
@@ -856,9 +833,7 @@ export default function Page() {
                                           <span className={"related-content-badge"}>
                                             {"Cursuri de vară"}
                                           </span>
-                                          <p>
-                                            {"Arts and crafts este un curs dedicat copiilor pasionați de lucrul manual, cărora le place să creeze, să învețe lucruri noi."}
-                                          </p>
+                                          <p>{"Copiii pasionați de lucrul manual încearcă materiale și tehnici noi și își dezvoltă creativitatea prin proiecte practice."}</p>
                                           <span className={"related-content-action"}>
                                             {"Vezi cursul"}
                                             <span aria-hidden={"true"}>
@@ -868,7 +843,8 @@ export default function Page() {
                                         </div>
                                       </a>
                                       <a href={"/love-gaming-learn-english/"} className={"related-content-card"} hidden={true}>
-                                        <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/love-gaming-learn-english/")}")`}}>
+                                        <div className="related-content-media isolate">
+                                          <CardBackgroundPhoto src={getPageImage("/love-gaming-learn-english/")} />
                                           <h3>
                                             {"LOVE GAMING? Learn English!"}
                                           </h3>
@@ -877,9 +853,7 @@ export default function Page() {
                                           <span className={"related-content-badge"}>
                                             {"Cursuri Pro Erudio"}
                                           </span>
-                                          <p>
-                                            {"LOVE GAMING? Learn English! Disponibil la sediu și online! Curs de vară pentru copii Ești pasionat de jocurile video?"}
-                                          </p>
+                                          <p>{"Un curs de vară pentru copii pasionați de jocuri video, în care experiențele din joc devin subiecte de conversație în engleză."}</p>
                                           <span className={"related-content-action"}>
                                             {"Vezi cursul"}
                                             <span aria-hidden={"true"}>
@@ -889,7 +863,8 @@ export default function Page() {
                                         </div>
                                       </a>
                                       <a href={"/english-summer-courses/"} className={"related-content-card"} hidden={true}>
-                                        <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/english-summer-courses/")}")`}}>
+                                        <div className="related-content-media isolate">
+                                          <CardBackgroundPhoto src={getPageImage("/english-summer-courses/")} />
                                           <h3>
                                             {"English Summer Courses"}
                                           </h3>
@@ -898,9 +873,7 @@ export default function Page() {
                                           <span className={"related-content-badge"}>
                                             {"Cursuri Pro Erudio"}
                                           </span>
-                                          <p>
-                                            {"Disponibil la sediu și online! Doriți să vă înscrieți copilul la un curs de engleză în anul școlar următor? Copilul"}
-                                          </p>
+                                          <p>{"Află cum cursurile de engleză din vacanță îi ajută pe copii să exerseze limba și să se pregătească pentru anul școlar următor."}</p>
                                           <span className={"related-content-action"}>
                                             {"Vezi cursul"}
                                             <span aria-hidden={"true"}>
@@ -910,7 +883,8 @@ export default function Page() {
                                         </div>
                                       </a>
                                       <a href={"/apprendre-en-samusant/"} className={"related-content-card"} hidden={true}>
-                                        <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/apprendre-en-samusant/")}")`}}>
+                                        <div className="related-content-media isolate">
+                                          <CardBackgroundPhoto src={getPageImage("/apprendre-en-samusant/")} />
                                           <h3>
                                             {"Apprendre en s\\’amusant"}
                                           </h3>
@@ -919,9 +893,7 @@ export default function Page() {
                                           <span className={"related-content-badge"}>
                                             {"Pro Erudio"}
                                           </span>
-                                          <p>
-                                            {"Îți place limba franceză și știi că în societatea contemporană cunoașterea a cel puțin două limbi străine a devenit o necesitate? Atunci de ce să nu profiți de timpul liber din vară și să urmezi un curs intensiv de limbă franceză?"}
-                                          </p>
+                                          <p>{"Descoperă cursul intensiv de vară care îi ajută pe copii să învețe și să exerseze limba franceză într-un cadru prietenos."}</p>
                                           <span className={"related-content-action"}>
                                             {"Vezi detaliile"}
                                             <span aria-hidden={"true"}>
@@ -931,7 +903,8 @@ export default function Page() {
                                         </div>
                                       </a>
                                       <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/happy-confident-me/"} className={"related-content-card"} hidden={true}>
-                                        <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/happy-confident-me/")}")`}}>
+                                        <div className="related-content-media isolate">
+                                          <CardBackgroundPhoto src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/happy-confident-me/")} />
                                           <h3>
                                             {"Happy Confident Me"}
                                           </h3>
@@ -940,9 +913,7 @@ export default function Page() {
                                           <span className={"related-content-badge"}>
                                             {"Cursuri de vară"}
                                           </span>
-                                          <p>
-                                            {"HAPPY CONFIDENT ME Curs de vară de dezvoltare personală prin limba"}
-                                          </p>
+                                          <p>{"Un curs de vară în care copiii explorează încrederea în sine, empatia și lucrul în echipă prin activități în limba engleză."}</p>
                                           <span className={"related-content-action"}>
                                             {"Vezi cursul"}
                                             <span aria-hidden={"true"}>
@@ -952,7 +923,8 @@ export default function Page() {
                                         </div>
                                       </a>
                                       <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words/"} className={"related-content-card"} hidden={true}>
-                                        <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words/")}")`}}>
+                                        <div className="related-content-media isolate">
+                                          <CardBackgroundPhoto src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words/")} />
                                           <h3>
                                             <strong>{"A World Of Words"}</strong>
                                           </h3>
@@ -961,9 +933,7 @@ export default function Page() {
                                           <span className={"related-content-badge"}>
                                             {"Cursuri de vară"}
                                           </span>
-                                          <p>
-                                            <strong>{"A WORLD OF WORDS"}</strong>{" Curs de vară de limba engleză"}
-                                          </p>
+                                          <p>{"Un curs de vară în care copiii își dezvoltă exprimarea verbală și învață să comunice mai clar în limba engleză."}</p>
                                           <span className={"related-content-action"}>
                                             {"Vezi cursul"}
                                             <span aria-hidden={"true"}>
@@ -973,7 +943,8 @@ export default function Page() {
                                         </div>
                                       </a>
                                       <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-summer-boost/"} className={"related-content-card"} hidden={true}>
-                                        <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-summer-boost/")}")`}}>
+                                        <div className="related-content-media isolate">
+                                          <CardBackgroundPhoto src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-summer-boost/")} />
                                           <h3>
                                             {"ENGLISH SUMMER BOOST – Pregătire pentru examenele Cambridge"}
                                           </h3>
@@ -982,9 +953,7 @@ export default function Page() {
                                           <span className={"related-content-badge"}>
                                             {"Cursuri de vară"}
                                           </span>
-                                          <p>
-                                            {"Daca e sa fie petrecere, atunci sa fie in limba engleza ca sa si castigam cate ceva, de exemplu fluenta in exprimare, coerenta in organizarea discursului, rapiditate in procesarea intrebarii si pregatirea raspunsului, spontaneitate si creativitate in argumentatie etc."}
-                                          </p>
+                                          <p>{"Află cum poți folosi vacanța pentru a exersa engleza și a te pregăti pentru examenele Cambridge English."}</p>
                                           <span className={"related-content-action"}>
                                             {"Vezi cursul"}
                                             <span aria-hidden={"true"}>
@@ -994,7 +963,8 @@ export default function Page() {
                                         </div>
                                       </a>
                                       <a href={"/cursuri-de-vara/editors-club/"} className={"related-content-card"} hidden={true}>
-                                        <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/editors-club/")}")`}}>
+                                        <div className="related-content-media isolate">
+                                          <CardBackgroundPhoto src={getPageImage("/cursuri-de-vara/editors-club/")} />
                                           <h3>
                                             {"Editors’ Club"}
                                           </h3>
@@ -1003,9 +973,7 @@ export default function Page() {
                                           <span className={"related-content-badge"}>
                                             {"Cursuri de vară"}
                                           </span>
-                                          <p>
-                                            {"Editors’ Club - Împreună vom descoperi diferite unghiuri și încadrări, compoziții și efecte speciale pentru a crea imaginea perfectă."}
-                                          </p>
+                                          <p>{"Descoperă Editors’ Club, cursul în care copiii explorează fotografia, compoziția vizuală și realizarea de materiale video."}</p>
                                           <span className={"related-content-action"}>
                                             {"Vezi cursul"}
                                             <span aria-hidden={"true"}>
@@ -1015,7 +983,8 @@ export default function Page() {
                                         </div>
                                       </a>
                                       <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/calatorie-in-pasi-de-dans/"} className={"related-content-card"} hidden={true}>
-                                        <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/calatorie-in-pasi-de-dans/")}")`}}>
+                                        <div className="related-content-media isolate">
+                                          <CardBackgroundPhoto src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/calatorie-in-pasi-de-dans/")} />
                                           <h3>
                                             {"Călătorie în jurul lumii în pași de dans!"}
                                           </h3>
@@ -1024,9 +993,7 @@ export default function Page() {
                                           <span className={"related-content-badge"}>
                                             {"Cursuri de vară"}
                                           </span>
-                                          <p>
-                                            {"☀️ VARA ACEASTA CĂLĂTORIM ÎN JURUL LUMII… ÎN PAȘI DE DANS! 🌍💃🕺 Cursuri de vară pentru copii În perioada 22 iunie"}
-                                          </p>
+                                          <p>{"Copiii descoperă lumi și tradiții diferite prin dans, muzică și activități de vară la Pro Erudio."}</p>
                                           <span className={"related-content-action"}>
                                             {"Vezi cursul"}
                                             <span aria-hidden={"true"}>

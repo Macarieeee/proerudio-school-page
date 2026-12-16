@@ -1,0 +1,5841 @@
+{
+  "phase": "final",
+  "summary": {
+    "routes": 166,
+    "mainImages": 2509,
+    "unsizedMainImages": 323,
+    "unsizedInBodyArticles": 314,
+    "unsizedHiddenLegacyIntros": 69,
+    "unsizedVerifiedRatio": 319
+  },
+  "routes": [
+    {
+      "route": "/",
+      "mainImages": 10,
+      "unsized": [
+        {
+          "src": "/assets/CambridgeGold-BmxJig5L.png",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": false,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 592,
+            "height": 840,
+            "bytes": 83278
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/assets/b4928624b31ba4-1358w-BtmP01KY.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": false,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1358,
+            "height": 1920,
+            "bytes": 65064
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/c28381fccfe405391ce5.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": false,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 85294
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/assets/360_F_910386838_ieZpDKPnoAPW7yULHHohWtxqdIga2yPc-BL8dCgm9.jpg",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": false,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 643,
+            "height": 360,
+            "bytes": 41867
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/assets/tabere-promovare-B8lnPt6t.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": false,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1100,
+            "height": 734,
+            "bytes": 168118
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/assets/niveluri-limba-engleza-a1-a2-b1-b2-c1-c2-CAEDnu_o.jpg",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": false,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 2000,
+            "height": 1162,
+            "bytes": 241527
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/cabddd656cc1725b9fe3.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": false,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 45968
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/assets/summer-camp-romania-BXBvvshf.jpg",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": false,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 800,
+            "bytes": 129476
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/c4b3657aaa2b4efdbb26.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": false,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 52224
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/echipa-pro-erudio/",
+      "mainImages": 19,
+      "unsized": [
+        {
+          "src": "/media/045ce9c81ff58c4144d9.jpg",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 850,
+            "height": 403,
+            "bytes": 54714
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/roxana-popescu/",
+      "mainImages": 5,
+      "unsized": [
+        {
+          "src": "/media/223afb40ead62d9ad82f.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 2060,
+            "height": 2179,
+            "bytes": 156936
+          },
+          "srcsetCandidates": 9,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/elena-marin/",
+      "mainImages": 5,
+      "unsized": [
+        {
+          "src": "/media/cc03256c7fd128934087.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 226,
+            "height": 300,
+            "bytes": 7882
+          },
+          "srcsetCandidates": 5,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/speranta-atasiei-2/",
+      "mainImages": 5,
+      "unsized": [
+        {
+          "src": "/media/c870ab50c47e6d282f6a.jpg",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 226,
+            "height": 300,
+            "bytes": 6531
+          },
+          "srcsetCandidates": 4,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/ioana-marin/",
+      "mainImages": 5,
+      "unsized": [
+        {
+          "src": "/media/4f0a03c7896712831950.jpg",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 425,
+            "height": 565,
+            "bytes": 25113
+          },
+          "srcsetCandidates": 5,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/paula-vasii/",
+      "mainImages": 5,
+      "unsized": [
+        {
+          "src": "/media/563f1eb445e81d36e788.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 2048,
+            "height": 1856,
+            "bytes": 113952
+          },
+          "srcsetCandidates": 8,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/simona-luncasu/",
+      "mainImages": 5,
+      "unsized": [
+        {
+          "src": "/media/681aa29ecc3d6f809810.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 273,
+            "height": 328,
+            "bytes": 8212
+          },
+          "srcsetCandidates": 3,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cristina-raluca-oprea/",
+      "mainImages": 5,
+      "unsized": [
+        {
+          "src": "/media/e03aab5d164e96beda62.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 913,
+            "height": 1110,
+            "bytes": 71258
+          },
+          "srcsetCandidates": 7,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/corina-gugulus/",
+      "mainImages": 5,
+      "unsized": [
+        {
+          "src": "/media/a239658766f2c1cb73aa.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 913,
+            "height": 1110,
+            "bytes": 56648
+          },
+          "srcsetCandidates": 7,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/adelina-gheorghe/",
+      "mainImages": 5,
+      "unsized": [
+        {
+          "src": "/media/68b0c8405d164e4b3553.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 425,
+            "height": 565,
+            "bytes": 42940
+          },
+          "srcsetCandidates": 5,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/alexandra-florina-matei/",
+      "mainImages": 5,
+      "unsized": [
+        {
+          "src": "/media/35487b90e483d1c1409d.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1080,
+            "height": 1350,
+            "bytes": 97520
+          },
+          "srcsetCandidates": 8,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/sorina-dumitru/",
+      "mainImages": 5,
+      "unsized": [
+        {
+          "src": "/media/48b773f716d8a6eadf21.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 226,
+            "height": 300,
+            "bytes": 12044
+          },
+          "srcsetCandidates": 4,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/andra-vasile/",
+      "mainImages": 5,
+      "unsized": [
+        {
+          "src": "/media/57d3ab38f55730025b04.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 1395,
+            "bytes": 178944
+          },
+          "srcsetCandidates": 7,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/dilan-yalcin/",
+      "mainImages": 5,
+      "unsized": [
+        {
+          "src": "/media/72faf43d9d60ad705abc.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 2145,
+            "height": 2096,
+            "bytes": 177958
+          },
+          "srcsetCandidates": 9,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/maria-mirabela-chirculete/",
+      "mainImages": 5,
+      "unsized": [
+        {
+          "src": "/media/e4413707060f70487a61.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1962,
+            "height": 2560,
+            "bytes": 194164
+          },
+          "srcsetCandidates": 9,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/test-de-plasare/",
+      "mainImages": 4,
+      "unsized": []
+    },
+    {
+      "route": "/inscriere-cursuri-pro-erudio/",
+      "mainImages": 18,
+      "unsized": [
+        {
+          "src": "/media/cf939e77987b6d1e0fe1.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 40210
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+      "mainImages": 5,
+      "unsized": []
+    },
+    {
+      "route": "/fa-o-fapta-buna/",
+      "mainImages": 5,
+      "unsized": [
+        {
+          "src": "/media/a4a78ad1bddeda32d3c3.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 25102
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/da-valoare-diplomelor-tale/",
+      "mainImages": 5,
+      "unsized": [
+        {
+          "src": "/media/8834839a74ec1444359e.jpg",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1046,
+            "height": 459,
+            "bytes": 14717
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/file-de-poveste/",
+      "mainImages": 34,
+      "unsized": []
+    },
+    {
+      "route": "/articole-pro-erudio/",
+      "mainImages": 11,
+      "unsized": []
+    },
+    {
+      "route": "/cursuri-de-limba-engleza-pentru-copii-si-adolescenti/",
+      "mainImages": 14,
+      "unsized": [
+        {
+          "src": "/media/8b43fc53b2b0bea56dbc.jpg",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 33526
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/5d2656372047874225b4.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 85874
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/b2385f7de7201b7b8a09.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 43250
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/4065ee4431b3e46ba606.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 36898
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/5914dab54a86b9371b2e.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 100646
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/96d89b41ad21f0a4805b.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 57744
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/7f8e22a36a2464bdbfd3.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 46798
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/908d043eaae783555328.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 57836
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/300e525a923d16f42579.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1672,
+            "height": 940,
+            "bytes": 124622
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/assets/9ff3d201abcce9-1200w-BAk9CWGX.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 58920
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+      "mainImages": 14,
+      "unsized": [
+        {
+          "src": "/media/5d2656372047874225b4.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 85874
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/48f3b67f73dd7b7600df.jpg",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": true,
+          "sourceDimensions": {
+            "width": 960,
+            "height": 470,
+            "bytes": 35507
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/fdf4f5539104a9e704ce.jpg",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": true,
+          "sourceDimensions": {
+            "width": 960,
+            "height": 467,
+            "bytes": 37710
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/ed3b9cc61008c45c17c1.jpg",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": true,
+          "sourceDimensions": {
+            "width": 960,
+            "height": 485,
+            "bytes": 33082
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/d71cf1bff5142987812c.jpg",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": true,
+          "sourceDimensions": {
+            "width": 960,
+            "height": 462,
+            "bytes": 46014
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/b5224093a492b85fb41e.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": true,
+          "sourceDimensions": {
+            "width": 800,
+            "height": 533,
+            "bytes": 80344
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/92d30f5d40936ecc3a47.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": true,
+          "sourceDimensions": {
+            "width": 800,
+            "height": 446,
+            "bytes": 49682
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-for-english/",
+      "mainImages": 14,
+      "unsized": [
+        {
+          "src": "/media/4d287860a3ec62e64762.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": true,
+          "sourceDimensions": {
+            "width": 800,
+            "height": 392,
+            "bytes": 41432
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/38e259df010241a23c8d.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": true,
+          "sourceDimensions": {
+            "width": 800,
+            "height": 389,
+            "bytes": 43226
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/4be5dd81f58e0126cc8b.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": true,
+          "sourceDimensions": {
+            "width": 800,
+            "height": 412,
+            "bytes": 40716
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/541d4180945c4f418a9a.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": true,
+          "sourceDimensions": {
+            "width": 800,
+            "height": 385,
+            "bytes": 52226
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/92d30f5d40936ecc3a47.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": true,
+          "sourceDimensions": {
+            "width": 800,
+            "height": 446,
+            "bytes": 49682
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/b5224093a492b85fb41e.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": true,
+          "sourceDimensions": {
+            "width": 800,
+            "height": 533,
+            "bytes": 80344
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/b2385f7de7201b7b8a09.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 43250
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/",
+      "mainImages": 15,
+      "unsized": [
+        {
+          "src": "/media/7580d99372a9c68ef37c.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": true,
+          "sourceDimensions": {
+            "width": 800,
+            "height": 533,
+            "bytes": 67218
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/d5b17be135d9d26eda99.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": true,
+          "sourceDimensions": {
+            "width": 800,
+            "height": 427,
+            "bytes": 60614
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/00c40c8aafd3ec1c853d.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": true,
+          "sourceDimensions": {
+            "width": 800,
+            "height": 354,
+            "bytes": 52868
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/e9b3a3dafe76a99bb980.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": true,
+          "sourceDimensions": {
+            "width": 800,
+            "height": 389,
+            "bytes": 60972
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/d10e5bf4e3aee329bd19.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": true,
+          "sourceDimensions": {
+            "width": 800,
+            "height": 533,
+            "bytes": 42110
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/9b82d1f80cfadf041900.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": true,
+          "sourceDimensions": {
+            "width": 800,
+            "height": 375,
+            "bytes": 50954
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/7724d0c9feae21a75056.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": true,
+          "sourceDimensions": {
+            "width": 800,
+            "height": 533,
+            "bytes": 62338
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/4065ee4431b3e46ba606.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 36898
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-fce-cae-cpe/",
+      "mainImages": 8,
+      "unsized": [
+        {
+          "src": "/media/5914dab54a86b9371b2e.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 100646
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ielts/",
+      "mainImages": 8,
+      "unsized": [
+        {
+          "src": "/media/96d89b41ad21f0a4805b.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 57744
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-pentru-tineri-head-for-toefl/",
+      "mainImages": 8,
+      "unsized": [
+        {
+          "src": "/media/7f8e22a36a2464bdbfd3.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 46798
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/modul-optional-de-pregatire-pentru-examenele-cambridge-english/",
+      "mainImages": 8,
+      "unsized": [
+        {
+          "src": "/media/908d043eaae783555328.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 57836
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cambridge-mock-tests/",
+      "mainImages": 8,
+      "unsized": [
+        {
+          "src": "/media/300e525a923d16f42579.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1672,
+            "height": 940,
+            "bytes": 124622
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-weekend-in-limba-engleza/cursuri-interactive-de-conversatie-cu-profesori-internationali/",
+      "mainImages": 8,
+      "unsized": [
+        {
+          "src": "/assets/9ff3d201abcce9-1200w-BAk9CWGX.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 58920
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/alte-cursuri-pentru-copii/",
+      "mainImages": 12,
+      "unsized": [
+        {
+          "src": "/media/de82a6e54135aa6fe301.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 39128
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/f4a1a42f2c134362d045.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 47794
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/alte-cursuri-pentru-copii/cursuri-de-limba-germana-pentru-copii-si-adolescenti/",
+      "mainImages": 15,
+      "unsized": [
+        {
+          "src": "/assets/2d7306bcf9d7ee-1920w-C__0kRyM.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1920,
+            "height": 1383,
+            "bytes": 162422
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/parler-francais-cest-cool/",
+      "mainImages": 15,
+      "unsized": [
+        {
+          "src": "/assets/course-banner-3-Bn-JH1j3.jpg",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1920,
+            "height": 1262,
+            "bytes": 246773
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/descopera-magia-dansului/",
+      "mainImages": 32,
+      "unsized": [
+        {
+          "src": "/assets/dance_classes_2-BRVsizBx.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 728,
+            "height": 408,
+            "bytes": 42260
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/281f8acc6f954a99322e.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 87506
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-limba-japoneza-pentru-copii/",
+      "mainImages": 32,
+      "unsized": [
+        {
+          "src": "/assets/af4264443c35d8-1254w-0TxqkpfH.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1254,
+            "height": 836,
+            "bytes": 81816
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/7a5b82378cddc60988e3.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1672,
+            "height": 941,
+            "bytes": 128724
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/",
+      "mainImages": 49,
+      "unsized": [
+        {
+          "src": "/media/2a73b8fc66200edd2401.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1672,
+            "height": 941,
+            "bytes": 105926
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-4-7-ani/",
+      "mainImages": 5,
+      "unsized": [
+        {
+          "src": "/media/c28381fccfe405391ce5.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 85294
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-8-11-ani/",
+      "mainImages": 31,
+      "unsized": [
+        {
+          "src": "/media/064e1ec7d38da952673f.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 82928
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/c28381fccfe405391ce5.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 85294
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/animal-kingdom/",
+      "mainImages": 31,
+      "unsized": [
+        {
+          "src": "/media/722fbb9585602fd368d5.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 44896
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/english-summer-courses/",
+      "mainImages": 30,
+      "unsized": [
+        {
+          "src": "/media/518974fd27192c89ef99.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 93206
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words/",
+      "mainImages": 30,
+      "unsized": [
+        {
+          "src": "/media/e57fbcb60f38fc98f9a6.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1733,
+            "height": 908,
+            "bytes": 188526
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/summer-fun-with-my-favourite-teacher/",
+      "mainImages": 5,
+      "unsized": [
+        {
+          "src": "/media/ffd75b478ed94f8a928f.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 63384
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-through-songs-copii-9-12-ani/",
+      "mainImages": 30,
+      "unsized": [
+        {
+          "src": "/media/59dffc7950f769ce6550.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 59506
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/be-dramatic-copii-9-12-ani/",
+      "mainImages": 30,
+      "unsized": [
+        {
+          "src": "/assets/download-BkbP-bM2.jpeg",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1500,
+            "height": 1159,
+            "bytes": 242510
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words-2/",
+      "mainImages": 30,
+      "unsized": [
+        {
+          "src": "/media/3c4b24f1b100fbc19590.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1734,
+            "height": 907,
+            "bytes": 173856
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/editors-club/",
+      "mainImages": 31,
+      "unsized": [
+        {
+          "src": "/media/0cf57e0de9608c1d026b.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 80500
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/assets/b0af525cc4648b-1467w-DUqTAkTp.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1467,
+            "height": 920,
+            "bytes": 143480
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-summer-boost/",
+      "mainImages": 30,
+      "unsized": [
+        {
+          "src": "/assets/english-summer-boost-cambridge-D3XPqMha.jpg",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1010,
+            "height": 585,
+            "bytes": 194678
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-over-a-glass-of-lemonade-copii-13-18-ani/",
+      "mainImages": 30,
+      "unsized": [
+        {
+          "src": "/assets/3afd7962e92217458ad4e0ec5e0e03f32e9d02ca_1600x1200-F0DVHQ5t.jpg",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1600,
+            "height": 1200,
+            "bytes": 175865
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/cinematics-copii-13-18-ani/",
+      "mainImages": 31,
+      "unsized": [
+        {
+          "src": "/media/c9eba31193216af21b9f.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 95814
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/assets/360_F_910386838_ieZpDKPnoAPW7yULHHohWtxqdIga2yPc-BL8dCgm9.jpg",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 643,
+            "height": 360,
+            "bytes": 41867
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-5-8-ani/",
+      "mainImages": 30,
+      "unsized": [
+        {
+          "src": "/assets/how-to-help-your-child-focus-in-school-scaled-CFe5GM6h.jpeg",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1500,
+            "height": 974,
+            "bytes": 78509
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-9-13-ani/",
+      "mainImages": 30,
+      "unsized": [
+        {
+          "src": "/assets/DEP827-crop-ocqSl4Q6.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 2880,
+            "height": 1620,
+            "bytes": 202352
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/apprendre-en-samusant/",
+      "mainImages": 30,
+      "unsized": [
+        {
+          "src": "/assets/d06147f58de787-1920w-BmKLUpO4.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1920,
+            "height": 1280,
+            "bytes": 152746
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/alte-cursuri-de-vara/hola-spaniola/",
+      "mainImages": 31,
+      "unsized": [
+        {
+          "src": "/assets/the-average-student-myth-5qXCU9nt.jpg",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 720,
+            "bytes": 115150
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/alte-cursuri-de-vara/japonia-cool/",
+      "mainImages": 31,
+      "unsized": [
+        {
+          "src": "/assets/2_School-kids-in-classroom-BGGgrfw1.avif",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 799,
+            "bytes": 40772
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/happy-confident-me/",
+      "mainImages": 30,
+      "unsized": [
+        {
+          "src": "/media/4b19f39b87f9b488aa97.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 103900
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-de-dezvoltare-emotionala-cu-psiholog/",
+      "mainImages": 16,
+      "unsized": [
+        {
+          "src": "/media/ddc6cad7c501d049e1a4.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 55652
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/",
+      "mainImages": 30,
+      "unsized": [
+        {
+          "src": "/media/9a40dec61672befeeb9d.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 121332
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/calatorie-in-pasi-de-dans/",
+      "mainImages": 30,
+      "unsized": [
+        {
+          "src": "/media/0da96e6e6c121fc38710.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1707,
+            "height": 960,
+            "bytes": 71266
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/evenimente/",
+      "mainImages": 10,
+      "unsized": []
+    },
+    {
+      "route": "/atelier-de-dansuri-de-craciun/",
+      "mainImages": 10,
+      "unsized": [
+        {
+          "src": "/media/6aca9bfad25129c9731f.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1920,
+            "height": 1080,
+            "bytes": 142912
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/atelier-de-dansuri-populare/",
+      "mainImages": 10,
+      "unsized": [
+        {
+          "src": "/media/4a72e6822eae5cc905aa.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1920,
+            "height": 1080,
+            "bytes": 212226
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/evenimente/halloween-party/",
+      "mainImages": 10,
+      "unsized": [
+        {
+          "src": "/media/6b7a1ee694eb68ced8f0.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 88332
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/evenimente/bring-a-friend-week/",
+      "mainImages": 10,
+      "unsized": [
+        {
+          "src": "/media/699b5ac1e778a8c8830b.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 35578
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/evenimente/atelierul-lui-mos-craciun/",
+      "mainImages": 12,
+      "unsized": [
+        {
+          "src": "/media/064805e2548c403d40ff.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 130162
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/d4c8de47deb66a714e1b.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 831,
+            "height": 364,
+            "bytes": 32502
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/24f9b73500845b203891.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 337,
+            "height": 96,
+            "bytes": 4812
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/evenimente/simulare-cambridge-english-exams/",
+      "mainImages": 10,
+      "unsized": [
+        {
+          "src": "/media/f2405ff652543294da4c.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 75078
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/mos-nicolae-vine-cu-surprize-la-pro-erudio/",
+      "mainImages": 6,
+      "unsized": [
+        {
+          "src": "/media/9deca7a404f724b9886b.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 113552
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/3a4edbb812234605a029.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 133110
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/evenimente/playday-pro-erudio/",
+      "mainImages": 11,
+      "unsized": [
+        {
+          "src": "/media/5326764c28446e963b47.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 81790
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/ecca8632b3f02108a2ff.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 97098
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/contact/",
+      "mainImages": 4,
+      "unsized": []
+    },
+    {
+      "route": "/cine-suntem/",
+      "mainImages": 20,
+      "unsized": [
+        {
+          "src": "/media/561e3af0ca702cd62104.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 850,
+            "height": 403,
+            "bytes": 68984
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/561e3af0ca702cd62104.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 850,
+            "height": 403,
+            "bytes": 68984
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+      "mainImages": 14,
+      "unsized": [
+        {
+          "src": "/media/cabddd656cc1725b9fe3.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 45968
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/cabddd656cc1725b9fe3.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 45968
+          },
+          "srcsetCandidates": 7,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/assets/CambridgeGold-BmxJig5L.png",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": true,
+          "sourceDimensions": {
+            "width": 592,
+            "height": 840,
+            "bytes": 83278
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/assets/b4928624b31ba4-1358w-BtmP01KY.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": true,
+          "sourceDimensions": {
+            "width": 1358,
+            "height": 1920,
+            "bytes": 65064
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/8-motive-sa-mi-trimit-copilul-tabara/",
+      "mainImages": 5,
+      "unsized": [
+        {
+          "src": "/assets/summer-camp-romania-BXBvvshf.jpg",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 800,
+            "bytes": 129476
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/expresii-din-limbi-straine-folosite-in-viata-de-zi-cu-zi/",
+      "mainImages": 12,
+      "unsized": [
+        {
+          "src": "/media/91b59f2b68ef37307f5a.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 34824
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/91b59f2b68ef37307f5a.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 34824
+          },
+          "srcsetCandidates": 7,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite/",
+      "mainImages": 12,
+      "unsized": [
+        {
+          "src": "/media/c4b3657aaa2b4efdbb26.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 52224
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/c4b3657aaa2b4efdbb26.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 52224
+          },
+          "srcsetCandidates": 7,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/structura-anului-scolar-2026-2027/",
+      "mainImages": 12,
+      "unsized": [
+        {
+          "src": "/media/f7fe61e5256ecd6b52ae.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 2560,
+            "height": 1442,
+            "bytes": 585038
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-weekend-in-limba-engleza/curs-de-limba-engleza-style-up/",
+      "mainImages": 9,
+      "unsized": [
+        {
+          "src": "/media/bd3ec7dfbfa63a1fcd78.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 59684
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/bd3ec7dfbfa63a1fcd78.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 59684
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-weekend-in-limba-engleza/curs-de-limba-engleza-act-out/",
+      "mainImages": 9,
+      "unsized": [
+        {
+          "src": "/media/3b421986f520a347f2d8.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 36820
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/3b421986f520a347f2d8.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 36820
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-weekend-in-limba-engleza/curs-in-limba-engleza-speak-up/",
+      "mainImages": 9,
+      "unsized": [
+        {
+          "src": "/media/8fae9139650e517c609b.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 23838
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/8fae9139650e517c609b.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 23838
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/alte-cursuri-pentru-copii/cursuri-de-limba-spaniola-pentru-copii/",
+      "mainImages": 16,
+      "unsized": [
+        {
+          "src": "/media/b403ea55fb0eb6e23f7c.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 125778
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/b403ea55fb0eb6e23f7c.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 125778
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-teatru-pentru-copii/",
+      "mainImages": 18,
+      "unsized": [
+        {
+          "src": "/media/f4a1a42f2c134362d045.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 47794
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/f4a1a42f2c134362d045.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 47794
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/82b3e26c54c012925746.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 250,
+            "height": 150,
+            "bytes": 2442
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/6443ba0d2eddd355f407.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 425,
+            "height": 565,
+            "bytes": 42614
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-sah-pentru-copii/",
+      "mainImages": 17,
+      "unsized": [
+        {
+          "src": "/media/b424940e266a0f038186.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 38904
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/970284e2e73f241608fa.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 250,
+            "height": 150,
+            "bytes": 3594
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/b424940e266a0f038186.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 38904
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/parinti-informati-copii-motivati-galerie-foto/",
+      "mainImages": 11,
+      "unsized": [
+        {
+          "src": "/media/b9b908cd9dfdeed2d49b.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1024,
+            "height": 480,
+            "bytes": 84084
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/b905ede71d4d7de54227.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1024,
+            "height": 480,
+            "bytes": 83816
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": false
+        }
+      ]
+    },
+    {
+      "route": "/storytime-5-6-ani-galerie-foto/",
+      "mainImages": 12,
+      "unsized": [
+        {
+          "src": "/media/9cad36f693c49f1e0be4.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 80638
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/9cad36f693c49f1e0be4.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 80638
+          },
+          "srcsetCandidates": 7,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/playday-la-pro-erudio/",
+      "mainImages": 12,
+      "unsized": [
+        {
+          "src": "/media/5326764c28446e963b47.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 81790
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/5326764c28446e963b47.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 81790
+          },
+          "srcsetCandidates": 7,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/storytime-13-24-iulie/",
+      "mainImages": 12,
+      "unsized": [
+        {
+          "src": "/media/064e1ec7d38da952673f.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 82928
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/064e1ec7d38da952673f.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 82928
+          },
+          "srcsetCandidates": 7,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/jurnalul-unui-pusti/",
+      "mainImages": 14,
+      "unsized": [
+        {
+          "src": "/media/766a9f836ed6f348c5a0.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 904,
+            "height": 469,
+            "bytes": 67740
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/766a9f836ed6f348c5a0.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 904,
+            "height": 469,
+            "bytes": 67740
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/a762cebe002942e8034b.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 169,
+            "height": 300,
+            "bytes": 6708
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/42ef7038ba75960bbfe2.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 300,
+            "height": 169,
+            "bytes": 6206
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/af6fde67210f7c865f63.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 150,
+            "height": 150,
+            "bytes": 4142
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/distractie-la-caldurica/",
+      "mainImages": 11,
+      "unsized": [
+        {
+          "src": "/media/9a40f5e1d843c8b706f5.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 92430
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/9a40f5e1d843c8b706f5.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 92430
+          },
+          "srcsetCandidates": 7,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/halloween-party-2015/",
+      "mainImages": 12,
+      "unsized": [
+        {
+          "src": "/media/693948a57f3e83324181.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 145932
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/693948a57f3e83324181.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 145932
+          },
+          "srcsetCandidates": 7,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/c1cb1ba8727efd6fda8f.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 150,
+            "height": 150,
+            "bytes": 7116
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1/",
+      "mainImages": 21,
+      "unsized": [
+        {
+          "src": "/media/c9eba31193216af21b9f.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 95814
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/c9eba31193216af21b9f.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 95814
+          },
+          "srcsetCandidates": 7,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/b12f395ba95e9a7390de.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 100,
+            "height": 100,
+            "bytes": 1700
+          },
+          "srcsetCandidates": 5,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/dc3c3cc21c20e32dd890.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 100,
+            "height": 100,
+            "bytes": 4194
+          },
+          "srcsetCandidates": 5,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/73e1faa2af6e4fa52cd4.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 100,
+            "height": 100,
+            "bytes": 3544
+          },
+          "srcsetCandidates": 5,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/2f49eced8f51f51256fe.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 100,
+            "height": 100,
+            "bytes": 4866
+          },
+          "srcsetCandidates": 5,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/1b0549b5c2336f150eee.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 100,
+            "height": 100,
+            "bytes": 3326
+          },
+          "srcsetCandidates": 5,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/b58ba4bd89a17016f641.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 150,
+            "height": 96,
+            "bytes": 3696
+          },
+          "srcsetCandidates": 3,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/24e5d0b3c19d183f0f42.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 150,
+            "height": 84,
+            "bytes": 5550
+          },
+          "srcsetCandidates": 3,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/2bf4e0d6de4cefda32a3.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 150,
+            "height": 81,
+            "bytes": 4842
+          },
+          "srcsetCandidates": 3,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/fe88497fc6865a13c163.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 150,
+            "height": 100,
+            "bytes": 5090
+          },
+          "srcsetCandidates": 3,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/d6cb72615d642de67c67.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 150,
+            "height": 94,
+            "bytes": 5450
+          },
+          "srcsetCandidates": 3,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/puppet-theatre-13-24-iulie/",
+      "mainImages": 12,
+      "unsized": [
+        {
+          "src": "/media/d7bd4e2639e5972a66a7.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 111192
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/d7bd4e2639e5972a66a7.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 111192
+          },
+          "srcsetCandidates": 7,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/storytime-6-8-ani-galerie-foto/",
+      "mainImages": 12,
+      "unsized": [
+        {
+          "src": "/media/9f2e9e0d4327b4420d79.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 116766
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/9f2e9e0d4327b4420d79.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 116766
+          },
+          "srcsetCandidates": 7,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/christmas-is-coming/",
+      "mainImages": 12,
+      "unsized": [
+        {
+          "src": "/media/fcdcea59c4959a37bda2.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 141112
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/fcdcea59c4959a37bda2.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 141112
+          },
+          "srcsetCandidates": 7,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/halloween-party-2016/",
+      "mainImages": 13,
+      "unsized": [
+        {
+          "src": "/media/eaccefdc6a3d426502ac.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 167162
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/2fe4058e4d0e9d48e5b7.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 175712
+          },
+          "srcsetCandidates": 7,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/5afa05e0f2bfa261ea58.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 150066
+          },
+          "srcsetCandidates": 7,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/petreceri-halloween-2017/",
+      "mainImages": 11,
+      "unsized": [
+        {
+          "src": "/media/c8937453e614ca7fe550.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 174302
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/f6e7a80d16e02eed829f.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 182022
+          },
+          "srcsetCandidates": 7,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/",
+      "mainImages": 30,
+      "unsized": [
+        {
+          "src": "/media/aeb54338a03b692140a7.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 154228
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/9a15d78bcec81f28b69d.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 155786
+          },
+          "srcsetCandidates": 7,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/013befec51c47589ce25.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 300,
+            "height": 131,
+            "bytes": 8824
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/conversatie-cu-profesor-nativ-englez-cadoul-meu-de-mos-nicolae/",
+      "mainImages": 12,
+      "unsized": [
+        {
+          "src": "/media/3a4edbb812234605a029.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 133110
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/3a4edbb812234605a029.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 133110
+          },
+          "srcsetCandidates": 7,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/a1d2024c26f0bcb958f5.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 150,
+            "height": 150,
+            "bytes": 7408
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/copilul-asculta-doar-daca-tipi-mit-sau-realitate/",
+      "mainImages": 17,
+      "unsized": [
+        {
+          "src": "/media/736d78a9179c9bb9c752.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1940,
+            "height": 1091,
+            "bytes": 123504
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/be823aba6a8d1cc47eda.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1117,
+            "height": 628,
+            "bytes": 61158
+          },
+          "srcsetCandidates": 8,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/0ac505d4a0681db8ed16.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 603,
+            "height": 353,
+            "bytes": 24720
+          },
+          "srcsetCandidates": 4,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/337be93e33aa401a120c.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 300,
+            "height": 300,
+            "bytes": 9898
+          },
+          "srcsetCandidates": 3,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/7703dcb7c811e36bff41.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 640,
+            "height": 336,
+            "bytes": 12998
+          },
+          "srcsetCandidates": 4,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/4e7998d443e43ae108d7.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 606,
+            "height": 341,
+            "bytes": 10222
+          },
+          "srcsetCandidates": 4,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/fea425158061636cb36e.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 422,
+            "height": 281,
+            "bytes": 21232
+          },
+          "srcsetCandidates": 3,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/structura-anului-scolar/",
+      "mainImages": 12,
+      "unsized": [
+        {
+          "src": "/media/ee17c35e2696a11dba77.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 2560,
+            "height": 1683,
+            "bytes": 175820
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/8f23300efa18df747b9c.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 955,
+            "height": 628,
+            "bytes": 46832
+          },
+          "srcsetCandidates": 8,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/structura-anului-scolar-2024-2025/",
+      "mainImages": 12,
+      "unsized": [
+        {
+          "src": "/media/d8b969849ee83dd643eb.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 87156
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/d8b969849ee83dd643eb.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 87156
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/structura-anului-scolar-2023-2024/",
+      "mainImages": 12,
+      "unsized": [
+        {
+          "src": "/media/e6492556ff054e0f59f2.jpg",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 792,
+            "height": 420,
+            "bytes": 37772
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/e6492556ff054e0f59f2.jpg",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 792,
+            "height": 420,
+            "bytes": 37772
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": false
+        }
+      ]
+    },
+    {
+      "route": "/ateliere-de-dezvoltare-emotionala-pentru-copii-2/",
+      "mainImages": 6,
+      "unsized": [
+        {
+          "src": "/media/ce1871a9076bec4717a1.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 96602
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/ce1871a9076bec4717a1.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 96602
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/alte-cursuri-pentru-copii/proiectul-arta/pictaaam/",
+      "mainImages": 10,
+      "unsized": [
+        {
+          "src": "/media/b8c2ba8f7421e0cfed1d.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 74332
+          },
+          "srcsetCandidates": 7,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/b8c2ba8f7421e0cfed1d.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 74332
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/013befec51c47589ce25.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 300,
+            "height": 131,
+            "bytes": 8824
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/alte-cursuri-pentru-copii/proiectul-arta/cutiuta-magica/",
+      "mainImages": 10,
+      "unsized": [
+        {
+          "src": "/media/922368fb7a57c6b57db5.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 67114
+          },
+          "srcsetCandidates": 7,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/922368fb7a57c6b57db5.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 67114
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/013befec51c47589ce25.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 300,
+            "height": 131,
+            "bytes": 8824
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/alte-cursuri-pentru-copii/proiectul-arta/",
+      "mainImages": 11,
+      "unsized": [
+        {
+          "src": "/media/a6928b2fb1d5dfdb0eb7.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 36878
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/5f37a6723d2596338c43.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 46030
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/922368fb7a57c6b57db5.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 67114
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/b8c2ba8f7421e0cfed1d.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 74332
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/alte-cursuri-pentru-copii/proiectul-arta/clubul-iubeste-arta/",
+      "mainImages": 10,
+      "unsized": [
+        {
+          "src": "/media/a6928b2fb1d5dfdb0eb7.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 36878
+          },
+          "srcsetCandidates": 7,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/a6928b2fb1d5dfdb0eb7.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 36878
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/013befec51c47589ce25.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 300,
+            "height": 131,
+            "bytes": 8824
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/planeta-animalelor/",
+      "mainImages": 17,
+      "unsized": [
+        {
+          "src": "/media/46115cd2c7abfc07818d.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 159402
+          },
+          "srcsetCandidates": 7,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/46115cd2c7abfc07818d.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 159402
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/013befec51c47589ce25.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 300,
+            "height": 131,
+            "bytes": 8824
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/o-lume-de-poveste/",
+      "mainImages": 18,
+      "unsized": [
+        {
+          "src": "/media/b408adfd530f771ee9e6.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 120160
+          },
+          "srcsetCandidates": 7,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/b408adfd530f771ee9e6.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 120160
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/013befec51c47589ce25.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 300,
+            "height": 131,
+            "bytes": 8824
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/creioane-si-culori/",
+      "mainImages": 17,
+      "unsized": [
+        {
+          "src": "/media/5f37a6723d2596338c43.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 46030
+          },
+          "srcsetCandidates": 7,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/5f37a6723d2596338c43.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 46030
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/013befec51c47589ce25.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 300,
+            "height": 131,
+            "bytes": 8824
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/puppet-theatre-copii-4-6-ani/",
+      "mainImages": 33,
+      "unsized": [
+        {
+          "src": "/media/014e55ba91f30883410f.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 41068
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/d7bd4e2639e5972a66a7.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 111192
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/6ba0150a6529a6cbb894.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 150,
+            "height": 150,
+            "bytes": 5738
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/014e55ba91f30883410f.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 41068
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-1-copii-8-11-ani/",
+      "mainImages": 31,
+      "unsized": [
+        {
+          "src": "/media/4cffc9525054ef01da15.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 64428
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/4cffc9525054ef01da15.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 64428
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-2-copii-8-11-ani/",
+      "mainImages": 31,
+      "unsized": [
+        {
+          "src": "/media/25d455ee14337d02c0c7.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 64474
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/25d455ee14337d02c0c7.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 64474
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-romana-si-engleza/the-earth-is-alive-copii-6-10-ani/",
+      "mainImages": 31,
+      "unsized": [
+        {
+          "src": "/media/dd6d07de9150059807f3.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 37244
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/dd6d07de9150059807f3.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 37244
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/british-games-cursuri-intensive-de-vara/",
+      "mainImages": 31,
+      "unsized": [
+        {
+          "src": "/media/cb51c8218644b813124e.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 65980
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/cb51c8218644b813124e.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 65980
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/dig-into-reading/",
+      "mainImages": 31,
+      "unsized": [
+        {
+          "src": "/media/a094e6b20a5a858c2501.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 61582
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/8a2139d55e4c80da129e.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 51122
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/head-for-exams-copii-13-18-ani/",
+      "mainImages": 23,
+      "unsized": [
+        {
+          "src": "/media/5fd3ef2f7522f7b0d069.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 32054
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/5fd3ef2f7522f7b0d069.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 32054
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/summer-school-perfect-fit/",
+      "mainImages": 31,
+      "unsized": [
+        {
+          "src": "/media/7ceb77338e356318a05d.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 50588
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/7ceb77338e356318a05d.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 50588
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/love-gaming-learn-english/",
+      "mainImages": 31,
+      "unsized": [
+        {
+          "src": "/media/0780d4c792cbad9f0af6.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 58482
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/0780d4c792cbad9f0af6.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 58482
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/",
+      "mainImages": 30,
+      "unsized": [
+        {
+          "src": "/media/c303f53e3316c6d684fc.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 41908
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/c28381fccfe405391ce5.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 85294
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/a094e6b20a5a858c2501.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 61582
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/assets/download-BkbP-bM2.jpeg",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1500,
+            "height": 1159,
+            "bytes": 242510
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/59dffc7950f769ce6550.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 59506
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/",
+      "mainImages": 8,
+      "unsized": []
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/",
+      "mainImages": 9,
+      "unsized": []
+    },
+    {
+      "route": "/be-your-own-kind-of-beautiful/",
+      "mainImages": 32,
+      "unsized": [
+        {
+          "src": "/media/bca22c55e894b120a0cb.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 59718
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/assets/about-classroom-C9_E-MDH.jpg",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 800,
+            "height": 600,
+            "bytes": 68583
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/tomorrows-leaders/",
+      "mainImages": 32,
+      "unsized": [
+        {
+          "src": "/media/3a73d7712981cc93b143.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 34858
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/3a73d7712981cc93b143.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 34858
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/ziua-certificatelor-cambridge/",
+      "mainImages": 11,
+      "unsized": [
+        {
+          "src": "/media/cabddd656cc1725b9fe3.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 45968
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/adelinda-selaru/",
+      "mainImages": 6,
+      "unsized": [
+        {
+          "src": "/media/650d545df400653c3ff3.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 425,
+            "height": 565,
+            "bytes": 42754
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/9a0480534ff8a9741b0c.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 226,
+            "height": 300,
+            "bytes": 14164
+          },
+          "srcsetCandidates": 5,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/ioana-zabava/",
+      "mainImages": 6,
+      "unsized": [
+        {
+          "src": "/media/e7ea39aa4cf710300536.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 425,
+            "height": 565,
+            "bytes": 20394
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/3b149e064e0a79759eee.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 226,
+            "height": 300,
+            "bytes": 8258
+          },
+          "srcsetCandidates": 5,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/monica-arsenie/",
+      "mainImages": 6,
+      "unsized": [
+        {
+          "src": "/media/edd61ddca35e4f58b366.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 425,
+            "height": 565,
+            "bytes": 33248
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/297c52feb5496fe3c881.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 226,
+            "height": 300,
+            "bytes": 13106
+          },
+          "srcsetCandidates": 5,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/adelina-chirieci/",
+      "mainImages": 6,
+      "unsized": [
+        {
+          "src": "/media/9ab445659e63dccf2278.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 226,
+            "height": 300,
+            "bytes": 17544
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/d3849b7d7ff212776ad2.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 226,
+            "height": 300,
+            "bytes": 16950
+          },
+          "srcsetCandidates": 4,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/alexandru-lica/",
+      "mainImages": 6,
+      "unsized": [
+        {
+          "src": "/media/9bd3c87945b7cc891e1c.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 425,
+            "height": 565,
+            "bytes": 20690
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/6200014b78117adde81f.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 226,
+            "height": 300,
+            "bytes": 7628
+          },
+          "srcsetCandidates": 5,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/ana-maria-barbu/",
+      "mainImages": 6,
+      "unsized": [
+        {
+          "src": "/media/574bbd716ac7ac5a6345.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 425,
+            "height": 565,
+            "bytes": 43242
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/1bd1ba88a00fb3d26bcc.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 226,
+            "height": 300,
+            "bytes": 17118
+          },
+          "srcsetCandidates": 5,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/aura-taranu/",
+      "mainImages": 6,
+      "unsized": [
+        {
+          "src": "/media/baf2e5a23c6ca95fb241.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 425,
+            "height": 565,
+            "bytes": 28566
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/baf2e5a23c6ca95fb241.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 425,
+            "height": 565,
+            "bytes": 28566
+          },
+          "srcsetCandidates": 5,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/ionela-alina-croitoru/",
+      "mainImages": 6,
+      "unsized": [
+        {
+          "src": "/media/823c3c2955c0ddc69e8f.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 226,
+            "height": 300,
+            "bytes": 17530
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/823c3c2955c0ddc69e8f.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 226,
+            "height": 300,
+            "bytes": 17530
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/luis-fernandez/",
+      "mainImages": 5,
+      "unsized": [
+        {
+          "src": "/media/0014cb41f3d9f45590fd.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 226,
+            "height": 300,
+            "bytes": 12612
+          },
+          "srcsetCandidates": 5,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/loreta-neculai/",
+      "mainImages": 6,
+      "unsized": [
+        {
+          "src": "/media/6443ba0d2eddd355f407.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 425,
+            "height": 565,
+            "bytes": 42614
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/fa5db6acaaff29927a04.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 226,
+            "height": 300,
+            "bytes": 12952
+          },
+          "srcsetCandidates": 5,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/titica-iasmina/",
+      "mainImages": 6,
+      "unsized": [
+        {
+          "src": "/media/fef15d7b1b8e37e0cf39.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1717,
+            "height": 2560,
+            "bytes": 193360
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/84ffbef7903423aa1992.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 201,
+            "height": 300,
+            "bytes": 8092
+          },
+          "srcsetCandidates": 9,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/hunter-wilson/",
+      "mainImages": 5,
+      "unsized": [
+        {
+          "src": "/media/23cae14e055c55fbf35b.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 425,
+            "height": 565,
+            "bytes": 33026
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/catalina-irimia/",
+      "mainImages": 6,
+      "unsized": [
+        {
+          "src": "/media/d381ad317fde1d4614a0.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 425,
+            "height": 565,
+            "bytes": 17186
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/d381ad317fde1d4614a0.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 425,
+            "height": 565,
+            "bytes": 17186
+          },
+          "srcsetCandidates": 5,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/miguel-angel-villaescusa/",
+      "mainImages": 5,
+      "unsized": []
+    },
+    {
+      "route": "/jocul-modul-perfect-de-a-pune-bazele-unei-educatii-solide/",
+      "mainImages": 14,
+      "unsized": [
+        {
+          "src": "/media/d5e5511df4336e519088.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 99686
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/d5e5511df4336e519088.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 99686
+          },
+          "srcsetCandidates": 7,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/dbaa1cdaee1d10c3751c.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 216,
+            "height": 300,
+            "bytes": 15280
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/68762b011044c3402327.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 150,
+            "height": 150,
+            "bytes": 4730
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/structura-anului-scolar-2021-2022/",
+      "mainImages": 12,
+      "unsized": [
+        {
+          "src": "/media/abbca23aa8b881ddc7e1.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 792,
+            "height": 420,
+            "bytes": 59986
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/abbca23aa8b881ddc7e1.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 792,
+            "height": 420,
+            "bytes": 59986
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": false
+        }
+      ]
+    },
+    {
+      "route": "/structura-anului-scolar-2020-2021/",
+      "mainImages": 12,
+      "unsized": [
+        {
+          "src": "/media/46995417d8e8b72e146b.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 2016,
+            "height": 1512,
+            "bytes": 316190
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/19c7bff9c81264d5c03a.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 837,
+            "height": 628,
+            "bytes": 76572
+          },
+          "srcsetCandidates": 8,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/structura-anului-scolar-2018-2019/",
+      "mainImages": 12,
+      "unsized": [
+        {
+          "src": "/media/7ca9c877f5e70c2cee81.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 2560,
+            "height": 1735,
+            "bytes": 430326
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/6cba43950aa6b7085487.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 927,
+            "height": 628,
+            "bytes": 91912
+          },
+          "srcsetCandidates": 8,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cine-suntem/georgeta-nedelcu/",
+      "mainImages": 5,
+      "unsized": [
+        {
+          "src": "/media/59d75b78328dbe7f889a.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 200,
+            "height": 300,
+            "bytes": 3422
+          },
+          "srcsetCandidates": 5,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/",
+      "mainImages": 9,
+      "unsized": [
+        {
+          "src": "/media/da7f95db54b1b57b0482.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 40856
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligentei-emotionale-la-copii/",
+      "mainImages": 17,
+      "unsized": [
+        {
+          "src": "/media/0331433f2de481ad0580.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 57014
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/0331433f2de481ad0580.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 57014
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/its-funny-and-you-know-it/",
+      "mainImages": 32,
+      "unsized": [
+        {
+          "src": "/media/19747bcc64dae3cb868f.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 43590
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/19747bcc64dae3cb868f.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 43590
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/successful-writers-copii-9-12-ani/",
+      "mainImages": 32,
+      "unsized": [
+        {
+          "src": "/media/37cb399f2ca69f88ec30.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 45954
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/37cb399f2ca69f88ec30.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 45954
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/planeta-animalelor/",
+      "mainImages": 18,
+      "unsized": [
+        {
+          "src": "/media/46115cd2c7abfc07818d.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 159402
+          },
+          "srcsetCandidates": 7,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/46115cd2c7abfc07818d.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 159402
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/013befec51c47589ce25.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 300,
+            "height": 131,
+            "bytes": 8824
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/creioane-si-culori/",
+      "mainImages": 18,
+      "unsized": [
+        {
+          "src": "/media/5f37a6723d2596338c43.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 46030
+          },
+          "srcsetCandidates": 7,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/5f37a6723d2596338c43.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 46030
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/013befec51c47589ce25.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 300,
+            "height": 131,
+            "bytes": 8824
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog-3/",
+      "mainImages": 32,
+      "unsized": [
+        {
+          "src": "/media/5d448e8ae9eb434f1185.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 58154
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/5d448e8ae9eb434f1185.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 58154
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog-2/",
+      "mainImages": 32,
+      "unsized": [
+        {
+          "src": "/media/4d6bcc3c6ccd170fa25e.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 74416
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/4d6bcc3c6ccd170fa25e.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 74416
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog/",
+      "mainImages": 33,
+      "unsized": [
+        {
+          "src": "/media/3d029a29b55441680f44.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 60780
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/3d029a29b55441680f44.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 60780
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/7e53e1a007f9d15601ef.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 870,
+            "height": 454,
+            "bytes": 57248
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta/",
+      "mainImages": 12,
+      "unsized": [
+        {
+          "src": "/media/3ca26cae0b3f9fa81264.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 71466
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/3ca26cae0b3f9fa81264.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 71466
+          },
+          "srcsetCandidates": 7,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-pregatire-pentru-examene/",
+      "mainImages": 8,
+      "unsized": []
+    },
+    {
+      "route": "/cine-suntem/anamaria-mihai/",
+      "mainImages": 5,
+      "unsized": [
+        {
+          "src": "/media/39e5f8b86ba0fd8e68bc.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 226,
+            "height": 300,
+            "bytes": 10462
+          },
+          "srcsetCandidates": 5,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/",
+      "mainImages": 7,
+      "unsized": [
+        {
+          "src": "/media/5ff7ba40d0dbd3049ae1.jpg",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 628,
+            "bytes": 27039
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/de-ce-limba-engleza/",
+      "mainImages": 13,
+      "unsized": [
+        {
+          "src": "/media/6990a188467e65494d01.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 21792
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/6990a188467e65494d01.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 21792
+          },
+          "srcsetCandidates": 7,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/3441d7b0bd348e6e3af4.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 926,
+            "height": 430,
+            "bytes": 53310
+          },
+          "srcsetCandidates": 6,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/structura-anului-scolar-2017-2018/",
+      "mainImages": 12,
+      "unsized": [
+        {
+          "src": "/media/e437a60d9c03afc0ee96.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 2560,
+            "height": 1716,
+            "bytes": 370156
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/ef1998697c5ca9ebeb20.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 937,
+            "height": 628,
+            "bytes": 80402
+          },
+          "srcsetCandidates": 8,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/structura-anului-scolar-2016-2017/",
+      "mainImages": 12,
+      "unsized": [
+        {
+          "src": "/media/1b6906cf4b328ee1336b.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1600,
+            "height": 1200,
+            "bytes": 124406
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/81c6c8525c7a6c09256f.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 837,
+            "height": 628,
+            "bytes": 55282
+          },
+          "srcsetCandidates": 8,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/structura-anului-scolar-2015-2016/",
+      "mainImages": 12,
+      "unsized": [
+        {
+          "src": "/media/3a42fc424b392347fee2.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 36870
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/3a42fc424b392347fee2.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 36870
+          },
+          "srcsetCandidates": 7,
+          "consistentIntrinsicRatio": true
+        }
+      ]
+    },
+    {
+      "route": "/cum-sa-i-cultiv-copilului-meu-dragul-de-lectura/",
+      "mainImages": 13,
+      "unsized": [
+        {
+          "src": "/media/1b740a1545d7bb6c2767.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": true,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 46618
+          },
+          "srcsetCandidates": 0,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/1b740a1545d7bb6c2767.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 480,
+            "bytes": 46618
+          },
+          "srcsetCandidates": 7,
+          "consistentIntrinsicRatio": true
+        },
+        {
+          "src": "/media/18c53fa7971813d6db7f.webp",
+          "sized": false,
+          "loading": "lazy",
+          "bodyArticle": true,
+          "hiddenLegacyIntro": false,
+          "cardOrGallery": false,
+          "sourceDimensions": {
+            "width": 1200,
+            "height": 212,
+            "bytes": 41282
+          },
+          "srcsetCandidates": 7,
+          "consistentIntrinsicRatio": false
+        }
+      ]
+    },
+    {
+      "route": "/declaratie-de-consimtamant/",
+      "mainImages": 3,
+      "unsized": []
+    },
+    {
+      "route": "/regulament-de-ordine-interioara/",
+      "mainImages": 3,
+      "unsized": []
+    },
+    {
+      "route": "/niveluri-limba-engleza-a1-a2-b1-b2-c1-c2/",
+      "mainImages": 4,
+      "unsized": []
+    },
+    {
+      "route": "/termeni-si-conditii-de-utilizare/",
+      "mainImages": 3,
+      "unsized": []
+    }
+  ],
+  "scope": "Only images inside main in indexable SSR HTML. Missing attributes do not establish CLS; CSS boxes and hidden images may already reserve space. Ratio compares canonical original with every local srcset candidate, with 1.5% tolerance for rounding."
+}

@@ -1,0 +1,18 @@
+﻿[
+    {
+        "file":  ".\\backend\\registration\\service.php",
+        "result":  "PASS"
+    },
+    {
+        "file":  ".\\backend\\registration\\worker.php",
+        "result":  "PASS"
+    },
+    {
+        "file":  ".\\backend\\tests\\registration-worker.php",
+        "result":  "PASS"
+    },
+    {
+        "file":  ".\\public\\api\\registration.php",
+        "result":  "PASS"
+    }
+]

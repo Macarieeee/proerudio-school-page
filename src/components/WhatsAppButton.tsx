@@ -1,4 +1,9 @@
+import { useLocation } from 'react-router-dom';
+import '@/styles/school-navigation.css';
+
 export default function WhatsAppButton() {
+  const { pathname } = useLocation();
+
   return (
     <a
       href="https://wa.me/40724527838"
@@ -6,7 +11,8 @@ export default function WhatsAppButton() {
       rel="noopener noreferrer"
       aria-label="Scrie-ne pe WhatsApp la 0724 527 838"
       title="Scrie-ne pe WhatsApp"
-      className="fixed z-40 flex h-14 w-14 items-center justify-center rounded-full bg-[#128C4A] text-white shadow-lg transition-colors hover:bg-[#0D703B] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#128C4A]"
+      data-registration={pathname.startsWith('/inscriere')}
+      className="school-whatsapp fixed z-40 flex h-14 w-14 items-center justify-center rounded-full bg-[#128C4A] text-white shadow-lg transition-colors hover:bg-[#0D703B] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#128C4A]"
       style={{ right: 'max(20px, env(safe-area-inset-right))', bottom: 'max(20px, env(safe-area-inset-bottom))' }}
     >
       <svg viewBox="0 0 24 24" className="h-8 w-8" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">

@@ -1,0 +1,310 @@
+[
+  {
+    "id": "curs-de-limba-engleza-join-us-in-englishland",
+    "kind": "annual",
+    "title": "Curs de limba engleza – JOIN US IN ENGLISHLAND",
+    "groups": [
+      {
+        "id": "grupa-1",
+        "label": "Join Us in Englishland 1"
+      },
+      {
+        "id": "grupa-2",
+        "label": "Join Us in Englishland 2"
+      },
+      {
+        "id": "grupa-3",
+        "label": "Join Us in Englishland 3"
+      }
+    ]
+  },
+  {
+    "id": "curs-de-limba-engleza-join-us-for-english",
+    "kind": "annual",
+    "title": "Curs de limba engleza – JOIN US FOR ENGLISH",
+    "groups": [
+      {
+        "id": "grupa-1",
+        "label": "Join Us for English 1"
+      },
+      {
+        "id": "grupa-2",
+        "label": "Join Us for English 2"
+      },
+      {
+        "id": "grupa-3",
+        "label": "Join Us for English 3"
+      }
+    ]
+  },
+  {
+    "id": "curs-de-limba-engleza-head-for-ketpet",
+    "kind": "annual",
+    "title": "Curs de limba engleza Head For Key/Preliminary",
+    "groups": [
+      {
+        "id": "grupa-1",
+        "label": "A2 Key for Schools"
+      },
+      {
+        "id": "grupa-2",
+        "label": "B1 Preliminary for Schools"
+      }
+    ]
+  },
+  {
+    "id": "curs-de-limba-engleza-head-for-fce-cae-cpe",
+    "kind": "annual",
+    "title": "Curs de limba engleza HEAD FOR FCE/CAE/CPE",
+    "groups": [
+      {
+        "id": "grupa-1",
+        "label": "B2 First"
+      },
+      {
+        "id": "grupa-2",
+        "label": "C1 Advanced"
+      },
+      {
+        "id": "grupa-3",
+        "label": "C2 Proficiency"
+      }
+    ]
+  },
+  {
+    "id": "curs-de-limba-engleza-head-for-ielts",
+    "kind": "annual",
+    "title": "Curs de limba engleza HEAD FOR IELTS",
+    "groups": []
+  },
+  {
+    "id": "curs-de-limba-engleza-pentru-tineri-head-for-toefl",
+    "kind": "annual",
+    "title": "Curs de limba engleza pentru tineri HEAD FOR TOEFL",
+    "groups": []
+  },
+  {
+    "id": "modul-optional-de-pregatire-pentru-examenele-cambridge-english",
+    "kind": "annual",
+    "title": "Modul opțional de pregătire pentru examenele Cambridge English",
+    "groups": []
+  },
+  {
+    "id": "cambridge-mock-tests",
+    "kind": "annual",
+    "title": "Cambridge Mock Tests",
+    "groups": []
+  },
+  {
+    "id": "cursuri-interactive-de-conversatie-cu-profesori-internationali",
+    "kind": "annual",
+    "title": "Cursuri interactive/de conversație cu profesori internaționali",
+    "groups": []
+  },
+  {
+    "id": "cursuri-de-limba-germana-pentru-copii-si-adolescenti",
+    "kind": "annual",
+    "title": "Cursuri de limba germană pentru copii și adolescenți",
+    "groups": [
+      {
+        "id": "wieso-nicht-1",
+        "label": "Wieso nicht? 1"
+      },
+      {
+        "id": "wieso-nicht-2",
+        "label": "Wieso nicht? 2"
+      },
+      {
+        "id": "wieso-nicht-3",
+        "label": "Wieso nicht? 3"
+      }
+    ]
+  },
+  {
+    "id": "parler-francais-cest-cool",
+    "kind": "annual",
+    "title": "Parler français, c’est cool!",
+    "groups": []
+  },
+  {
+    "id": "descopera-magia-dansului",
+    "kind": "annual",
+    "title": "Descoperă Magia Dansului!",
+    "groups": []
+  },
+  {
+    "id": "cursuri-de-limba-japoneza-pentru-copii",
+    "kind": "annual",
+    "title": "Haide să învățăm limba japoneză!",
+    "groups": []
+  },
+  {
+    "id": "cursuri-de-sah-pentru-copii",
+    "kind": "annual",
+    "title": "Cursuri de șah pentru copii",
+    "groups": []
+  },
+  {
+    "id": "storytime-copii-4-7-ani",
+    "kind": "summer",
+    "title": "Storytime! – Copii 4 - 7 ani",
+    "groups": []
+  },
+  {
+    "id": "storytime-copii-8-11-ani",
+    "kind": "summer",
+    "title": "Storytime! – Copii 8 - 11 ani",
+    "groups": []
+  },
+  {
+    "id": "animal-kingdom",
+    "kind": "summer",
+    "title": "Animal Kingdom",
+    "groups": []
+  },
+  {
+    "id": "english-summer-courses",
+    "kind": "summer",
+    "title": "English Summer Courses",
+    "groups": [
+      {
+        "id": "grupa-1",
+        "label": "5-7 ani"
+      },
+      {
+        "id": "grupa-2",
+        "label": "8-10 ani"
+      },
+      {
+        "id": "grupa-3",
+        "label": "11-13 ani"
+      }
+    ]
+  },
+  {
+    "id": "a-world-of-words",
+    "kind": "summer",
+    "title": "A World Of Words",
+    "groups": []
+  },
+  {
+    "id": "summer-fun-with-my-favourite-teacher",
+    "kind": "summer",
+    "title": "Summer Fun with My Favourite Teacher",
+    "groups": []
+  },
+  {
+    "id": "english-through-songs-copii-9-12-ani",
+    "kind": "summer",
+    "title": "English through Songs Copii 9 - 12 ani",
+    "groups": []
+  },
+  {
+    "id": "be-dramatic-copii-9-12-ani",
+    "kind": "summer",
+    "title": "Be DRAMAtic! – Copii 9 - 12 ani",
+    "groups": []
+  },
+  {
+    "id": "a-world-of-words-2",
+    "kind": "summer",
+    "title": "A World Of Words 2",
+    "groups": []
+  },
+  {
+    "id": "editors-club",
+    "kind": "summer",
+    "title": "Editors’ Club",
+    "groups": [
+      {
+        "id": "grupa-1",
+        "label": "O ședință"
+      },
+      {
+        "id": "grupa-2",
+        "label": "5 ședințe"
+      }
+    ]
+  },
+  {
+    "id": "english-summer-boost",
+    "kind": "summer",
+    "title": "ENGLISH SUMMER BOOST – Pregătire pentru examenele Cambridge",
+    "groups": []
+  },
+  {
+    "id": "english-over-a-glass-of-lemonade-copii-13-18-ani",
+    "kind": "summer",
+    "title": "Find Your Voice – Copii 13 - 18 ani",
+    "groups": []
+  },
+  {
+    "id": "cinematics-copii-13-18-ani",
+    "kind": "summer",
+    "title": "Cinematics – Copii 13 - 18 ani",
+    "groups": []
+  },
+  {
+    "id": "sprechen-sie-deutsch-copii-5-8-ani",
+    "kind": "summer",
+    "title": "Sprechen Sie Deutsch? – Copii 5 - 8 ani",
+    "groups": []
+  },
+  {
+    "id": "sprechen-sie-deutsch-copii-9-13-ani",
+    "kind": "summer",
+    "title": "Sprechen und Schreiben Sie Deutsch? – Copii 9 - 13 ani",
+    "groups": []
+  },
+  {
+    "id": "apprendre-en-samusant",
+    "kind": "summer",
+    "title": "Apprendre en s’amusant",
+    "groups": []
+  },
+  {
+    "id": "hola-spaniola",
+    "kind": "summer",
+    "title": "Hola Spaniola!",
+    "groups": []
+  },
+  {
+    "id": "japonia-cool",
+    "kind": "summer",
+    "title": "Japonia Cool – Introducere în limba și cultura japoneză",
+    "groups": [
+      {
+        "id": "grupa-1",
+        "label": "7-9 ani"
+      },
+      {
+        "id": "grupa-2",
+        "label": "9-13 ani"
+      }
+    ]
+  },
+  {
+    "id": "happy-confident-me",
+    "kind": "summer",
+    "title": "Happy Confident Me",
+    "groups": []
+  },
+  {
+    "id": "curs-de-dezvoltare-emotionala-cu-psiholog",
+    "kind": "summer",
+    "title": "Curs de dezvoltare emoțională cu psiholog",
+    "groups": []
+  },
+  {
+    "id": "arts-and-crafts",
+    "kind": "summer",
+    "title": "Arts and Crafts",
+    "groups": []
+  },
+  {
+    "id": "calatorie-in-pasi-de-dans",
+    "kind": "summer",
+    "title": "Călătorie în jurul lumii în pași de dans!",
+    "groups": []
+  }
+]

@@ -1,11 +1,16 @@
-import teacherBanner from '@/assets/2.jpg';
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import teacherBanner640w from '@/assets/optimized/de65556dc03f9a-640w.webp';
+import teacherBanner1280w from '@/assets/optimized/de65556dc03f9a-1280w.webp';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { Languages as ContentLanguagesIcon, GraduationCap as ContentGraduationCapIcon, BriefcaseBusiness as ContentBriefcaseBusinessIcon } from 'lucide-react';
+import teacherBanner from '@/assets/optimized/de65556dc03f9a-1920w.webp';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
+      <ResponsivePhoto variant="hero" srcSet={`${teacherBanner640w} 640w, ${teacherBanner1280w} 1280w, ${teacherBanner} 1920w`} sizes="100vw" src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -23,16 +28,16 @@ export default function Page() {
           {"Pro Erudio · School of English"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          {"Ioana Zabava"}
+          {"Ioana Zăbavă"}
         </h1>
       </div>
     </section>
   }>
-    <article className={"page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
       <section className={"mobile-page-intro"} aria-label={"Ioana Zabava"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Ioana-Zabava.jpg"} alt={"Ioana Zabava"} decoding={"async"} />
+        <img loading="lazy" src={"/media/e7ea39aa4cf710300536.webp"} alt={"Ioana Zabava"} decoding={"async"} />
         <h1>
-          {"Ioana Zabava"}
+          {"Ioana Zăbavă"}
         </h1>
       </section>
       <div>
@@ -49,17 +54,17 @@ export default function Page() {
                           <div>
                             <div>
                               <h2>
-                                <img decoding={"async"} alt={"Ioana-Zabava"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/Ioana-Zabava-226x300.jpg 226w, https://www.proerudio.ro/wp-content/uploads/2016/01/Ioana-Zabava-110x146.jpg 110w, https://www.proerudio.ro/wp-content/uploads/2016/01/Ioana-Zabava-38x50.jpg 38w, https://www.proerudio.ro/wp-content/uploads/2016/01/Ioana-Zabava-56x75.jpg 56w, https://www.proerudio.ro/wp-content/uploads/2016/01/Ioana-Zabava.jpg 425w"} sizes={"(max-width:767px) 226px, 226px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Ioana-Zabava-226x300.jpg"} className={"original-intro-image"} />
+                                <img loading="lazy" decoding={"async"} alt={"Ioana-Zabava"} srcSet={"/media/3b149e064e0a79759eee.webp 226w, /media/3b8b8d39623c27c9463c.webp 110w, /media/721626eca518f0264739.webp 38w, /media/88618615f1e1b099d809.webp 56w, /media/e7ea39aa4cf710300536.webp 425w"} sizes={"(max-width:767px) 226px, 226px"} src={"/media/3b149e064e0a79759eee.webp"} className={"original-intro-image"} />
                                 {"Ioana Zăbavă"}
                               </h2>
-                              <h6>
+                              <ContentHeading as="p" data-heading-style="h6" icon={ContentLanguagesIcon}>
                                 <span>
                                   {"PROFESOR DE LIMBĂ GERMANĂ ȘI ENGLEZĂ"}
                                 </span>
-                              </h6>
-                              <h3>
+                              </ContentHeading>
+                              <ContentHeading as="h3" icon={ContentGraduationCapIcon}>
                                 {"Formare profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   {"Absolventă a Facultății de Litere, secția engleză-germană, Universitatea din Craiova, 2014"}
@@ -68,18 +73,18 @@ export default function Page() {
                                   {"Absolventă a Facultății de Drept și Științe Sociale, departamentul Istorie și RISE, secția istorie, Universitatea din Craiova, 2014"}
                                 </li>
                                 <li>
-                                  {"Absolventă a Modulului Psiho-pedagogic pentru limbile engleză și germană și istorie"}
+                                  {"Absolventă a modulului psihopedagogic pentru limbile engleză și germană și istorie"}
                                 </li>
                                 <li>
                                   {"Bursă Erasmus în Innsbruck, Austria, 2012-2013"}
                                 </li>
                                 <li>
-                                  {"Certificat internațional de vorbitor de limba germană, DSD II, 2011, nivel C1 conform Cadrului European Comun de Referinta pentru Limbi"}
+                                  {"Certificat internațional de vorbitor de limba germană, DSD II, 2011, nivel C1 conform Cadrului european comun de referință pentru Limbi"}
                                 </li>
                               </ul>
-                              <h3>
-                                {"Experienta profesionala"}
-                              </h3>
+                              <ContentHeading as="h3" icon={ContentBriefcaseBusinessIcon}>
+                                {"Experiență profesională"}
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   {"Profesor de limba engleză la grădinița din cadrul Școlii Generale Nr.23 (actuală Nr. 24, Sf. Gheorghe), Craiova 2011-2012"}
@@ -100,9 +105,9 @@ export default function Page() {
                                   {"Voluntar la CdEC (translator germană), 2010-2011"}
                                 </li>
                               </ul>
-                              <h3>
-                                {"Participare la cursuri de formare profesionala si alte activități"}
-                              </h3>
+                              <ContentHeading as="h3" icon={ContentGraduationCapIcon}>
+                                {"Participare la cursuri de formare profesională și alte activități"}
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   {"Conferința națională organizată de Fischer International pentru profesori de limba engleză, 2015"}

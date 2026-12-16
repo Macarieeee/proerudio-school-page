@@ -74,6 +74,7 @@
 .friendly-course .detail-sidebar-card { border-radius: 24px; }
 @media (max-width: 767px) {
   .friendly-course .page-hero { border-radius: 0 0 32px 32px; min-height: 0; }
+  .friendly-course .page-hero > div.absolute { background: linear-gradient(90deg, rgb(15 57 49 / 91%), rgb(20 65 54 / 73%)); }
   .friendly-course .page-hero .container { padding-block: 32px; }
   .friendly-course .page-hero h1 { font-size: 2.4rem; }
   .friendly-course .detail-page-body { padding-block: 30px; }

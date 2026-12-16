@@ -1,0 +1,16 @@
+html { scroll-padding-bottom: var(--privacy-banner-space, 0px); }
+.privacy-banner-space { height: var(--privacy-banner-space, 0px); pointer-events: none; }
+body:has(.privacy-banner) .school-whatsapp { display: none; }
+.privacy-banner { position: fixed; inset: auto 1rem 1rem; z-index: 45; margin: auto; max-width: 72rem; display: flex; align-items: center; gap: 1.5rem; padding: 1.25rem; border: 1px solid #cbd7e3; border-radius: 1rem; background: #fffdf6; color: #19365c; box-shadow: 0 6px 30px #19365c25; }
+.privacy-banner h2 { font-size: 1.1rem; font-weight: 700; }
+.privacy-banner p { font-size: .9rem; line-height: 1.6; margin-top: .35rem; }
+.privacy-actions { display: flex; flex-wrap: wrap; gap: .65rem; flex-shrink: 0; }
+.privacy-dialog { color: #19365c; }
+.privacy-dialog label { display: flex; align-items: flex-start; gap: .8rem; padding-block: .5rem; }
+.privacy-dialog input { margin-top: .3rem; width: 1.25rem; height: 1.25rem; }
+.privacy-dialog small { display: block; margin-top: .3rem; line-height: 1.6; }
+.consent-embed { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: .65rem; padding: 1.25rem; min-height: 200px; border: 1px solid #d5dfeb; border-radius: .75rem; background: #eef3f8; text-align: center; color: #19365c; overflow: auto; }
+.page-content .consent-embed p { margin: 0; font-size: .95rem; }
+.consent-embed-button { border: 1px solid #19365c; border-radius: .5rem; padding: .6rem 1rem; min-height: 44px; font-weight: 600; }
+.consent-embed-button:focus-visible { outline: 3px solid #19365c; outline-offset: 3px; }
+@media(max-width: 767px) { .privacy-banner { flex-direction: column; align-items: stretch; inset-inline: .5rem; bottom: .5rem; max-height: min(75dvh, max(5rem, calc(100dvh - var(--site-header-height, 100px) - 5rem))); overflow-y: auto; gap: .8rem; } .privacy-actions { flex-shrink: 1; } .privacy-actions button { flex: 1 1 auto; } }

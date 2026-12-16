@@ -1,11 +1,16 @@
-import teacherBanner from '@/assets/2.jpg';
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import teacherBanner640w from '@/assets/optimized/de65556dc03f9a-640w.webp';
+import teacherBanner1280w from '@/assets/optimized/de65556dc03f9a-1280w.webp';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { GraduationCap as ContentGraduationCapIcon, BriefcaseBusiness as ContentBriefcaseBusinessIcon, BookOpen as ContentBookOpenIcon } from 'lucide-react';
+import teacherBanner from '@/assets/optimized/de65556dc03f9a-1920w.webp';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
+      <ResponsivePhoto variant="hero" srcSet={`${teacherBanner640w} 640w, ${teacherBanner1280w} 1280w, ${teacherBanner} 1920w`} sizes="100vw" src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -28,7 +33,7 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
       <div>
         <div itemProp={"mainContentOfPage"}>
           <div data-id={"9564"}></div>
@@ -43,16 +48,16 @@ export default function Page() {
                           <div>
                             <div>
                               <section className={"team-profile-header"}>
-                                <img decoding={"async"} alt={"Alexandra Florina Matei"} title={"20221122_123336"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2022/11/20221122_123336.jpg 1080w, https://www.proerudio.ro/wp-content/uploads/2022/11/20221122_123336-240x300.jpg 240w, https://www.proerudio.ro/wp-content/uploads/2022/11/20221122_123336-819x1024.jpg 819w, https://www.proerudio.ro/wp-content/uploads/2022/11/20221122_123336-768x960.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2022/11/20221122_123336-117x146.jpg 117w, https://www.proerudio.ro/wp-content/uploads/2022/11/20221122_123336-40x50.jpg 40w, https://www.proerudio.ro/wp-content/uploads/2022/11/20221122_123336-60x75.jpg 60w, https://www.proerudio.ro/wp-content/uploads/2022/11/20221122_123336-502x628.jpg 502w"} sizes={"180px"} src={"https://www.proerudio.ro/wp-content/uploads/2022/11/20221122_123336.jpg"} />
+                                <img loading="lazy" decoding={"async"} alt={"Alexandra Florina Matei"} title={"20221122_123336"} srcSet={"/media/35487b90e483d1c1409d.webp 1080w, /media/c0ac1d6643913983cca5.webp 240w, /media/70515743aad63776e437.webp 819w, /media/34c2ed3bb3a935c28ed6.webp 768w, /media/af6a717a6d81cc735a9f.webp 117w, /media/f0fd0f43d809a7eb0f97.webp 40w, /media/ba49e5d1a46953ebf15a.webp 60w, /media/a890bc5e5380a69163a9.webp 502w"} sizes={"180px"} src={"/media/35487b90e483d1c1409d.webp"} />
                                 <div>
                                   <h2>
                                     {"Alexandra Florina Matei"}
                                   </h2>
-                                  <h6>
+                                  <p data-heading-style="h6">
                                     <span>
                                       {"PROFESOR DE LIMBA ENGLEZĂ"}
                                     </span>
-                                  </h6>
+                                  </p>
                                   <a href={"/echipa-pro-erudio/"}>
                                     {"← Înapoi la echipă"}
                                   </a>
@@ -77,9 +82,9 @@ export default function Page() {
                         <div>
                           <div>
                             <div>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentGraduationCapIcon}>
                                 {"Formare profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   <span>
@@ -99,7 +104,7 @@ export default function Page() {
                                 </li>
                                 <li>
                                   <span>
-                                    {"2011 – 2012 College of Social Sciences- Bursă Erasmus – Internațional Business|Vilnius/Lituania"}
+                                    {"2011 – 2012 College of Social Sciences- Bursă Erasmus – International Business, Vilnius, Lituania"}
                                   </span>
                                 </li>
                                 <li>
@@ -108,10 +113,10 @@ export default function Page() {
                                   </span>
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentBriefcaseBusinessIcon}>
                                 {"Experiență"}
                                 {" profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   <span>
@@ -120,7 +125,7 @@ export default function Page() {
                                 </li>
                                 <li>
                                   <span>
-                                    {"Profesor Pingu’s English – Grădință „Casă cu Pitici” (Predarea cursului Pingu’s English acreditat de Linguaphone)"}
+                                    {"Profesor Pingu’s English – Grădiniță „Casă cu Pitici” (Predarea cursului Pingu’s English acreditat de Linguaphone)"}
                                   </span>
                                 </li>
                                 <li>
@@ -129,9 +134,9 @@ export default function Page() {
                                   </span>
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentGraduationCapIcon}>
                                 {"Participare la cursuri de dezvoltare profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   <span>
@@ -147,7 +152,7 @@ export default function Page() {
                                 </li>
                                 <li>
                                   <span>
-                                    {"Conferinta Uniscan si EEC "}
+                                    {"Conferința Uniscan și EEC "}
                                     <em>
                                       {"Re-Imagining English Language Teaching: Involve, Evolve, Inspire"}
                                     </em>
@@ -156,12 +161,12 @@ export default function Page() {
                                 </li>
                                 <li>
                                   <span>
-                                    {"The Internațional Conference „Teaching English în the Age of Digital Culture”, organizată de Uniscan, 2016"}
+                                    {"The International Conference „Teaching English in the Age of Digital Culture”, organizată de Uniscan, 2016"}
                                   </span>
                                 </li>
                                 <li>
                                   <span>
-                                    {"The 2015 Național Conference for English Language Teachers organised by Fischer Internațional, 2015"}
+                                    {"The 2015 National Conference for English Language Teachers organised by Fischer International, 2015"}
                                   </span>
                                 </li>
                                 <li>
@@ -196,13 +201,13 @@ export default function Page() {
                                 </li>
                                 <li>
                                   <span>
-                                    {"MONTESSORI METHODOLOGY ÎN LANGUAGE TEACHING, Pitești, 2014"}
+                                    {"MONTESSORI METHODOLOGY IN LANGUAGE TEACHING, Pitești, 2014"}
                                   </span>
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentBookOpenIcon}>
                                 {"Alte activități"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   <span>
@@ -233,7 +238,7 @@ export default function Page() {
                                   <ul>
                                     <li>
                                       <span>
-                                        {"ativitati pentru copii, desfășurate în cadrul proiectului MultiKulti"}
+                                        {"activități pentru copii, desfășurate în cadrul proiectului MultiKulti"}
                                       </span>
                                     </li>
                                     <li>

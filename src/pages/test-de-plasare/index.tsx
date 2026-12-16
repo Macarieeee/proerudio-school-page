@@ -1,4 +1,9 @@
-import heroImage from '@/assets/test-de-plasare.jpg';
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import heroImage640w from '@/assets/optimized/91d59a9cdd27df-640w.webp';
+import heroImage1280w from '@/assets/optimized/91d59a9cdd27df-1280w.webp';
+import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
+import { ClipboardCheck as ContentClipboardCheckIcon } from 'lucide-react';
+import heroImage from '@/assets/optimized/91d59a9cdd27df-1920w.webp';
 import ContentPageLayout from '@/components/ContentPageLayout';
 import { ArrowUpRight } from 'lucide-react';
 import '@/styles/placement-test.css';
@@ -6,7 +11,7 @@ import '@/styles/placement-test.css';
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={heroImage} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" srcSet={`${heroImage640w} 640w, ${heroImage1280w} 1280w, ${heroImage} 1920w`} sizes="100vw" src={heroImage} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -29,17 +34,17 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-blue">
       <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"Teste de limba engleză"}>
         <h1>
           {"Teste de limba engleză"}
         </h1>
       </section>
       <section aria-labelledby="placement-intro-title" className="mb-10">
-        <h2 id="placement-intro-title">Descoperă ce nivel de engleză ai!</h2>
-        <p>Vrei să continui să înveți limba engleză, dar nu știi ce curs ți se potrivește? Alege unul dintre testele de mai jos, în funcție de vârsta ta. După completare, te vom contacta pentru a discuta rezultatele și a-ți recomanda un curs potrivit nivelului tău.</p>
+        <ContentHeading as="h2" icon={ContentClipboardCheckIcon} id="placement-intro-title">Descoperă ce nivel de engleză ai!</ContentHeading>
+        <ArticleIntroduction title={"Test de plasare"} label={"Pregătire și evaluare"} icon={ContentClipboardCheckIcon}><p>Vrei să continui să înveți limba engleză, dar nu știi ce curs ți se potrivește? Alege unul dintre testele de mai jos, în funcție de vârsta ta. După completare, te vom contacta pentru a discuta rezultatele și a-ți recomanda un curs potrivit nivelului tău.</p></ArticleIntroduction>
         <p>Testul durează maximum <strong>30 de minute</strong> și evaluează cunoștințele de vocabular și gramatică, precum și abilitățile de exprimare scrisă în limba engleză.</p>
-        <p>Pentru ca rezultatul să reflecte cât mai fidel ceea ce știi, te rugăm să lucrezi individual, fără ajutorul altor persoane și fără să consulți internetul, cărți sau alte surse. Răspunde pe baza cunoștințelor tale. Fiecare răspuns ne ajută să identificăm punctele tale forte sau slabe și să îți recomandăm corect cursul potrivit pentru tine.</p>
+        <p>Pentru ca rezultatul să reflecte cât mai fidel ceea ce știi, te rugăm să lucrezi individual, fără ajutorul altor persoane și fără să consulți internetul, cărțile sau alte surse. Răspunde pe baza cunoștințelor tale. Fiecare răspuns ne ajută să identificăm punctele tale forte și aspectele de îmbunătățit și să îți recomandăm corect cursul potrivit pentru tine.</p>
         <p><strong>Mult succes!</strong></p>
       </section>
       <div>
@@ -63,7 +68,7 @@ export default function Page() {
                               <p></p>
                               <div>
                                 <p>
-                                  {"Pentru a completa formularul, accesează pagina originală."}
+                                  {"Deschide formularul extern pentru a începe testul."}
                                 </p>
                                 <a className="placement-test-button" href={"https://tabere.proerudio.ro/test-de-plasare"} target={"_blank"} rel={"noopener noreferrer"}>
                                   <span>Începe testul de plasare</span>

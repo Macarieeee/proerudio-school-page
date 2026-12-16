@@ -1,8 +1,11 @@
-import pages from '@/data/pages.json';
+import siteImages from '@/data/site-images.generated.json';
+const catalogImages: Record<string, string> = siteImages;
 import routeAliases from '@/data/route-aliases.json';
-import articlesHeroImage from '@/assets/articole-pro-erudio.jpg';
-import editorsHeroImage from '@/assets/newbannerirl.jpg';
+import articlesHeroImage from '@/assets/optimized/ff382ce0d0cd83-1920w.webp';
+import editorsHeroImage from '@/assets/optimized/b0af525cc4648b-1467w.webp';
 import classroomImage from '@/assets/about-classroom.jpg';
+import campPromotion from '@/assets/optimized/tabere-promovare.webp';
+import miguelPortrait from '@/pages/miguel-angel-villaescusa/miguel-angel-villaescusa.jpg';
 import { pagePrimaryImages } from '@/data/page-primary-images';
 
 const fallbackImages: Record<string, string> = {
@@ -11,8 +14,7 @@ const fallbackImages: Record<string, string> = {
   '/be-your-own-kind-of-beautiful/': classroomImage,
   '/jurnal-de-tabara-british-camps-2015-seria-2/': classroomImage,
   '/tabara-de-limba-engleza-british-camps-seria-2-ziua-1/': classroomImage,
-  '/cine-suntem/hunter-wilson/': 'https://www.proerudio.ro/wp-content/uploads/2019/09/Hunter-Wilson.jpg',
-  '/cine-suntem/miguel-angel-villaescusa/': 'https://www.proerudio.ro/wp-content/uploads/2021/10/pro-erudio-cine-suntem.jpg',
+  '/cine-suntem/hunter-wilson/': '/media/23cae14e055c55fbf35b.webp',
 };
 
 const aliases: Record<string, string> = {
@@ -23,10 +25,11 @@ const aliases: Record<string, string> = {
 
 export function getPageImage(href: string) {
   const url = new URL(href, 'https://www.proerudio.ro');
-  if (url.hostname === 'tabere.proerudio.ro') return 'https://tabere.proerudio.ro/og/herohome.jpeg';
+  if (url.hostname === 'tabere.proerudio.ro') return campPromotion;
   if (!['www.proerudio.ro', 'proerudio.ro'].includes(url.hostname)) return undefined;
   const original = url.pathname.replace(/\/?$/, '/');
   const path = aliases[original] || original;
   if (path === '/articole-pro-erudio/') return articlesHeroImage;
-  return pagePrimaryImages[path] || pages.find(page => page.path === path)?.image || fallbackImages[path];
+  if (path === '/cine-suntem/miguel-angel-villaescusa/') return miguelPortrait;
+  return pagePrimaryImages[path] || catalogImages[path] || fallbackImages[path];
 }

@@ -1,10 +1,15 @@
-import teacherBanner from '@/assets/2.jpg';
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import teacherBanner640w from '@/assets/optimized/de65556dc03f9a-640w.webp';
+import teacherBanner1280w from '@/assets/optimized/de65556dc03f9a-1280w.webp';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { Languages as ContentLanguagesIcon, GraduationCap as ContentGraduationCapIcon, BriefcaseBusiness as ContentBriefcaseBusinessIcon } from 'lucide-react';
+import teacherBanner from '@/assets/optimized/de65556dc03f9a-1920w.webp';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
+      <ResponsivePhoto variant="hero" srcSet={`${teacherBanner640w} 640w, ${teacherBanner1280w} 1280w, ${teacherBanner} 1920w`} sizes="100vw" src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -27,7 +32,7 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
       <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"Luis Fernandez"}>
         <h1>
           {"Luis Fernandez"}
@@ -47,34 +52,34 @@ export default function Page() {
                           <div>
                             <div>
                               <h2>
-                                <img decoding={"async"} alt={"luisfernandez"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/luisfernandez-226x300.jpg 226w, https://www.proerudio.ro/wp-content/uploads/2016/01/luisfernandez-110x146.jpg 110w, https://www.proerudio.ro/wp-content/uploads/2016/01/luisfernandez-38x50.jpg 38w, https://www.proerudio.ro/wp-content/uploads/2016/01/luisfernandez-56x75.jpg 56w, https://www.proerudio.ro/wp-content/uploads/2016/01/luisfernandez.jpg 425w"} sizes={"(max-width:767px) 226px, 226px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/luisfernandez-226x300.jpg"} />
+                                <img loading="lazy" decoding={"async"} alt={"Luis Fernandez"} srcSet={"/media/0014cb41f3d9f45590fd.webp 226w, /media/bccb3b1d3318163d75e2.webp 110w, /media/68b88b866b4f525066ea.webp 38w, /media/97b95e93a9e7c3ecabe3.webp 56w, /media/110817bd4b327b4bb7c3.webp 425w"} sizes={"(max-width:767px) 226px, 226px"} src={"/media/0014cb41f3d9f45590fd.webp"} />
                                 {"Luis Fernandez"}
                               </h2>
-                              <h6>
+                              <ContentHeading as="p" data-heading-style="h6" icon={ContentLanguagesIcon}>
                                 <span>
                                   {"PROFESOR LIMBA SPANIOLĂ"}
                                 </span>
-                              </h6>
-                              <h3>
+                              </ContentHeading>
+                              <ContentHeading as="h3" icon={ContentGraduationCapIcon}>
                                 {"Formare profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   {"Facultatea de filosofie și litere, Universitatea Alcala de Henares, Madrid, 1995"}
                                 </li>
                                 <li>
-                                  {"Master “cu specializare “Profesor de limba spaniolă"}
+                                  {"Master cu specializarea „Profesor de limba spaniolă"}
                                   {" pentru străini”, Universidad Nacional De Educacion a Distancia, Madrid, 2011"}
                                 </li>
                                 <li>
                                   {"Doctorat (în curs), Facultatea de Științe Politice și Sociologie, Computense Madrid"}
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentBriefcaseBusinessIcon}>
                                 {"Experiență"}
                                 {" profesională"}
                                 {" în Spania"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   {"Profesor de istorie și limba spaniolă, Școala Populară “San Agustin” 1994-2003"}
@@ -83,17 +88,17 @@ export default function Page() {
                                   {"Profesor de spaniolă colaborator cu Institutul Cervantes în diferite filiale din Spania 2005-2008"}
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentBriefcaseBusinessIcon}>
                                 {"Experiență"}
                                 {" profesională"}
                                 {" în România"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   {"Colaborator Trustul de presă Maxim, 2009-prezent"}
                                 </li>
                                 <li>
-                                  {"Profesor limba spaniolă, Dancufer SRL (Hola Spaniola), 2010 – prezent"}
+                                  {"Profesor de limba spaniolă, Dancufer SRL (Hola Spaniola), 2010 – prezent"}
                                 </li>
                                 <li>
                                   {"Administrator al blogului de promovare a limbii spaniole Hola Spaniola (www.holaspaniola.blogspot.com)"}
@@ -102,10 +107,10 @@ export default function Page() {
                                   {"Centrul de meditații UNIREA, 2010-prezent"}
                                 </li>
                                 <li>
-                                  {"Trainer limba spaniolă, Centrul de meditații IBSEN, 2011-prezent"}
+                                  {"Trainer de limba spaniolă, Centrul de meditații IBSEN, 2011-prezent"}
                                 </li>
                                 <li>
-                                  {"Trainer limba spaniolă, Centrul de limbi modern și training EuCom, 2011-prezent"}
+                                  {"Trainer de limba spaniolă, Centrul de limbi moderne și training EuCom, 2011-prezent"}
                                 </li>
                               </ul>
                             </div>

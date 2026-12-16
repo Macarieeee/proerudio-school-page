@@ -7,7 +7,7 @@ import '@/styles/friendly-site.css';
 export default function NotFound() {
   return <div className="friendly-home friendly-site min-h-screen">
     <Header />
-    <main className="pt-[var(--site-header-height,88px)]">
+    <main id="continut-principal" tabIndex={-1} className="pt-[var(--site-header-height,88px)]">
       <section className="not-found-content">
         <FriendlyDoodles theme="explore" />
         <h1>404</h1>

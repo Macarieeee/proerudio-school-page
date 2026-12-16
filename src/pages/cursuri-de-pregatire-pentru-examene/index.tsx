@@ -1,3 +1,7 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { approvedCourseFacts } from '@/data/approved-course-facts';
+import { ArticleIntroduction } from '@/components/ContentPresentation';
+import { ClipboardCheck as ContentClipboardCheckIcon } from 'lucide-react';
 import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 import image0 from "@/assets/about-classroom.jpg";
@@ -9,7 +13,7 @@ import image4 from "@/assets/facility-library.jpg";
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={image0 + ""} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={image0 + ""} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -27,17 +31,17 @@ export default function Page() {
           {"Pro Erudio · School of English"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          {"Cursuri de pregatire pentru examene"}
+          {"Cursuri de pregătire pentru examene"}
         </h1>
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
-      <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"Cursuri de pregatire pentru examene"}>
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-blue">
+      <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"Cursuri de pregătire pentru examene"}>
         <h1>
-          {"Cursuri de pregatire pentru examene"}
+          {"Cursuri de pregătire pentru examene"}
         </h1>
-      </section>
+      </section><ArticleIntroduction title={"Cursuri de pregătire pentru examene"} label={"Pregătire și evaluare"} icon={ContentClipboardCheckIcon}><p>{"Descoperă programele de pregătire pentru examene și alege cursul potrivit nivelului de engleză și obiectivelor cursantului."}</p></ArticleIntroduction>
       <div>
         <div itemProp={"mainContentOfPage"}>
           <div data-id={"367"}></div>
@@ -52,7 +56,8 @@ export default function Page() {
                           <div>
                             <div className={"related-content-grid"}>
                               <a href={"/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-pentru-tineri-head-for-toefl/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-pentru-tineri-head-for-toefl/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-pentru-tineri-head-for-toefl/")} />
                                   <h3>
                                     {"Curs de limba engleza pentru tineri "}<strong>{"HEAD FOR TOEFL"}</strong>
                                   </h3>
@@ -61,9 +66,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"12 - 19 ani"}
                                   </span>
-                                  <p>
-                                    {"Testul "}<strong>{"TOEFL iBT®"}</strong>{" (Test of English as a Foreign Language – Internet Based Testing) se administrează prin intermediul Internetului și este o etapă importantă în călătoria ta către o universitate dintr-o țara în care se vorbește limba engleză."}
-                                  </p>
+                                  <p>{"Descoperă cursul de engleză pentru tinerii care vor să își consolideze competențele și să se pregătească pentru examenul TOEFL."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -73,18 +76,17 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/")} />
                                   <h3>
                                     {"Curs de limba engleza "}<strong>{"Head For Key/Preliminary"}</strong>
                                   </h3>
                                 </div>
                                 <div className={"related-content-body"}>
                                   <span className={"related-content-badge"}>
-                                    {"12 - 19 ani"}
+                                    {approvedCourseFacts.keyPreliminary.ageLabel}
                                   </span>
-                                  <p>
-                                    {"Promovarea unui astfel de examen este o victorie de etapă: te antrenează pentru susținerea altor examene mai importante și mai grele, iți dă încredere în tine și în propriile forțe, îți semnalează din timp anumite puncte slabe (timiditate excesivă la proba de speaking, lentoare în parcurgerea sarcinilor la probele de reading sau writing, etc.) și știi unde mai ai de lucrat."}
-                                  </p>
+                                  <p>{"Pregătire pentru A2 Key for Schools și B1 Preliminary for Schools. Află cum exersează cursanții competențele și formatul examenului."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -94,7 +96,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-fce-cae-cpe/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-fce-cae-cpe/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-fce-cae-cpe/")} />
                                   <h3>
                                     {"Curs de limba engleza "}<strong>{"HEAD FOR FCE/CAE/CPE"}</strong>
                                   </h3>
@@ -103,9 +106,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"12 - 19 ani"}
                                   </span>
-                                  <p>
-                                    {"Cursurile Head for FCE/CAE urmează aceeași structura și au un scop bine-definit: să te ghideze către obținerea acestui certificat prin antrenarea tuturor abilităților: scris, citit, vorbit și întelegerea mesajului audiat pentru creșterea nivelului de cunoștințe la limba engleză."}
-                                  </p>
+                                  <p>{"Explorează programul de pregătire pentru examenele Cambridge English B2 First, C1 Advanced și C2 Proficiency."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>
@@ -115,7 +116,8 @@ export default function Page() {
                                 </div>
                               </a>
                               <a href={"/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ielts/"} className={"related-content-card"}>
-                                <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ielts/")}")`}}>
+                                <div className="related-content-media isolate">
+                                  <CardBackgroundPhoto src={getPageImage("/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ielts/")} />
                                   <h3>
                                     {"Curs de limba engleza "}<strong>{"HEAD FOR IELTS"}</strong>
                                   </h3>
@@ -124,9 +126,7 @@ export default function Page() {
                                   <span className={"related-content-badge"}>
                                     {"12 - 19 ani"}
                                   </span>
-                                  <p>
-                                    {"Testul IELTS /ˈaɪ.ɛlts/ sau International English Language Testing System este un test standardizat internațional pentru a evalua competențele lingvistice de limba engleză. Este organizat de University of Cambridge ESOL Examinations, Consiliul Britanic și IDP Education."}
-                                  </p>
+                                  <p>{"Află cum programul Head for IELTS îi ajută pe cursanți să își organizeze pregătirea pentru probele IELTS în funcție de obiectiv."}</p>
                                   <span className={"related-content-action"}>
                                     {"Vezi cursul"}
                                     <span aria-hidden={"true"}>

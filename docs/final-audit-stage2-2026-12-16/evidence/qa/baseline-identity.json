@@ -1,0 +1,27 @@
+﻿[
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "33D1CACC6657F8973FB45503FA4D5C73871D159BDCE96B676B277C1AE6CE52AC",
+        "Path":  "dist\\index.html"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "908316E29EC7433ADBDB3E88C93D06ED04AFC394AE00316E9F3532448C383D29",
+        "Path":  "dist\\sitemap.xml"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "AD83ECDB2BE8722E04D71A8AF37B20409021CA3DDF9D83DB065315EAF3C2E2AB",
+        "Path":  "dist\\.htaccess"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "A60AAEC3374EF7D1702E1D16DDE6FBE2EEDA15A4D00AF4E709ED5A31B4AF3AE6",
+        "Path":  "src\\data\\pages.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "424545E179524312312C2503D66F497A5ACC7DBF80210A3EEEC40D294ED5BC1D",
+        "Path":  "package-lock.json"
+    }
+]

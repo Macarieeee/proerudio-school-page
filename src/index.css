@@ -6,6 +6,11 @@
 
 /* Allow text and grid children to shrink to the available viewport width. */
 @layer base {
+  /* Match the fixed header before the measured height is available. */
+  :root { --site-header-height: calc(6.75rem + 1px); }
+  @media (width < 644px) { :root { --site-header-height: calc(8.5rem + 1px); } }
+  @media (width < 640px) { :root { --site-header-height: calc(8rem + 1px); } }
+  @media (width < 375px) { :root { --site-header-height: calc(9.5rem + 1px); } }
   html {
     width: 100%;
     overflow-x: clip;
@@ -36,7 +41,7 @@
 .course-registration-form { overflow: hidden; border: 1px solid hsl(213 65% 86%); border-radius: 1.25rem; background: hsl(var(--card)); box-shadow: 0 12px 40px hsl(var(--primary) / .06); }
 .registration-welcome { padding: clamp(1.25rem, 4vw, 2.25rem); background: linear-gradient(120deg, hsl(213 85% 94%), hsl(205 85% 98%)); border-bottom: 1px solid hsl(213 65% 86%); }
 .registration-eyebrow { display: flex; align-items: center; gap: .6rem; color: hsl(var(--primary)); font-size: .7rem; font-weight: 700; letter-spacing: .12em; }
-.page-content .registration-welcome h3 { margin: .85rem 0 .6rem; font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.2; }
+.page-content .registration-welcome h2 { margin: .85rem 0 .6rem; font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.2; letter-spacing: normal; }
 .page-content .registration-welcome p { margin: 0; font-size: .9rem; line-height: 1.7; color: hsl(var(--muted-foreground)); }
 .registration-section { min-width: 0; margin: 1.75rem clamp(1rem, 3vw, 2rem); padding: 1.25rem 0 0; border: 0; border-top: 1px solid hsl(var(--border)); }
 .registration-section legend { display: flex; align-items: center; gap: .65rem; padding-right: 1rem; color: hsl(var(--primary)); font-size: 1rem; font-weight: 700; }
@@ -210,7 +215,7 @@ div.photo-gallery > a > img {
     transition: background-color 250ms ease;
   }
   .related-content-card:hover .related-content-media::before { background-color: hsl(var(--primary) / .25); }
-  .related-content-card .related-content-media h3 {
+  .related-content-card .related-content-media :is(h2, h3) {
     @apply relative !m-0 !border-0 p-4 !text-sm !font-bold !leading-snug !text-white md:!text-[15px];
   }
   .related-content-body { @apply flex flex-1 flex-col p-4; }
@@ -234,18 +239,18 @@ div.photo-gallery > a > img {
     @apply mt-0;
   }
 
-  .page-content h2,
-  .page-content h3,
-  .page-content h4,
-  .page-content h5 {
+  .page-content :is(
+    :is(h2, h3, h4, h5):where(:not([data-heading-style])),
+    :where([data-heading-style="h2"], [data-heading-style="h3"], [data-heading-style="h4"], [data-heading-style="h5"])
+  ) {
     @apply mt-10 mb-4 font-bold leading-tight text-foreground;
   }
 
-  .page-content h2 { font-size: clamp(1.5rem, 2.2vw, 2rem); letter-spacing: -.025em; }
-  .page-content h3 { font-size: clamp(1.25rem, 1.8vw, 1.5rem); }
-  .page-content h4 { font-size: 1.125rem; }
-  .page-content h5 { font-size: 1rem; }
-  .page-content p { @apply my-5; }
+  .page-content :is(h2:where(:not([data-heading-style])), :where([data-heading-style="h2"])) { font-size: clamp(1.5rem, 2.2vw, 2rem); letter-spacing: -.025em; }
+  .page-content :is(h3:where(:not([data-heading-style])), :where([data-heading-style="h3"])) { font-size: clamp(1.25rem, 1.8vw, 1.5rem); }
+  .page-content :is(h4:where(:not([data-heading-style])), :where([data-heading-style="h4"])) { font-size: 1.125rem; }
+  .page-content :is(h5:where(:not([data-heading-style])), :where([data-heading-style="h5"])) { font-size: 1rem; }
+  .page-content p:where(:not([data-heading-style])) { @apply my-5; }
   .page-content strong { @apply font-semibold; color: inherit; }
   .page-content a { @apply font-medium text-primary underline decoration-primary/30 underline-offset-4 transition-colors hover:decoration-primary; }
   .page-content ul,
@@ -455,7 +460,7 @@ div.photo-gallery > a > img {
   border-radius: 1rem;
   background: linear-gradient(110deg, hsl(var(--muted)), hsl(var(--background)));
 }
-.page-content .course-schedule h4 { margin: 0 0 .5rem; font-size: 1.15rem; color: hsl(var(--foreground)); }
+.page-content .course-schedule :is(h4:where(:not([data-heading-style])), :where([data-heading-style="h4"])) { margin: 0 0 .5rem; font-size: 1.15rem; color: hsl(var(--foreground)); }
 .page-content .course-schedule p { margin: 0; font-size: 1rem; }
 .page-content .course-share { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid hsl(var(--border)); font-size: .8rem; color: hsl(var(--muted-foreground)); }
 .page-content ul.course-share-links { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: .75rem 0 0; padding: 0; list-style: none; }
@@ -654,7 +659,8 @@ div.photo-gallery > a > img {
 .page-content .team-profile-header { display: flex; align-items: center; gap: 2rem; padding: 1.5rem; margin-bottom: 2.5rem; border: 1px solid hsl(213 65% 86%); border-radius: 1.25rem; background: linear-gradient(120deg, hsl(213 85% 94%), hsl(var(--card))); }
 .page-content .team-profile-header > img { flex: 0 0 auto; width: 180px; height: 220px; max-width: 100%; margin: 0; border-radius: 1rem; object-fit: cover; object-position: center 20%; }
 .page-content .team-profile-header h2 { margin: 0 0 .75rem; padding: 0; border: 0; font-size: clamp(1.5rem, 3vw, 2rem); }
-.page-content .team-profile-header h6 { margin: 0 0 1.25rem; font-size: .75rem; line-height: 1.7; letter-spacing: .06em; color: hsl(var(--muted-foreground)); }
+.page-content .team-profile-header :is(h6:where(:not([data-heading-style])), :where([data-heading-style="h6"])) { margin: 0 0 1.25rem; font-size: .75rem; line-height: 1.7; letter-spacing: .06em; color: hsl(var(--muted-foreground)); }
+.page-content .team-profile-header .team-profile-role { margin: 0 0 1.25rem; font-size: .75rem; font-weight: 600; line-height: 1.7; letter-spacing: .06em; color: hsl(var(--muted-foreground)); }
 .page-content .team-profile-header a { display: inline-block; margin-top: 1rem; font-size: .8rem; }
 .page-content img[data-good-deed-image] {
   display: block;
@@ -755,9 +761,6 @@ div.photo-gallery > a > img {
   .site-header > div:last-child > div:first-child { height: 4rem; gap: .5rem; }
   .detail-layout { padding-inline: .75rem; gap: 1.5rem; }
   .detail-layout .page-content { padding: 1rem; border-radius: .75rem; line-height: 1.75; }
-  .page-content h2 { font-size: 1.75rem; }
-  .page-content h3 { font-size: 1.625rem; }
-  .page-content h4 { font-size: 1.25rem; }
   .page-content blockquote, .page-content .migration-form,
   .page-content .course-schedule { padding: 1rem; }
   .page-content :where(input, select, textarea) { font-size: 1rem; }
@@ -858,7 +861,10 @@ div.photo-gallery > a > img {
   box-shadow: none;
   padding: 0;
 }
-.page-content :is(h2, h3, h4, h5) { line-height: 1.35; }
+.page-content :is(
+  :is(h2, h3, h4, h5):where(:not([data-heading-style])),
+  :where([data-heading-style="h2"], [data-heading-style="h3"], [data-heading-style="h4"], [data-heading-style="h5"])
+) { line-height: 1.35; }
 .page-content :is(p, li):empty { display: none; }
 .page-content .course-details-panel {
   min-height: 0;
@@ -934,9 +940,9 @@ div.photo-gallery > a > img {
 .page-content .halloween-ticket { border: 1px solid hsl(var(--border)); background: transparent; }
 @media (max-width: 639px) {
   .detail-layout { padding-inline: 1.25rem; }
-  .page-content h2 { font-size: 1.5rem; }
-  .page-content h3 { font-size: 1.25rem; }
-  .page-content h4 { font-size: 1.125rem; }
+  .page-content :is(h2:where(:not([data-heading-style])), :where([data-heading-style="h2"])) { font-size: 1.5rem; }
+  .page-content :is(h3:where(:not([data-heading-style])), :where([data-heading-style="h3"])) { font-size: 1.25rem; }
+  .page-content :is(h4:where(:not([data-heading-style])), :where([data-heading-style="h4"])) { font-size: 1.125rem; }
   .page-content .mock-test-card { grid-template-columns: minmax(0, 1fr); gap: .75rem; }
   .page-content .mock-test-card p:last-child { grid-column: auto; grid-row: auto; }
 }

@@ -1,0 +1,368 @@
+[
+  {
+    "route": "/ziua-certificatelor-cambridge/",
+    "width": 360,
+    "status": 200,
+    "h1": [
+      "ZIUA CERTIFICATELOR CAMBRIDGE!"
+    ],
+    "heroImage": [
+      {
+        "source": "http://127.0.0.1:4173/media/055044822be044695d88.webp",
+        "width": 360
+      }
+    ],
+    "heroLinks": [
+      "Toate articolele"
+    ],
+    "heroBg": "none",
+    "reasons": 0,
+    "examGroups": 0,
+    "certificates": [],
+    "cta": null
+  },
+  {
+    "route": "/ziua-certificatelor-cambridge/",
+    "width": 1440,
+    "status": 200,
+    "h1": [
+      "ZIUA CERTIFICATELOR CAMBRIDGE!"
+    ],
+    "heroImage": [
+      {
+        "source": "",
+        "width": 0
+      }
+    ],
+    "heroLinks": [
+      "Toate articolele"
+    ],
+    "heroBg": "none",
+    "reasons": 0,
+    "examGroups": 0,
+    "certificates": [],
+    "cta": null
+  },
+  {
+    "route": "/8-motive-sa-mi-trimit-copilul-tabara/",
+    "width": 360,
+    "status": 200,
+    "h1": [
+      "8 motive să-mi trimit copilul într-o tabără"
+    ],
+    "heroImage": [
+      {
+        "source": "http://127.0.0.1:4173/assets/summer-camp-romania-BXBvvshf.jpg",
+        "width": 1200
+      }
+    ],
+    "heroLinks": [
+      "Înapoi la pagina principală"
+    ],
+    "heroBg": "none",
+    "reasons": 8,
+    "examGroups": 0,
+    "certificates": [],
+    "cta": {
+      "text": "rgb(71, 96, 121)",
+      "opacity": "0.8",
+      "background": "rgb(237, 243, 233)",
+      "buttonText": "rgb(32, 87, 197)",
+      "buttonBackground": "rgb(23, 125, 89)"
+    }
+  },
+  {
+    "route": "/8-motive-sa-mi-trimit-copilul-tabara/",
+    "width": 1440,
+    "status": 200,
+    "h1": [
+      "8 motive să-mi trimit copilul într-o tabără"
+    ],
+    "heroImage": [
+      {
+        "source": "http://127.0.0.1:4173/assets/summer-camp-romania-BXBvvshf.jpg",
+        "width": 1200
+      }
+    ],
+    "heroLinks": [
+      "Înapoi la pagina principală"
+    ],
+    "heroBg": "none",
+    "reasons": 8,
+    "examGroups": 0,
+    "certificates": [],
+    "cta": {
+      "text": "rgb(71, 96, 121)",
+      "opacity": "0.8",
+      "background": "rgb(237, 243, 233)",
+      "buttonText": "rgb(32, 87, 197)",
+      "buttonBackground": "rgb(23, 125, 89)"
+    }
+  },
+  {
+    "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/",
+    "width": 360,
+    "status": 200,
+    "h1": [
+      "Cursuri de limba engleza pentru copii de 4 - 11 ani"
+    ],
+    "heroImage": [
+      {
+        "source": "http://127.0.0.1:4173/media/5ff7ba40d0dbd3049ae1.jpg",
+        "width": 360
+      }
+    ],
+    "heroLinks": [
+      "Pagina principală"
+    ],
+    "heroBg": "none",
+    "reasons": 0,
+    "examGroups": 0,
+    "certificates": [],
+    "cta": null
+  },
+  {
+    "route": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/",
+    "width": 1440,
+    "status": 200,
+    "h1": [
+      "Cursuri de limba engleza pentru copii de 4 - 11 ani"
+    ],
+    "heroImage": [
+      {
+        "source": "http://127.0.0.1:4173/media/5ff7ba40d0dbd3049ae1.jpg",
+        "width": 1440
+      }
+    ],
+    "heroLinks": [
+      "Pagina principală"
+    ],
+    "heroBg": "none",
+    "reasons": 0,
+    "examGroups": 0,
+    "certificates": [],
+    "cta": null
+  },
+  {
+    "route": "/cine-suntem/miguel-angel-villaescusa/",
+    "width": 360,
+    "status": 200,
+    "h1": [
+      "Miguel Angel Villaescusa"
+    ],
+    "heroImage": [
+      {
+        "source": "http://127.0.0.1:4173/assets/de65556dc03f9a-1920w-CaaCLM-d.webp",
+        "width": 360
+      }
+    ],
+    "heroLinks": [
+      "Pagina principală"
+    ],
+    "heroBg": "none",
+    "reasons": 0,
+    "examGroups": 0,
+    "certificates": [],
+    "cta": null
+  },
+  {
+    "route": "/cine-suntem/miguel-angel-villaescusa/",
+    "width": 1440,
+    "status": 200,
+    "h1": [
+      "Miguel Angel Villaescusa"
+    ],
+    "heroImage": [
+      {
+        "source": "http://127.0.0.1:4173/assets/de65556dc03f9a-1920w-CaaCLM-d.webp",
+        "width": 1440
+      }
+    ],
+    "heroLinks": [
+      "Pagina principală"
+    ],
+    "heroBg": "none",
+    "reasons": 0,
+    "examGroups": 0,
+    "certificates": [],
+    "cta": null
+  },
+  {
+    "route": "/articole-pro-erudio/",
+    "width": 360,
+    "status": 200,
+    "h1": [
+      "Articole Pro Erudio"
+    ],
+    "heroImage": [
+      {
+        "source": "http://127.0.0.1:4173/assets/ff382ce0d0cd83-1920w-BWBd4-IA.webp",
+        "width": 360
+      }
+    ],
+    "heroLinks": [
+      "Pagina principală"
+    ],
+    "heroBg": "none",
+    "reasons": 0,
+    "examGroups": 0,
+    "certificates": [],
+    "cta": null
+  },
+  {
+    "route": "/articole-pro-erudio/",
+    "width": 1440,
+    "status": 200,
+    "h1": [
+      "Articole Pro Erudio"
+    ],
+    "heroImage": [
+      {
+        "source": "http://127.0.0.1:4173/assets/ff382ce0d0cd83-1920w-BWBd4-IA.webp",
+        "width": 1440
+      }
+    ],
+    "heroLinks": [
+      "Pagina principală"
+    ],
+    "heroBg": "none",
+    "reasons": 0,
+    "examGroups": 0,
+    "certificates": [],
+    "cta": null
+  },
+  {
+    "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-4-7-ani/",
+    "width": 360,
+    "status": 200,
+    "h1": [
+      "Storytime!"
+    ],
+    "heroImage": [
+      {
+        "source": "http://127.0.0.1:4173/assets/c5a6b575842341-1920w-BBKLap_r.webp",
+        "width": 360
+      }
+    ],
+    "heroLinks": [],
+    "heroBg": "none",
+    "reasons": 0,
+    "examGroups": 0,
+    "certificates": [],
+    "cta": null
+  },
+  {
+    "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-4-7-ani/",
+    "width": 1440,
+    "status": 200,
+    "h1": [
+      "Storytime!"
+    ],
+    "heroImage": [
+      {
+        "source": "http://127.0.0.1:4173/assets/c5a6b575842341-1920w-BBKLap_r.webp",
+        "width": 1440
+      }
+    ],
+    "heroLinks": [],
+    "heroBg": "none",
+    "reasons": 0,
+    "examGroups": 0,
+    "certificates": [],
+    "cta": null
+  },
+  {
+    "route": "/file-de-poveste/",
+    "width": 360,
+    "status": 200,
+    "h1": [
+      "File de poveste"
+    ],
+    "heroImage": [
+      {
+        "source": "http://127.0.0.1:4173/assets/galerii-foto-DFpPPfPU.jpg",
+        "width": 2048
+      }
+    ],
+    "heroLinks": [
+      "Pagina principală"
+    ],
+    "heroBg": "none",
+    "reasons": 0,
+    "examGroups": 0,
+    "certificates": [],
+    "cta": null
+  },
+  {
+    "route": "/file-de-poveste/",
+    "width": 1440,
+    "status": 200,
+    "h1": [
+      "File de poveste"
+    ],
+    "heroImage": [
+      {
+        "source": "http://127.0.0.1:4173/assets/galerii-foto-DFpPPfPU.jpg",
+        "width": 2048
+      }
+    ],
+    "heroLinks": [
+      "Pagina principală"
+    ],
+    "heroBg": "none",
+    "reasons": 0,
+    "examGroups": 0,
+    "certificates": [],
+    "cta": null
+  },
+  {
+    "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+    "width": 360,
+    "status": 200,
+    "h1": [
+      "Examen Cambridge English – De ce să îl susții?"
+    ],
+    "heroImage": [
+      {
+        "source": "http://127.0.0.1:4173/media/cabddd656cc1725b9fe3.webp",
+        "width": 360
+      }
+    ],
+    "heroLinks": [
+      "Toate articolele"
+    ],
+    "heroBg": "none",
+    "reasons": 0,
+    "examGroups": 3,
+    "certificates": [
+      "Certificat Cambridge English Gold Preparation Centre Pro Erudio 2025-2026",
+      "Certificat Cambridge English Gold Preparation Centre Pro Erudio 2026-2027"
+    ],
+    "cta": null
+  },
+  {
+    "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+    "width": 1440,
+    "status": 200,
+    "h1": [
+      "Examen Cambridge English – De ce să îl susții?"
+    ],
+    "heroImage": [
+      {
+        "source": "http://127.0.0.1:4173/media/cabddd656cc1725b9fe3.webp",
+        "width": 1440
+      }
+    ],
+    "heroLinks": [
+      "Toate articolele"
+    ],
+    "heroBg": "none",
+    "reasons": 0,
+    "examGroups": 3,
+    "certificates": [
+      "Certificat Cambridge English Gold Preparation Centre Pro Erudio 2025-2026",
+      "Certificat Cambridge English Gold Preparation Centre Pro Erudio 2026-2027"
+    ],
+    "cta": null
+  }
+]

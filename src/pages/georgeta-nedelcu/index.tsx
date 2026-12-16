@@ -1,10 +1,15 @@
-import teacherBanner from '@/assets/2.jpg';
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import teacherBanner640w from '@/assets/optimized/de65556dc03f9a-640w.webp';
+import teacherBanner1280w from '@/assets/optimized/de65556dc03f9a-1280w.webp';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { GraduationCap as ContentGraduationCapIcon, UsersRound as ContentUsersRoundIcon } from 'lucide-react';
+import teacherBanner from '@/assets/optimized/de65556dc03f9a-1920w.webp';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
+      <ResponsivePhoto variant="hero" srcSet={`${teacherBanner640w} 640w, ${teacherBanner1280w} 1280w, ${teacherBanner} 1920w`} sizes="100vw" src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -27,7 +32,7 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
       <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"Georgeta Nedelcu"}>
         <h1>
           {"Georgeta Nedelcu"}
@@ -47,58 +52,58 @@ export default function Page() {
                           <div>
                             <div>
                               <h2>
-                                <img decoding={"async"} alt={""} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/02/Georgeta-Nedelcu-200x300.jpg 200w, https://www.proerudio.ro/wp-content/uploads/2016/02/Georgeta-Nedelcu-97x146.jpg 97w, https://www.proerudio.ro/wp-content/uploads/2016/02/Georgeta-Nedelcu-33x50.jpg 33w, https://www.proerudio.ro/wp-content/uploads/2016/02/Georgeta-Nedelcu-107x160.jpg 107w, https://www.proerudio.ro/wp-content/uploads/2016/02/Georgeta-Nedelcu.jpg 344w"} sizes={"(max-width:767px) 200px, 200px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/02/Georgeta-Nedelcu-200x300.jpg"} />
+                                <img loading="lazy" decoding={"async"} alt={"Georgeta Nedelcu"} srcSet={"/media/59d75b78328dbe7f889a.webp 200w, /media/15858c56eb6a8cef30c3.webp 97w, /media/7e19b809d811a6caa880.webp 33w, /media/edfd8aa5f5e43952d908.webp 107w, /media/ae6870be19803f612951.webp 344w"} sizes={"(max-width:767px) 200px, 200px"} src={"/media/59d75b78328dbe7f889a.webp"} />
                                 {"Georgeta Nedelcu"}
                               </h2>
-                              <h6>
+                              <ContentHeading as="p" data-heading-style="h6" icon={ContentGraduationCapIcon}>
                                 <span>
                                   {"PROFESOR ACTORIE"}
                                 </span>
-                              </h6>
-                              <h3>
+                              </ContentHeading>
+                              <ContentHeading as="h3" icon={ContentGraduationCapIcon}>
                                 {"Formare profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
-                                  {"2010-2013, Universitatea “ Dunarea de Jos”, specializarea actorie"}
+                                  {"2010-2013, Universitatea „Dunărea de Jos”, specializarea actorie"}
                                 </li>
                                 <li>
-                                  {"2013-2015, Universitatea “ Dunarea de Jos”, masterat teatrul-muzical"}
+                                  {"2013-2015, Universitatea „Dunărea de Jos”, masterat teatru muzical"}
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentUsersRoundIcon}>
                                 {"Experiență artistică"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
-                                  {"“ Hairspray” musica de Marc Shaiman, libretul de Scott Wittman – regia artistica si coregrafia Liliana Iorgulescu – personaj: Penny Pingleton – 2016"}
+                                  {"„Hairspray”, muzica de Marc Shaiman, libretul de Scott Wittman – regia artistică și coregrafia Liliana Iorgulescu – personaj: Penny Pingleton – 2016"}
                                 </li>
                                 <li>
-                                  {"“ I love you, you’re perfect, now change” de Joe Di Pietro, muzica scrisa de Jimmy Roberts – regia Zhao Yong Bin – roluri: Jullie, Mireasa, Marie, Connie – 2015"}
+                                  {"„I love you, you’re perfect, now change” de Joe Di Pietro, muzica scrisă de Jimmy Roberts – regia Zhao Yong Bin – roluri: Jullie, Mireasa, Marie, Connie – 2015"}
                                 </li>
                                 <li>
-                                  {"„Oklahoma” musical de Richard Rodgers si Oscar Hammerstein – regia Vladimir Bouchler – rol: Gertie Cummings – 2015"}
+                                  {"„Oklahoma”, muzical de Richard Rodgers și Oscar Hammerstein – regia Vladimir Bouchler – rol: Gertie Cummings – 2015"}
                                 </li>
                                 <li>
-                                  {"„The Fantasticks” de Tom Jones, muzica scrisa de Harvey Schmidt- regia Daniela Lemnaru- rol: Henry – 2015"}
+                                  {"„The Fantasticks” de Tom Jones, muzica scrisă de Harvey Schmidt – regia Daniela Lemnaru – rol: Henry – 2015"}
                                 </li>
                                 <li>
-                                  {"“ Povestea anotimpurilor” – teatru pentru copii – multiple roluri – regia: Elena Panaite – 2015"}
+                                  {"„Povestea anotimpurilor” – teatru pentru copii – multiple roluri – regia: Elena Panaite – 2015"}
                                 </li>
                                 <li>
-                                  {"“ Little Shop of Horrors” musical de Howard Ashman si Alan Menken – regia Sterre Maier – Rol: Chiffon – 2014"}
+                                  {"„Little Shop of Horrors”, muzical de Howard Ashman și Alan Menken – regia Sterre Maier – Rol: Chiffon – 2014"}
                                 </li>
                                 <li>
-                                  {"“A douasprezecea noapte” de W. Shakespeare – regia Bogdan Ulmu – rol: Viola – 2014"}
+                                  {"„A douăsprezecea noapte” de W. Shakespeare – regia Bogdan Ulmu – rol: Viola – 2014"}
                                 </li>
                                 <li>
-                                  {" “ Stele pe cerul diminetii” de Aleksandr Galin – regia Maria Ganeva (spectacol de licenta) – rol : Maria – 2013"}
+                                  {" „Stele pe cerul dimineții” de Aleksandr Galin – regia Maria Ganeva (spectacol de licență) – rol: Maria – 2013"}
                                 </li>
                                 <li>
-                                  {"“ Pescarusul” de A.P.Cehov – regia Anca-Maria Colteanu – rol : Polina Andreevna – 2011"}
+                                  {"„Pescărușul” de A. P. Cehov – regia Anca-Maria Colteanu – rol: Polina Andreevna – 2011"}
                                 </li>
                                 <li>
-                                  {"“ Badaranii” de Carlo Goldoni – regia Doru Zaharia – rol : Lucieta – 2010"}
+                                  {"„Bădăranii” de Carlo Goldoni – regia Doru Zaharia – rol: Lucieta – 2010"}
                                 </li>
                               </ul>
                             </div>

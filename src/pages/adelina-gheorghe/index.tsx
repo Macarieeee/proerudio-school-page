@@ -1,11 +1,16 @@
-import teacherBanner from '@/assets/2.jpg';
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import teacherBanner640w from '@/assets/optimized/de65556dc03f9a-640w.webp';
+import teacherBanner1280w from '@/assets/optimized/de65556dc03f9a-1280w.webp';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { Target as ContentTargetIcon } from 'lucide-react';
+import teacherBanner from '@/assets/optimized/de65556dc03f9a-1920w.webp';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
+      <ResponsivePhoto variant="hero" srcSet={`${teacherBanner640w} 640w, ${teacherBanner1280w} 1280w, ${teacherBanner} 1920w`} sizes="100vw" src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -15,7 +20,7 @@ export default function Page() {
           </svg>
           {"Pagina principală"}
         </a>
-        <p className={"mb-4 flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.2em] text-background/75"}>
+        {" "}<p className={"mb-4 flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.2em] text-background/75"}>
           <svg xmlns={"http://www.w3.org/2000/svg"} width={"24"} height={"24"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"} className={"lucide lucide-book-open h-4 w-4"}>
             <path d={"M12 7v14"}></path>
             <path d={"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"}></path>
@@ -28,7 +33,7 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
       <div>
         <div itemProp={"mainContentOfPage"}>
           <div data-id={"9678"}></div>
@@ -43,16 +48,16 @@ export default function Page() {
                           <div>
                             <div>
                               <section className={"team-profile-header"}>
-                                <img decoding={"async"} alt={"Adelina Gheorghe"} title={"Adelina-Gheorghe"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2021/10/Adelina-Gheorghe.webp 425w, https://www.proerudio.ro/wp-content/uploads/2021/10/Adelina-Gheorghe-226x300.webp 226w, https://www.proerudio.ro/wp-content/uploads/2021/10/Adelina-Gheorghe-110x146.webp 110w, https://www.proerudio.ro/wp-content/uploads/2021/10/Adelina-Gheorghe-38x50.webp 38w, https://www.proerudio.ro/wp-content/uploads/2021/10/Adelina-Gheorghe-56x75.webp 56w"} sizes={"180px"} src={"https://www.proerudio.ro/wp-content/uploads/2021/10/Adelina-Gheorghe.webp"} />
+                                <img loading="lazy" decoding={"async"} alt={"Adelina Gheorghe"} title={"Adelina-Gheorghe"} srcSet={"/media/68b0c8405d164e4b3553.webp 425w, /media/90b02a28fcd3fa8d0999.webp 226w, /media/55b9f6b6b2bea0a03a70.webp 110w, /media/ec26b2ac05fdb4941306.webp 38w, /media/8ce05657a21143018d4e.webp 56w"} sizes={"180px"} src={"/media/68b0c8405d164e4b3553.webp"} />
                                 <div>
                                   <h2>
                                     {"Adelina Gheorghe"}
                                   </h2>
-                                  <h6>
+                                  <p data-heading-style="h6">
                                     <span>
                                       {"Asistent Manager"}
                                     </span>
-                                  </h6>
+                                  </p>
                                   <a href={"/echipa-pro-erudio/"}>
                                     {"← Înapoi la echipă"}
                                   </a>
@@ -77,40 +82,38 @@ export default function Page() {
                         <div>
                           <div>
                             <div>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentTargetIcon}>
                                 {"Responsabilități"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   <span>
-                                    {"Încasări taxă cursuri"}
+                                    {"Încasarea taxelor pentru cursuri"}
                                   </span>
                                 </li>
                                 <li>
                                   <span>
-                                    {"Evidență"}
-                                    {" plăți"}
+                                    {"Evidența plăților"}
                                   </span>
                                 </li>
                                 <li>
                                   <span>
-                                    {"Corespondență"}
-                                    {" părinți pentru anunțarea absențelor din motive medicale (sms și poză scutire medicală la numărul 0771.753.323)"}
+                                    {"Corespondență cu părinții pentru anunțarea absențelor din motive medicale (SMS și poză scutire medicală la numărul 0771.753.323)"}
                                   </span>
                                 </li>
                                 <li>
                                   <span>
-                                    {"Programarea recuperărilor (sms la numărul 0771.753.323)"}
+                                    {"Programarea recuperărilor (SMS la numărul 0771.753.323)"}
                                   </span>
                                 </li>
                                 <li>
                                   <span>
-                                    {"Înscrieri la diferite evenimente (petreceri, tabere, zile de joacă, etc.)"}
+                                    {"Înscrieri la diferite evenimente (petreceri, tabere, zile de joacă etc.)"}
                                   </span>
                                 </li>
                                 <li>
                                   <span>
-                                    {"Organizare activitate curentă"}
+                                    {"Organizarea activității curente"}
                                   </span>
                                 </li>
                               </ul>

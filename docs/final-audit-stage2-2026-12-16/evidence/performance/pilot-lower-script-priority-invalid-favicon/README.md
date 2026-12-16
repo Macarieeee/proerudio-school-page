@@ -1,0 +1,1 @@
+Testul a primit un 404 pentru favicon.ico deoarece fișierul lipsea din copia izolată. Am păstrat dovezile și am repetat cele trei rute cu favicon identic controlului. Prima încercare este exclusă din comparație.

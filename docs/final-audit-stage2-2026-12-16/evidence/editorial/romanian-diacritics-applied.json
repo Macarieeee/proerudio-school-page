@@ -1,0 +1,768 @@
+[
+  {
+    "file": "src/pages/termeni-si-conditii-de-utilizare/index.tsx",
+    "edits": [
+      {
+        "start": 18531,
+        "end": 18881,
+        "text": "\"Avertisment: utilizatorul este singurul responsabil de conținutul mesajelor și își asumă eventualele daune, în cazul unor acțiuni legale împotriva celor publicate, cu excepția mesajelor trimise direct moderatorului sau administratorului. Nu va fi implicata în niciun fel răspunderea acestui forum sau a oricărui site web cu legătură la acest forum.\"",
+        "before": "Avertisment: utilizatorul este singurul responsabil de continutul mesajelor si isi asuma eventualele daune, in cazul unor actiuni legale impotriva celor publicate, cu exceptia mesajelor trimise direct moderatorului sau administratorului. Nu va fi implicata in niciun fel raspunderea acestui forum sau a oricarui site web cu legatura la acest forum.",
+        "after": "Avertisment: utilizatorul este singurul responsabil de conținutul mesajelor și își asumă eventualele daune, în cazul unor acțiuni legale împotriva celor publicate, cu excepția mesajelor trimise direct moderatorului sau administratorului. Nu va fi implicata în niciun fel răspunderea acestui forum sau a oricărui site web cu legătură la acest forum."
+      },
+      {
+        "start": 18346,
+        "end": 18522,
+        "text": "\"– administratorii site-ului își rezervă dreptul de a șterge orice mesaj și de a interzice accesul la forumul site-ului oricărui utilizator care nu se supune acestor condiții;\"",
+        "before": "– administratorii site-ului isi rezerva dreptul de a sterge orice mesaj si de a interzice accesul la forumul site-ului oricarui utilizator care nu se supune acestor conditii;",
+        "after": "– administratorii site-ului își rezervă dreptul de a șterge orice mesaj și de a interzice accesul la forumul site-ului oricărui utilizator care nu se supune acestor condiții;"
+      },
+      {
+        "start": 17985,
+        "end": 18337,
+        "text": "\"– utilizatorul trebuie să ia în considerare ca, ori de cate ori posteaza un mesaj, adresa sa de IP este înregistrată pentru cazul în care se va interzice accesul la forumul site-ului (sau va fi contactat providerul de servicii Internet). Aceasta măsură va fi luată numai în cazul constatării unei violari grave ale termenilor și condițiilor prezente;\"",
+        "before": "– utilizatorul trebuie sa ia in considerare ca, ori de cate ori posteaza un mesaj, adresa sa de IP este inregistrata pentru cazul in care se va interzice accesul la forumul site-ului (sau va fi contactat providerul de servicii Internet). Aceasta masura va fi luata numai in cazul constatarii unei violari grave ale termenilor si conditiilor prezente;",
+        "after": "– utilizatorul trebuie să ia în considerare ca, ori de cate ori posteaza un mesaj, adresa sa de IP este înregistrată pentru cazul în care se va interzice accesul la forumul site-ului (sau va fi contactat providerul de servicii Internet). Aceasta măsură va fi luată numai în cazul constatării unei violari grave ale termenilor și condițiilor prezente;"
+      },
+      {
+        "start": 17848,
+        "end": 17976,
+        "text": "\"– identitatea utilizatorului, în cazul în care acesta aduce informații care l-ar putea pune cumva în pericol, va fi protejata;\"",
+        "before": "– identitatea utilizatorului, in cazul in care acesta aduce informatii care l-ar putea pune cumva in pericol, va fi protejata;",
+        "after": "– identitatea utilizatorului, în cazul în care acesta aduce informații care l-ar putea pune cumva în pericol, va fi protejata;"
+      },
+      {
+        "start": 17546,
+        "end": 17839,
+        "text": "\"– societatea PROERUDIO își rezervă dreptul de a șterge conținutul discutabil, într-un timp rezonabil, iar dacă se considera necesar va fi interzis accesul utilizatorului respectiv, acesta fiind un proces manual, astfel încât nu va fi posibilă ștergerea sau modificarea mesajelor instantaneu;\"",
+        "before": "– societatea PROERUDIO isi rezerva dreptul de a sterge continutul discutabil, intr-un timp rezonabil, iar daca se considera necesar va fi interzis accesul utilizatorului respectiv, acesta fiind un proces manual, astfel incat nu va fi posibila stergerea sau modificarea mesajelor instantaneu;",
+        "after": "– societatea PROERUDIO își rezervă dreptul de a șterge conținutul discutabil, într-un timp rezonabil, iar dacă se considera necesar va fi interzis accesul utilizatorului respectiv, acesta fiind un proces manual, astfel încât nu va fi posibilă ștergerea sau modificarea mesajelor instantaneu;"
+      },
+      {
+        "start": 17435,
+        "end": 17537,
+        "text": "\"– mesajele exprimă punctele de vedere ale autorului, nu punctele de vedere ale Societății PROERUDIO;\"",
+        "before": "– mesajele exprima punctele de vedere ale autorului, nu punctele de vedere ale Societatii PROERUDIO;",
+        "after": "– mesajele exprimă punctele de vedere ale autorului, nu punctele de vedere ale Societății PROERUDIO;"
+      },
+      {
+        "start": 17267,
+        "end": 17426,
+        "text": "\"– societatea PROERUDIO nu oferă garanții pentru lipsa de acuratețe, pentru mesajele incomplete, nefolositoare sau pentru orice informații prezentate pe site;\"",
+        "before": "– societatea PROERUDIO nu ofera garantii pentru lipsa de acuratete, pentru mesajele incomplete, nefolositoare sau pentru orice informatii prezentate pe site;",
+        "after": "– societatea PROERUDIO nu oferă garanții pentru lipsa de acuratețe, pentru mesajele incomplete, nefolositoare sau pentru orice informații prezentate pe site;"
+      },
+      {
+        "start": 17117,
+        "end": 17258,
+        "text": "\"– mesajele postate nu sunt monitorizate în fiecare secunda și, în consecință, site-ul nu își asumă responsabilitatea pentru conținutul lor;\"",
+        "before": "– mesajele postate nu sunt monitorizate in fiecare secunda si, in consecinta, site-ul nu isi asuma responsabilitatea pentru continutul lor;",
+        "after": "– mesajele postate nu sunt monitorizate în fiecare secunda și, în consecință, site-ul nu își asumă responsabilitatea pentru conținutul lor;"
+      },
+      {
+        "start": 16976,
+        "end": 17108,
+        "text": "\"– sunt interzise mesajele cu caracter xenofob sau rasist mesajele obscene și orice linkuri către site-uri cu caracter pornografic;\"",
+        "before": "– sunt interzise mesajele cu caracter xenofob sau rasist mesajele obscene si orice linkuri catre site-uri cu caracter pornografic;",
+        "after": "– sunt interzise mesajele cu caracter xenofob sau rasist mesajele obscene și orice linkuri către site-uri cu caracter pornografic;"
+      },
+      {
+        "start": 16834,
+        "end": 16967,
+        "text": "\"– sunt interzise spamul, invazia de mesaje, reclamă, scrisorile în lant, schemele piramidale și orice alte solicitari de acest tip;\"",
+        "before": "– sunt interzise spamul, invazia de mesaje, reclama, scrisorile in lant, schemele piramidale si orice alte solicitari de acest tip;",
+        "after": "– sunt interzise spamul, invazia de mesaje, reclamă, scrisorile în lant, schemele piramidale și orice alte solicitari de acest tip;"
+      },
+      {
+        "start": 16644,
+        "end": 16825,
+        "text": "\"– este interzisă postarea materialelor pentru care utilizatorii nu dețin drepturile legale de autor (copyright) sau nu au încuviințarea proprietarului pentru a utiliza materialul;\"",
+        "before": "– este interzisa postarea materialelor pentru care utilizatorii nu detin drepturile legale de autor (copyright) sau nu au incuviintarea proprietarului pentru a utiliza materialul;",
+        "after": "– este interzisă postarea materialelor pentru care utilizatorii nu dețin drepturile legale de autor (copyright) sau nu au încuviințarea proprietarului pentru a utiliza materialul;"
+      },
+      {
+        "start": 16406,
+        "end": 16635,
+        "text": "\"– este interzisă postarea materialelor abuzive, vulgare, scrise cu ura sau cu resentimente față de un alt membru al site-ului, care sa conțină amenințări sau sa violeze intimitatea, viața privată a cuiva sau care încalcă legea;\"",
+        "before": "– este interzisa postarea materialelor abuzive, vulgare, scrise cu ura sau cu resentimente fata de un alt membru al site-ului, care sa contina amenintari sau sa violeze intimitatea, viata privata a cuiva sau care incalca legea;",
+        "after": "– este interzisă postarea materialelor abuzive, vulgare, scrise cu ura sau cu resentimente față de un alt membru al site-ului, care sa conțină amenințări sau sa violeze intimitatea, viața privată a cuiva sau care încalcă legea;"
+      },
+      {
+        "start": 16181,
+        "end": 16397,
+        "text": "\"Utilizarea site-ului precum și accesul și logarea la forumul site-ului presupun implicit acceptarea de către utilizatori a următorilor termeni și condiții, cu toate consecințele care decurg din acceptarea acestora:\"",
+        "before": "Utilizarea site-ului precum si accesul si logarea la forumul site-ului presupun implicit acceptarea de catre utilizatori a urmatorilor termeni si conditii, cu toate consecintele care decurg din acceptarea acestora:",
+        "after": "Utilizarea site-ului precum și accesul și logarea la forumul site-ului presupun implicit acceptarea de către utilizatori a următorilor termeni și condiții, cu toate consecințele care decurg din acceptarea acestora:"
+      },
+      {
+        "start": 16094,
+        "end": 16166,
+        "text": "\"REGULI ȘI CONDIȚII DE PARTICIPARE LA FORUMUL ȘI COMENTARIILE SITE-ULUI\"",
+        "before": "REGULI SI CONDITII DE PARTICIPARE LA FORUMUL SI COMENTARIILE SITE-ULUI",
+        "after": "REGULI ȘI CONDIȚII DE PARTICIPARE LA FORUMUL ȘI COMENTARIILE SITE-ULUI"
+      },
+      {
+        "start": 15853,
+        "end": 16080,
+        "text": "\"Societatea PROERUDIO își rezervă dreptul de a modifica, revizui, completa aceste reguli în orice moment. Orice modificare va fi făcută publică în aceasta pagina și va intra efectiv în vigoare din momentul postarii ei pe site.\"",
+        "before": "Societatea PROERUDIO isi rezerva dreptul de a modifica, revizui, completa aceste reguli in orice moment. Orice modificare va fi facuta publica in aceasta pagina si va intra efectiv in vigoare din momentul postarii ei pe site.",
+        "after": "Societatea PROERUDIO își rezervă dreptul de a modifica, revizui, completa aceste reguli în orice moment. Orice modificare va fi făcută publică în aceasta pagina și va intra efectiv în vigoare din momentul postarii ei pe site."
+      },
+      {
+        "start": 15515,
+        "end": 15844,
+        "text": "\"Pe site pot fi prezente reclame și/sau legături către pagini ale unor terțe părți, inclusiv parteneri, furnizori de publicitate sau sponsori. Informațiile furnizate unor pagini externe nu se afla sub controlul Societatea PROERUDIO și orice publicare a unor date personale pe alte pagini de pe Internet se face pe propriul risc.\"",
+        "before": "Pe site pot fi prezente reclame si/sau legaturi catre pagini ale unor terte parti, inclusiv parteneri, furnizori de publicitate sau sponsori. Informatiile furnizate unor pagini externe nu se afla sub controlul Societatea PROERUDIO si orice publicare a unor date personale pe alte pagini de pe Internet se face pe propriul risc.",
+        "after": "Pe site pot fi prezente reclame și/sau legături către pagini ale unor terțe părți, inclusiv parteneri, furnizori de publicitate sau sponsori. Informațiile furnizate unor pagini externe nu se afla sub controlul Societatea PROERUDIO și orice publicare a unor date personale pe alte pagini de pe Internet se face pe propriul risc."
+      },
+      {
+        "start": 15257,
+        "end": 15506,
+        "text": "\"Utilizatorii acceptă să nu împrumute niciodată parola (password) unui alt utilizator, pentru propria protecție și pentru validitatea informațiilor transmise. De asemenea, acceptă să nu utilizeze niciodată parola altui membru pentru a posta mesaje.\"",
+        "before": "Utilizatorii accepta sa nu imprumute niciodata parola (password) unui alt utilizator, pentru propria protectie si pentru validitatea informatiilor transmise. De asemenea, accepta sa nu utilizeze niciodata parola altui membru pentru a posta mesaje.",
+        "after": "Utilizatorii acceptă să nu împrumute niciodată parola (password) unui alt utilizator, pentru propria protecție și pentru validitatea informațiilor transmise. De asemenea, acceptă să nu utilizeze niciodată parola altui membru pentru a posta mesaje."
+      },
+      {
+        "start": 15005,
+        "end": 15248,
+        "text": "\"Identitatea utilizatorilor nu va fi dezvăluită în cazul în care, prin informațiile postate, acestia ar putea fi puși în pericol. La înregistrare, utilizatorii vor folosi adresa de email ca identificator (username/email) și parola (password).\"",
+        "before": "Identitatea utilizatorilor nu va fi dezvaluita in cazul in care, prin informatiile postate, acestia ar putea fi puși în pericol. La inregistrare, utilizatorii vor folosi adresa de email ca identificator (username/email) si parola (password).",
+        "after": "Identitatea utilizatorilor nu va fi dezvăluită în cazul în care, prin informațiile postate, acestia ar putea fi puși în pericol. La înregistrare, utilizatorii vor folosi adresa de email ca identificator (username/email) și parola (password)."
+      },
+      {
+        "start": 14544,
+        "end": 14996,
+        "text": "\"Dacă utilizatorii site-ului trimit materiale nesolicitate, Societatea PROERUDIO își rezervă dreptul de a considera aceste materiale neconfidentiale și lipsite de protecția dreptului de autor. Astfel de materiale devin proprietatea Societatea PROERUDIO, libere de orice pretenții emise de o persoană sau un grup de persoane, putand fi utilizate în orice scop de către Societatea PROERUDIO, fără obligația de a acorda compensații pentru utilizarea lor.\"",
+        "before": "Daca utilizatorii site-ului trimit materiale nesolicitate, Societatea PROERUDIO isi rezerva dreptul de a considera aceste materiale neconfidentiale si lipsite de protectia dreptului de autor. Astfel de materiale devin proprietatea Societatea PROERUDIO, libere de orice pretentii emise de o persoana sau un grup de persoane, putand fi utilizate in orice scop de catre Societatea PROERUDIO, fara obligatia de a acorda compensații pentru utilizarea lor.",
+        "after": "Dacă utilizatorii site-ului trimit materiale nesolicitate, Societatea PROERUDIO își rezervă dreptul de a considera aceste materiale neconfidentiale și lipsite de protecția dreptului de autor. Astfel de materiale devin proprietatea Societatea PROERUDIO, libere de orice pretenții emise de o persoană sau un grup de persoane, putand fi utilizate în orice scop de către Societatea PROERUDIO, fără obligația de a acorda compensații pentru utilizarea lor."
+      },
+      {
+        "start": 14297,
+        "end": 14535,
+        "text": "\"Societatea PROERUDIO nu-și asumă niciun fel de responsabilitate pentru situațiile în care utilizatorul își publică adresa sau orice alte date personale, din proprie inițiativă, într-un mesaj public, pe oricare dintre paginile site-ului.\"",
+        "before": "Societatea PROERUDIO nu-si asuma niciun fel de responsabilitate pentru situatiile in care utilizatorul isi publica adresa sau orice alte date personale, din proprie initiativa, intr-un mesaj public, pe oricare dintre paginile site-ului.",
+        "after": "Societatea PROERUDIO nu-și asumă niciun fel de responsabilitate pentru situațiile în care utilizatorul își publică adresa sau orice alte date personale, din proprie inițiativă, într-un mesaj public, pe oricare dintre paginile site-ului."
+      },
+      {
+        "start": 14137,
+        "end": 14288,
+        "text": "\"Societatea PROERUDIO nu răspunde de atacurile avand ca scop furtul sau vandalismul și care ar putea conduce la dezvăluirea sau compromiterea datelor.\"",
+        "before": "Societatea PROERUDIO nu raspunde de atacurile avand ca scop furtul sau vandalismul si care ar putea conduce la dezvaluirea sau compromiterea datelor.",
+        "after": "Societatea PROERUDIO nu răspunde de atacurile avand ca scop furtul sau vandalismul și care ar putea conduce la dezvăluirea sau compromiterea datelor."
+      },
+      {
+        "start": 13836,
+        "end": 14128,
+        "text": "\"Societatea PROERUDIO se obligă să nu faca publică adresa de e-mail a utilizatorilor și să nu o dezvăluie unei terțe părți, dacă aceasta nu se afla între partenerii agreati în mod expres, în afara cazului în care acest lucru este necesar pentru a respecta legea și/sau procedurile judiciare.\"",
+        "before": "Societatea PROERUDIO se obliga sa nu faca publica adresa de e-mail a utilizatorilor si sa nu o dezvaluie unei terte parti, daca aceasta nu se afla intre partenerii agreati in mod expres, in afara cazului in care acest lucru este necesar pentru a respecta legea si/sau procedurile judiciare.",
+        "after": "Societatea PROERUDIO se obligă să nu faca publică adresa de e-mail a utilizatorilor și să nu o dezvăluie unei terțe părți, dacă aceasta nu se afla între partenerii agreati în mod expres, în afara cazului în care acest lucru este necesar pentru a respecta legea și/sau procedurile judiciare."
+      },
+      {
+        "start": 13718,
+        "end": 13827,
+        "text": "\"Dacă unele din datele despre dumneavoastra sunt incorecte, va rugăm să ne informati cat mai curând posibil.\"",
+        "before": "Daca unele din datele despre dumneavoastra sunt incorecte, va rugam sa ne informati cat mai curand posibil.",
+        "after": "Dacă unele din datele despre dumneavoastra sunt incorecte, va rugăm să ne informati cat mai curând posibil."
+      },
+      {
+        "start": 13190,
+        "end": 13709,
+        "text": "\"Conform Legii nr. 677/2001, beneficiați de dreptul de acces, de intervenție asupra datelor, dreptul de a nu fi supus unei decizii individuale și dreptul de a va adresa justiției. Totodată, aveți dreptul să va opuneti prelucrării datelor personale care va privesc și să solicitati ștergerea datelor. Pentru exercitarea acestor drepturi, va puteți adresa printr-un email la office@PROERUDIO.RO. De asemenea, va este recunoscut dreptul de a va adresa justiției. Datele dumneavoastre NU vor fi transferate în străinătate.\"",
+        "before": "Conform Legii nr. 677/2001, beneficiati de dreptul de acces, de interventie asupra datelor, dreptul de a nu fi supus unei decizii individuale si dreptul de a va adresa justitiei. Totodata, aveti dreptul sa va opuneti prelucrarii datelor personale care va privesc si sa solicitati stergerea datelor. Pentru exercitarea acestor drepturi, va puteti adresa printr-un email la office@PROERUDIO.RO. De asemenea, va este recunoscut dreptul de a va adresa justitiei. Datele dumneavoastre NU vor fi transferate in strainatate.",
+        "after": "Conform Legii nr. 677/2001, beneficiați de dreptul de acces, de intervenție asupra datelor, dreptul de a nu fi supus unei decizii individuale și dreptul de a va adresa justiției. Totodată, aveți dreptul să va opuneti prelucrării datelor personale care va privesc și să solicitati ștergerea datelor. Pentru exercitarea acestor drepturi, va puteți adresa printr-un email la office@PROERUDIO.RO. De asemenea, va este recunoscut dreptul de a va adresa justiției. Datele dumneavoastre NU vor fi transferate în străinătate."
+      },
+      {
+        "start": 12911,
+        "end": 13181,
+        "text": "\"Utilizatorul este în întregime responsabil de toate informațiile care sunt facute publice din contul sau. În cazul accesării neautorizate a contului de către terțe persoane, Societatea PROERUDIO nu își asumă nicio responsabilitate față de consecințele care pot apărea.\"",
+        "before": "Utilizatorul este in intregime responsabil de toate informatiile care sunt facute publice din contul sau. In cazul accesarii neautorizate a contului de catre terte persoane, Societatea PROERUDIO nu isi asuma nicio responsabilitate fata de consecințele care pot aparea.",
+        "after": "Utilizatorul este în întregime responsabil de toate informațiile care sunt facute publice din contul sau. În cazul accesării neautorizate a contului de către terțe persoane, Societatea PROERUDIO nu își asumă nicio responsabilitate față de consecințele care pot apărea."
+      },
+      {
+        "start": 12739,
+        "end": 12902,
+        "text": "\"Utilizatorul este în întregime responsabil pentru păstrarea confidențialității asupra parolei asociate accesului la serviciile site-ului, conditionate de logare.\"",
+        "before": "Utilizatorul este in intregime responsabil pentru pastrarea confidentialitatii asupra parolei asociate accesului la serviciile site-ului, conditionate de logare.",
+        "after": "Utilizatorul este în întregime responsabil pentru păstrarea confidențialității asupra parolei asociate accesului la serviciile site-ului, conditionate de logare."
+      },
+      {
+        "start": 12612,
+        "end": 12730,
+        "text": "\"După completarea formularului de înregistrare, utilizatorul are la dispoziție un cont pentru utilizarea serviciilor.\"",
+        "before": "Dupa completarea formularului de inregistrare, utilizatorul are la dispozitie un cont pentru utilizarea serviciilor.",
+        "after": "După completarea formularului de înregistrare, utilizatorul are la dispoziție un cont pentru utilizarea serviciilor."
+      },
+      {
+        "start": 12268,
+        "end": 12603,
+        "text": "\"Prin participarea la concursurile sau accesul la unele servicii ale site-urilor PROERUDIO, sunteți de acord sa primiți informații despre produsele, serviciile, evenimentele etc. oferite de Societate, partenerii contractuali ai operatorului, alte companii din același grup cu operatorul, furnizori de servicii și bunuri și mass-media.\"",
+        "before": "Prin participarea la concursurile sau accesul la unele servicii ale site-urilor PROERUDIO, sunteti de acord sa primiti informatii despre produsele, serviciile, evenimentele etc. oferite de Societate, partenerii contractuali ai operatorului, alte companii din acelasi grup cu operatorul, furnizori de servicii si bunuri si mass-media.",
+        "after": "Prin participarea la concursurile sau accesul la unele servicii ale site-urilor PROERUDIO, sunteți de acord sa primiți informații despre produsele, serviciile, evenimentele etc. oferite de Societate, partenerii contractuali ai operatorului, alte companii din același grup cu operatorul, furnizori de servicii și bunuri și mass-media."
+      },
+      {
+        "start": 11604,
+        "end": 12259,
+        "text": "\"Categoriile de date prelucrate de Societate sunt numele și prenumele, sexul, data și locul nașterii, cetățenia, semnătura, telefon/fax, adresa (domiciliu/reședință), formare profesionala/diplome/studii, e-mail, imagine și voce. Câștigătorilor concursurilor organizate de Societate li se va solicita o copie a CI/BI în vederea verificarii corectitudinii datelor furnizate la înscriere, astfel încât premiile să fie acordate câștigătorilor de drept; totodată datele continute în CI/BI sunt necesare în scopul reținerii și virării la bugetul de stat a impozitului aferent premiilor câștigate. Datele prelucrate vor fi stocate în baze de date computerizate.\"",
+        "before": "Categoriile de date prelucrate de Societate sunt numele si prenumele, sexul, data si locul nasterii, cetatenia, semnatura, telefon/fax, adresa (domiciliu/resedinta), formare profesionala/diplome/studii, e-mail, imagine si voce. Castigatorilor concursurilor organizate de Societate li se va solicita o copie a CI/BI in vederea verificarii corectitudinii datelor furnizate la inscriere, astfel incat premiile sa fie acordate castigatorilor de drept; totodata datele continute in CI/BI sunt necesare in scopul retinerii si virarii la bugetul de stat a impozitului aferent premiilor castigate. Datele prelucrate vor fi stocate in baze de date computerizate.",
+        "after": "Categoriile de date prelucrate de Societate sunt numele și prenumele, sexul, data și locul nașterii, cetățenia, semnătura, telefon/fax, adresa (domiciliu/reședință), formare profesionala/diplome/studii, e-mail, imagine și voce. Câștigătorilor concursurilor organizate de Societate li se va solicita o copie a CI/BI în vederea verificarii corectitudinii datelor furnizate la înscriere, astfel încât premiile să fie acordate câștigătorilor de drept; totodată datele continute în CI/BI sunt necesare în scopul reținerii și virării la bugetul de stat a impozitului aferent premiilor câștigate. Datele prelucrate vor fi stocate în baze de date computerizate."
+      },
+      {
+        "start": 10788,
+        "end": 11595,
+        "text": "\"Conform cerințelor Legii nr. 677/2001 pentru protecția persoanelor cu privire la prelucrarea datelor cu caracter personal și libera circulatie a acestor date, modificată și completată și ale Legii nr. 506/2004 privind prelucrarea datelor cu caracter personal și protecția vietii private în sectorul comunicatiilor electronice PROERUDIO are obligația de a administra în condiții de siguranță și numai pentru scopurile specificate, datele personale pe care ni le furnizați despre dumneavoastra, un membru al familiei dumneavoastra ori o alta persoană. Scopurile colectarii datelor sunt marketing, reclamă și publicitate, statistică și servicii de comunicații electronice. Refuzul de a furniza datele va interzice participarea în cadrul concursurilor sau accesul la unele servicii ale site-urilor Societății.\"",
+        "before": "Conform cerintelor Legii nr. 677/2001 pentru protectia persoanelor cu privire la prelucrarea datelor cu caracter personal si libera circulatie a acestor date, modificata si completata si ale Legii nr. 506/2004 privind prelucrarea datelor cu caracter personal si protectia vietii private in sectorul comunicatiilor electronice PROERUDIO are obligatia de a administra in conditii de siguranta si numai pentru scopurile specificate, datele personale pe care ni le furnizati despre dumneavoastra, un membru al familiei dumneavoastra ori o alta persoana. Scopurile colectarii datelor sunt marketing, reclama si publicitate, statistica si servicii de comunicatii electronice. Refuzul de a furniza datele va interzice participarea in cadrul concursurilor sau accesul la unele servicii ale site-urilor Societatii.",
+        "after": "Conform cerințelor Legii nr. 677/2001 pentru protecția persoanelor cu privire la prelucrarea datelor cu caracter personal și libera circulatie a acestor date, modificată și completată și ale Legii nr. 506/2004 privind prelucrarea datelor cu caracter personal și protecția vietii private în sectorul comunicatiilor electronice PROERUDIO are obligația de a administra în condiții de siguranță și numai pentru scopurile specificate, datele personale pe care ni le furnizați despre dumneavoastra, un membru al familiei dumneavoastra ori o alta persoană. Scopurile colectarii datelor sunt marketing, reclamă și publicitate, statistică și servicii de comunicații electronice. Refuzul de a furniza datele va interzice participarea în cadrul concursurilor sau accesul la unele servicii ale site-urilor Societății."
+      },
+      {
+        "start": 10730,
+        "end": 10773,
+        "text": "\"CONFIDENȚIALITATE ȘI INFORMAȚII PERSONALE\"",
+        "before": "CONFIDENTIALITATE SI INFORMATII PERSONALE",
+        "after": "CONFIDENȚIALITATE ȘI INFORMAȚII PERSONALE"
+      },
+      {
+        "start": 10500,
+        "end": 10716,
+        "text": "\"Acest site este oferit în aceasta forma fără alte garanții. Societatea PROERUDIO nu este și nu poate fi responsabila pentru nepotriviri, indisponibilitati sau alte defecte ale acestui site sau ale conținutului sau.\"",
+        "before": "Acest site este oferit in aceasta forma fara alte garantii. Societatea PROERUDIO nu este si nu poate fi responsabila pentru nepotriviri, indisponibilitati sau alte defecte ale acestui site sau ale continutului sau.",
+        "after": "Acest site este oferit în aceasta forma fără alte garanții. Societatea PROERUDIO nu este și nu poate fi responsabila pentru nepotriviri, indisponibilitati sau alte defecte ale acestui site sau ale conținutului sau."
+      },
+      {
+        "start": 10096,
+        "end": 10491,
+        "text": "\"Pentru sectiunile site-ului care pot cuprinde opinii ale cititorilor, răspunderea asupra conținutului opiniilor revine în întregime autorilor acestora. Societatea PROERUDIO își rezervă dreptul de a șterge de pe site acele opinii care contravin termenilor și condițiilor de utilizare a site-ului sau pe care le considera daunatoare, sub orice forma, propriei imagini, partenerilor sau tertilor.\"",
+        "before": "Pentru sectiunile site-ului care pot cuprinde opinii ale cititorilor, raspunderea asupra continutului opiniilor revine in intregime autorilor acestora. Societatea PROERUDIO isi rezerva dreptul de a șterge de pe site acele opinii care contravin termenilor si conditiilor de utilizare a site-ului sau pe care le considera daunatoare, sub orice forma, propriei imagini, partenerilor sau tertilor.",
+        "after": "Pentru sectiunile site-ului care pot cuprinde opinii ale cititorilor, răspunderea asupra conținutului opiniilor revine în întregime autorilor acestora. Societatea PROERUDIO își rezervă dreptul de a șterge de pe site acele opinii care contravin termenilor și condițiilor de utilizare a site-ului sau pe care le considera daunatoare, sub orice forma, propriei imagini, partenerilor sau tertilor."
+      },
+      {
+        "start": 9820,
+        "end": 10087,
+        "text": "\"Dacă se considera ca orice material pus la dispoziție pe site, postat pe site de către terți sau utilizatori, violeaza drepturile de copyright sau orice alte drepturi, este necesara semnalarea acestei situații la adresa de corespondenta de email office@PROERUDIO.RO\"",
+        "before": "Daca se considera ca orice material pus la dispozitie pe site, postat pe site de catre terti sau utilizatori, violeaza drepturile de copyright sau orice alte drepturi, este necesara semnalarea acestei situatii la adresa de corespondenta de email office@PROERUDIO.RO",
+        "after": "Dacă se considera ca orice material pus la dispoziție pe site, postat pe site de către terți sau utilizatori, violeaza drepturile de copyright sau orice alte drepturi, este necesara semnalarea acestei situații la adresa de corespondenta de email office@PROERUDIO.RO"
+      },
+      {
+        "start": 9666,
+        "end": 9747,
+        "text": "\"– declaratii sau acțiuni ale oricarei terțe părți asupra serviciilor site-ului;\"",
+        "before": "– declaratii sau actiuni ale oricarei terte parti asupra serviciilor site-ului;",
+        "after": "– declaratii sau acțiuni ale oricarei terțe părți asupra serviciilor site-ului;"
+      },
+      {
+        "start": 9367,
+        "end": 9564,
+        "text": "\"– costul procurarii de bunuri sau servicii complementare rezultand din orice bunuri, date, informații sau servicii achizitionate sau obtinute, mesaje primite, tranzactii incepute prin/de pe site;\"",
+        "before": "– costul procurarii de bunuri sau servicii complementare rezultand din orice bunuri, date, informatii sau servicii achizitionate sau obtinute, mesaje primite, tranzactii incepute prin/de pe site;",
+        "after": "– costul procurarii de bunuri sau servicii complementare rezultand din orice bunuri, date, informații sau servicii achizitionate sau obtinute, mesaje primite, tranzactii incepute prin/de pe site;"
+      },
+      {
+        "start": 9288,
+        "end": 9358,
+        "text": "\"– utilizarea sau imposibilitatea utilizarii informațiilor site-ului;\"",
+        "before": "– utilizarea sau imposibilitatea utilizarii informatiilor site-ului;",
+        "after": "– utilizarea sau imposibilitatea utilizarii informațiilor site-ului;"
+      },
+      {
+        "start": 8880,
+        "end": 9279,
+        "text": "\"Societatea PROERUDIO nu va fi raspunzatoare pentru niciun fel de pagube directe, indirecte, accidentale, speciale, inclusiv, dar nu limitat la, pagube pentru pierderi de profit, bunavointa, posibilitatii de folosire, date sau alte pierderi intangibile sau incomensurabile (chiar dacă Societatea PROERUDIO a fost informata anterior de posibilitatea aparitiei unor asemenea pierderi), rezultand din:\"",
+        "before": "Societatea PROERUDIO nu va fi raspunzatoare pentru niciun fel de pagube directe, indirecte, accidentale, speciale, inclusiv, dar nu limitat la, pagube pentru pierderi de profit, bunavointa, posibilitatii de folosire, date sau alte pierderi intangibile sau incomensurabile (chiar daca Societatea PROERUDIO a fost informata anterior de posibilitatea aparitiei unor asemenea pierderi), rezultand din:",
+        "after": "Societatea PROERUDIO nu va fi raspunzatoare pentru niciun fel de pagube directe, indirecte, accidentale, speciale, inclusiv, dar nu limitat la, pagube pentru pierderi de profit, bunavointa, posibilitatii de folosire, date sau alte pierderi intangibile sau incomensurabile (chiar dacă Societatea PROERUDIO a fost informata anterior de posibilitatea aparitiei unor asemenea pierderi), rezultand din:"
+      },
+      {
+        "start": 8345,
+        "end": 8827,
+        "text": "\"Utilizatorul este singura persoană responsabila de eventualele distrugeri cauzate sistemelor de calcul sau retelei de pe care acceseaza site-ul sau de orice alte pierderi de date, care ar putea fi rezultatul descarcarii de informații și servicii din conținutul site-ului. Niciun sfat sau alte informații orale sau scrise, obtinute de la site sau prin intermediul serviciilor site-ului nu constituie o garantie, dacă nu este stipulata expres în termenii și condițiile de utilizare.\"",
+        "before": "Utilizatorul este singura persoana responsabila de eventualele distrugeri cauzate sistemelor de calcul sau retelei de pe care acceseaza site-ul sau de orice alte pierderi de date, care ar putea fi rezultatul descarcarii de informatii si servicii din conținutul site-ului. Niciun sfat sau alte informatii orale sau scrise, obtinute de la site sau prin intermediul serviciilor site-ului nu constituie o garantie, daca nu este stipulata expres in termenii si conditiile de utilizare.",
+        "after": "Utilizatorul este singura persoană responsabila de eventualele distrugeri cauzate sistemelor de calcul sau retelei de pe care acceseaza site-ul sau de orice alte pierderi de date, care ar putea fi rezultatul descarcarii de informații și servicii din conținutul site-ului. Niciun sfat sau alte informații orale sau scrise, obtinute de la site sau prin intermediul serviciilor site-ului nu constituie o garantie, dacă nu este stipulata expres în termenii și condițiile de utilizare."
+      },
+      {
+        "start": 8113,
+        "end": 8283,
+        "text": "\"– calitatea oricaror produse, servicii, informații sau altor materiale cumparate sau obtinute de dumneavoastra prin intermediul site-ului, va satisface toate cerintele;\"",
+        "before": "– calitatea oricaror produse, servicii, informatii sau altor materiale cumparate sau obtinute de dumneavoastra prin intermediul site-ului, va satisface toate cerintele;",
+        "after": "– calitatea oricaror produse, servicii, informații sau altor materiale cumparate sau obtinute de dumneavoastra prin intermediul site-ului, va satisface toate cerintele;"
+      },
+      {
+        "start": 7995,
+        "end": 8104,
+        "text": "\"– rezultatele ce se vor putea obtine din folosirea informațiilor site-ului vor fi corecte sau de incredere;\"",
+        "before": "– rezultatele ce se vor putea obtine din folosirea informatiilor site-ului vor fi corecte sau de incredere;",
+        "after": "– rezultatele ce se vor putea obtine din folosirea informațiilor site-ului vor fi corecte sau de incredere;"
+      },
+      {
+        "start": 7919,
+        "end": 7986,
+        "text": "\"– serviciile vor fi neintrerupte, la timp, sigure sau fără erori;\"",
+        "before": "– serviciile vor fi neintrerupte, la timp, sigure sau fara erori;",
+        "after": "– serviciile vor fi neintrerupte, la timp, sigure sau fără erori;"
+      },
+      {
+        "start": 7851,
+        "end": 7910,
+        "text": "\"– informațiile vor implini toate cerintele dumneavoastra;\"",
+        "before": "– informatiile vor implini toate cerintele dumneavoastra;",
+        "after": "– informațiile vor implini toate cerintele dumneavoastra;"
+      },
+      {
+        "start": 7792,
+        "end": 7842,
+        "text": "\"Societatea PROERUDIO nu oferă nicio garantie ca:\"",
+        "before": "Societatea PROERUDIO nu ofera nicio garantie ca:",
+        "after": "Societatea PROERUDIO nu oferă nicio garantie ca:"
+      },
+      {
+        "start": 7551,
+        "end": 7783,
+        "text": "\"Societatea PROERUDIO se absolva în mod expres de toate raspunderile de orice fel, exprimate direct sau indirect, inclusiv, dar nu limitat la, garantiile indirecte de vanzare sau conformitate cu specificatiile pentru un anume scop.\"",
+        "before": "Societatea PROERUDIO se absolva in mod expres de toate raspunderile de orice fel, exprimate direct sau indirect, inclusiv, dar nu limitat la, garantiile indirecte de vanzare sau conformitate cu specificatiile pentru un anume scop.",
+        "after": "Societatea PROERUDIO se absolva în mod expres de toate raspunderile de orice fel, exprimate direct sau indirect, inclusiv, dar nu limitat la, garantiile indirecte de vanzare sau conformitate cu specificatiile pentru un anume scop."
+      },
+      {
+        "start": 7356,
+        "end": 7478,
+        "text": "\"Acceptand sa utilizati acest site, declarati în mod expres și implicit ca intelegeti ca sunteți de acord cu urmatoarele:\"",
+        "before": "Acceptand sa utilizati acest site, declarati in mod expres si implicit ca intelegeti ca sunteti de acord cu urmatoarele:",
+        "after": "Acceptand sa utilizati acest site, declarati în mod expres și implicit ca intelegeti ca sunteți de acord cu urmatoarele:"
+      },
+      {
+        "start": 6588,
+        "end": 7301,
+        "text": "\"Societatea PROERUDIO își rezervă dreptul de a modifica sau de a intrerupe, temporar sau permanent, partial sau în totalitate, serviciile puse la dispozitia vizitatorilor și a utilizatorilor prin intermediul acestui site, cu sau fără o notificare prealabila. Societatea PROERUDIO nu este raspunzatoare față de utilizatori, orice terta persoană fizica sau juridica sau institutie pentru modificarea, suspendarea sau intreruperea serviciilor disponibile prin intermediul site-ului. Societatea PROERUDIO poate schimba în orice moment conținutul și condițiile de folosire a site-ului. Noile condiții devin valabile în momentul în care au fost facute publice prin înscriere în acest site și nu au caracter retroactiv.\"",
+        "before": "Societatea PROERUDIO isi rezerva dreptul de a modifica sau de a intrerupe, temporar sau permanent, partial sau in totalitate, serviciile puse la dispozitia vizitatorilor si a utilizatorilor prin intermediul acestui site, cu sau fara o notificare prealabila. Societatea PROERUDIO nu este raspunzatoare fata de utilizatori, orice terta persoana fizica sau juridica sau institutie pentru modificarea, suspendarea sau intreruperea serviciilor disponibile prin intermediul site-ului. Societatea PROERUDIO poate schimba in orice moment continutul si conditiile de folosire a site-ului. Noile conditii devin valabile in momentul in care au fost facute publice prin inscriere in acest site si nu au caracter retroactiv.",
+        "after": "Societatea PROERUDIO își rezervă dreptul de a modifica sau de a intrerupe, temporar sau permanent, partial sau în totalitate, serviciile puse la dispozitia vizitatorilor și a utilizatorilor prin intermediul acestui site, cu sau fără o notificare prealabila. Societatea PROERUDIO nu este raspunzatoare față de utilizatori, orice terta persoană fizica sau juridica sau institutie pentru modificarea, suspendarea sau intreruperea serviciilor disponibile prin intermediul site-ului. Societatea PROERUDIO poate schimba în orice moment conținutul și condițiile de folosire a site-ului. Noile condiții devin valabile în momentul în care au fost facute publice prin înscriere în acest site și nu au caracter retroactiv."
+      },
+      {
+        "start": 6279,
+        "end": 6529,
+        "text": "\"Violarea oricarei dintre aceste reguli atrage după sine răspunderea civila sau penala. Societatea PROERUDIO va investiga faptele care implica asemenea incalcari, cooperand cu autoritatile pentru prevenirea sau impiedicarea unor astfel de incalcari.\"",
+        "before": "Violarea oricarei dintre aceste reguli atrage dupa sine raspunderea civila sau penala. Societatea PROERUDIO va investiga faptele care implica asemenea incalcari, cooperand cu autoritatile pentru prevenirea sau impiedicarea unor astfel de incalcari.",
+        "after": "Violarea oricarei dintre aceste reguli atrage după sine răspunderea civila sau penala. Societatea PROERUDIO va investiga faptele care implica asemenea incalcari, cooperand cu autoritatile pentru prevenirea sau impiedicarea unor astfel de incalcari."
+      },
+      {
+        "start": 5956,
+        "end": 6270,
+        "text": "\"– folosirea oricaror adrese de e-mail publicate prin intermediul site-ului pentru distribuirea lor pe liste de mailing sau pentru trimiterea de e-mailuri comerciale (“spamming”) sau pentru orice alt scop în afara de trimiterea de e-mailuri personale justificate, fără acordul scris al posesorilor acestor adrese;\"",
+        "before": "– folosirea oricaror adrese de e-mail publicate prin intermediul site-ului pentru distribuirea lor pe liste de mailing sau pentru trimiterea de e-mailuri comerciale (“spamming”) sau pentru orice alt scop in afara de trimiterea de e-mailuri personale justificate, fara acordul scris al posesorilor acestor adrese;",
+        "after": "– folosirea oricaror adrese de e-mail publicate prin intermediul site-ului pentru distribuirea lor pe liste de mailing sau pentru trimiterea de e-mailuri comerciale (“spamming”) sau pentru orice alt scop în afara de trimiterea de e-mailuri personale justificate, fără acordul scris al posesorilor acestor adrese;"
+      },
+      {
+        "start": 5769,
+        "end": 5947,
+        "text": "\"– incercarea de a interveni în functionarea serverelor de hosting sau în reteaua Societății PROERUDIO prin orice mijloace, inclusiv atacarea acestora prin “flooding” sau “DOS”;\"",
+        "before": "– incercarea de a interveni in functionarea serverelor de hosting sau in reteaua Societatii PROERUDIO prin orice mijloace, inclusiv atacarea acestora prin “flooding” sau “DOS”;",
+        "after": "– incercarea de a interveni în functionarea serverelor de hosting sau în reteaua Societății PROERUDIO prin orice mijloace, inclusiv atacarea acestora prin “flooding” sau “DOS”;"
+      },
+      {
+        "start": 5493,
+        "end": 5760,
+        "text": "\"– incercarea de a scana, sonda sau a testa vulnerabilitatea oricărui sistem din reteaua Societății PROERUDIO sau accesarea oricaror servere sau servicii din reteaua PROERUDIO care nu sunt publice, fără autorizatie explicita în scris din partea societății PROERUDIO;\"",
+        "before": "– incercarea de a scana, sonda sau a testa vulnerabilitatea oricarui sistem din reteaua Societatii PROERUDIO sau accesarea oricaror servere sau servicii din reteaua PROERUDIO care nu sunt publice, fara autorizatie explicita in scris din partea societatii PROERUDIO;",
+        "after": "– incercarea de a scana, sonda sau a testa vulnerabilitatea oricărui sistem din reteaua Societății PROERUDIO sau accesarea oricaror servere sau servicii din reteaua PROERUDIO care nu sunt publice, fără autorizatie explicita în scris din partea societății PROERUDIO;"
+      },
+      {
+        "start": 5273,
+        "end": 5484,
+        "text": "\"– incercarea de a interveni, prin orice mijloace, în conținutul acestui site, ștergerea sau modificarea prin orice mijloace a materialelor și informațiilor publicate, sau incercarea de a actiona în acest scop;\"",
+        "before": "– incercarea de a interveni, prin orice mijloace, in continutul acestui site, stergerea sau modificarea prin orice mijloace a materialelor si informatiilor publicate, sau incercarea de a actiona in acest scop;",
+        "after": "– incercarea de a interveni, prin orice mijloace, în conținutul acestui site, ștergerea sau modificarea prin orice mijloace a materialelor și informațiilor publicate, sau incercarea de a actiona în acest scop;"
+      },
+      {
+        "start": 5068,
+        "end": 5264,
+        "text": "\"– copierea, multiplicarea, distribuirea, arhivarea sau păstrarea, prin orice mijloace, inclusiv electronice, magnetice sau computerizate, a materialelor și informațiilor existente pe acest site;\"",
+        "before": "– copierea, multiplicarea, distribuirea, arhivarea sau pastrarea, prin orice mijloace, inclusiv electronice, magnetice sau computerizate, a materialelor si informatiilor existente pe acest site;",
+        "after": "– copierea, multiplicarea, distribuirea, arhivarea sau păstrarea, prin orice mijloace, inclusiv electronice, magnetice sau computerizate, a materialelor și informațiilor existente pe acest site;"
+      },
+      {
+        "start": 4510,
+        "end": 4990,
+        "text": "\"Societatea PROERUDIO își rezervă dreptul de a impiedica prin orice mijloace și de a solicita sanctionarea conform legislatiei în vigoare a persoanelor implicate în distrugerea sau alterarea site-ului, a conținutului sau securitatii acestuia sau incercarea de a ataca sau discredita Societatea PROERUDIO sau pe partenerii sai, produsele, serviciile și angajatii acestora. Orice eventual litigiu în legătură cu acest site este de competenta instantelor de drept comun din Romania.\"",
+        "before": "Societatea PROERUDIO isi rezerva dreptul de a impiedica prin orice mijloace si de a solicita sanctionarea conform legislatiei in vigoare a persoanelor implicate in distrugerea sau alterarea site-ului, a continutului sau securitatii acestuia sau incercarea de a ataca sau discredita Societatea PROERUDIO sau pe partenerii sai, produsele, serviciile si angajatii acestora. Orice eventual litigiu in legatura cu acest site este de competenta instantelor de drept comun din Romania.",
+        "after": "Societatea PROERUDIO își rezervă dreptul de a impiedica prin orice mijloace și de a solicita sanctionarea conform legislatiei în vigoare a persoanelor implicate în distrugerea sau alterarea site-ului, a conținutului sau securitatii acestuia sau incercarea de a ataca sau discredita Societatea PROERUDIO sau pe partenerii sai, produsele, serviciile și angajatii acestora. Orice eventual litigiu în legătură cu acest site este de competenta instantelor de drept comun din Romania."
+      },
+      {
+        "start": 4087,
+        "end": 4501,
+        "text": "\"Reproducerea, copierea, multiplicarea, vinderea, revinderea sau exploatarea unei părți a serviciilor, accesul sau folosirea serviciilor sau informațiilor puse la dispoziție de Societatea PROERUDIO prin intermediul site-ului într-un mod care violeaza legislatia romaneasca sau internationala în materie de drept de autor și proprietate intelectuala, implica răspunderea civila sau penala pentru astfel de acțiuni.\"",
+        "before": "Reproducerea, copierea, multiplicarea, vinderea, revinderea sau exploatarea unei parti a serviciilor, accesul sau folosirea serviciilor sau informatiilor puse la dispozitie de Societatea PROERUDIO prin intermediul site-ului intr-un mod care violeaza legislatia romaneasca sau internationala in materie de drept de autor si proprietate intelectuala, implica raspunderea civila sau penala pentru astfel de actiuni.",
+        "after": "Reproducerea, copierea, multiplicarea, vinderea, revinderea sau exploatarea unei părți a serviciilor, accesul sau folosirea serviciilor sau informațiilor puse la dispoziție de Societatea PROERUDIO prin intermediul site-ului într-un mod care violeaza legislatia romaneasca sau internationala în materie de drept de autor și proprietate intelectuala, implica răspunderea civila sau penala pentru astfel de acțiuni."
+      },
+      {
+        "start": 3394,
+        "end": 4078,
+        "text": "\"Societatea PROERUDIO sau terțe părți pot furniza autorizat, prin intermediul site-ului, legături (“link”-uri) către alte pagini sau resurse World Wide Web. PROERUDIO nu garanteaza, nu este și nu poate fi responsabila în niciun fel de disponibilitatea acestora, de forma, conținutul, publicitatea, produsele sau alte materiale disponibile pe site-urile respective. Societatea PROERUDIO nu va fi responsabila sau pasibila de a plati despagubiri, direct sau indirect, pentru orice paguba sau pierdere cauzata sau presupusa a fi fost cauzata de/sau în legătură cu folosirea sau încrederea în informațiile, conținutul, bunurile sau serviciile puse la dispoziție de site-urile respective.\"",
+        "before": "Societatea PROERUDIO sau terte parti pot furniza autorizat, prin intermediul site-ului, legaturi (“link”-uri) catre alte pagini sau resurse World Wide Web. PROERUDIO nu garanteaza, nu este si nu poate fi responsabila in niciun fel de disponibilitatea acestora, de forma, continutul, publicitatea, produsele sau alte materiale disponibile pe site-urile respective. Societatea PROERUDIO nu va fi responsabila sau pasibila de a plati despagubiri, direct sau indirect, pentru orice paguba sau pierdere cauzata sau presupusa a fi fost cauzata de/sau in legatura cu folosirea sau increderea in informatiile, continutul, bunurile sau serviciile puse la dispozitie de site-urile respective.",
+        "after": "Societatea PROERUDIO sau terțe părți pot furniza autorizat, prin intermediul site-ului, legături (“link”-uri) către alte pagini sau resurse World Wide Web. PROERUDIO nu garanteaza, nu este și nu poate fi responsabila în niciun fel de disponibilitatea acestora, de forma, conținutul, publicitatea, produsele sau alte materiale disponibile pe site-urile respective. Societatea PROERUDIO nu va fi responsabila sau pasibila de a plati despagubiri, direct sau indirect, pentru orice paguba sau pierdere cauzata sau presupusa a fi fost cauzata de/sau în legătură cu folosirea sau încrederea în informațiile, conținutul, bunurile sau serviciile puse la dispoziție de site-urile respective."
+      },
+      {
+        "start": 2624,
+        "end": 3385,
+        "text": "\"Conținutul acestui site, textele, grafica, fotografiile, software-ul, logo-urile și orice alte materiale prezente pe site sunt protejate de legea dreptului de autor și sunt proprietatea Societății PROERUDIO sau a afiliatilor/partenerilor sai. Este interzisă crearea de legături cu acest site ale altor site-uri sau invers, fără un acord prealabil scris. În situațiile în care acest lucru se intampla fără acordul scris al PROERUDIO, aceasta nu își asumă responsabilitatea pentru site-urile neafiliate cu care site-ul ar putea fi legat, pentru materialele postate pe acest site de către alte persoane decât cele autorizate de societatea PROERUDIO și își rezervă dreptul de a solicita sanctionarea conform legislatiei în vigoare a oricarei acțiuni de acest tip.\"",
+        "before": "Continutul acestui site, textele, grafica, fotografiile, software-ul, logo-urile si orice alte materiale prezente pe site sunt protejate de legea dreptului de autor si sunt proprietatea Societatii PROERUDIO sau a afiliatilor/partenerilor sai. Este interzisa crearea de legaturi cu acest site ale altor site-uri sau invers, fara un acord prealabil scris. In situatiile in care acest lucru se intampla fara acordul scris al PROERUDIO, aceasta nu isi asuma responsabilitatea pentru site-urile neafiliate cu care site-ul ar putea fi legat, pentru materialele postate pe acest site de catre alte persoane decat cele autorizate de societatea PROERUDIO si isi rezerva dreptul de a solicita sanctionarea conform legislatiei in vigoare a oricarei actiuni de acest tip.",
+        "after": "Conținutul acestui site, textele, grafica, fotografiile, software-ul, logo-urile și orice alte materiale prezente pe site sunt protejate de legea dreptului de autor și sunt proprietatea Societății PROERUDIO sau a afiliatilor/partenerilor sai. Este interzisă crearea de legături cu acest site ale altor site-uri sau invers, fără un acord prealabil scris. În situațiile în care acest lucru se intampla fără acordul scris al PROERUDIO, aceasta nu își asumă responsabilitatea pentru site-urile neafiliate cu care site-ul ar putea fi legat, pentru materialele postate pe acest site de către alte persoane decât cele autorizate de societatea PROERUDIO și își rezervă dreptul de a solicita sanctionarea conform legislatiei în vigoare a oricarei acțiuni de acest tip."
+      },
+      {
+        "start": 2190,
+        "end": 2615,
+        "text": "\"PROERUDIO oferă acces liber la site și va autorizeaza sa vizualizati, imprimati și sa transmiteti informații existente pe site doar în scopuri personale, non-comerciale. Dreptul de autor pentru informațiile existente pe acest site este detinut de PROERUDIO sau de afiliatii/partenerii sai. Niciun material de pe acest site nu poate fi reprodus partial, integral sau modificat fără permisiunea explicita, scrisa a PROERUDIO.\"",
+        "before": "PROERUDIO ofera acces liber la site si va autorizeaza sa vizualizati, imprimati si sa transmiteti informatii existente pe site doar in scopuri personale, non-comerciale. Dreptul de autor pentru informatiile existente pe acest site este detinut de PROERUDIO sau de afiliatii/partenerii sai. Niciun material de pe acest site nu poate fi reprodus partial, integral sau modificat fara permisiunea explicita, scrisa a PROERUDIO.",
+        "after": "PROERUDIO oferă acces liber la site și va autorizeaza sa vizualizati, imprimati și sa transmiteti informații existente pe site doar în scopuri personale, non-comerciale. Dreptul de autor pentru informațiile existente pe acest site este detinut de PROERUDIO sau de afiliatii/partenerii sai. Niciun material de pe acest site nu poate fi reprodus partial, integral sau modificat fără permisiunea explicita, scrisa a PROERUDIO."
+      },
+      {
+        "start": 2120,
+        "end": 2175,
+        "text": "\"DREPTURI DE AUTOR, MARCA ȘI PROPRIETATE INTELECTUALA:\"",
+        "before": "DREPTURI DE AUTOR, MARCA SI PROPRIETATE INTELECTUALA:",
+        "after": "DREPTURI DE AUTOR, MARCA ȘI PROPRIETATE INTELECTUALA:"
+      },
+      {
+        "start": 1065,
+        "end": 2106,
+        "text": "\"Scopul permis pentru utilizarea site-ului este obtinerea de informații și accesul la serviciile oferite prin intermediul acestuia. Orice utilizare în alte scopuri decât acesta nu este permisa. Pentru a obtine acces la site și la serviciile și informațiile puse la dispoziție prin intermediul acestuia trebuie sa obtineti acces la World Wide Web, direct sau cu ajutorul altor dispozitive prin care se pot accesa servicii Internet, platind orice taxa asociata cu acest acces. În plus, trebuie sa aveți la dispoziție tot echipamentul necesar pentru a realiza aceasta conexiune la World Wide Web, inclusiv un computer și un modem sau alt echipament de acces. PROERUDIO nu își asumă responsabilitatea pentru securitatea acestui site sau a liniei dvs. de comunicare cu acesta. Prin termenul “vizitator” al site-ului se înțelege orice persoană fizica sau juridica care va accesa site-ul. Prin termenul “utilizator” al site-ului se înțelege orice “vizitator” care se inregistreaza ca și “utilizator” prin completarea unui formular de înregistrare.\"",
+        "before": "Scopul permis pentru utilizarea site-ului este obtinerea de informatii si accesul la serviciile oferite prin intermediul acestuia. Orice utilizare in alte scopuri decat acesta nu este permisa. Pentru a obtine acces la site si la serviciile si informatiile puse la dispozitie prin intermediul acestuia trebuie sa obtineti acces la World Wide Web, direct sau cu ajutorul altor dispozitive prin care se pot accesa servicii Internet, platind orice taxa asociata cu acest acces. In plus, trebuie sa aveti la dispozitie tot echipamentul necesar pentru a realiza aceasta conexiune la World Wide Web, inclusiv un computer si un modem sau alt echipament de acces. PROERUDIO nu isi asuma responsabilitatea pentru securitatea acestui site sau a liniei dvs. de comunicare cu acesta. Prin termenul “vizitator” al site-ului se intelege orice persoana fizica sau juridica care va accesa site-ul. Prin termenul “utilizator” al site-ului se intelege orice “vizitator” care se inregistreaza ca si “utilizator” prin completarea unui formular de inregistrare.",
+        "after": "Scopul permis pentru utilizarea site-ului este obtinerea de informații și accesul la serviciile oferite prin intermediul acestuia. Orice utilizare în alte scopuri decât acesta nu este permisa. Pentru a obtine acces la site și la serviciile și informațiile puse la dispoziție prin intermediul acestuia trebuie sa obtineti acces la World Wide Web, direct sau cu ajutorul altor dispozitive prin care se pot accesa servicii Internet, platind orice taxa asociata cu acest acces. În plus, trebuie sa aveți la dispoziție tot echipamentul necesar pentru a realiza aceasta conexiune la World Wide Web, inclusiv un computer și un modem sau alt echipament de acces. PROERUDIO nu își asumă responsabilitatea pentru securitatea acestui site sau a liniei dvs. de comunicare cu acesta. Prin termenul “vizitator” al site-ului se înțelege orice persoană fizica sau juridica care va accesa site-ul. Prin termenul “utilizator” al site-ului se înțelege orice “vizitator” care se inregistreaza ca și “utilizator” prin completarea unui formular de înregistrare."
+      },
+      {
+        "start": 687,
+        "end": 1028,
+        "text": "\"Accesul și utilizarea site-ului se face sub autoritatea acestor reguli, în termenii și condițiile de mai jos. Utilizarea site-ului ca și vizitator, înregistrarea ca și utilizator și accesul la serviciile oferite de acesta presupune implicit acceptarea acestor termeni și condiții, cu toate consecințele care decurg din acceptarea acestora.\"",
+        "before": "Accesul si utilizarea site-ului se face sub autoritatea acestor reguli, în termenii si conditiile de mai jos. Utilizarea site-ului ca si vizitator, inregistrarea ca si utilizator si accesul la serviciile oferite de acesta presupune implicit acceptarea acestor termeni si conditii, cu toate consecintele care decurg din acceptarea acestora.",
+        "after": "Accesul și utilizarea site-ului se face sub autoritatea acestor reguli, în termenii și condițiile de mai jos. Utilizarea site-ului ca și vizitator, înregistrarea ca și utilizator și accesul la serviciile oferite de acesta presupune implicit acceptarea acestor termeni și condiții, cu toate consecințele care decurg din acceptarea acestora."
+      },
+      {
+        "start": 596,
+        "end": 678,
+        "text": "\"Acest document stabileste termenii și condițiile în care puteți utiliza site-ul.\"",
+        "before": "Acest document stabileste termenii si conditiile in care puteti utiliza site-ul.",
+        "after": "Acest document stabileste termenii și condițiile în care puteți utiliza site-ul."
+      },
+      {
+        "start": 500,
+        "end": 587,
+        "text": "\"PROERUDIO.RO(denumit în continuare “site-ul”) este proprietatea societății PROERUDIO.\"",
+        "before": "PROERUDIO.RO(denumit in continuare “site-ul”) este proprietatea societatii PROERUDIO.",
+        "after": "PROERUDIO.RO(denumit în continuare “site-ul”) este proprietatea societății PROERUDIO."
+      },
+      {
+        "start": 426,
+        "end": 491,
+        "text": "\"TERMENI ȘI CONDIȚII DE UTILIZARE ALE SITE-ULUI WWW.PROERUDIO.RO\"",
+        "before": "TERMENI SI CONDITII DE UTILIZARE ALE SITE-ULUI WWW.PROERUDIO.RO",
+        "after": "TERMENI ȘI CONDIȚII DE UTILIZARE ALE SITE-ULUI WWW.PROERUDIO.RO"
+      }
+    ]
+  },
+  {
+    "file": "src/pages/curs-pentru-dezvoltarea-inteligentei-emotionale-la-copii/index.tsx",
+    "edits": [
+      {
+        "start": 44406,
+        "end": 44495,
+        "text": "\"Creioane și culori (pentru copii de 5-7 și 8 - 10 ani) Prezentare generală Desenul este\"",
+        "before": "Creioane și culori (pentru copii de 5-7 si 8 - 10 ani) Prezentare generală Desenul este",
+        "after": "Creioane și culori (pentru copii de 5-7 și 8 - 10 ani) Prezentare generală Desenul este"
+      },
+      {
+        "start": 43552,
+        "end": 43638,
+        "text": "\"/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/creioane-și-culori/\"",
+        "before": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/creioane-si-culori/",
+        "after": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/creioane-și-culori/"
+      },
+      {
+        "start": 41384,
+        "end": 41539,
+        "text": "\"Teatru pentru copii - Cursuri în care dezvoltam expresivitatea copiilor prin exercitii de respiratie, mimica, controlarea expresiilor de mirare, fericire\"",
+        "before": "Teatru pentru copii - Cursuri in care dezvoltam expresivitatea copiilor prin exercitii de respiratie, mimica, controlarea expresiilor de mirare, fericire",
+        "after": "Teatru pentru copii - Cursuri în care dezvoltam expresivitatea copiilor prin exercitii de respiratie, mimica, controlarea expresiilor de mirare, fericire"
+      },
+      {
+        "start": 37458,
+        "end": 37540,
+        "text": "\"/alte-cursuri-pentru-copii/cursuri-de-limba-germana-pentru-copii-și-adolescenti/\"",
+        "before": "/alte-cursuri-pentru-copii/cursuri-de-limba-germana-pentru-copii-si-adolescenti/",
+        "after": "/alte-cursuri-pentru-copii/cursuri-de-limba-germana-pentru-copii-și-adolescenti/"
+      },
+      {
+        "start": 33014,
+        "end": 33267,
+        "text": "\"https://www.linkedin.com/shareArticle?title=Curs pentru dezvoltarea INTELIGENȚEI EMOȚIONALE la copii&url=https://www.proerudio.ro/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligenței-emoționale-la-copii/\"",
+        "before": "https://www.linkedin.com/shareArticle?title=Curs pentru dezvoltarea INTELIGENTEI EMOTIONALE la copii&url=https://www.proerudio.ro/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligentei-emotionale-la-copii/",
+        "after": "https://www.linkedin.com/shareArticle?title=Curs pentru dezvoltarea INTELIGENȚEI EMOȚIONALE la copii&url=https://www.proerudio.ro/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligenței-emoționale-la-copii/"
+      },
+      {
+        "start": 31059,
+        "end": 31311,
+        "text": "\"https://twitter.com/intent/tweet?text=Curs pentru dezvoltarea INTELIGENȚEI EMOȚIONALE la copii&url=https://www.proerudio.ro/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligenței-emoționale-la-copii/&via=\"",
+        "before": "https://twitter.com/intent/tweet?text=Curs pentru dezvoltarea INTELIGENTEI EMOTIONALE la copii&url=https://www.proerudio.ro/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligentei-emotionale-la-copii/&via=",
+        "after": "https://twitter.com/intent/tweet?text=Curs pentru dezvoltarea INTELIGENȚEI EMOȚIONALE la copii&url=https://www.proerudio.ro/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligenței-emoționale-la-copii/&via="
+      },
+      {
+        "start": 26493,
+        "end": 26762,
+        "text": "\"https://pinterest.com/pin/create/button/?description=Curs pentru dezvoltarea INTELIGENȚEI EMOȚIONALE la copii&media=&url=https://www.proerudio.ro/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligenței-emoționale-la-copii/\"",
+        "before": "https://pinterest.com/pin/create/button/?description=Curs pentru dezvoltarea INTELIGENTEI EMOTIONALE la copii&media=&url=https://www.proerudio.ro/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligentei-emotionale-la-copii/",
+        "after": "https://pinterest.com/pin/create/button/?description=Curs pentru dezvoltarea INTELIGENȚEI EMOȚIONALE la copii&media=&url=https://www.proerudio.ro/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligenței-emoționale-la-copii/"
+      },
+      {
+        "start": 24467,
+        "end": 24712,
+        "text": "\"https://www.facebook.com/sharer.php?t=Curs pentru dezvoltarea INTELIGENȚEI EMOȚIONALE la copii&u=https://www.proerudio.ro/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligenței-emoționale-la-copii/\"",
+        "before": "https://www.facebook.com/sharer.php?t=Curs pentru dezvoltarea INTELIGENTEI EMOTIONALE la copii&u=https://www.proerudio.ro/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligentei-emotionale-la-copii/",
+        "after": "https://www.facebook.com/sharer.php?t=Curs pentru dezvoltarea INTELIGENȚEI EMOȚIONALE la copii&u=https://www.proerudio.ro/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-pentru-dezvoltarea-inteligenței-emoționale-la-copii/"
+      },
+      {
+        "start": 21127,
+        "end": 21430,
+        "text": "\"Este bine sa constientizam importanta pe care o alocam inteligenței emoționale și sociale și modului prin care ne putem antrena pentru a o dezvolta cat mai repede și eficient. Investind în inteligența emoțională, putem creste calitatea vietii la cote pe care nici macar nu am indraznit sa le imaginam.\"",
+        "before": "Este bine sa constientizam importanta pe care o alocam inteligentei emotionale si sociale si modului prin care ne putem antrena pentru a o dezvolta cat mai repede si eficient. Investind in inteligenta emotionala, putem creste calitatea vietii la cote pe care nici macar nu am indraznit sa le imaginam.",
+        "after": "Este bine sa constientizam importanta pe care o alocam inteligenței emoționale și sociale și modului prin care ne putem antrena pentru a o dezvolta cat mai repede și eficient. Investind în inteligența emoțională, putem creste calitatea vietii la cote pe care nici macar nu am indraznit sa le imaginam."
+      },
+      {
+        "start": 20287,
+        "end": 20336,
+        "text": "\"/înscriere-cursuri-pentru-copii-și-adolescenti/\"",
+        "before": "/inscriere-cursuri-pentru-copii-si-adolescenti/",
+        "after": "/înscriere-cursuri-pentru-copii-și-adolescenti/"
+      },
+      {
+        "start": 19865,
+        "end": 19875,
+        "text": "\"Vârsta: \"",
+        "before": "Varsta: ",
+        "after": "Vârsta: "
+      },
+      {
+        "start": 15777,
+        "end": 15814,
+        "text": "\"Dezvoltarea inteligenței emoționale\"",
+        "before": "Dezvoltarea inteligentei emotionale",
+        "after": "Dezvoltarea inteligenței emoționale"
+      },
+      {
+        "start": 15095,
+        "end": 15123,
+        "text": "\"Curs dezvoltare emoțională\"",
+        "before": "Curs dezvoltare emotionala",
+        "after": "Curs dezvoltare emoțională"
+      },
+      {
+        "start": 13675,
+        "end": 13753,
+        "text": "\"\\n– dezvoltarea capacității de a-și exprimă punctul de vedere în fața altora\"",
+        "before": "\n– dezvoltarea capacitatii de a-si exprima punctul de vedere in fata altora",
+        "after": "\n– dezvoltarea capacității de a-și exprimă punctul de vedere în fața altora"
+      },
+      {
+        "start": 13499,
+        "end": 13599,
+        "text": "\"\\n– dezvoltarea interesului față de tot ceea ce ne înconjoară – arta de a fi flexibili și empatici\"",
+        "before": "\n– dezvoltarea interesului fata de tot ceea ce ne inconjoara – arta de a fi flexibili si empatici",
+        "after": "\n– dezvoltarea interesului față de tot ceea ce ne înconjoară – arta de a fi flexibili și empatici"
+      },
+      {
+        "start": 13319,
+        "end": 13423,
+        "text": "\"\\n– dezvoltarea creativității și a spontaneității, a vitezei de reacție, fără blocaje, cu dezinvoltură\"",
+        "before": "\n– dezvoltarea creativitatii si a spontaneitatii, a vitezei de reactie, fara blocaje, cu dezinvoltura",
+        "after": "\n– dezvoltarea creativității și a spontaneității, a vitezei de reacție, fără blocaje, cu dezinvoltură"
+      },
+      {
+        "start": 13144,
+        "end": 13243,
+        "text": "\"\\n– îmbunătățirea spiritului de observație, al ascultarii active și al capacității de concentrare\"",
+        "before": "\n– imbunatatirea spiritului de observatie, al ascultarii active si al capacitatii de concentrare",
+        "after": "\n– îmbunătățirea spiritului de observație, al ascultarii active și al capacității de concentrare"
+      },
+      {
+        "start": 12976,
+        "end": 13068,
+        "text": "\"\\n– cunoașterea și controlul propriului corp, ale propriilor emoții și stări de spirit etc\"",
+        "before": "\n– cunoasterea si controlul propriului corp, ale propriilor emotii si stari de spirit etc",
+        "after": "\n– cunoașterea și controlul propriului corp, ale propriilor emoții și stări de spirit etc"
+      },
+      {
+        "start": 12790,
+        "end": 12900,
+        "text": "\"\\n– dobândirea de abilități de interpretare corectă a limbajului verbal și nonverbal în relația cu celălalt\"",
+        "before": "\n– dobandirea de abilitati de interpretare corecta a limbajului verbal si non-verbal in relatia cu celalalt",
+        "after": "\n– dobândirea de abilități de interpretare corectă a limbajului verbal și nonverbal în relația cu celălalt"
+      },
+      {
+        "start": 12182,
+        "end": 12459,
+        "text": "\" propriu-zisa, care este capacitatea de a te detașa de celălalt, de a nu ne identifica pentru a evita amestecul emoției noastre cu a celuilalt sau a problemei noastre cu a celuilalt și pentru a fi astfel și mai capabili de a-l ghici, a-l înțelege și de a-l ajuta pe celălalt.\"",
+        "before": " propriu-zisa, care este capacitatea de a te detasa de celalalt, de a nu ne identifica pentru a evita amestecul emotiei noastre cu a celuilalt sau a problemei noastre cu a celuilalt si pentru a fi astfel si mai capabili de a-l ghici, a-l intelege si de a-l ajuta pe celalalt.",
+        "after": " propriu-zisa, care este capacitatea de a te detașa de celălalt, de a nu ne identifica pentru a evita amestecul emoției noastre cu a celuilalt sau a problemei noastre cu a celuilalt și pentru a fi astfel și mai capabili de a-l ghici, a-l înțelege și de a-l ajuta pe celălalt."
+      },
+      {
+        "start": 11753,
+        "end": 12014,
+        "text": "\", este capacitatea de a ne identifica atat cu experiența, cat și cu emoția pe care le trăiește persoană din fața noastră, ca și cum am fi acea persoană: a plânge, a râde, a-i simți frică. Dar niciodată nu trebuie să uităm acest “ca și cum”. A două etapă este \"",
+        "before": ", este capacitatea de a ne identifica atat cu experienta, cat si cu emotia pe care le traieste persoana din fata noastra, ca si cum am fi acea persoana: a plange, a rade, a-i simti frica. Dar niciodata nu trebuie sa uitam acest “ca si cum”. A doua etapa este ",
+        "after": ", este capacitatea de a ne identifica atat cu experiența, cat și cu emoția pe care le trăiește persoană din fața noastră, ca și cum am fi acea persoană: a plânge, a râde, a-i simți frică. Dar niciodată nu trebuie să uităm acest “ca și cum”. A două etapă este "
+      },
+      {
+        "start": 11475,
+        "end": 11584,
+        "text": "\"Pentru a putea dezvolta aceasta inteligența, sunt importante două etape: simpatia și empatia. Prima etapă, \"",
+        "before": "Pentru a putea dezvolta aceasta inteligenta, sunt importante doua etape: simpatia si empatia. Prima etapa, ",
+        "after": "Pentru a putea dezvolta aceasta inteligența, sunt importante două etape: simpatia și empatia. Prima etapă, "
+      },
+      {
+        "start": 10789,
+        "end": 11368,
+        "text": "\" de senzații corporale (tensiune, destindere, prospețime, căldură, culoare, zgomote, contactul pielii etc.) și sentimente (frică, bucurie, furie, tristețe), de a le exprimă, de a le identifica, de a le comunica, de a controla și de a amâna impulsurile pentru un beneficiu, de a recunoaște ce depinde de sine și ce aparține celuilalt, de a integra nevoile sale în comportamente coerente, adaptandu-le realității exterioare, și, în sfârșit, de a observa și a ghici sentimentele și nevoile celorlalți (intuiție) pentru a dezvolta relații mai armonioase în recunoașterea reciprocă.\"",
+        "before": " de senzatii corporale (tensiune, destindere, prospetime, caldura, culoare, zgomote, contactul pielii etc.) si sentimente (frica, bucurie, furie, tristete), de a le exprima, de a le identifica, de a le comunica, de a controla si de a amana impulsurile pentru un beneficiu, de a recunoaste ce depinde de sine si ce apartine celuilalt, de a integra nevoile sale in comportamente coerente, adaptandu-le realitatii exterioare, si, in sfarsit, de a observa si a ghici sentimentele si nevoile celorlalti (intuitie) pentru a dezvolta relatii mai armonioase in recunoasterea reciproca.",
+        "after": " de senzații corporale (tensiune, destindere, prospețime, căldură, culoare, zgomote, contactul pielii etc.) și sentimente (frică, bucurie, furie, tristețe), de a le exprimă, de a le identifica, de a le comunica, de a controla și de a amâna impulsurile pentru un beneficiu, de a recunoaște ce depinde de sine și ce aparține celuilalt, de a integra nevoile sale în comportamente coerente, adaptandu-le realității exterioare, și, în sfârșit, de a observa și a ghici sentimentele și nevoile celorlalți (intuiție) pentru a dezvolta relații mai armonioase în recunoașterea reciprocă."
+      },
+      {
+        "start": 10694,
+        "end": 10710,
+        "text": "\"a fi conștient\"",
+        "before": "a fi constient",
+        "after": "a fi conștient"
+      },
+      {
+        "start": 10570,
+        "end": 10614,
+        "text": "\"Inteligența emoțională inseamna faptul de \"",
+        "before": "Inteligenta emotionala inseamna faptul de ",
+        "after": "Inteligența emoțională inseamna faptul de "
+      },
+      {
+        "start": 10215,
+        "end": 10463,
+        "text": "\" poveștile, colajul, jocuri structurate, interacțiuni specifice, experimentarea unor situații posibile, dialogul tematic, jocul de rol, activități pentru dezvoltarea motricității, expunerea, autoanaliza, brainstorming-ul, lucrul cu metafora etc.\"",
+        "before": " povestile, colajul, jocuri structurate, interactiuni specifice, experimentarea unor situatii posibile, dialogul tematic, jocul de rol, activitati pentru dezvoltarea motricitatii, expunerea, autoanaliza, brainstorming-ul, lucrul cu metafora, etc.",
+        "after": " poveștile, colajul, jocuri structurate, interacțiuni specifice, experimentarea unor situații posibile, dialogul tematic, jocul de rol, activități pentru dezvoltarea motricității, expunerea, autoanaliza, brainstorming-ul, lucrul cu metafora etc."
+      },
+      {
+        "start": 10112,
+        "end": 10136,
+        "text": "\"Metode de intervenție:\"",
+        "before": "Metode de interventie:",
+        "after": "Metode de intervenție:"
+      },
+      {
+        "start": 9719,
+        "end": 9961,
+        "text": "\" și chiar terapeutic, asigură o bază de înțelegere cu sine și cu ceilalți, dezvoltând adaptabilitatea la diverse situații sociale, influențează pozitiv procesul de învățare, dezvoltând psihicul și socialul printr-o metodă plăcută și veselă.\"",
+        "before": " si chiar terapeutic, asigura o baza de intelegere cu sine si cu ceilalti, dezvoltand adaptabilitatea la diverse situatii sociale, influenteaza pozitiv procesul de invatare, dezvoltand psihicul si socialul printr-o metoda placuta si vesela.",
+        "after": " și chiar terapeutic, asigură o bază de înțelegere cu sine și cu ceilalți, dezvoltând adaptabilitatea la diverse situații sociale, influențează pozitiv procesul de învățare, dezvoltând psihicul și socialul printr-o metodă plăcută și veselă."
+      },
+      {
+        "start": 9269,
+        "end": 9545,
+        "text": "\" (conform particularităților de vârsta). Jocul oferă simultan și libertate și rigoare, dezvoltând încrederea în sine, creând posibilitatea de a-ți descoperi și folosi cele mai bune abilități, fiind cel mai bun stimulent pentru capacitatea de expresie a copilului. Jocul are \"",
+        "before": " (conform particularitatilor de varsta). Jocul ofera simultan si libertate si rigoare, dezvoltand increderea in sine, creand posibilitatea de a-ti descoperi si folosi cele mai bune abilitati, fiind cel mai bun stimulent pentru capacitatea de expresie a copilului. Jocul are ",
+        "after": " (conform particularităților de vârsta). Jocul oferă simultan și libertate și rigoare, dezvoltând încrederea în sine, creând posibilitatea de a-ți descoperi și folosi cele mai bune abilități, fiind cel mai bun stimulent pentru capacitatea de expresie a copilului. Jocul are "
+      },
+      {
+        "start": 8147,
+        "end": 9005,
+        "text": "\"Cursul de dezvoltare a inteligenței emoționale la copii le oferă acestora posibilitatea de a se cunoaște mai bine pe sine, de a-și descoperi resursele personale și de a le valorifica în interacțiunea cu ceilalți, astfel încât aceasta să fie productivă pentru fiecare. Pentru micuții care se afla la vârsta descoperirilor, un astfel de grup le deschide drumul pentru creionarea unei personalități adaptate cerințelor sistemului social. Succesul este asigurat de interacțiunea la nivel nonverbal, de prezentarea eficientă a propriei persoane, de modelarea interacțiunilor sociale și de luarea în calcul a nevoilor celorlalți și acționarea în consecință. Indiferent de vârsta, personalitatea și talentul copilului, cursul este gândit în așa fel încât copiii să se simtă bine, să se distreze și să plece încântați de la ore și cu un bagaj de informații utile.\"",
+        "before": "Cursul de dezvoltare a inteligentei emotionale la copii le ofera acestora posibilitatea de a se cunoaste mai bine pe sine, de a-si descoperi resursele personale si de a le valorifica in interactiunea cu ceilalti, astfel incat aceasta sa fie productiva pentru fiecare. Pentru micutii care se afla la varsta descoperirilor, un astfel de grup le deschide drumul pentru creionarea unei personalitati adaptate cerintelor sistemului social. Succesul este asigurat de interactiunea la nivel non-verbal, de prezentarea eficienta a propriei persoane, de modelarea interactiunilor sociale si de luarea in calcul a nevoilor celorlalti si actionarea in consecinta. Indiferent de varsta, personalitatea si talentul copilului, cursul este gandit in asa fel incat copiii sa se simta bine, sa se distreze si sa plece incantati de la ore si cu un bagaj de informatii utile.",
+        "after": "Cursul de dezvoltare a inteligenței emoționale la copii le oferă acestora posibilitatea de a se cunoaște mai bine pe sine, de a-și descoperi resursele personale și de a le valorifica în interacțiunea cu ceilalți, astfel încât aceasta să fie productivă pentru fiecare. Pentru micuții care se afla la vârsta descoperirilor, un astfel de grup le deschide drumul pentru creionarea unei personalități adaptate cerințelor sistemului social. Succesul este asigurat de interacțiunea la nivel nonverbal, de prezentarea eficientă a propriei persoane, de modelarea interacțiunilor sociale și de luarea în calcul a nevoilor celorlalți și acționarea în consecință. Indiferent de vârsta, personalitatea și talentul copilului, cursul este gândit în așa fel încât copiii să se simtă bine, să se distreze și să plece încântați de la ore și cu un bagaj de informații utile."
+      },
+      {
+        "start": 7908,
+        "end": 8074,
+        "text": "\" atunci când trebuie să facem față cu succes momentelor dificile pe care le întâlnim în calea noastră: despărțiri, examene, mutări, schimbări majore în general etc.\"",
+        "before": " atunci cand trebuie sa facem fata cu succes momentelor dificile pe care le intalnim in calea noastra: despartiri, examene, mutari, schimbari majore in general etc.",
+        "after": " atunci când trebuie să facem față cu succes momentelor dificile pe care le întâlnim în calea noastră: despărțiri, examene, mutări, schimbări majore în general etc."
+      },
+      {
+        "start": 7767,
+        "end": 7829,
+        "text": "\"de patru ori mai important decât coeficientul de inteligența\"",
+        "before": "de patru ori mai important decat coeficientul de inteligenta",
+        "after": "de patru ori mai important decât coeficientul de inteligența"
+      },
+      {
+        "start": 7512,
+        "end": 7687,
+        "text": "\", chiar și de la una foarte fragedă. În plus, s-a dovedit ca potențialul nostru de a face față situațiilor de viața, de a ne controla impulsurile și emoțiile negative, este \"",
+        "before": ", chiar si de la una foarte frageda. In plus, s-a dovedit ca potentialul nostru de a face fata situatiilor de viata, de a ne controla impulsurile si emotiile negative, este ",
+        "after": ", chiar și de la una foarte fragedă. În plus, s-a dovedit ca potențialul nostru de a face față situațiilor de viața, de a ne controla impulsurile și emoțiile negative, este "
+      },
+      {
+        "start": 7363,
+        "end": 7433,
+        "text": "\"inteligența emoțională se poate dezvolta incepand de la orice vârsta\"",
+        "before": "inteligenta emotionala se poate dezvolta incepand de la orice varsta",
+        "after": "inteligența emoțională se poate dezvolta incepand de la orice vârsta"
+      },
+      {
+        "start": 6835,
+        "end": 7283,
+        "text": "\"Cu alte cuvinte, inteligența emoțională și continuarea ei – inteligența sociala – este acea abilitate a omului de a se adapta cu succes mediului, de a influenta viața celor din jur, de a se integra cu usurinta în grupul de prieteni și acasa, deoarece cu totii suntem interconectati… și fiecare interactiune umana este un fel de dans emoțional al sentimentelor. Vestea buna este, așa cum foarte bine observa și Daniel Goleman în studiile sale, ca \"",
+        "before": "Cu alte cuvinte, inteligenta emotionala si continuarea ei – inteligenta sociala – este acea abilitate a omului de a se adapta cu succes mediului, de a influenta viata celor din jur, de a se integra cu usurinta in grupul de prieteni si acasa, deoarece cu totii suntem interconectati… si fiecare interactiune umana este un fel de dans emotional al sentimentelor. Vestea buna este, asa cum foarte bine observa si Daniel Goleman in studiile sale, ca ",
+        "after": "Cu alte cuvinte, inteligența emoțională și continuarea ei – inteligența sociala – este acea abilitate a omului de a se adapta cu succes mediului, de a influenta viața celor din jur, de a se integra cu usurinta în grupul de prieteni și acasa, deoarece cu totii suntem interconectati… și fiecare interactiune umana este un fel de dans emoțional al sentimentelor. Vestea buna este, așa cum foarte bine observa și Daniel Goleman în studiile sale, ca "
+      },
+      {
+        "start": 5807,
+        "end": 6760,
+        "text": "\"“Cei care au constiinta de sine dau dovada de o anumita subtilitate în viața afectiva… Sunt oameni independenti, cu o minte sănătoasă, care au simtul masurii și o conceptie pozitiva despre viața. Atunci când sunt într-o dispoziție proasta, ei nu se framanta prea mult și sunt capabili sa scape repede de ea. Cunoașterea emotiilor inseamna sa poti sa le identifici. Stapanirea lor este capacitatea de a le adapta în functie de fiecare situatie, de a putea amâna satisfacerea dorintelor, de a reprima impulsurile. Ei au capacitatea de a organiza grupuri de a negocia solutii și a percepe sentimentele, motivatiile și preocuparile celorlalți. Aceasta înțelegere permite o mai mare intimitate și aparitia unui sentiment de simpatie. Aceasta aptitudine o întâlnim la consilierii buni sau la psihoterapeuti, la marii romancieri, la liderii innascuti, la actorii buni și la vanzatorii eficienti”, spunea Daniel Goleman, în cartea sa “Inteligența emoțională”.\"",
+        "before": "“Cei care au constiinta de sine dau dovada de o anumita subtilitate in viata afectiva… Sunt oameni independenti, cu o minte sănătoasă, care au simtul masurii si o conceptie pozitiva despre viata. Atunci cand sunt intr-o dispozitie proasta, ei nu se framanta prea mult si sunt capabili sa scape repede de ea. Cunoasterea emotiilor inseamna sa poti sa le identifici. Stapanirea lor este capacitatea de a le adapta in functie de fiecare situatie, de a putea amana satisfacerea dorintelor, de a reprima impulsurile. Ei au capacitatea de a organiza grupuri de a negocia solutii si a percepe sentimentele, motivatiile si preocuparile celorlalti. Aceasta intelegere permite o mai mare intimitate si aparitia unui sentiment de simpatie. Aceasta aptitudine o intalnim la consilierii buni sau la psihoterapeuti, la marii romancieri, la liderii innascuti, la actorii buni si la vanzatorii eficienti”, spunea Daniel Goleman, in cartea sa “Inteligenta emotionala”.",
+        "after": "“Cei care au constiinta de sine dau dovada de o anumita subtilitate în viața afectiva… Sunt oameni independenti, cu o minte sănătoasă, care au simtul masurii și o conceptie pozitiva despre viața. Atunci când sunt într-o dispoziție proasta, ei nu se framanta prea mult și sunt capabili sa scape repede de ea. Cunoașterea emotiilor inseamna sa poti sa le identifici. Stapanirea lor este capacitatea de a le adapta în functie de fiecare situatie, de a putea amâna satisfacerea dorintelor, de a reprima impulsurile. Ei au capacitatea de a organiza grupuri de a negocia solutii și a percepe sentimentele, motivatiile și preocuparile celorlalți. Aceasta înțelegere permite o mai mare intimitate și aparitia unui sentiment de simpatie. Aceasta aptitudine o întâlnim la consilierii buni sau la psihoterapeuti, la marii romancieri, la liderii innascuti, la actorii buni și la vanzatorii eficienti”, spunea Daniel Goleman, în cartea sa “Inteligența emoțională”."
+      },
+      {
+        "start": 5577,
+        "end": 5774,
+        "text": "\"“Cei care au constiinta de sine dau dovada de o anumita subtilitate în viața afectiva… Sunt oameni independenti, cu o minte sănătoasă, care au simtul masurii și o conceptie pozitiva despre viața.\"",
+        "before": "“Cei care au constiinta de sine dau dovada de o anumita subtilitate in viata afectiva… Sunt oameni independenti, cu o minte sănătoasă, care au simtul masurii si o conceptie pozitiva despre viata.",
+        "after": "“Cei care au constiinta de sine dau dovada de o anumita subtilitate în viața afectiva… Sunt oameni independenti, cu o minte sănătoasă, care au simtul masurii și o conceptie pozitiva despre viața."
+      },
+      {
+        "start": 5454,
+        "end": 5512,
+        "text": "\"Curs pentru dezvoltarea INTELIGENȚEI EMOȚIONALE la copii\"",
+        "before": "Curs pentru dezvoltarea INTELIGENTEI EMOTIONALE la copii",
+        "after": "Curs pentru dezvoltarea INTELIGENȚEI EMOȚIONALE la copii"
+      },
+      {
+        "start": 4518,
+        "end": 4555,
+        "text": "\"Dezvoltarea inteligenței emoționale\"",
+        "before": "Dezvoltarea inteligentei emotionale",
+        "after": "Dezvoltarea inteligenței emoționale"
+      },
+      {
+        "start": 3773,
+        "end": 3869,
+        "text": "\"Cursuri-de-dezvoltare-personala-copii-Curs-pentru-dezvoltarea-INTELIGENȚEI-EMOȚIONALE-la-copii\"",
+        "before": "Cursuri-de-dezvoltare-personala-copii-Curs-pentru-dezvoltarea-INTELIGENTEI-EMOTIONALE-la-copii",
+        "after": "Cursuri-de-dezvoltare-personala-copii-Curs-pentru-dezvoltarea-INTELIGENȚEI-EMOȚIONALE-la-copii"
+      },
+      {
+        "start": 3727,
+        "end": 3764,
+        "text": "\"Dezvoltarea inteligenței emoționale\"",
+        "before": "Dezvoltarea inteligentei emotionale",
+        "after": "Dezvoltarea inteligenței emoționale"
+      },
+      {
+        "start": 3120,
+        "end": 3178,
+        "text": "\"Curs pentru dezvoltarea INTELIGENȚEI EMOȚIONALE la copii\"",
+        "before": "Curs pentru dezvoltarea INTELIGENTEI EMOTIONALE la copii",
+        "after": "Curs pentru dezvoltarea INTELIGENȚEI EMOȚIONALE la copii"
+      },
+      {
+        "start": 3033,
+        "end": 3091,
+        "text": "\"Curs pentru dezvoltarea INTELIGENȚEI EMOȚIONALE la copii\"",
+        "before": "Curs pentru dezvoltarea INTELIGENTEI EMOTIONALE la copii",
+        "after": "Curs pentru dezvoltarea INTELIGENȚEI EMOȚIONALE la copii"
+      },
+      {
+        "start": 2530,
+        "end": 2588,
+        "text": "\"Curs pentru dezvoltarea INTELIGENȚEI EMOȚIONALE la copii\"",
+        "before": "Curs pentru dezvoltarea INTELIGENTEI EMOTIONALE la copii",
+        "after": "Curs pentru dezvoltarea INTELIGENȚEI EMOȚIONALE la copii"
+      }
+    ]
+  }
+]

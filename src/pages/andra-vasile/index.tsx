@@ -1,11 +1,16 @@
-import teacherBanner from '@/assets/2.jpg';
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import teacherBanner640w from '@/assets/optimized/de65556dc03f9a-640w.webp';
+import teacherBanner1280w from '@/assets/optimized/de65556dc03f9a-1280w.webp';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { GraduationCap as ContentGraduationCapIcon, BriefcaseBusiness as ContentBriefcaseBusinessIcon, BookOpen as ContentBookOpenIcon } from 'lucide-react';
+import teacherBanner from '@/assets/optimized/de65556dc03f9a-1920w.webp';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
+      <ResponsivePhoto variant="hero" srcSet={`${teacherBanner640w} 640w, ${teacherBanner1280w} 1280w, ${teacherBanner} 1920w`} sizes="100vw" src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -28,7 +33,7 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
       <div>
         <div itemProp={"mainContentOfPage"}>
           <div data-id={"12344"}></div>
@@ -43,16 +48,16 @@ export default function Page() {
                           <div>
                             <div>
                               <section className={"team-profile-header"}>
-                                <img decoding={"async"} src={"https://www.proerudio.ro/wp-content/uploads/2026/09/andra-vasile.jpeg"} alt={"Andra Vasile"} title={"andra vasile"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2026/09/andra-vasile.jpeg 1200w, https://www.proerudio.ro/wp-content/uploads/2026/09/andra-vasile-258x300.jpeg 258w, https://www.proerudio.ro/wp-content/uploads/2026/09/andra-vasile-881x1024.jpeg 881w, https://www.proerudio.ro/wp-content/uploads/2026/09/andra-vasile-768x893.jpeg 768w, https://www.proerudio.ro/wp-content/uploads/2026/09/andra-vasile-65x75.jpeg 65w, https://www.proerudio.ro/wp-content/uploads/2026/09/andra-vasile-540x628.jpeg 540w, https://www.proerudio.ro/wp-content/uploads/2026/09/andra-vasile-480x558.jpeg 480w"} sizes={"180px"} />
+                                <img loading="lazy" decoding={"async"} src={"/media/57d3ab38f55730025b04.webp"} alt={"Andra Vasile"} srcSet={"/media/57d3ab38f55730025b04.webp 1200w, /media/77d88c0ff53ce3f6313a.webp 258w, /media/86032e99bd2384f5970d.webp 881w, /media/bd5cd4b5e5015796da33.webp 768w, /media/c7863c069e1941d6ed86.webp 65w, /media/fe599761d421249baf9b.webp 540w, /media/ddc447a60e1ccbcf0ddf.webp 480w"} sizes={"180px"} />
                                 <div>
                                   <h2>
                                     {"Andra Vasile"}
                                   </h2>
-                                  <h6>
+                                  <p data-heading-style="h6">
                                     <span>
                                       {"PROFESOR DE LIMBA ENGLEZĂ ȘI LIMBA GERMANĂ"}
                                     </span>
-                                  </h6>
+                                  </p>
                                   <a href={"/echipa-pro-erudio/"}>
                                     {"← Înapoi la echipă"}
                                   </a>
@@ -77,37 +82,37 @@ export default function Page() {
                         <div>
                           <div>
                             <div>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentGraduationCapIcon}>
                                 {"Formare profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
-                                  {"Studii Postuniversitare de Masterat Lingvistica limbii engleze. Metode și aplicații, Facultatea de Limbi și Literaturi Străine, Universitatea din București, 2025"}
+                                  {"Studii postuniversitare de masterat, „Lingvistica limbii engleze. Metode și aplicații”, Facultatea de Limbi și Literaturi Străine, Universitatea din București, 2025"}
                                 </li>
                                 <li>
                                   {"Facultatea de Limbi și Literaturi Străine, Universitatea din București – specializarea Filologie Germană-Engleză, 2023"}
                                 </li>
                                 <li>
-                                  {"Modulul Psihopedagogic Nivelul I, Universitatea din București, Departamentul de Formare a Profesorilor 2023"}
+                                  {"Modulul psihopedagogic, nivelul I, Universitatea din București, Departamentul de Formare a Profesorilor, 2023"}
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentBriefcaseBusinessIcon}>
                                 {"Experiență profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
-                                  {"Practică Psihopedagogică – predare în limba germană, Colegiul Național „Tudor Vianu”, 2022"}
+                                  {"Practică psihopedagogică – predare în limba germană, Colegiul Național „Tudor Vianu”, 2022"}
                                 </li>
                                 <li>
-                                  {"Practică Psihopedagogică – predare în limba enleza, Colegiul Național „Școala Centrală”, 2023"}
+                                  {"Practică psihopedagogică – predare în limba engleză, Colegiul Național „Școala Centrală”, 2023"}
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentGraduationCapIcon}>
                                 {"Participare la cursuri de dezvoltare profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
-                                  {"The 19th Annual Fischer International Conference for English Language Teachers, 4-5 septembrie 2026"}
+                                  {"The 19th Annual Fischer International Conference for English Language Teachers, 4–5 septembrie 2026"}
                                 </li>
                                 <li>
                                   {"The 18th Annual Fischer Conference for ELT Beyond Methods: Human Connection in Practice – Teachers and Learners in the Age of AI, 2025"}
@@ -149,9 +154,9 @@ export default function Page() {
                                   {", București, 2022;"}
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentBookOpenIcon}>
                                 {"Alte activități"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   {"Voluntar în cadrul Romanian Association of Teachers of English Conference"}

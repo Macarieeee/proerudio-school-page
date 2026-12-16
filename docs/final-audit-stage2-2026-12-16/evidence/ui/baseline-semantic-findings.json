@@ -1,0 +1,170 @@
+[
+  {
+    "route": "/apprendre-en-samusant/",
+    "file": "src/pages/apprendre-en-samusant/index.tsx",
+    "line": 104,
+    "type": "empty-heading",
+    "tag": "h4",
+    "markup": "<h4 className=\"course-copy-heading\">\r\n                                <span></span>\r\n                              </h4>"
+  },
+  {
+    "route": "/evenimente/playday-pro-erudio/",
+    "file": "src/pages/playday-pro-erudio/index.tsx",
+    "line": 60,
+    "type": "empty-heading",
+    "tag": "h2",
+    "markup": "<h2></h2>"
+  },
+  {
+    "route": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-teatru-pentru-copii/",
+    "file": "src/pages/cursuri-de-teatru-pentru-copii/index.tsx",
+    "line": 142,
+    "type": "empty-heading",
+    "tag": "h5",
+    "markup": "<h5></h5>"
+  },
+  {
+    "route": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-teatru-pentru-copii/",
+    "file": "src/pages/cursuri-de-teatru-pentru-copii/index.tsx",
+    "line": 165,
+    "type": "empty-heading",
+    "tag": "h4",
+    "markup": "<h4></h4>"
+  },
+  {
+    "route": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-teatru-pentru-copii/",
+    "file": "src/pages/cursuri-de-teatru-pentru-copii/index.tsx",
+    "line": 189,
+    "type": "empty-heading",
+    "tag": "h4",
+    "markup": "<h4></h4>"
+  },
+  {
+    "route": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-sah-pentru-copii/",
+    "file": "src/pages/cursuri-de-sah-pentru-copii/index.tsx",
+    "line": 171,
+    "type": "empty-heading",
+    "tag": "h5",
+    "markup": "<h5></h5>"
+  },
+  {
+    "route": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-sah-pentru-copii/",
+    "file": "src/pages/cursuri-de-sah-pentru-copii/index.tsx",
+    "line": 355,
+    "type": "empty-heading",
+    "tag": "h5",
+    "markup": "<h5></h5>"
+  },
+  {
+    "route": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/planeta-animalelor/",
+    "file": "src/pages/planeta-animalelor/index.tsx",
+    "line": 82,
+    "type": "empty-heading",
+    "tag": "h2",
+    "markup": "<h2></h2>"
+  },
+  {
+    "route": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/planeta-animalelor/",
+    "file": "src/pages/planeta-animalelor/index.tsx",
+    "line": 125,
+    "type": "empty-heading",
+    "tag": "h2",
+    "markup": "<h2></h2>"
+  },
+  {
+    "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/",
+    "file": "src/pages/cursuri-de-vara-in-limba-engleza/index.tsx",
+    "line": 196,
+    "type": "image-only-heading",
+    "tag": "h4",
+    "markup": "<h4>\n                                <span>\n                                  <img loading=\"lazy\" decoding={\"async\"} alt={\"Dig-into-Reading-brut\"} srcSet={\"/media/a094e6b20a5a858c2501.webp 870w, /medi"
+  },
+  {
+    "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/",
+    "file": "src/pages/cursuri-de-vara-in-limba-engleza/index.tsx",
+    "line": 314,
+    "type": "image-only-heading",
+    "tag": "h4",
+    "markup": "<h4>\n                                <a href={\"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/be-dramatic-copii-9-12-ani/\"}>\n                                  <span>\n                               "
+  },
+  {
+    "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/",
+    "file": "src/pages/cursuri-de-vara-in-limba-engleza/index.tsx",
+    "line": 356,
+    "type": "image-only-heading",
+    "tag": "h4",
+    "markup": "<h4>\n                                <span>\n                                  <a href={\"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-through-songs-copii-9-12-ani/\"}>\n                     "
+  },
+  {
+    "route": "/cine-suntem/monica-arsenie/",
+    "file": "src/pages/monica-arsenie/index.tsx",
+    "line": 55,
+    "type": "empty-heading",
+    "tag": "h2",
+    "markup": "<h2></h2>"
+  },
+  {
+    "route": "/cine-suntem/alexandru-lica/",
+    "file": "src/pages/alexandru-lica/index.tsx",
+    "line": 55,
+    "type": "image-only-heading",
+    "tag": "h2",
+    "markup": "<h2>\r\n                                <img loading=\"lazy\" decoding={\"async\"} alt={\"alexandrulica\"} srcSet={\"/media/6200014b78117adde81f.webp 226w, /media/04c42d90bfd9dc95e0b3.webp 110w, /media/70a57ce"
+  },
+  {
+    "route": "/cine-suntem/loreta-neculai/",
+    "file": "src/pages/loreta-neculai/index.tsx",
+    "line": 55,
+    "type": "image-only-heading",
+    "tag": "h2",
+    "markup": "<h2>\r\n                                <img loading=\"lazy\" decoding={\"async\"} alt={\"loretaneculai\"} srcSet={\"/media/fa5db6acaaff29927a04.webp 226w, /media/a15c4a642ffdee2f6e76.webp 110w, /media/db0c3a6"
+  },
+  {
+    "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/its-funny-and-you-know-it/",
+    "file": "src/pages/its-funny-and-you-know-it/index.tsx",
+    "line": 324,
+    "type": "legacy-layout-table",
+    "tag": "table",
+    "markup": "<table>\r\n                                        <tbody>\r\n                                          <tr>\r\n                                            <td>\r\n                                              <span>\r\n                                                <i aria-hidden={\"true\"}></i>\r\n                                                {\"Seria 1 >\"}\r\n                                                {\"17– 28 iunie\"}\r\n                                              </span>\r\n                                              <br />\r\n                                              <span>\r\n                                                <i aria-hidden={\"true\"}></i>\r\n                                                {\"Seria 2 >\"}\r\n                                                {\" 01– 12\"}\r\n                                                {\"iulie\"}\r\n                                              </span>\r\n                                            </td>\r\n                                            <td>\r\n                                              <span>\r\n                                                <i aria-hidden={\"true\"}></i>\r\n                                                {\"Seria 3 >\"}\r\n                                                {\" 15– 26\"}\r\n                                                {\"iulie\"}\r\n                                              </span>\r\n                                              <br />\r\n                                              <span>\r\n                                                <i aria-hidden={\"true\"}></i>\r\n                                                {\"Seria 4 >\"}\r\n                                                {\" 29 iulie– 09 august\"}\r\n                                              </span>\r\n                                            </td>\r\n                                          </tr>\r\n                                        </tbody>\r\n                                      </table>"
+  },
+  {
+    "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/successful-writers-copii-9-12-ani/",
+    "file": "src/pages/successful-writers-copii-9-12-ani/index.tsx",
+    "line": 253,
+    "type": "legacy-layout-table",
+    "tag": "table",
+    "markup": "<table>\r\n                                        <tbody>\r\n                                          <tr>\r\n                                            <td>\r\n                                              <span>\r\n                                                <i aria-hidden={\"true\"}></i>\r\n                                                {\"Seria 1 >\"}\r\n                                                {\"17– 28 iunie\"}\r\n                                              </span>\r\n                                              <br />\r\n                                              <span>\r\n                                                <i aria-hidden={\"true\"}></i>\r\n                                                {\"Seria 2 >\"}\r\n                                                {\" 01– 12\"}\r\n                                                {\"iulie\"}\r\n                                              </span>\r\n                                            </td>\r\n                                            <td>\r\n                                              <span>\r\n                                                <i aria-hidden={\"true\"}></i>\r\n                                                {\"Seria 3 >\"}\r\n                                                {\" 15– 26\"}\r\n                                                {\"iulie\"}\r\n                                              </span>\r\n                                              <br />\r\n                                              <span>\r\n                                                <i aria-hidden={\"true\"}></i>\r\n                                                {\"Seria 4 >\"}\r\n                                                {\" 29 iulie– 09 august\"}\r\n                                              </span>\r\n                                            </td>\r\n                                          </tr>\r\n                                        </tbody>\r\n                                      </table>"
+  },
+  {
+    "route": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog-3/",
+    "file": "src/pages/curs-de-dezvoltare-personala-cu-psiholog-3/index.tsx",
+    "line": 340,
+    "type": "legacy-layout-table",
+    "tag": "table",
+    "markup": "<table>\r\n                                        <tbody>\r\n                                          <tr>\r\n                                            <td>\r\n                                              <span>\r\n                                                <i aria-hidden={\"true\"}></i>\r\n                                                {\"18– 6\"}\r\n                                                {\"iulie\"}\r\n                                              </span>\r\n                                              <br />\r\n                                              <span>\r\n                                                <i aria-hidden={\"true\"}></i>\r\n                                                {\"09– 27\"}\r\n                                                {\"iulie\"}\r\n                                              </span>\r\n                                            </td>\r\n                                            <td></td>\r\n                                          </tr>\r\n                                        </tbody>\r\n                                      </table>"
+  },
+  {
+    "route": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog-2/",
+    "file": "src/pages/curs-de-dezvoltare-personala-cu-psiholog-2/index.tsx",
+    "line": 405,
+    "type": "legacy-layout-table",
+    "tag": "table",
+    "markup": "<table>\r\n                                        <tbody>\r\n                                          <tr>\r\n                                            <td>\r\n                                              <span>\r\n                                                <i aria-hidden={\"true\"}></i>\r\n                                                {\"18– 6\"}\r\n                                                {\"iulie\"}\r\n                                              </span>\r\n                                              <br />\r\n                                              <span>\r\n                                                <i aria-hidden={\"true\"}></i>\r\n                                                {\"09– 27\"}\r\n                                                {\"iulie\"}\r\n                                              </span>\r\n                                            </td>\r\n                                            <td></td>\r\n                                          </tr>\r\n                                        </tbody>\r\n                                      </table>"
+  },
+  {
+    "route": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog/",
+    "file": "src/pages/curs-de-dezvoltare-personala-cu-psiholog/index.tsx",
+    "line": 321,
+    "type": "legacy-layout-table",
+    "tag": "table",
+    "markup": "<table>\r\n                                        <tbody>\r\n                                          <tr>\r\n                                            <td>\r\n                                              <span>\r\n                                                <i aria-hidden={\"true\"}></i>\r\n                                                {\"18– 6\"}\r\n                                                {\"iulie\"}\r\n                                              </span>\r\n                                              <br />\r\n                                              <span>\r\n                                                <i aria-hidden={\"true\"}></i>\r\n                                                {\"09– 27\"}\r\n                                                {\"iulie\"}\r\n                                              </span>\r\n                                            </td>\r\n                                            <td></td>\r\n                                          </tr>\r\n                                        </tbody>\r\n                                      </table>"
+  },
+  {
+    "route": "/structura-anului-scolar-2015-2016/",
+    "file": "src/pages/structura-anului-scolar-2015-2016/index.tsx",
+    "line": 251,
+    "type": "empty-heading",
+    "tag": "h3",
+    "markup": "<h3></h3>"
+  }
+]

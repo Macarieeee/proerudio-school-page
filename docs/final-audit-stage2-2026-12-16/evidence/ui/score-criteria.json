@@ -1,0 +1,736 @@
+{
+  "method": "AUDIT_METHOD.md, C01–C04",
+  "criteria": [
+    {
+      "id": "C01.1",
+      "criterion": "Identitate/logo autentice în familiile inspectate",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 57,
+        "denominator": 57,
+        "evidence": [
+          "evidence/ui/baseline-visual-checklist.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 57,
+        "denominator": 57,
+        "evidence": [
+          "evidence/ui/after-visual-checklist.json",
+          "evidence/ui/freeze2-key-details.json"
+        ]
+      },
+      "confidence": "medie",
+      "limitations": "Montaje comparative pe rute reprezentative, capturi la 360 și 1440 px."
+    },
+    {
+      "id": "C01.2",
+      "criterion": "Tipografie și ierarhie consecvente în fișele vizuale",
+      "baseline": {
+        "status": "FAIL",
+        "numerator": 58,
+        "denominator": 59,
+        "evidence": [
+          "evidence/ui/baseline-visual-checklist.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 59,
+        "denominator": 59,
+        "evidence": [
+          "evidence/ui/after-visual-checklist.json",
+          "evidence/ui/freeze2-key-details.json"
+        ]
+      },
+      "confidence": "medie",
+      "limitations": "Inspecție de tipografie și ierarhie în cadrele capturate."
+    },
+    {
+      "id": "C01.3",
+      "criterion": "Imagini proporționate și lizibilitate text peste imagini",
+      "baseline": {
+        "status": "FAIL",
+        "numerator": 58,
+        "denominator": 59,
+        "evidence": [
+          "evidence/ui/baseline-visual-checklist.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 59,
+        "denominator": 59,
+        "evidence": [
+          "evidence/ui/after-visual-checklist.json",
+          "evidence/ui/freeze2-key-details.json"
+        ]
+      },
+      "confidence": "medie",
+      "limitations": "Lizibilitate în cadrele capturate. Contrastul culorilor asupra imaginilor se verifică vizual."
+    },
+    {
+      "id": "C01.4",
+      "criterion": "Spațieri/aliniere fără defecte confirmate în eșantion",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 59,
+        "denominator": 59,
+        "evidence": [
+          "evidence/ui/baseline-visual-checklist.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 59,
+        "denominator": 59,
+        "evidence": [
+          "evidence/ui/after-visual-checklist.json",
+          "evidence/ui/freeze2-key-details.json"
+        ]
+      },
+      "confidence": "medie",
+      "limitations": "Spațiere și aliniere în starea statică a cadrelor capturate."
+    },
+    {
+      "id": "C02.1",
+      "criterion": "Navigație desktop/mobil și înapoi/înainte",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 3,
+        "denominator": 3,
+        "evidence": [
+          "evidence/qa/baseline-chromium.json",
+          "evidence/qa/baseline-chromium.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 3,
+        "denominator": 3,
+        "evidence": [
+          "evidence/qa/final-regression-chromium.json",
+          "evidence/qa/freeze1-regression-chromium.json"
+        ]
+      },
+      "confidence": "ridicată",
+      "limitations": "Scenarii funcționale locale din suitele QA."
+    },
+    {
+      "id": "C02.2",
+      "criterion": "CTA/context de curs și acces la contact",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 3,
+        "denominator": 3,
+        "evidence": [
+          "evidence/qa/baseline-chromium.json",
+          "evidence/qa/baseline-chromium.json",
+          "evidence/qa/baseline-stage2-flows.json",
+          "evidence/qa/baseline-stage2-flows.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 3,
+        "denominator": 3,
+        "evidence": [
+          "evidence/qa/final-regression-chromium.json",
+          "evidence/qa/freeze1-regression-chromium.json",
+          "evidence/qa/final-stage2-flows-chromium.json",
+          "evidence/qa/freeze1-stage2-flows-chromium.json"
+        ]
+      },
+      "confidence": "ridicată",
+      "limitations": "Scenarii funcționale locale din suitele QA."
+    },
+    {
+      "id": "C02.3",
+      "criterion": "Stări de încărcare, eroare, retry și confirmare",
+      "baseline": {
+        "status": "FAIL",
+        "numerator": 4,
+        "denominator": 5,
+        "evidence": [
+          "evidence/qa/baseline-chromium.json",
+          "evidence/qa/baseline-chromium.json",
+          "evidence/qa/baseline-stage2-flows.json",
+          "evidence/qa/baseline-stage2-flows.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 5,
+        "denominator": 5,
+        "evidence": [
+          "evidence/qa/final-regression-chromium.json",
+          "evidence/qa/freeze1-regression-chromium.json",
+          "evidence/qa/final-stage2-flows-chromium.json",
+          "evidence/qa/freeze1-stage2-flows-chromium.json"
+        ]
+      },
+      "confidence": "ridicată",
+      "limitations": "Scenariile de confirmare și retry folosesc solicitări controlate în browser."
+    },
+    {
+      "id": "C02.4",
+      "criterion": "Galerii/dialoguri și păstrarea contextului/focusului",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 3,
+        "denominator": 3,
+        "evidence": [
+          "evidence/qa/baseline-chromium.json",
+          "evidence/qa/baseline-chromium.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 3,
+        "denominator": 3,
+        "evidence": [
+          "evidence/qa/final-regression-chromium.json",
+          "evidence/qa/freeze1-regression-chromium.json"
+        ]
+      },
+      "confidence": "ridicată",
+      "limitations": "Scenarii funcționale locale din suitele QA."
+    },
+    {
+      "id": "C03.1",
+      "criterion": "Fără overflow la matricea cerută",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 649,
+        "denominator": 649,
+        "evidence": [
+          "evidence/ui/baseline-browser-matrix.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 649,
+        "denominator": 649,
+        "evidence": [
+          "evidence/ui/after-browser-matrix.json",
+          "evidence/ui/freeze2-key-details.json"
+        ]
+      },
+      "confidence": "ridicată",
+      "limitations": "Scenarii funcționale locale din suitele QA."
+    },
+    {
+      "id": "C03.2",
+      "criterion": "Fără suprapuneri sau texte tăiate în eșantion",
+      "baseline": {
+        "status": "FAIL",
+        "numerator": 0,
+        "denominator": 3,
+        "evidence": [
+          "evidence/ui/baseline-focus-sequence.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 3,
+        "denominator": 3,
+        "evidence": [
+          "evidence/ui/after-focus-deep.json",
+          "evidence/ui/freeze2-key-details.json"
+        ]
+      },
+      "confidence": "ridicată",
+      "limitations": "Eșantion comparabil la 360 × 720, banner de confidențialitate și navigare cu Tab. Dimensiunile suplimentare sunt documentate separat."
+    },
+    {
+      "id": "C03.3",
+      "criterion": "Meniu, formulare și CTA utilizabile la toate lățimile",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 649,
+        "denominator": 649,
+        "evidence": [
+          "evidence/ui/baseline-browser-matrix.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 649,
+        "denominator": 649,
+        "evidence": [
+          "evidence/ui/after-browser-matrix.json",
+          "evidence/ui/freeze2-key-details.json"
+        ]
+      },
+      "confidence": "ridicată",
+      "limitations": "Matricea verifică pragul vizual al meniului la toate lățimile. Utilizarea funcțională a meniului, formularelor și CTA are acoperirea eșantioanelor QA."
+    },
+    {
+      "id": "C03.4",
+      "criterion": "Imagini/carduri proporționate pe desktop și mobil",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 59,
+        "denominator": 59,
+        "evidence": [
+          "evidence/ui/baseline-visual-checklist.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 59,
+        "denominator": 59,
+        "evidence": [
+          "evidence/ui/after-visual-checklist.json",
+          "evidence/ui/freeze2-key-details.json"
+        ]
+      },
+      "confidence": "medie",
+      "limitations": "Proporțiile imaginilor și cardurilor efectiv disponibile în cadrele capturate."
+    },
+    {
+      "id": "C04.1",
+      "criterion": "Axe: proporția paginilor verificate fără încălcări",
+      "baseline": {
+        "status": "FAIL",
+        "numerator": 22,
+        "denominator": 23,
+        "evidence": [
+          "evidence/qa/baseline-width-360.json",
+          "evidence/qa/baseline-width-360.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 23,
+        "denominator": 23,
+        "evidence": [
+          "evidence/qa/final-responsive.json",
+          "evidence/qa/freeze1-responsive.json"
+        ]
+      },
+      "confidence": "ridicată",
+      "limitations": "Aceleași 23 de familii la 360 px, raportare axe scoped."
+    },
+    {
+      "id": "C04.2",
+      "criterion": "Tastatură, focus și skip navigation",
+      "baseline": {
+        "status": "FAIL",
+        "numerator": 0,
+        "denominator": 3,
+        "evidence": [
+          "evidence/ui/baseline-focus-sequence.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 3,
+        "denominator": 3,
+        "evidence": [
+          "evidence/ui/after-focus-deep.json",
+          "evidence/qa/final-stage2-flows-chromium.json",
+          "evidence/qa/final-stage2-flows-firefox.json",
+          "evidence/qa/final-stage2-flows-webkit.json"
+        ]
+      },
+      "confidence": "ridicată",
+      "limitations": "Secvențe comparabile Chromium la 360 × 720; controalele multi-browser au dovezi QA separate."
+    },
+    {
+      "id": "C04.3",
+      "criterion": "Nume accesibile, formulare/erori și dialoguri",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 5,
+        "denominator": 5,
+        "evidence": [
+          "evidence/qa/baseline-chromium.json",
+          "evidence/qa/baseline-chromium.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 5,
+        "denominator": 5,
+        "evidence": [
+          "evidence/qa/final-regression-chromium.json",
+          "evidence/qa/freeze1-regression-chromium.json"
+        ]
+      },
+      "confidence": "ridicată",
+      "limitations": "Scenarii funcționale locale din suitele QA."
+    },
+    {
+      "id": "C04.4",
+      "criterion": "Structură semantică, headings, limbă și alternative media",
+      "baseline": {
+        "status": "FAIL",
+        "numerator": 59,
+        "denominator": 166,
+        "evidence": [
+          "evidence/ui/baseline-static-semantics.json",
+          "evidence/qa/baseline-heading-audit.json",
+          "evidence/qa/baseline-heading-audit.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 166,
+        "denominator": 166,
+        "evidence": [
+          "evidence/ui/freeze2-static-semantics.json",
+          "evidence/ui/after-static-semantics.json",
+          "evidence/qa/final-no-js.json",
+          "evidence/qa/freeze1-no-js.json"
+        ]
+      },
+      "confidence": "ridicată",
+      "limitations": "Uniunea rutelor cu defecte HTML statice sau ierarhie defectuoasă a titlurilor măsurată în browser. Textele alternative verificate ca prezență."
+    }
+  ],
+  "notes": {
+    "C02.3": "Confirmarea și retry sunt scenarii funcționale locale. Solicitările sunt controlate în browser.",
+    "C03.2": "Eșantion comparabil la 360 × 720, banner de confidențialitate și navigare cu Tab. Dimensiunile suplimentare sunt documentate separat.",
+    "C03.3": "Matricea verifică pragul vizual al meniului la toate lățimile. Utilizarea funcțională a meniului, formularelor și CTA are acoperirea eșantioanelor QA, nu toate combinațiile posibile.",
+    "C04.1": "Aceleași 23 de familii la 360 px, raportare axe scoped.",
+    "C04.2": "Secvențe comparabile Chromium la 360 × 720; controalele multi-browser au dovezi QA separate.",
+    "C04.4": "Uniunea rutelor cu defecte HTML statice sau ierarhie defectuoasă a titlurilor măsurată în browser. Textele alternative verificate ca prezență."
+  },
+  "before": {
+    "C01.1": {
+      "status": "PASS",
+      "passed": 57,
+      "checked": 57,
+      "confidence": "medie",
+      "source": [
+        "ui/baseline-visual-checklist.json"
+      ]
+    },
+    "C01.2": {
+      "status": "FAIL",
+      "passed": 58,
+      "checked": 59,
+      "confidence": "medie",
+      "source": [
+        "ui/baseline-visual-checklist.json"
+      ]
+    },
+    "C01.3": {
+      "status": "FAIL",
+      "passed": 58,
+      "checked": 59,
+      "confidence": "medie",
+      "source": [
+        "ui/baseline-visual-checklist.json"
+      ]
+    },
+    "C01.4": {
+      "status": "PASS",
+      "passed": 59,
+      "checked": 59,
+      "confidence": "medie",
+      "source": [
+        "ui/baseline-visual-checklist.json"
+      ]
+    },
+    "C02.1": {
+      "status": "PASS",
+      "passed": 3,
+      "checked": 3,
+      "confidence": "ridicată",
+      "source": [
+        "qa/baseline-chromium.json",
+        "qa/baseline-chromium.json"
+      ]
+    },
+    "C02.2": {
+      "status": "PASS",
+      "passed": 3,
+      "checked": 3,
+      "confidence": "ridicată",
+      "source": [
+        "qa/baseline-chromium.json",
+        "qa/baseline-chromium.json",
+        "qa/baseline-stage2-flows.json",
+        "qa/baseline-stage2-flows.json"
+      ]
+    },
+    "C02.3": {
+      "status": "FAIL",
+      "passed": 4,
+      "checked": 5,
+      "confidence": "ridicată",
+      "source": [
+        "qa/baseline-chromium.json",
+        "qa/baseline-chromium.json",
+        "qa/baseline-stage2-flows.json",
+        "qa/baseline-stage2-flows.json"
+      ]
+    },
+    "C02.4": {
+      "status": "PASS",
+      "passed": 3,
+      "checked": 3,
+      "confidence": "ridicată",
+      "source": [
+        "qa/baseline-chromium.json",
+        "qa/baseline-chromium.json"
+      ]
+    },
+    "C03.1": {
+      "status": "PASS",
+      "passed": 649,
+      "checked": 649,
+      "confidence": "ridicată",
+      "source": [
+        "ui/baseline-browser-matrix.json"
+      ]
+    },
+    "C03.2": {
+      "status": "FAIL",
+      "passed": 0,
+      "checked": 3,
+      "confidence": "ridicată",
+      "source": [
+        "ui/baseline-focus-sequence.json"
+      ]
+    },
+    "C03.3": {
+      "status": "PASS",
+      "passed": 649,
+      "checked": 649,
+      "confidence": "ridicată",
+      "source": [
+        "ui/baseline-browser-matrix.json"
+      ]
+    },
+    "C03.4": {
+      "status": "PASS",
+      "passed": 59,
+      "checked": 59,
+      "confidence": "medie",
+      "source": [
+        "ui/baseline-visual-checklist.json"
+      ]
+    },
+    "C04.1": {
+      "status": "FAIL",
+      "passed": 22,
+      "checked": 23,
+      "confidence": "ridicată",
+      "source": [
+        "qa/baseline-width-360.json",
+        "qa/baseline-width-360.json"
+      ]
+    },
+    "C04.2": {
+      "status": "FAIL",
+      "passed": 0,
+      "checked": 3,
+      "confidence": "ridicată",
+      "source": [
+        "ui/baseline-focus-sequence.json"
+      ]
+    },
+    "C04.3": {
+      "status": "PASS",
+      "passed": 5,
+      "checked": 5,
+      "confidence": "ridicată",
+      "source": [
+        "qa/baseline-chromium.json",
+        "qa/baseline-chromium.json"
+      ]
+    },
+    "C04.4": {
+      "status": "FAIL",
+      "passed": 59,
+      "checked": 166,
+      "confidence": "ridicată",
+      "source": [
+        "ui/baseline-static-semantics.json",
+        "qa/baseline-heading-audit.json",
+        "qa/baseline-heading-audit.json"
+      ]
+    }
+  },
+  "after": {
+    "C01.1": {
+      "status": "PASS",
+      "passed": 57,
+      "checked": 57,
+      "confidence": "medie",
+      "source": [
+        "ui/after-visual-checklist.json"
+      ]
+    },
+    "C01.2": {
+      "status": "PASS",
+      "passed": 59,
+      "checked": 59,
+      "confidence": "medie",
+      "source": [
+        "ui/after-visual-checklist.json"
+      ]
+    },
+    "C01.3": {
+      "status": "PASS",
+      "passed": 59,
+      "checked": 59,
+      "confidence": "medie",
+      "source": [
+        "ui/after-visual-checklist.json"
+      ]
+    },
+    "C01.4": {
+      "status": "PASS",
+      "passed": 59,
+      "checked": 59,
+      "confidence": "medie",
+      "source": [
+        "ui/after-visual-checklist.json"
+      ]
+    },
+    "C02.1": {
+      "status": "PASS",
+      "passed": 3,
+      "checked": 3,
+      "confidence": "ridicată",
+      "source": [
+        "qa/after-chromium.json",
+        "qa/final-chromium.json",
+        "qa/final-regression-chromium.json",
+        "qa/freeze1-regression-chromium.json"
+      ]
+    },
+    "C02.2": {
+      "status": "PASS",
+      "passed": 3,
+      "checked": 3,
+      "confidence": "ridicată",
+      "source": [
+        "qa/after-chromium.json",
+        "qa/final-chromium.json",
+        "qa/final-regression-chromium.json",
+        "qa/freeze1-regression-chromium.json",
+        "qa/after-stage2-flows.json",
+        "qa/final-stage2-flows.json",
+        "qa/final-stage2-flows-chromium.json",
+        "qa/freeze1-stage2-flows-chromium.json"
+      ]
+    },
+    "C02.3": {
+      "status": "PASS",
+      "passed": 5,
+      "checked": 5,
+      "confidence": "ridicată",
+      "source": [
+        "qa/after-chromium.json",
+        "qa/final-chromium.json",
+        "qa/final-regression-chromium.json",
+        "qa/freeze1-regression-chromium.json",
+        "qa/after-stage2-flows.json",
+        "qa/final-stage2-flows.json",
+        "qa/final-stage2-flows-chromium.json",
+        "qa/freeze1-stage2-flows-chromium.json"
+      ]
+    },
+    "C02.4": {
+      "status": "PASS",
+      "passed": 3,
+      "checked": 3,
+      "confidence": "ridicată",
+      "source": [
+        "qa/after-chromium.json",
+        "qa/final-chromium.json",
+        "qa/final-regression-chromium.json",
+        "qa/freeze1-regression-chromium.json"
+      ]
+    },
+    "C03.1": {
+      "status": "PASS",
+      "passed": 649,
+      "checked": 649,
+      "confidence": "ridicată",
+      "source": [
+        "ui/after-browser-matrix.json"
+      ]
+    },
+    "C03.2": {
+      "status": "PASS",
+      "passed": 3,
+      "checked": 3,
+      "confidence": "ridicată",
+      "source": [
+        "ui/after-focus-deep.json"
+      ]
+    },
+    "C03.3": {
+      "status": "PASS",
+      "passed": 649,
+      "checked": 649,
+      "confidence": "ridicată",
+      "source": [
+        "ui/after-browser-matrix.json"
+      ]
+    },
+    "C03.4": {
+      "status": "PASS",
+      "passed": 59,
+      "checked": 59,
+      "confidence": "medie",
+      "source": [
+        "ui/after-visual-checklist.json"
+      ]
+    },
+    "C04.1": {
+      "status": "PASS",
+      "passed": 23,
+      "checked": 23,
+      "confidence": "ridicată",
+      "source": [
+        "qa/after-width-360.json",
+        "qa/final-width-360.json",
+        "qa/final-responsive.json",
+        "qa/freeze1-responsive.json"
+      ]
+    },
+    "C04.2": {
+      "status": "PASS",
+      "passed": 3,
+      "checked": 3,
+      "confidence": "ridicată",
+      "source": [
+        "ui/after-focus-deep.json"
+      ]
+    },
+    "C04.3": {
+      "status": "PASS",
+      "passed": 5,
+      "checked": 5,
+      "confidence": "ridicată",
+      "source": [
+        "qa/after-chromium.json",
+        "qa/final-chromium.json",
+        "qa/final-regression-chromium.json",
+        "qa/freeze1-regression-chromium.json"
+      ]
+    },
+    "C04.4": {
+      "status": "PASS",
+      "passed": 166,
+      "checked": 166,
+      "confidence": "ridicată",
+      "source": [
+        "ui/freeze2-static-semantics.json",
+        "ui/after-static-semantics.json",
+        "qa/after-heading-audit.json",
+        "qa/final-heading-audit.json",
+        "qa/final-no-js.json",
+        "qa/freeze1-no-js.json"
+      ]
+    }
+  }
+}

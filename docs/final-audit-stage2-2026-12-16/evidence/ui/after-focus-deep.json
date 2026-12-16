@@ -1,0 +1,269 @@
+[
+  {
+    "route": "/",
+    "width": 360,
+    "height": 720,
+    "firstTab": {
+      "href": "#continut-principal",
+      "name": "Sari la conținut",
+      "selector": "A",
+      "covered": null,
+      "fullCover": false
+    },
+    "fullyCovered": [],
+    "partiallyCovered": [],
+    "stops": 57,
+    "whatsappVisible": false,
+    "passed": true
+  },
+  {
+    "route": "/contact/",
+    "width": 360,
+    "height": 720,
+    "firstTab": {
+      "href": "#continut-principal",
+      "name": "Sari la conținut",
+      "selector": "A",
+      "covered": null,
+      "fullCover": false
+    },
+    "fullyCovered": [],
+    "partiallyCovered": [],
+    "stops": 46,
+    "whatsappVisible": false,
+    "passed": true
+  },
+  {
+    "route": "/inscriere-cursuri-pro-erudio/",
+    "width": 360,
+    "height": 720,
+    "firstTab": {
+      "href": "#continut-principal",
+      "name": "Sari la conținut",
+      "selector": "A",
+      "covered": null,
+      "fullCover": false
+    },
+    "fullyCovered": [],
+    "partiallyCovered": [],
+    "stops": 52,
+    "whatsappVisible": false,
+    "passed": true
+  },
+  {
+    "route": "/",
+    "width": 320,
+    "height": 568,
+    "firstTab": {
+      "href": "#continut-principal",
+      "name": "Sari la conținut",
+      "selector": "A",
+      "covered": null,
+      "fullCover": false
+    },
+    "fullyCovered": [],
+    "partiallyCovered": [
+      {
+        "href": null,
+        "name": "MăreșteCambridge GOLD 2025–2026",
+        "selector": "BUTTON",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": null,
+        "name": "MăreșteCambridge GOLD 2026–2027",
+        "selector": "BUTTON",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/cine-suntem/",
+        "name": "Educație completăCursuri de limbi străine și activități care dezvoltă calitățile native, echilibrul emoțional și valoril",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/descopera-magia-dansului/",
+        "name": "Cursuri de dansCursurile pentru copii de 5–9 ani completează oferta noastră educațională, contribuind prin mișcare și ex",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/alte-cursuri-pentru-copii/cursuri-de-limba-germana-pentru-copii-si-adolescenti/",
+        "name": "Wieso nicht?Cursuri de limba germană pentru copii și adolescenți (4–16 ani), o provocare pentru cei care cred că germana",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/cursuri-de-vara/",
+        "name": "Cursuri de varăPrograme pentru copii și adolescenți, gândite pe module, pentru vacanțe active cu accent pe dezvoltarea a",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/niveluri-limba-engleza-a1-a2-b1-b2-c1-c2/",
+        "name": "Citește articolul: Nivelurile de limba engleză A1–C2: ce înseamnă și cum îți afli nivelul?",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+        "name": "Citește articolul: Examen Cambridge English: de ce să îl susții?",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/8-motive-sa-mi-trimit-copilul-tabara",
+        "name": "Citește articolul: 8 motive să-mi trimit copilul într-o tabără",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite/",
+        "name": "Citește articolul: Copii fericiți versus copii de succes",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      }
+    ],
+    "stops": 57,
+    "whatsappVisible": false,
+    "passed": true
+  },
+  {
+    "route": "/contact/",
+    "width": 320,
+    "height": 568,
+    "firstTab": {
+      "href": "#continut-principal",
+      "name": "Sari la conținut",
+      "selector": "A",
+      "covered": null,
+      "fullCover": false
+    },
+    "fullyCovered": [],
+    "partiallyCovered": [],
+    "stops": 46,
+    "whatsappVisible": false,
+    "passed": true
+  },
+  {
+    "route": "/inscriere-cursuri-pro-erudio/",
+    "width": 320,
+    "height": 568,
+    "firstTab": {
+      "href": "#continut-principal",
+      "name": "Sari la conținut",
+      "selector": "A",
+      "covered": null,
+      "fullCover": false
+    },
+    "fullyCovered": [],
+    "partiallyCovered": [
+      {
+        "href": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+        "name": "Curs de limba engleză – JOIN US IN ENGLISHLANDDescoperă cursul→",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/",
+        "name": "Curs de limba engleză Head For Key/PreliminaryDescoperă cursul→",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-fce-cae-cpe/",
+        "name": "Curs de limba engleză HEAD FOR FCE/CAE/CPEDescoperă cursul→",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ielts/",
+        "name": "Curs de limba engleză HEAD FOR IELTSDescoperă cursul→",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-pentru-tineri-head-for-toefl/",
+        "name": "Curs de limba engleză pentru tineri HEAD FOR TOEFLDescoperă cursul→",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/cursuri-de-weekend-in-limba-engleza/curs-de-limba-engleza-style-up/",
+        "name": "Curs de creație în limba engleză Style Up!Descoperă cursul→",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      }
+    ],
+    "stops": 52,
+    "whatsappVisible": false,
+    "passed": true
+  },
+  {
+    "route": "/",
+    "width": 1440,
+    "height": 900,
+    "firstTab": {
+      "href": "#continut-principal",
+      "name": "Sari la conținut",
+      "selector": "A",
+      "covered": null,
+      "fullCover": false
+    },
+    "fullyCovered": [],
+    "partiallyCovered": [],
+    "stops": 70,
+    "whatsappVisible": false,
+    "passed": true
+  },
+  {
+    "route": "/contact/",
+    "width": 1440,
+    "height": 900,
+    "firstTab": {
+      "href": "#continut-principal",
+      "name": "Sari la conținut",
+      "selector": "A",
+      "covered": null,
+      "fullCover": false
+    },
+    "fullyCovered": [],
+    "partiallyCovered": [],
+    "stops": 59,
+    "whatsappVisible": false,
+    "passed": true
+  },
+  {
+    "route": "/inscriere-cursuri-pro-erudio/",
+    "width": 1440,
+    "height": 900,
+    "firstTab": {
+      "href": "#continut-principal",
+      "name": "Sari la conținut",
+      "selector": "A",
+      "covered": null,
+      "fullCover": false
+    },
+    "fullyCovered": [],
+    "partiallyCovered": [],
+    "stops": 65,
+    "whatsappVisible": false,
+    "passed": true
+  }
+]

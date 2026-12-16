@@ -1,3 +1,4 @@
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
 import { CalendarDays, MapPin, Users, Sparkles, Music, Ghost, Shirt, Mail, MessageCircle, Camera, Play, ArrowUpRight } from 'lucide-react';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
@@ -5,7 +6,7 @@ import ContentPageLayout from '@/components/ContentPageLayout';
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={"https://www.proerudio.ro/wp-content/uploads/2025/08/halloween.jpg"} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={"/media/6b7a1ee694eb68ced8f0.webp"} srcSet={`${import.meta.env.BASE_URL}media/299a21ea93c2d4f6ceef.webp 640w, ${import.meta.env.BASE_URL}media/6b7a1ee694eb68ced8f0.webp 1200w`} sizes="100vw" alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -30,7 +31,7 @@ export default function Page() {
   }>
     <article className={"page-content halloween-page min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
       <section className={"mobile-page-intro"} aria-label={"Halloween Party"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2025/08/halloween.jpg"} alt={"Halloween Party"} decoding={"async"} />
+        <img loading="lazy" src={"/media/6b7a1ee694eb68ced8f0.webp"} alt={"Halloween Party"} decoding={"async"} />
         <h1>
           {"Halloween Party"}
         </h1>
@@ -70,7 +71,7 @@ export default function Page() {
         <h2 id="registration-title">Cum participi la petrecere</h2>
         <div className="halloween-registration">
           <div><ol className="halloween-steps"><li><h3>Trimite numele și vârsta copilului</h3><p>Prin email sau mesaj pe telefon, până la <strong>20 octombrie</strong>. Aceste detalii ne ajută să organizăm grupele de vârstă.</p></li><li><h3>Verifică emailul pe 22 octombrie</h3><p>Îți comunicăm ora petrecerii și repartizarea pe grupe, pentru activități potrivite intereselor copiilor.</p></li></ol><p className="halloween-note">În perioada 24–31 octombrie este vacanță, așa că organizăm înscrierile din timp.</p></div>
-          <aside className="halloween-ticket" aria-label="Tarife de participare"><span className="halloween-eyebrow">Biletul tău la distracție</span><h3>Gratuit</h3><p>pentru cursanții Pro Erudio</p><hr /><p><strong>50 lei / prieten invitat</strong><br />Cursanții pot participa împreună cu prietenii lor.</p><a className="halloween-button" href="mailto:proerudio@gmail.com"><Mail aria-hidden="true" /> Scrie-ne un email</a><a className="halloween-contact" href="sms:0771753323"><MessageCircle aria-hidden="true" /> Trimite SMS: 0771 753 323</a><span className="halloween-email">proerudio@gmail.com</span></aside>
+          <aside className="halloween-ticket" aria-label="Tarife de participare"><span className="halloween-eyebrow">Biletul tău la distracție</span><h3>Gratuit</h3><p>pentru cursanții Pro Erudio</p><hr /><p><strong>50 lei / prieten invitat</strong><br />Cursanții pot participa împreună cu prietenii lor.</p><a className="halloween-button" href="mailto:proerudio@gmail.com"><Mail aria-hidden="true" /> Scrie-ne un email</a><a className="halloween-contact" href="sms:0771753323"><MessageCircle aria-hidden="true" /> Trimite SMS: 0771 753 323</a><span className="halloween-email">{""}<a href={"mailto:proerudio@gmail.com"}>{"proerudio@gmail.com"}</a>{""}</span></aside>
         </div>
       </section>
 

@@ -1,3 +1,6 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { ArticleIntroduction } from '@/components/ContentPresentation';
+import { Gift as ContentGiftIcon } from 'lucide-react';
 import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 
@@ -5,7 +8,7 @@ import ContentPageLayout from '@/components/ContentPageLayout';
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Conversatie-cu-profesor-nativ-englez-Cadoul-meu-de-Mos-Nicolae.jpg"} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={"/media/3a4edbb812234605a029.webp"} srcSet={`${import.meta.env.BASE_URL}media/aedb07e4e59dbb552212.webp 640w, ${import.meta.env.BASE_URL}media/3a4edbb812234605a029.webp 1200w`} sizes="100vw" alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/articole-pro-erudio/"}>
@@ -45,9 +48,9 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-green">
       <section className={"mobile-page-intro"} aria-label={"Conversație cu profesor nativ englez – Cadoul meu de Moș Nicolae"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Conversatie-cu-profesor-nativ-englez-Cadoul-meu-de-Mos-Nicolae.jpg"} alt={"Conversație cu profesor nativ englez – Cadoul meu de Moș Nicolae"} decoding={"async"} />
+        <img loading="lazy" src={"/media/3a4edbb812234605a029.webp"} alt={"Conversație cu profesor nativ englez – Cadoul meu de Moș Nicolae"} decoding={"async"} />
         <h1>
           {"Conversație cu profesor nativ englez – Cadoul meu de Moș Nicolae"}
         </h1>
@@ -66,7 +69,7 @@ export default function Page() {
                 <div>
                   <div>
                     <div>
-                      <img alt={""} decoding={"async"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/Conversatie-cu-profesor-nativ-englez-Cadoul-meu-de-Mos-Nicolae.jpg 1200w, https://www.proerudio.ro/wp-content/uploads/2016/01/Conversatie-cu-profesor-nativ-englez-Cadoul-meu-de-Mos-Nicolae-300x120.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2016/01/Conversatie-cu-profesor-nativ-englez-Cadoul-meu-de-Mos-Nicolae-768x307.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2016/01/Conversatie-cu-profesor-nativ-englez-Cadoul-meu-de-Mos-Nicolae-1024x410.jpg 1024w, https://www.proerudio.ro/wp-content/uploads/2016/01/Conversatie-cu-profesor-nativ-englez-Cadoul-meu-de-Mos-Nicolae-260x104.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2016/01/Conversatie-cu-profesor-nativ-englez-Cadoul-meu-de-Mos-Nicolae-50x20.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/Conversatie-cu-profesor-nativ-englez-Cadoul-meu-de-Mos-Nicolae-150x60.jpg 150w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Conversatie-cu-profesor-nativ-englez-Cadoul-meu-de-Mos-Nicolae.jpg"} className={"original-intro-image"} />
+                      <img loading="lazy" alt={""} decoding={"async"} srcSet={"/media/3a4edbb812234605a029.webp 1200w, /media/dad8e508ba453fb81ad9.webp 300w, /media/ed482002ec0686179036.webp 768w, /media/6b292be250c021176eb8.webp 1024w, /media/47780a707371254bc9a5.webp 260w, /media/fd6fa77c802202ac7ebd.webp 50w, /media/0b6eedc3dcfd14987518.webp 150w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"/media/3a4edbb812234605a029.webp"} className={"original-intro-image"} />
                     </div>
                   </div>
                 </div>
@@ -85,24 +88,17 @@ export default function Page() {
                           <div>
                             <div>
                               <div>
-                                <h2>
-                                  <span>
-                                    <span>
-                                      {"Conversație cu profesor nativ englez "}
-                                    </span>
-                                    {"– Cadoul meu de Moș Nicolae"}
-                                  </span>
-                                </h2>
+
                               </div>
                             </div>
                             <div>
                               <div>
-                                <div data-href={"https://www.proerudio.ro/conversatie-cu-profesor-nativ-englez-cadoul-meu-de-mos-nicolae/"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"true"}></div>
+                                <div data-href={"/conversatie-cu-profesor-nativ-englez-cadoul-meu-de-mos-nicolae/"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"true"}></div>
                               </div>
                             </div>
                             <div>
                               <div>
-                                <p>
+                                <ArticleIntroduction title={"Conversație cu profesor nativ englez – Cadoul meu de Moș Nicolae"} label={"Bucuria de a dărui"} icon={ContentGiftIcon}><p>
                                   {"De unde o fi știut "}
 
                                     {"Moș Nicolae"}
@@ -112,7 +108,7 @@ export default function Page() {
                                     {"englez adevărat"}
                                   </a>
                                   {" ca să văd dacă reușesc să mă înțeleg cu el, nu știu! Însă mare mi-a fost mirarea când azi-dimineață am găsit în cizmulițe, pe lângă o pungă mare cu bunătăți, o invitație la un curs interactiv cu profesor din Anglia la noi, la Pro Erudio, unde merg să învăț engleză. Eram programată pentru ora 5 după-amiază, dar am ajuns mai devreme ca să fiu sigură că nu ratez nimic."}
-                                </p>
+                                </p></ArticleIntroduction>
                               </div>
                             </div>
                             <div>
@@ -122,14 +118,14 @@ export default function Page() {
                                     <div>
                                       <div>
                                         <p>
-                                          <img decoding={"async"} alt={"Conversatie-cu-profesor-nativ-englez-150x150"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Conversatie-cu-profesor-nativ-englez-150x150.jpg"} className="article-photo" />
+                                          <img loading="lazy" decoding={"async"} alt={"Conversatie-cu-profesor-nativ-englez-150x150"} src={"/media/a1d2024c26f0bcb958f5.webp"} className="article-photo" />
                                           {"Când am ajuns, se auzeau glasuri vesele de copii care jucau “"}
                                           <span>
                                             {"Simon says"}
                                           </span>
                                           {"”!"}
                                           <br />
-                                          {"\nÎmi doream să întru și eu, dar mama m-a oprit spunându-mi că o să vină și rândul meu. Așa s-a și întâmplat și a fost grozav! După ce s-a prezentat fiecare copil zicandu-și numele, vârsta și ce-i place cel mai mult să facă pe lumea asta, am început joaca cea adevărată! Am jucat “"}
+                                          {"\nÎmi doream să întru și eu, dar mama m-a oprit spunându-mi că o să vină și rândul meu. Așa s-a și întâmplat și a fost grozav! După ce s-a prezentat fiecare copil zicându-și numele, vârsta și ce-i place cel mai mult să facă pe lumea asta, am început joaca cea adevărată! Am jucat “"}
                                           <span>
                                             {"Two truths, one lie"}
                                           </span>
@@ -157,7 +153,7 @@ export default function Page() {
                                           <span>
                                             {"I spy with my little eye!"}
                                           </span>
-                                          {"” unde trebuia să spunem un cuvânt din clasa care începe cu o anumită litera;"}
+                                          {"” unde trebuia să spunem un cuvânt din clasă care începe cu o anumită literă;"}
                                           <br />
                                           {"\n“"}
                                           <span>
@@ -180,7 +176,7 @@ export default function Page() {
                                         <p>
                                           {"A, era să uit un super joc! Se cheamă “"}
                                           <span>
-                                            {"1,2,3,4 Action"}
+                                            {"1, 2, 3, 4, Action"}
                                           </span>
                                           {"!” și trebuie să ne gândim la o mișcare pentru fiecare cifră, iar când cineva spune 1 toți trebuie să facă acțiunea respectivă. Cine nu e atent, iese din joc! Asta este, nu e supărare fiindcă îl mai facem o dată…"}
                                         </p>
@@ -230,7 +226,7 @@ export default function Page() {
                                 <div>
                                   <div className={"course-share"}>
                                     <span>
-                                      {"Share this..."}
+                                      {"Distribuie"}
                                     </span>
                                     <br />
                                     <ul className={"course-share-links"}>
@@ -305,8 +301,8 @@ export default function Page() {
                                               </g>
                                             </svg>
                                           </span>
-                                          <div title={"Linkedin"}>
-                                            {"Linkedin"}
+                                          <div title={"LinkedIn"}>
+                                            {"LinkedIn"}
                                           </div>
                                         </a>
                                       </li>
@@ -332,29 +328,10 @@ export default function Page() {
         {"Alte articole"}
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
-        <a className={"related-content-card"} href={"/tabara-in-anglia-2018/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/tabara-in-anglia-2018/")}")`}}>
-            <h3>
-              {"Tabără în Anglia 2018"}
-            </h3>
-          </div>
-          <div className={"related-content-body"}>
-            <span className={"related-content-badge"}>
-              {"Articole"}
-            </span>
-            <p>
-              {"Jurnal de tabără în Marea Britanie WINCHESTER 2018 Ziua I Imediat ce am aterizat pe aeroportul din Londra, am trecut"}
-            </p>
-            <span className={"related-content-action"}>
-              {"Citește articolul"}
-              <span aria-hidden={"true"}>
-                {"→"}
-              </span>
-            </span>
-          </div>
-        </a>
+
         <a className={"related-content-card"} href={"/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/")} />
             <h3>
               {"Atelierele lui Moș Crăciun (9 și 10 decembrie 2017)"}
             </h3>
@@ -363,9 +340,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Atelierele lui Moș Crăciun (9 și 10 decembrie 2017) Distracția din Atelierul lui Moș Crăciun, alături de Rudolph și spiridușul Ioana,"}
-            </p>
+            <p>{"Galerie foto de la atelierele lui Moș Crăciun din decembrie 2017, cu globuri pictate și activități de sărbători."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -375,7 +350,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/petreceri-halloween-2017/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/petreceri-halloween-2017/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/petreceri-halloween-2017/")} />
             <h3>
               {"Petreceri Halloween 2017"}
             </h3>
@@ -384,9 +360,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"PETRECERI HALLOWEEN 2017 Anul acesta pentru petrecerea de Halloween am avut mai multe serii, în urma cererilor numeroase de participare. Mulțumim"}
-            </p>
+            <p>{"Descoperă imagini și momente de la cele patru petreceri de Halloween organizate de Pro Erudio în 2017."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -396,7 +370,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/halloween-party-2016/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/halloween-party-2016/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/halloween-party-2016/")} />
             <h3>
               {"Halloween Party 2016"}
             </h3>
@@ -405,9 +380,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"În atmosfera mai mohorâtă de inceput de toamna, o petrecere tematică de Halloween este alegerea perfectă pentru o dupa-amiaza de sambata. Sarbatoarea de Halloween"}
-            </p>
+            <p>{"Revino în atmosfera petrecerii tematice de Halloween din 2016 prin fotografii și impresii de la eveniment."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -417,7 +390,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/distractie-la-caldurica/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/distractie-la-caldurica/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/distractie-la-caldurica/")} />
             <h3>
               {"Distracție la căldurică"}
             </h3>
@@ -426,9 +400,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Distracție la căldurică Deși iarnă cu zăpadă se lasă așteptată, “Distracția la căldurică” nu a avut nimic de pierdut. Ne-am"}
-            </p>
+            <p>{"Arhiva foto a întâlnirii Distracție la căldurică, cu activități și jocuri pentru copii într-o zi de iarnă."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -438,7 +410,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/christmas-is-coming/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/christmas-is-coming/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/christmas-is-coming/")} />
             <h3>
               {"Christmas is coming…"}
             </h3>
@@ -447,9 +420,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Christmas is coming… Vine Crăciunul și ca în fiecare an, ne pregătim intens pentru sărbătoarea cea mai iubită de copii."}
-            </p>
+            <p>{"Arhivă de Crăciun cu pregătirile copiilor pentru sărbătoare, de la brad și decorațiuni la activitățile de grup."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>

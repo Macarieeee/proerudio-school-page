@@ -1,0 +1,105 @@
+{
+  "source": "C:\\Users\\Mihai\\AppData\\Local\\Temp/proerudio-stage2-priority-copy-quQlZU",
+  "conditions": "Static localhost HTTP, gzip for text resources, Lighthouse mobile defaults (simulated), fresh Chrome profile per URL, one run per page. Synthetic measurements, field INP unavailable.",
+  "routes": {
+    "/file-de-poveste/": {
+      "version": "12.8.2",
+      "device": "mobile",
+      "scores": {
+        "performance": 0.94,
+        "accessibility": 0.98,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "metrics": {
+        "largest-contentful-paint": 3024.5014499999997,
+        "cumulative-layout-shift": 0.04449093424318167,
+        "total-blocking-time": 43,
+        "first-contentful-paint": 1216.3343,
+        "server-response-time": 8.043
+      },
+      "requests": 31,
+      "bytes": 589096,
+      "warnings": []
+    },
+    "/inscriere-cursuri-pentru-copii-si-adolescenti/": {
+      "version": "12.8.2",
+      "device": "mobile",
+      "scores": {
+        "performance": 0.9,
+        "accessibility": 0.98,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "metrics": {
+        "largest-contentful-paint": 3479.9822000000004,
+        "cumulative-layout-shift": 0.04449093424318167,
+        "total-blocking-time": 78,
+        "first-contentful-paint": 1691.0729500000002,
+        "server-response-time": 2.4699999999999998
+      },
+      "requests": 27,
+      "bytes": 498688,
+      "warnings": []
+    },
+    "/examen-cambridge-english-de-ce-sa-il-sustii/": {
+      "version": "12.8.2",
+      "device": "mobile",
+      "scores": {
+        "performance": 0.98,
+        "accessibility": 0.99,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "metrics": {
+        "largest-contentful-paint": 2163.1726,
+        "cumulative-layout-shift": 0.04449093424318167,
+        "total-blocking-time": 31,
+        "first-contentful-paint": 1407.732875,
+        "server-response-time": 2.624
+      },
+      "requests": 20,
+      "bytes": 212383,
+      "warnings": []
+    }
+  },
+  "assets": {
+    ".webp": {
+      "count": 98,
+      "bytes": 10503590
+    },
+    ".js": {
+      "count": 230,
+      "bytes": 4238922
+    },
+    ".avif": {
+      "count": 1,
+      "bytes": 40772
+    },
+    ".jpg": {
+      "count": 12,
+      "bytes": 1706283
+    },
+    ".png": {
+      "count": 1,
+      "bytes": 83278
+    },
+    ".jpeg": {
+      "count": 5,
+      "bytes": 399715
+    },
+    ".css": {
+      "count": 16,
+      "bytes": 222818
+    },
+    ".svg": {
+      "count": 1,
+      "bytes": 93463
+    }
+  },
+  "entry": {
+    "path": "/assets/index-BeG1H92O.js",
+    "bytes": 328971,
+    "gzip": 101041
+  }
+}

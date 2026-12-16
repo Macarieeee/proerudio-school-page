@@ -1,0 +1,15 @@
+.page-content .cambridge-exam-options { margin-block: 1.5rem 2rem; display: grid; gap: 1.5rem; }
+.page-content .cambridge-exam-group { overflow: hidden; border: 1px solid #dce5ef; border-radius: 1rem; background: #fff; }
+.page-content .cambridge-exam-group h3 { margin: 0; padding: 1rem 1.25rem; border: 0; background: #edf3fa; color: #23486c; font-size: 1.1rem; line-height: 1.5; }
+.page-content .cambridge-exam-group dl { margin: 0; }
+.cambridge-exam-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 1.5rem; padding: 1.25rem; }
+.cambridge-exam-row + .cambridge-exam-row { border-top: 1px solid #e8edf2; }
+.cambridge-exam-row dt { display: grid; gap: .3rem; }
+.page-content .cambridge-exam-row dt strong { color: #23486c; font-size: 1.05rem; }
+.cambridge-exam-row dt > span { color: #53687b; font-size: .9rem; line-height: 1.6; }
+.cambridge-exam-row dd { display: flex; align-items: center; gap: .85rem; margin: 0; color: #42586a; font-size: .95rem; line-height: 1.6; }
+.cambridge-exam-level { display: inline-flex; flex: 0 0 2.75rem; align-items: center; justify-content: center; height: 2.75rem; border-radius: .65rem; background: #e9f2ee; color: #265a43; font-weight: 700; }
+@media (max-width: 639px) {
+  .cambridge-exam-row { grid-template-columns: minmax(0, 1fr); gap: .85rem; padding: 1rem; }
+  .page-content .cambridge-exam-group h3 { padding: 1rem; }
+}

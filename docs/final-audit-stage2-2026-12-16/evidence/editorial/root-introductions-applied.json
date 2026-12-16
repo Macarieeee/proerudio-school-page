@@ -1,0 +1,198 @@
+[
+  {
+    "file": "src/pages/home/index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src/pages/ioana-marin/index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src/pages/adelina-gheorghe/index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src/pages/maria-mirabela-chirculete/index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src/pages/da-valoare-diplomelor-tale/index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src/pages/curs-de-limba-engleza-join-us-for-english/index.tsx",
+    "actions": [
+      {
+        "kind": "duplicate-prefix",
+        "before": "Join Us for English continuă parcursul început în cadrul programului Join Us in Englishland, deci pentru copiii care se înscriu la această vârstă la cursurile noastre va fi necesară o testare gratuită de nivel.",
+        "after": "Join Us for English continuă parcursul început în cadrul programului Join Us in Englishland, deci pentru copiii care se înscriu la această vârstă la cursurile noastre va fi necesară o testare gratuită de nivel. La acest curs, copiii își completează cunoștințele de limbă engleză cu noțiuni de gramatică și vocabular mai dificil, învață să citească și să scrie în limba engleză, să comunice cu mai multă încredere și să înțeleagă texte audiate pe teme de interes pentru ei."
+      }
+    ]
+  },
+  {
+    "file": "src/pages/modul-optional-de-pregatire-pentru-examenele-cambridge-english/index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src/pages/parler-francais-cest-cool/index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src/pages/storytime-copii-8-11-ani/index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src/pages/english-through-songs-copii-9-12-ani/index.tsx",
+    "actions": [
+      {
+        "kind": "duplicate-prefix",
+        "before": "Copiii au ajuns la un nivel confortabil de limbă engleză, înțeleg mesaje simple cu ușurință, se exprimă cu încredere referitor la evenimente și obiecte din universul imediat, scriu și citesc corect, dar limitat la ceea ce au învățat până acum?",
+        "after": "Copiii au ajuns la un nivel confortabil de limbă engleză, înțeleg mesaje simple cu ușurință, se exprimă cu încredere referitor la evenimente și obiecte din universul imediat, scriu și citesc corect, dar limitat la ceea ce au învățat până acum? Perfect! Este momentul să continuăm explorarea limbii engleze și să o folosim ca mijloc de comunicare pentru a ne îmbogăți cultura generală cu informații noi legate de viață sau a crea noi povești/situații din care să facem parte."
+      }
+    ]
+  },
+  {
+    "file": "src/pages/english-over-a-glass-of-lemonade-copii-13-18-ani/index.tsx",
+    "actions": [
+      {
+        "kind": "duplicate-prefix",
+        "before": "Este vară, este cald și avem mult timp de pierdut, deci momentul cel mai potrivit să ne adunăm să depănăm amintiri, să intrăm în polemici prietenoase pe teme arzătoare și de ce nu, să ne răcorim sufletul cu un pahar de limonadă în față.",
+        "after": "Este vară, este cald și avem mult timp de pierdut, deci momentul cel mai potrivit să ne adunăm să depănăm amintiri, să intrăm în polemici prietenoase pe teme arzătoare și de ce nu, să ne răcorim sufletul cu un pahar de limonadă în față. Dar dacă e să fie petrecere, atunci să fie în limba engleză ca să și câștigăm câte ceva, de exemplu fluență în exprimare, coerență în organizarea discursului, rapiditate în procesarea întrebării și pregătirea răspunsului, spontaneitate și creativitate în argumentație etc."
+      }
+    ]
+  },
+  {
+    "file": "src/pages/hola-spaniola/index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src/pages/calatorie-in-pasi-de-dans/index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src/pages/bring-a-friend-week/index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src/pages/contact/index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src/pages/copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite/index.tsx",
+    "actions": [
+      {
+        "kind": "duplicate-prefix",
+        "before": "Când vine vorba de copii, părinții din zilele noastre par să fi înlocuit noțiunea de “fericire” cu cea de “succes”.",
+        "after": "Când vine vorba de copii, părinții din zilele noastre par să fi înlocuit noțiunea de “fericire” cu cea de “succes”. Evaluează reușitele propriilor copii prin comparație cu cele ale copilului prietenei / vecinei etc. Ce rezultat a obținut la olimpiada de matematică? Care este media generală de anul trecut? La ce vârstă și-a dat examenul Cambridge? Ce nivel? Ce activități extracurriculare mai face? Dar sporturi? La ce facultate (de preferat în străinătate) ar vrea să-l trimită? Cum reușesc ei să aibă un copil atât de sociabil/perseverent/haios etc.? Ce altceva pot face eu ca părinte pentru a avea un copil ca și ei? Iar de aici până la sentimentul de vină că nu am făcut suficient sau că am greșit (având totuși cele mai bune intenții) este doar un pas."
+      }
+    ]
+  },
+  {
+    "file": "src/pages/cursuri-de-limba-spaniola-pentru-copii/index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src/pages/playday-la-pro-erudio/index.tsx",
+    "actions": [
+      {
+        "kind": "duplicate-prefix",
+        "before": "Prima sesiune Playday a fost o petrecere în toată regula, după spusele copiilor participanți.",
+        "after": "Prima sesiune Playday a fost o petrecere în toată regula, după spusele copiilor participanți. Chiar dacă ne-am strâns mai greu, la ora 10 eram cu toții pe poziții și unii dintre noi chiar erau deja pe cale să încheie primul joc. Ne-am așezat în cerc și am discutat puțin, am râs și am glumit, toate cu scopul de a ne cunoaște mai bine. Mai apoi, am convenit la o serie de reguli de comportament pe care le vom adopta cu toții ca să profităm cât mai mult de timpul petrecut împreună. Am făcut chiar și o poezie pe această temă :"
+      }
+    ]
+  },
+  {
+    "file": "src/pages/cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1/index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src/pages/petreceri-halloween-2017/index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src/pages/structura-anului-scolar-2024-2025/index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src/pages/proiectul-arta/index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src/pages/puppet-theatre-copii-4-6-ani/index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src/pages/dig-into-reading/index.tsx",
+    "actions": [
+      {
+        "kind": "duplicate-prefix",
+        "before": "Este vară și ai foarte mult timp liber? Petreci prea mult timp pe Facebook și jucând jocuri pe calculator, iar singurele lucruri pe care le citești sunt mesajele pe telefon și afișele publicitare?",
+        "after": "Este vară și ai foarte mult timp liber? Petreci prea mult timp pe Facebook și jucând jocuri pe calculator, iar singurele lucruri pe care le citești sunt mesajele pe telefon și afișele publicitare? Atunci este timpul să dig into reading!, adică să descoperi o nouă pasiune: cititul! Vino la cursul nostru și vei descoperi cât este de pasionant să citești. În plus, nu lăsa ca cele trei luni de vară să șteargă din cunoștințele de limba engleză acumulate cu atât efort în timpul anului școlar și obișnuiește-te să citești în engleză."
+      }
+    ]
+  },
+  {
+    "file": "src/pages/cursuri-de-vara-in-limba-germana/index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src/pages/adelinda-selaru/index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src/pages/ana-maria-barbu/index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src/pages/titica-iasmina/index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src/pages/structura-anului-scolar-2021-2022/index.tsx",
+    "actions": [
+      {
+        "kind": "duplicate-prefix",
+        "before": "Structura anului școlar la Pro Erudio o urmează în mare pe cea din învățământul de stat, așa cum este prezentată în Ordinul ministrului Educației și Cercetării 3.243/5.02.2021 privind structura anului școlar 2021-2022, cu diferența că la noi prima zi de curs va fivineri,17 septembrie 2021 pentru a le da copiilor câteva zile să se adapteze la ritmul școlii înainte de a începe și activitățile…",
+        "after": "Structura anului școlar la Pro Erudio o urmează în mare pe cea din învățământul de stat, așa cum este prezentată în Ordinul ministrului Educației și Cercetării 3.243/5.02.2021 privind structura anului școlar 2021-2022, cu diferența că la noi prima zi de curs va fivineri,17 septembrie 2021 pentru a le da copiilor câteva zile să se adapteze la ritmul școlii înainte de a începe și activitățile extracurriculare și pentru a avea la plată în luna septembrie două săptămâni fix, indiferent de zilele în care vor fi programate cursurile."
+      }
+    ]
+  },
+  {
+    "file": "src/pages/curs-pentru-dezvoltarea-inteligentei-emotionale-la-copii/index.tsx",
+    "actions": [
+      {
+        "kind": "duplicate-prefix",
+        "before": "“Cei care au constiinta de sine dau dovada de o anumita subtilitate în viața afectiva… Sunt oameni independenti, cu o minte sănătoasă, care au simtul masurii și o conceptie pozitiva despre viața.",
+        "after": "“Cei care au constiinta de sine dau dovada de o anumita subtilitate în viața afectiva… Sunt oameni independenti, cu o minte sănătoasă, care au simtul masurii și o conceptie pozitiva despre viața. Atunci când sunt într-o dispoziție proasta, ei nu se framanta prea mult și sunt capabili sa scape repede de ea. Cunoașterea emotiilor inseamna sa poti sa le identifici. Stapanirea lor este capacitatea de a le adapta în functie de fiecare situatie, de a putea amâna satisfacerea dorintelor, de a reprima impulsurile. Ei au capacitatea de a organiza grupuri de a negocia solutii și a percepe sentimentele, motivatiile și preocuparile celorlalți. Aceasta înțelegere permite o mai mare intimitate și aparitia unui sentiment de simpatie. Aceasta aptitudine o întâlnim la consilierii buni sau la psihoterapeuti, la marii romancieri, la liderii innascuti, la actorii buni și la vanzatorii eficienti”, spunea Daniel Goleman, în cartea sa “Inteligența emoțională”."
+      }
+    ]
+  },
+  {
+    "file": "src/pages/curs-de-dezvoltare-personala-cu-psiholog-3/index.tsx",
+    "actions": [
+      {
+        "kind": "duplicate-prefix",
+        "before": "“ Inteligența socială este un garant al unei vieți sănătoase atât la nivel fizic, cât și emoțional, social și profesional!” întrucât s-a dovedit că potențialul nostru de a face față situațiilor de viață, de a ne controla impulsurile și emoțiile negative, este de patru ori mai important decât coeficientul de inteligență atunci când trebuie să facem față cu succes momentelor dificile pe care le…",
+        "after": "“ Inteligența socială este un garant al unei vieți sănătoase atât la nivel fizic, cât și emoțional, social și profesional!” întrucât s-a dovedit că potențialul nostru de a face față situațiilor de viață, de a ne controla impulsurile și emoțiile negative, este de patru ori mai important decât coeficientul de inteligență atunci când trebuie să facem față cu succes momentelor dificile pe care le întâlnim în calea noastră: despărțiri, examene, mutări, schimbări majore în general."
+      }
+    ]
+  },
+  {
+    "file": "src/pages/anamaria-mihai/index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src/pages/structura-anului-scolar-2015-2016/index.tsx",
+    "actions": [
+      {
+        "kind": "duplicate-prefix",
+        "before": "Ordinul Ministrului Educației și Cercetării Științifice nr.",
+        "after": "Ordinul Ministrului Educației și Cercetării Științifice nr. 4.496/2015 privind structura anului școlar 2015-2016a fost publicat înMonitorul Oficial, Partea I, nr. 573 din 30 iulie 2015. Potrivit actului normativ, anul școlar 2015-2016 va începe în14 septembrie și are36 de săptămâni de cursuri, mai puțin în cazul claselor a VIII-a și a XII-a, care vor încheia anul școlar mai devreme pentru a putea participa la evaluările naționale și, respectiv, la examenul de Bacalaureat."
+      }
+    ]
+  },
+  {
+    "file": "src/pages/termeni-si-conditii-de-utilizare/index.tsx",
+    "actions": []
+  }
+]

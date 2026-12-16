@@ -1,0 +1,401 @@
+[
+  {
+    "file": "src/pages/home/index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src/pages/ioana-marin/index.tsx",
+    "actions": [
+      {
+        "left": "Pagina principală",
+        "right": "Pro Erudio · School of English"
+      }
+    ]
+  },
+  {
+    "file": "src/pages/adelina-gheorghe/index.tsx",
+    "actions": [
+      {
+        "left": "Pagina principală",
+        "right": "Pro Erudio · School of English"
+      }
+    ]
+  },
+  {
+    "file": "src/pages/maria-mirabela-chirculete/index.tsx",
+    "actions": [
+      {
+        "left": "Pagina principală",
+        "right": "Pro Erudio · School of English"
+      }
+    ]
+  },
+  {
+    "file": "src/pages/da-valoare-diplomelor-tale/index.tsx",
+    "actions": [
+      {
+        "left": " Înapoi la pagina principală",
+        "right": "Pro Erudio"
+      }
+    ]
+  },
+  {
+    "file": "src/pages/curs-de-limba-engleza-join-us-for-english/index.tsx",
+    "actions": [
+      {
+        "left": " Înapoi la pagina principală",
+        "right": "Cursuri pentru copii de 4 - 11 ani"
+      }
+    ]
+  },
+  {
+    "file": "src/pages/modul-optional-de-pregatire-pentru-examenele-cambridge-english/index.tsx",
+    "actions": [
+      {
+        "left": " Înapoi la pagina principală",
+        "right": "Pregătire examene Cambridge"
+      }
+    ]
+  },
+  {
+    "file": "src/pages/parler-francais-cest-cool/index.tsx",
+    "actions": [
+      {
+        "left": "Pagina principală",
+        "right": "Pro Erudio · School of English"
+      }
+    ]
+  },
+  {
+    "file": "src/pages/storytime-copii-8-11-ani/index.tsx",
+    "actions": [
+      {
+        "left": "Pagina principală",
+        "right": "Pro Erudio · School of English"
+      }
+    ]
+  },
+  {
+    "file": "src/pages/english-through-songs-copii-9-12-ani/index.tsx",
+    "actions": [
+      {
+        "left": "Pagina principală",
+        "right": "Pro Erudio · School of English"
+      }
+    ]
+  },
+  {
+    "file": "src/pages/english-over-a-glass-of-lemonade-copii-13-18-ani/index.tsx",
+    "actions": [
+      {
+        "left": "Pagina principală",
+        "right": "Pro Erudio · School of English"
+      }
+    ]
+  },
+  {
+    "file": "src/pages/hola-spaniola/index.tsx",
+    "actions": [
+      {
+        "left": "Pagina principală",
+        "right": "Pro Erudio · School of English"
+      }
+    ]
+  },
+  {
+    "file": "src/pages/calatorie-in-pasi-de-dans/index.tsx",
+    "actions": [
+      {
+        "left": "Pagina principală",
+        "right": "Pro Erudio · School of English"
+      }
+    ]
+  },
+  {
+    "file": "src/pages/bring-a-friend-week/index.tsx",
+    "actions": [
+      {
+        "left": "Pagina principală",
+        "right": "Pro Erudio · School of English"
+      }
+    ]
+  },
+  {
+    "file": "src/pages/contact/index.tsx",
+    "actions": []
+  },
+  {
+    "file": "src/pages/copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite/index.tsx",
+    "actions": [
+      {
+        "left": "Toate articolele",
+        "right": "Resurse Pro Erudio"
+      }
+    ]
+  },
+  {
+    "file": "src/pages/cursuri-de-limba-spaniola-pentru-copii/index.tsx",
+    "actions": [
+      {
+        "left": "Pagina principală",
+        "right": "Pro Erudio · School of English"
+      }
+    ]
+  },
+  {
+    "file": "src/pages/playday-la-pro-erudio/index.tsx",
+    "actions": [
+      {
+        "left": "Toate articolele",
+        "right": "Resurse Pro Erudio"
+      }
+    ]
+  },
+  {
+    "file": "src/pages/cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1/index.tsx",
+    "actions": [
+      {
+        "left": "Toate articolele",
+        "right": "Resurse Pro Erudio"
+      }
+    ]
+  },
+  {
+    "file": "src/pages/petreceri-halloween-2017/index.tsx",
+    "actions": [
+      {
+        "left": "Toate articolele",
+        "right": "Resurse Pro Erudio"
+      },
+      {
+        "left": "După ce au spus tradiționalul",
+        "right": "Trick or Treat"
+      },
+      {
+        "left": "După tradiționalul",
+        "right": "Trick or Treat"
+      }
+    ]
+  },
+  {
+    "file": "src/pages/structura-anului-scolar-2024-2025/index.tsx",
+    "actions": [
+      {
+        "left": "Toate articolele",
+        "right": "Resurse Pro Erudio"
+      },
+      {
+        "left": ", cu diferența că la noi prima zi de curs va fi",
+        "right": "luni, "
+      },
+      {
+        "left": "16 septembrie 2024",
+        "right": "pentru a le da copiilor câteva zile să se adapteze la ritmul școl"
+      },
+      {
+        "left": "Anul școlar 2024-2025 la Pro Erudio cuprinde",
+        "right": "35 de săptămâni de cursuri"
+      },
+      {
+        "left": "35 de săptămâni de cursuri",
+        "right": "distribuite în cinci module, după cum urmează:"
+      },
+      {
+        "left": "ZILE LIBERE",
+        "right": "până la sfârșitul anului școlar 2024-2025 vor fi:"
+      },
+      {
+        "left": "În timpul desfășurării programelor naționale",
+        "right": "Școala Altfel"
+      },
+      {
+        "left": "Școala Altfel",
+        "right": "si"
+      },
+      {
+        "left": "si",
+        "right": "Școala Verde,"
+      },
+      {
+        "left": "ine cursuri conform programului obișnuit. De asemenea, în data de",
+        "right": "5 octombrie"
+      },
+      {
+        "left": "Cele",
+        "right": "două perioade alocate testărilor"
+      },
+      {
+        "left": "două perioade alocate testărilor",
+        "right": "de progres (se va evalua progresul înregistrat pentru fiecare com"
+      },
+      {
+        "left": "P",
+        "right": "etrecerea de Halloween: "
+      },
+      {
+        "left": "Ultima săptămână de școală (16-20 iunie 2025) este",
+        "right": "Bring a Friend Week,"
+      }
+    ]
+  },
+  {
+    "file": "src/pages/proiectul-arta/index.tsx",
+    "actions": [
+      {
+        "left": "Pagina principală",
+        "right": "Pro Erudio · School of English"
+      }
+    ]
+  },
+  {
+    "file": "src/pages/puppet-theatre-copii-4-6-ani/index.tsx",
+    "actions": [
+      {
+        "left": "Pagina principală",
+        "right": "Pro Erudio · School of English"
+      }
+    ]
+  },
+  {
+    "file": "src/pages/dig-into-reading/index.tsx",
+    "actions": [
+      {
+        "left": "Pagina principală",
+        "right": "Pro Erudio · School of English"
+      }
+    ]
+  },
+  {
+    "file": "src/pages/cursuri-de-vara-in-limba-germana/index.tsx",
+    "actions": [
+      {
+        "left": "Pagina principală",
+        "right": "Pro Erudio · School of English"
+      }
+    ]
+  },
+  {
+    "file": "src/pages/adelinda-selaru/index.tsx",
+    "actions": [
+      {
+        "left": "Pagina principală",
+        "right": "Pro Erudio · School of English"
+      }
+    ]
+  },
+  {
+    "file": "src/pages/ana-maria-barbu/index.tsx",
+    "actions": [
+      {
+        "left": "Pagina principală",
+        "right": "Pro Erudio · School of English"
+      }
+    ]
+  },
+  {
+    "file": "src/pages/titica-iasmina/index.tsx",
+    "actions": [
+      {
+        "left": "Pagina principală",
+        "right": "Pro Erudio · School of English"
+      }
+    ]
+  },
+  {
+    "file": "src/pages/structura-anului-scolar-2021-2022/index.tsx",
+    "actions": [
+      {
+        "left": "Toate articolele",
+        "right": "Resurse Pro Erudio"
+      },
+      {
+        "left": ", cu diferența că la noi prima zi de curs va fi",
+        "right": "vineri,17 septembrie 2021"
+      },
+      {
+        "left": "33 de săptămâni de cursuri",
+        "right": "distribuite astfel:"
+      },
+      {
+        "left": "ZILE LIBERE",
+        "right": "până la sfârșitul anului școlar 2021-2022 vor fi:"
+      },
+      {
+        "left": "ăți extracurriculare, în timpul desfășurării programului național",
+        "right": "Școala Altfel"
+      },
+      {
+        "left": "e cursuri conform programului obișnuit. De asemenea, în datele de",
+        "right": "5 octombrie "
+      },
+      {
+        "left": "(Ziua internațională a educației) și de",
+        "right": "5 iunie"
+      },
+      {
+        "left": "două perioade alocate testărilor",
+        "right": "de progres (se va evalua progresul înregistrat pentru fiecare com"
+      }
+    ]
+  },
+  {
+    "file": "src/pages/curs-pentru-dezvoltarea-inteligentei-emotionale-la-copii/index.tsx",
+    "actions": [
+      {
+        "left": "Pagina principală",
+        "right": "Pro Erudio · School of English"
+      }
+    ]
+  },
+  {
+    "file": "src/pages/curs-de-dezvoltare-personala-cu-psiholog-3/index.tsx",
+    "actions": [
+      {
+        "left": "Pagina principală",
+        "right": "Pro Erudio · School of English"
+      }
+    ]
+  },
+  {
+    "file": "src/pages/anamaria-mihai/index.tsx",
+    "actions": [
+      {
+        "left": "Pagina principală",
+        "right": "Pro Erudio · School of English"
+      }
+    ]
+  },
+  {
+    "file": "src/pages/structura-anului-scolar-2015-2016/index.tsx",
+    "actions": [
+      {
+        "left": "Toate articolele",
+        "right": "Resurse Pro Erudio"
+      },
+      {
+        "left": "ințifice nr. 4.496/2015 privind structura anului școlar 2015-2016",
+        "right": "a fost publicat în"
+      },
+      {
+        "left": "a fost publicat în",
+        "right": "Monitorul Oficial, Partea I, nr. 573 din 30 iulie 2015"
+      },
+      {
+        "left": ". Potrivit actului normativ, anul școlar 2015-2016 va începe în",
+        "right": "14 septembrie"
+      },
+      {
+        "left": " și are",
+        "right": "36 de săptămâni de cursuri, "
+      },
+      {
+        "left": "săptămâna 18–22 aprilie 2016",
+        "right": "din semestrul al doilea este săptămâna dedicată activităților ext"
+      }
+    ]
+  },
+  {
+    "file": "src/pages/termeni-si-conditii-de-utilizare/index.tsx",
+    "actions": []
+  }
+]

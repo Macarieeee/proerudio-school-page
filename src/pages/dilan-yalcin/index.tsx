@@ -1,11 +1,16 @@
-import teacherBanner from '@/assets/2.jpg';
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import teacherBanner640w from '@/assets/optimized/de65556dc03f9a-640w.webp';
+import teacherBanner1280w from '@/assets/optimized/de65556dc03f9a-1280w.webp';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { GraduationCap as ContentGraduationCapIcon, BriefcaseBusiness as ContentBriefcaseBusinessIcon, BookOpen as ContentBookOpenIcon } from 'lucide-react';
+import teacherBanner from '@/assets/optimized/de65556dc03f9a-1920w.webp';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
+      <ResponsivePhoto variant="hero" srcSet={`${teacherBanner640w} 640w, ${teacherBanner1280w} 1280w, ${teacherBanner} 1920w`} sizes="100vw" src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -28,7 +33,7 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
       <div>
         <div itemProp={"mainContentOfPage"}>
           <div data-id={"12348"}></div>
@@ -43,16 +48,16 @@ export default function Page() {
                           <div>
                             <div>
                               <section className={"team-profile-header"}>
-                                <img decoding={"async"} src={"https://www.proerudio.ro/wp-content/uploads/2026/09/dilan.jpg"} alt={"Dilan Yalçin"} title={"dilan"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2026/09/dilan.jpg 2145w, https://www.proerudio.ro/wp-content/uploads/2026/09/dilan-300x293.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2026/09/dilan-1024x1001.jpg 1024w, https://www.proerudio.ro/wp-content/uploads/2026/09/dilan-768x750.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2026/09/dilan-1536x1501.jpg 1536w, https://www.proerudio.ro/wp-content/uploads/2026/09/dilan-2048x2001.jpg 2048w, https://www.proerudio.ro/wp-content/uploads/2026/09/dilan-77x75.jpg 77w, https://www.proerudio.ro/wp-content/uploads/2026/09/dilan-643x628.jpg 643w, https://www.proerudio.ro/wp-content/uploads/2026/09/dilan-480x469.jpg 480w"} sizes={"180px"} />
+                                <img loading="lazy" decoding={"async"} src={"/media/72faf43d9d60ad705abc.webp"} alt={"Dilan Yalçin"} title={"dilan"} srcSet={"/media/72faf43d9d60ad705abc.webp 2145w, /media/4ebaa62d5e7dde4626ad.webp 300w, /media/e167fc8f83d5cb0e9a7b.webp 1024w, /media/7a1cbb4f1e04c16c6101.webp 768w, /media/eaf0e793d7fcbb9a5887.webp 1536w, /media/cdda4c65d1c54d96c712.webp 2048w, /media/7d56c23194ce6f732c2d.webp 77w, /media/baa38d90f9b4e623adb6.webp 643w, /media/ad16c6d2c32437f0b661.webp 480w"} sizes={"180px"} />
                                 <div>
                                   <h2>
                                     {"Dilan Yalçin"}
                                   </h2>
-                                  <h6>
+                                  <p data-heading-style="h6">
                                     <span>
                                       {"PROFESOR DE LIMBA ENGLEZĂ"}
                                     </span>
-                                  </h6>
+                                  </p>
                                   <a href={"/echipa-pro-erudio/"}>
                                     {"← Înapoi la echipă"}
                                   </a>
@@ -77,9 +82,9 @@ export default function Page() {
                         <div>
                           <div>
                             <div>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentGraduationCapIcon}>
                                 {"Formare profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   {"2019 – 2023 Faculty of Education, specializarea "}
@@ -96,32 +101,32 @@ export default function Page() {
                                   {"Oct 2021 – Feb 2022 – studentă în cadrul programului Erasmus+ la Facultatea de limbi și literaturi străine, Universitatea Ovidius din Constanța, România"}
                                 </li>
                                 <li>
-                                  {"Feb 2023- Jun 2023 – modul psihopedagogic pentru elevii de gimnaziu, Mihriban Emin Günel Secondary School, Nevșehir, Turcia"}
+                                  {"februarie 2023 – iunie 2023 – modul psihopedagogic pentru elevii de gimnaziu, Mihriban Emin Günel Secondary School, Nevșehir, Turcia"}
                                 </li>
                                 <li>
                                   {"Sep 2022 – Jan 2023 – modul psihopedagogic pentru elevii de liceu, Yavuz Sultan Selim Han Secondary School, Nevșehir, Turcia"}
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentBriefcaseBusinessIcon}>
                                 {"Experiență profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   {"Dec 2022 – Sep 2023 – Profesor de limba engleză la Nev-dil English Language Center din Nevșehir, Turcia"}
                                 </li>
                                 <li>
-                                  {"Feb 2021 – Jun 2021- Profesor de limba engleză la Mayıs Primary School, Nevșehir, Turcia"}
+                                  {"februarie 2021 – iunie 2021 – Profesor de limba engleză la Mayıs Primary School, Nevșehir, Turcia"}
                                 </li>
                                 <li>
                                   {"Jul 2022 – Sep 2022 – Profesor asistent de limba engleză în cadrul programului Erasmus+ la Pro Erudio School of English, București, România"}
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentGraduationCapIcon}>
                                 {"Participare la cursuri de dezvoltare profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
-                                  {"Conferința “Intercultural Dialogues” organizată de Universitatea Ovidius din Constanța, Romania – certificat de participare si premiul al II-lea (10-11 Dec 2021)"}
+                                  {"Conferința “Intercultural Dialogues” organizată de Universitatea Ovidius din Constanța, România – certificat de participare și premiul al II-lea (10-11 Dec 2021)"}
                                 </li>
                                 <li>
                                   {"“An Overview of Assessing Language Use” TESOL Turkey METASIG Forum: (2-3 Dec 2022)"}
@@ -142,28 +147,20 @@ export default function Page() {
                                   <strong>
                                     {"1st International Conference on Intercultural Competence"}
                                   </strong>
-                                  {" (ISCIC), organizata de Stainslaw Staszic State University of Applied Sciences in Pila, Poland (11 Jan 2023)"}
+                                  {" (ISCIC), organizată de Stainslaw Staszic State University of Applied Sciences in Pila, Poland (11 Jan 2023)"}
                                 </li>
                                 <li>
                                   <i>
                                     {"Cultivating SEL and Positivity in the Classroom"}
                                   </i>
                                   {", "}
-                                  {"Active Learning Center, Bucure"}
-                                  <span lang={"TR"}>
-                                    {"ș"}
-                                  </span>
-                                  {" ti (25 Nov 2023)"}
+                                  {"Active Learning Center, București (25 Nov 2023)"}
                                 </li>
                                 <li>
                                   <i>
                                     {"Understanding and Applying CLIL Methodology"}
                                   </i>
-                                  {", Active Learning Center, Bucure"}
-                                  <span lang={"TR"}>
-                                    {"ș"}
-                                  </span>
-                                  {" ti (24 Feb 2024)"}
+                                  {", Active Learning Center, București (24 Feb 2024)"}
                                 </li>
                                 <li>
                                   {"Certificat TESOL: World Tesol Academy (22 Mar 2024)"}
@@ -172,21 +169,13 @@ export default function Page() {
                                   <i>
                                     {"Storytelling in YLE Classrooms"}
                                   </i>
-                                  {", ELI, Bucure"}
-                                  <span lang={"TR"}>
-                                    {"ș"}
-                                  </span>
-                                  {" ti (23 Mar 2024)"}
+                                  {", ELI, București (23 Mar 2024)"}
                                 </li>
                                 <li>
                                   <i>
                                     {"Early Literacy and Building Competences towards YLE Exams"}
                                   </i>
-                                  {", European Examinations Centre, Bucure"}
-                                  <span lang={"TR"}>
-                                    {"ș"}
-                                  </span>
-                                  {" ti (Mar 2024)"}
+                                  {", European Examinations Centre, București (Mar 2024)"}
                                 </li>
                                 <li>
                                   {"EdYOUFest, Bucuresti Conference "}
@@ -201,12 +190,12 @@ export default function Page() {
                                   {"The 19th Annual Fischer International Conference for English Language Teachers, 4-5 septembrie 2026"}
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentBookOpenIcon}>
                                 {"Alte activități"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
-                                  {"Participare la taberele English Exporers Camps de la Poiana Mărului, vara 2022"}
+                                  {"Participare la taberele English Explorers Camps de la Poiana Mărului, vara 2022"}
                                 </li>
                               </ul>
                             </div>

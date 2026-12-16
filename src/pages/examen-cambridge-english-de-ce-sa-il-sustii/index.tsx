@@ -1,3 +1,9 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { ArticleIntroduction, ContentHeading } from '@/components/ContentPresentation';
+import { ClipboardCheck as ContentClipboardCheckIcon } from 'lucide-react';
+import CambridgeExamOptions from '@/components/CambridgeExamOptions';
+import goldCertificate from '@/assets/CambridgeGold.png';
+import goldCertificate2026 from '@/assets/optimized/b4928624b31ba4-1358w.webp';
 import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 
@@ -5,7 +11,7 @@ import ContentPageLayout from '@/components/ContentPageLayout';
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={"https://www.proerudio.ro/wp-content/uploads/2016/02/Examen-Cambridge-English-de-ce-sa-il-sustii.jpg"} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={"/media/cabddd656cc1725b9fe3.webp"} srcSet={`${import.meta.env.BASE_URL}media/adc0b24581a8557c3209.webp 640w, ${import.meta.env.BASE_URL}media/cabddd656cc1725b9fe3.webp 1200w`} sizes="100vw" alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/articole-pro-erudio/"}>
@@ -45,9 +51,9 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-blue">
       <section className={"mobile-page-intro"} aria-label={"Examen Cambridge English – De ce să îl susții?"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2016/02/Examen-Cambridge-English-de-ce-sa-il-sustii.jpg"} alt={"Examen Cambridge English – De ce să îl susții?"} decoding={"async"} />
+        <img loading="lazy" src={"/media/cabddd656cc1725b9fe3.webp"} alt={"Examen Cambridge English – De ce să îl susții?"} decoding={"async"} />
         <h1>
           {"Examen Cambridge English – De ce să îl susții?"}
         </h1>
@@ -66,7 +72,7 @@ export default function Page() {
                 <div>
                   <div>
                     <div>
-                      <img src={"https://www.proerudio.ro/wp-content/uploads/2016/02/Examen-Cambridge-English-de-ce-sa-il-sustii.jpg"} alt={"examen cambridge english -de-ce-sa-il-sustii"} decoding={"async"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/02/Examen-Cambridge-English-de-ce-sa-il-sustii.jpg 1200w, https://www.proerudio.ro/wp-content/uploads/2016/02/Examen-Cambridge-English-de-ce-sa-il-sustii-300x120.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2016/02/Examen-Cambridge-English-de-ce-sa-il-sustii-768x307.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2016/02/Examen-Cambridge-English-de-ce-sa-il-sustii-1024x410.jpg 1024w, https://www.proerudio.ro/wp-content/uploads/2016/02/Examen-Cambridge-English-de-ce-sa-il-sustii-260x104.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2016/02/Examen-Cambridge-English-de-ce-sa-il-sustii-50x20.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/02/Examen-Cambridge-English-de-ce-sa-il-sustii-210x84.jpg 210w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} className={"original-intro-image"} />
+                      <img loading="lazy" src={"/media/cabddd656cc1725b9fe3.webp"} alt={"examen cambridge english -de-ce-sa-il-sustii"} decoding={"async"} srcSet={"/media/cabddd656cc1725b9fe3.webp 1200w, /media/979770ac8f5eeb371ab9.webp 300w, /media/f65da37a804069fcf02a.webp 768w, /media/8bbe816ec80ff1fcf846.webp 1024w, /media/da323db1dea2819357c2.webp 260w, /media/79be45a1dff68d6157bc.webp 50w, /media/02b552600e5da653cdbb.webp 210w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} className={"original-intro-image"} />
                     </div>
                   </div>
                 </div>
@@ -85,33 +91,28 @@ export default function Page() {
                           <div>
                             <div>
                               <div>
-                                <h2>
-                                  <span>
-                                    {"Examen Cambridge English "}
-                                  </span>
-                                  {"– De ce să îl susții?"}
-                                </h2>
+
                               </div>
                             </div>
                             <div>
                               <div>
-                                <div data-href={"https://www.proerudio.ro/examen-cambridge-english-de-ce-sa-il-sustii/"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"true"}></div>
+                                <div data-href={"/examen-cambridge-english-de-ce-sa-il-sustii/"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"true"}></div>
                               </div>
                             </div>
                             <div>
                               <div>
-                                <p>
+                                <ArticleIntroduction title={"Examen Cambridge English – De ce să îl susții?"} label={"Pregătire și evaluare"} icon={ContentClipboardCheckIcon}><p>
                                   <span>
                                     {"Un examen Cambridge English, ca orice alt tip de evaluare, are ca scop testarea cunoștințelor, în acest caz cele de limbă engleză. În urma rezultatelor obținute la examen, candidatul primește un certificat recunoscut internațional care îi va servi în scop educațional sau profesional. Dar este oare obținerea acestui certificat singurul motiv pentru care îți recomandăm înscrierea la examen?"}
                                   </span>
-                                </p>
+                                </p></ArticleIntroduction>
                               </div>
                             </div>
                             <div>
                               <div>
-                                <h3>
+                                <ContentHeading as="h3" icon={ContentClipboardCheckIcon}>
                                   {"Continuă să citești și vei găsi 10 motive…"}
-                                </h3>
+                                </ContentHeading>
                               </div>
                             </div>
                             <div>
@@ -126,7 +127,7 @@ export default function Page() {
                                               {"1. Mai întâi să lăsăm cifrele să vorbească."}
                                             </span>
                                             <br />
-                                            {"\nCu o tradiție de peste 100 de ani (începând cu anul 1913), examenele Cambridge English sunt susținute anual de peste 2 milioane de candidați din mai mult de 130 de țări. Certificatele obținute sunt recunoscute de mai mult de 12 000 de companii, organizații, ministere și întreprinderi de stat, universități și colegii din întreagă lume."}
+                                            {"\nCu o tradiție de peste 100 de ani (începând cu anul 1913), examenele Cambridge English sunt susținute anual de peste 2 milioane de candidați din mai mult de 130 de țări. Certificatele obținute sunt recunoscute de mai mult de 12 000 de companii, organizații, ministere și întreprinderi de stat, universități și colegii din întreaga lume."}
                                           </span>
                                         </p>
                                       </div>
@@ -165,10 +166,10 @@ export default function Page() {
                                         <p>
                                           <span>
                                             <span>
-                                              {"3. Examenele Cambridge English sunt examene complexe, care testează toate competențele lingvistice (speaking, listening, reading și writing) începând cu cel mai mic nivel (A1), vârstă minimă fiind 7 ani. "}
+                                              {"3. Examenele Cambridge English sunt examene complexe, care testează toate competențele lingvistice (speaking, listening, reading și writing) începând cu cel mai mic nivel (Pre A1), vârstă minimă fiind 7 ani. "}
                                             </span>
                                             <br />
-                                            {"\nAceste examene sunt structurate pe niveluri, de la A1 până la C2, și sunt deopotrivă atractive pentru grupele de vârstă cărora se adresează (sarcini de lucru cu suport vizual pentru cei mici, texte interesante din punctul de vedere al conținutului pentru cei cu niveluri superioare de cunoaștere a limbii engleze) și relevante ca mod de evaluare pentru nivelurile la care se raportează conform descriptorilor de performanță din Cadrul Comun European de Referință pentru Limbi Străine. "}
+                                            {"\nAceste examene sunt structurate pe niveluri, de la Pre A1 până la C2, și sunt deopotrivă atractive pentru grupele de vârstă cărora se adresează (sarcini de lucru cu suport vizual pentru cei mici, texte interesante din punctul de vedere al conținutului pentru cei cu niveluri superioare de cunoaștere a limbii engleze) și relevante ca mod de evaluare pentru nivelurile la care se raportează conform descriptorilor de performanță din Cadrul Comun European de Referință pentru Limbi Străine. "}
                                           </span>
                                         </p>
                                       </div>
@@ -192,53 +193,12 @@ export default function Page() {
                                             {"\nÎn acest sens, poate cere sfatul profesorului de engleză sau poate participa la o simulare (uneori chiar și un test completat acasă poate fi suficient). "}
                                           </span>
                                         </p>
-                                        <h4>
+                                        <ContentHeading as="h4" icon={ContentClipboardCheckIcon}>
                                           <span>
                                             {"Iată și lista de opțiuni:"}
                                           </span>
-                                        </h4>
-                                        <p>
-                                          <strong>
-                                            {"Young Learners English"}
-                                          </strong>
-                                          <br />
-                                          {"\nStarters și Movers – A1"}
-                                          {"Nivel introductiv"}
-                                          {" sau de descoperire"}
-                                          <br />
-                                          {"\nFlyers – A2"}
-                                          {"Nivel elementar"}
-                                          {" sau de supraviețuire"}
-                                        </p>
-                                        <p>
-                                          <strong>
-                                            {"General English and for Schools"}
-                                          </strong>
-                                          <br />
-                                          {"\n– KET (Key English Test"}
-                                          {" or Key for Schools) – A2"}
-                                          {"Nivel elementar"}
-                                          {" sau de supraviețuire"}
-                                          <br />
-                                          {"\n– PET (Preliminary English Test"}
-                                          {" or Preliminary for Schools) – B1"}
-                                          {"Nivel intermediar"}
-                                          <br />
-                                          {"\n– FCE (First Certificate in English"}
-                                          {" or First for Schools) – B2"}
-                                          {"Nivel independent sau intermediar superior"}
-                                        </p>
-                                        <p>
-                                          <strong>
-                                            {"Academic and Professional English"}
-                                          </strong>
-                                          <br />
-                                          {"\n– CAE (Cambridge Advanced English) – C1"}
-                                          {"Nivel avansat"}
-                                          <br />
-                                          {"\n– CPE (Cambridge Proficiency English) – C2"}
-                                          {"Nivel experimentat sau expert"}
-                                        </p>
+                                        </ContentHeading>
+                                        <CambridgeExamOptions />
                                       </div>
                                     </div>
                                   </div>
@@ -304,8 +264,8 @@ export default function Page() {
                                             <strong>
                                               {"Testul de competențe lingvistice"}
                                             </strong>
-                                            {"), conform metodologiei in vigoare. Pentru mai multe informații vă rugăm să consultați"}
-                                            <a href={"https://www.proerudio.ro/wp-content/uploads/2026/03/OM-4797-Regulament-intensive-si-bilingve-_0.pdf"}>
+                                            {"), conform metodologiei în vigoare. Pentru mai multe informații vă rugăm să consultați"}
+                                            <a href={"/media/d9f75e6c817a68e1872e.pdf"}>
                                               <u>
                                                 {"OM 4797 – Regulament clase intensive"}
                                               </u>
@@ -313,7 +273,7 @@ export default function Page() {
                                           </li>
                                           <li>
                                             {"nivelurile Key (A2), Preliminary (B1) și First (B2) echivalează proba de verificare a cunoștințelor de limbă engleză pentru admiterea în clasele a IX-a cu predare în regim bilingv și corespund calificativului ADMIS. Începând din anul 2025 echivalarea se poate face doar în baza unui certificat obținut în timpul gimnaziului. Mai multe informații despre metodologia de echivalare găsiți aici –"}
-                                            <a href={"https://www.proerudio.ro/wp-content/uploads/2026/03/Metodologia-de-recunoastere-si-echivalare-organizare-si-desfasurare-a-probei-de-verificare-a-cunostintelor-de-limba-moderna-pentru-admiterea-in-clasa-a-IX-a.pdf"}>
+                                            <a href={"/media/8a4eabafa5af92112393.pdf"}>
                                               <u>
                                                 {"Metodologia de recunoaștere și echivalare pentru admiterea în clasa a IX-a"}
                                               </u>
@@ -322,19 +282,19 @@ export default function Page() {
                                           </li>
                                           <li>
                                             {"nivelurile Preliminary (B1), First (B2), CAE (C1), CPE (C2) echivalează proba de competențe lingvistice pentru limba engleză din cadrul examenului de Bacalaureat. Aici găsiți"}
-                                            <a href={"https://www.proerudio.ro/wp-content/uploads/2026/03/OM-nr.-5905-recunoastere-certificate.pdf"}>
+                                            <a href={"/media/d24ff2876a865139140e.pdf"}>
                                               <u>
                                                 {"Ordinul de Ministru nr 5905"}
                                               </u>
                                             </a>
-                                            {"cu toate informațiile despre echivalare, inclusiv lista cu examenele internaționale care pot fi folosite. Menționăm faptul că nu există nicio referire la valabilitatea certificatului, deci aceasta proba se poate echivala și cu un certificat obținut în școala primară dacă este de minim nivel B1."}
+                                            {"cu toate informațiile despre echivalare, inclusiv lista cu examenele internaționale care pot fi folosite. Menționăm faptul că nu există nicio referire la valabilitatea certificatului, deci această probă se poate echivala și cu un certificat obținut în școala primară dacă este de minim nivel B1."}
                                           </li>
                                         </ul>
                                         <p>
                                           <strong>
                                             {"Important!"}
                                           </strong>
-                                          {" Certificatele “de consolare” emise de Cambridge English în cazul candidaților care au picat examenul cu scoruri bune nu poate fi folosit pentru echivalare. De exemplu, un examen C1 nepromovat, dar pentru care candidatul primeste certificat cu nivelul B2 nu va putea fi folosit la echivalare."}
+                                          {" Certificatele “de consolare” emise de Cambridge English în cazul candidaților care au picat examenul cu scoruri bune nu pot fi folosite pentru echivalare. De exemplu, un examen C1 nepromovat, dar pentru care candidatul primește un certificat cu nivelul B2 nu va putea fi folosit la echivalare."}
                                         </p>
                                         <p>
                                           {"În cazul în care candidatul obține pe certificat nivelul următor celui pentru care a susținut examenul, echivalarea se face cu nivelul atestat de examen. De exemplu, examenul Preliminary B1 obținut cu B2 va fi echivalat cu nivelul B1, adică nivelul corespunzător examenului susținut."}
@@ -357,7 +317,7 @@ export default function Page() {
                                               {"8. Certificatele Cambridge English sunt valabile toată viață. "}
                                             </span>
                                             <br />
-                                            {"\nTotuși, atragem atenția asupra faptului că anumite instituții (în special anumite universități în virtutea autonomiei universitare) pot solicită reînnoirea certificării sau dovadă faptului că în perioada scursă de la dată examinării, limba engleză a fost folosită în mod constant. "}
+                                            {"\nTotuși, atragem atenția asupra faptului că anumite instituții (în special anumite universități în virtutea autonomiei universitare) pot solicita reînnoirea certificării sau dovada faptului că în perioada scursă de la data examinării, limba engleză a fost folosită în mod constant. "}
                                           </span>
                                         </p>
                                       </div>
@@ -375,10 +335,10 @@ export default function Page() {
                                         <p>
                                           <span>
                                             <span>
-                                              {"9. Un alt avantaj al susținerii unui examen Cambridge English este faptul că toate probele (mai puțin cea de speaking) pot fi date pe calculator sau pe hârtie indiferent de vârstă candidatului. "}
+                                              {"9. Un alt avantaj al susținerii unui examen Cambridge English este faptul că toate probele (mai puțin cea de speaking) pot fi date pe calculator sau pe hârtie indiferent de vârsta candidatului. "}
                                             </span>
                                             <br />
-                                            {"\nAstfel, candidatul optează pentru o versiune sau cealalată în funcție de sesiunile anunțate și preferințele personale."}
+                                            {"\nAstfel, candidatul optează pentru o versiune sau cealaltă în funcție de sesiunile anunțate și preferințele personale."}
                                           </span>
                                         </p>
                                       </div>
@@ -399,12 +359,12 @@ export default function Page() {
                                               {"10. Nu în ultimul rând, pentru examenele Cambridge English, mai mult decât pentru orice alt tip de examen, există o mare varietate de materiale de pregătire: "}
                                             </span>
                                             <br />
-                                            {"\ncărți dedicate fiecărui nivel, caiete de activități, seturi de teste cu sau fără răspunsuri, CD-uri pentru partea audio, materiale video cu exemple pentru proba de speaking și feedback, broșuri cu greșeli frecvente și strategii de abordare a fiecărui tip de sarcina de lucru etc. Că atare, procesul de pregătire este concentrat pe cunoștințele și abilitățile țintă, ceea ce face studiul eficient și la îndemână."}
+                                            {"\ncărți dedicate fiecărui nivel, caiete de activități, seturi de teste cu sau fără răspunsuri, CD-uri pentru partea audio, materiale video cu exemple pentru proba de speaking și feedback, broșuri cu greșeli frecvente și strategii de abordare a fiecărui tip de sarcină de lucru etc. Că atare, procesul de pregătire este concentrat pe cunoștințele și abilitățile țintă, ceea ce face studiul eficient și la îndemână."}
                                           </span>
                                         </p>
-                                        <h4>
+                                        <ContentHeading as="h4" icon={ContentClipboardCheckIcon}>
                                           {"Mult succes!"}
-                                        </h4>
+                                        </ContentHeading>
                                       </div>
                                     </div>
                                   </div>
@@ -431,12 +391,18 @@ export default function Page() {
                                 </div>
                               </div>
                             </div>
-                            <div>
-                              <figure>
-                                <a data-lightbox={"lightbox[rel-8601-3282989563]"} href={"https://www.proerudio.ro/wp-content/uploads/2026/01/CambridgeGold.png"} target={"_self"}>
-                                  <img decoding={"async"} alt={""} title={"CambridgeGold"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2026/01/CambridgeGold-211x300.png 211w, https://www.proerudio.ro/wp-content/uploads/2026/01/CambridgeGold-53x75.png 53w, https://www.proerudio.ro/wp-content/uploads/2026/01/CambridgeGold-443x628.png 443w, https://www.proerudio.ro/wp-content/uploads/2026/01/CambridgeGold-480x681.png 480w, https://www.proerudio.ro/wp-content/uploads/2026/01/CambridgeGold.png 592w"} sizes={"(max-width:767px) 211px, 211px"} src={"https://www.proerudio.ro/wp-content/uploads/2026/01/CambridgeGold-211x300.png"} />
-                                </a>
-                              </figure>
+                            <div className="photo-gallery grid gap-6 sm:grid-cols-2">
+                              {[
+                                { image: goldCertificate, year: '2025-2026' },
+                                { image: goldCertificate2026, year: '2026-2027' },
+                              ].map(certificate => (
+                                <figure key={certificate.year}>
+                                  <a href={certificate.image} className="block rounded-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">
+                                    <img src={certificate.image} alt={`Certificat Cambridge English Gold Preparation Centre Pro Erudio ${certificate.year}`} loading="lazy" decoding="async" className="h-auto w-full object-contain" />
+                                  </a>
+                                  <figcaption className="mt-3 text-center text-sm font-semibold">Gold Preparation Centre {certificate.year}</figcaption>
+                                </figure>
+                              ))}
                             </div>
                           </div>
                         </div>
@@ -462,7 +428,7 @@ export default function Page() {
                                 <div>
                                   <div className={"course-share"}>
                                     <span>
-                                      {"Share this..."}
+                                      {"Distribuie"}
                                     </span>
                                     <br />
                                     <ul className={"course-share-links"}>
@@ -537,8 +503,8 @@ export default function Page() {
                                               </g>
                                             </svg>
                                           </span>
-                                          <div title={"Linkedin"}>
-                                            {"Linkedin"}
+                                          <div title={"LinkedIn"}>
+                                            {"LinkedIn"}
                                           </div>
                                         </a>
                                       </li>
@@ -565,7 +531,8 @@ export default function Page() {
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2026-2027/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2026-2027/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar-2026-2027/")} />
             <h3>
               {"Structura anului școlar 2026-2027"}
             </h3>
@@ -574,9 +541,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2026-2027 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro Erudio"}
-            </p>
+            <p>{"Consultă structura anului școlar 2026–2027 la Pro Erudio: module, vacanțe, zile libere, teste de progres și evenimente."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -586,7 +551,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/copilul-asculta-doar-daca-tipi-mit-sau-realitate/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/copilul-asculta-doar-daca-tipi-mit-sau-realitate/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/copilul-asculta-doar-daca-tipi-mit-sau-realitate/")} />
             <h3>
               {"Copilul ascultă doar dacă țipi. Mit sau realitate?"}
             </h3>
@@ -595,9 +561,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"O tabăra este un mod ideal de a experimenta activități noi (inclusiv exersarea limbii engleze cu trainer nativ),de a se distra și a-și face prieteni noi."}
-            </p>
+            <p>{"Un articol despre momentele în care părinții ridică vocea și despre alternative pentru comunicarea cu copiii."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -606,8 +570,9 @@ export default function Page() {
             </span>
           </div>
         </a>
-        <a className={"related-content-card"} href={"/8-motive-sa-mi-trimit-copilul-in-tabara/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/8-motive-sa-mi-trimit-copilul-in-tabara/")}")`}}>
+        <a className={"related-content-card"} href={"/8-motive-sa-mi-trimit-copilul-tabara/"}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/8-motive-sa-mi-trimit-copilul-tabara/")} />
             <h3>
               {"8 motive să-mi trimit copilul în tabără"}
             </h3>
@@ -616,9 +581,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"O tabăra este un mod ideal de a experimenta activități noi (inclusiv exersarea limbii engleze cu trainer nativ),de a se distra și a-și face prieteni noi."}
-            </p>
+            <p>{"Descoperă cum activitățile de tabără le oferă copiilor ocazia să devină mai autonomi, să își facă prieteni și să încerce lucruri noi."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -628,7 +591,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar/")} />
             <h3>
               {"Structura anului școlar 2025-2026"}
             </h3>
@@ -637,9 +601,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2025-2026 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro Erudio"}
-            </p>
+            <p>{"Arhiva calendarului Pro Erudio pentru 2025–2026, cu module, vacanțe, zile libere și activități ale școlii."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -649,7 +611,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2024-2025/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2024-2025/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar-2024-2025/")} />
             <h3>
               {"Structura anului școlar 2024-2025"}
             </h3>
@@ -658,9 +621,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2024-2025 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro"}
-            </p>
+            <p>{"Consultă arhiva anului școlar 2024–2025 la Pro Erudio, cu perioadele de curs, vacanțele și activitățile planificate."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -670,7 +631,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2023-2024/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2023-2024/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar-2023-2024/")} />
             <h3>
               {"Structura anului școlar 2023-2024"}
             </h3>
@@ -679,9 +641,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2023-2024 și cele mai importante activități Structura anului școlar la Pro Erudio o urmează"}
-            </p>
+            <p>{"Arhivă pentru anul școlar 2023–2024 la Pro Erudio: perioade de curs, vacanțe, teste de progres și evenimente."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>

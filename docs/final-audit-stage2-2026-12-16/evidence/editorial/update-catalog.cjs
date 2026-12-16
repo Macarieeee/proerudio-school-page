@@ -1,0 +1,4 @@
+const fs=require('node:fs');
+const pages=JSON.parse(fs.readFileSync('src/data/pages.json','utf8')),seo=JSON.parse(fs.readFileSync('src/data/editorial-seo.json','utf8')),changes=[];
+for(const p of pages){const edit=seo[p.path];if(!edit)throw Error('Missing '+p.path);const before={title:p.title,excerpt:p.excerpt,description:p.description,seoTitle:p.seoTitle};Object.assign(p,{title:edit.title,excerpt:edit.description,description:edit.description,seoTitle:edit.title+' | Pro Erudio'});if(p.folder==='ziua-certificatelor-cambridge')p.image='/media/cabddd656cc1725b9fe3.webp';changes.push({path:p.path,before,after:{title:p.title,excerpt:p.excerpt,description:p.description,seoTitle:p.seoTitle}});}
+fs.writeFileSync('src/data/pages.json',JSON.stringify(pages,null,2)+'\n');fs.writeFileSync(__dirname+'/catalog-applied.json',JSON.stringify(changes,null,2)+'\n');console.log({pages:changes.length});

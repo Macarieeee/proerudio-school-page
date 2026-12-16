@@ -1,13 +1,18 @@
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import heroImage640w from '@/assets/optimized/be23420eb2e8bf-640w.webp';
+import heroImage1280w from '@/assets/optimized/be23420eb2e8bf-1280w.webp';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { CalendarDays as ContentCalendarDaysIcon, PencilLine as ContentPencilLineIcon, ClipboardCheck as ContentClipboardCheckIcon, Sprout as ContentSproutIcon, Target as ContentTargetIcon } from 'lucide-react';
 import ImportantNotice from '@/components/ImportantNotice';
 import EventWelcome from '@/components/EventWelcome';
-import heroImage from '@/assets/simulare-cambridge-english-exams.jpg';
+import heroImage from '@/assets/optimized/be23420eb2e8bf-1920w.webp';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={heroImage} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" srcSet={`${heroImage640w} 640w, ${heroImage1280w} 1280w, ${heroImage} 1920w`} sizes="100vw" src={heroImage} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -30,9 +35,9 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content event-page event-theme-blue min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content event-page event-theme-blue min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-blue">
 <section className={"mobile-page-intro"} aria-label={"Simulare Cambridge English Exams"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2026/01/Cambridge-simulare2-1.jpg"} alt={"Simulare Cambridge English Exams"} decoding={"async"} />
+        <img loading="lazy" src={"/media/f2405ff652543294da4c.webp"} alt={"Simulare Cambridge English Exams"} decoding={"async"} />
         <h1>
           {"Simulare Cambridge English Exams"}
         </h1>
@@ -63,7 +68,7 @@ export default function Page() {
                                 </span>
                                 <br />
                                 <span>
-                                  {"(în acest sens, vă invităm să discutați cu profesorul de la grupă)."}
+                                  {" (în acest sens, vă invităm să discutați cu profesorul de la grupă)."}
                                 </span>
                               </p>
 <p>
@@ -72,9 +77,9 @@ export default function Page() {
 </section>
 
 <section className="event-section">
-<h3>
+<ContentHeading as="h2" data-heading-style="h3" icon={ContentCalendarDaysIcon}>
                                 {"Sâmbătă, 7 februarie 2026,"}
-                              </h3>
+                              </ContentHeading>
 <p>
                                 <strong>
                                   {"simulare pentru examenele Cambridge English nivelurile KET, PET, FCE și CAE"}
@@ -87,12 +92,12 @@ export default function Page() {
 </section>
 
 <section className="event-section">
-<h3>
+<ContentHeading as="h2" data-heading-style="h3" icon={ContentCalendarDaysIcon}>
                                 {"Sâmbătă, 7 martie 2026,"}
-                              </h3>
+                              </ContentHeading>
 <p>
                                 <strong>
-                                  {"simulare pentru examenele Cambridge English nivelurile A1 și A2 (YLE – Starters, Movers și Flyers)"}
+                                  {"simulare pentru examenele Cambridge English nivelurile Pre A1, A1 și A2 (YLE – Starters, Movers și Flyers)"}
                                 </strong>
                                 <br />
                                 <em>
@@ -102,101 +107,101 @@ export default function Page() {
 </section>
 
 <section className="event-section">
-<h4>
+<ContentHeading as="p" data-heading-style="h4" icon={ContentPencilLineIcon}>
                                 {"Programul de desfășurare a simulării se va trimite în email joi înainte de data de examen, după terminarea perioadei de înscriere."}
-                              </h4>
+                              </ContentHeading>
 </section>
 
 <section className="event-section">
-<h2>
+<ContentHeading as="h2" icon={ContentPencilLineIcon}>
                                 <span>
                                   {"De ce mi-aș înscrie copilul la o simulare de examen?"}
                                 </span>
-                              </h2>
+                              </ContentHeading>
 </section>
 
 <section className="event-section">
-<h3>
-                                {"1. Identificarea punctele forte și "}
+<ContentHeading as="h3" icon={ContentClipboardCheckIcon}>
+                                {"1. Identificarea punctelor forte și "}
                                 {"a celor"}
                                 {" slabe"}
-                              </h3>
+                              </ContentHeading>
 <p>
                                 {"Simularea de examen urmează formatul de examen și rezultatele obținute oferă informații foarte valoroase atât candidatului, cât și profesorului care îl pregătește, dar și familiei. Astfel, fiecare își cunoaște punctele forte și mai ales pe cele slabe pentru a-și doza efortul de pregătire pe abilitățile care necesită îmbunătățire."}
                               </p>
 </section>
 
 <section className="event-section">
-<h3>
+<ContentHeading as="h3" icon={ContentClipboardCheckIcon}>
                                 {"2. Creșterea motivației"}
-                              </h3>
+                              </ContentHeading>
 <p>
                                 {"Apropierea simulării de examen reprezintă un moment în care crește motivația pentru învățare, prin urmare și timpul alocat pregătirii la limba engleză."}
                               </p>
 </section>
 
 <section className="event-section">
-<h3>
+<ContentHeading as="h3" icon={ContentSproutIcon}>
                                 {"3. Gestionarea emoțiilor"}
-                              </h3>
+                              </ContentHeading>
 <p>
                                 {"Susținerea oricărui examen reprezintă o situație tensionată, încărcată de emoție, iar familiarizarea cu acest tip de presiune face emoțiile din examenul real mai ușor de confruntat."}
                               </p>
 </section>
 
 <section className="event-section">
-<h3>
+<ContentHeading as="h3" icon={ContentClipboardCheckIcon}>
                                 {"4. Familiarizarea cu atmosfera și structura examenului"}
-                              </h3>
+                              </ContentHeading>
 <p>
                                 {"Pregătirea pentru examen din timpul cursului se face pe probe întrucât durata întregului examen depășește durata unui curs. Astfel, simularea devine esențială ca parte a pregătirii pentru examen întrucât verifică toate probele într-o unitate de timp asemănătoare cu cea din examenul final."}
                               </p>
 </section>
 
 <section className="event-section">
-<h3>
+<ContentHeading as="h3" icon={ContentClipboardCheckIcon}>
                                 {"5. Gestionarea timpului"}
-                              </h3>
+                              </ContentHeading>
 <p>
-                                {"Managementul timpului este un alt factor cheie pentru succesul la examen. Candidații care știu cum să-și dozeze timpul pentru fiecare proba și ce strategii trebuie să folosească pentru a-l folosi eficient, se apropie foarte mult de succes."}
+                                {"Managementul timpului este un alt factor cheie pentru succesul la examen. Candidații care știu cum să-și dozeze timpul pentru fiecare probă și ce strategii trebuie să folosească pentru a-l folosi eficient, se apropie foarte mult de succes."}
                               </p>
 </section>
 
 <section className="event-section">
-<h3>
+<ContentHeading as="h3" icon={ContentClipboardCheckIcon}>
                                 {"6. Creșterea încrederii și independenței în abordarea sarcinilor de lucru"}
-                              </h3>
+                              </ContentHeading>
 <p>
                                 {"Simularea de examen este o oportunitate pentru folosirea și exersarea individuală a tehnicilor de abordare învățate în timpul cursului de limba engleză în absența îndrumării profesorului sau a sugestiilor venite din partea grupului de lucru."}
                               </p>
 </section>
 
 <section className="event-section">
-<h3>
+<ContentHeading as="h3" icon={ContentTargetIcon}>
                                 {"7. Stabilirea nivelului de cunoaștere a limbii engleze într-un mod obiectiv și detaliat"}
-                              </h3>
+                              </ContentHeading>
 <p className="event-participation">
                                 {"Rezultatele obținute la simulare vor fi analizate într-un "}
                                 <strong>
                                   {"Raport individual de evaluare"}
                                 </strong>
-                                {", în care se vi se va recomanda înscrierea pentru o anumită sesiune de examene. Aceste rezultate sunt relevante pentru performanța la examenul propriu-zis. Astfel, în urma susținerii simulării putem face recomandarea pentru înscrierea la examen fără "}
+                                {", în care vi se va recomanda înscrierea pentru o anumită sesiune de examene. Aceste rezultate sunt relevante pentru performanța la examenul propriu-zis. Astfel, în urma susținerii simulării putem face recomandarea pentru înscrierea la examen fără "}
                                 {"riscul unei evaluări subiective. Totuși, participarea la simulare nu obligă în niciun fel candidatul să se înscrie la examenul plătit."}
                               </p>
 </section>
 
 <section className="event-section">
-<h2>
+<ContentHeading as="h2" icon={ContentClipboardCheckIcon}>
                                 <span>
                                   {"Ce trebuie să fac pentru a participa la simulare?"}
                                 </span>
-                              </h2>
+                              </ContentHeading>
 </section>
 
 <section className="event-section">
-<h4>
+<ContentHeading as="h3" data-heading-style="h4" icon={ContentPencilLineIcon}>
                                 {"Mă înscriu la simulare în următoarele perioade:"}
-                              </h4>
+                              </ContentHeading>
 <ul className="event-activity-list">
                                 <li>
                                   <span lang={"DE"}>
@@ -234,17 +239,17 @@ export default function Page() {
                                 <strong>
                                   {"În limita locurilor disponibile"}
                                 </strong>
-                                {", putem primi la simulare și elevi care nu urmează cursurile noastre de an. În acest caz, taxa de examinare este cu 30 lei mai scumpă la YLE (Starters, Movers, Flyers) si cu 50 lei mai scumpă la nivelurile A2-C2 decât pentru elevii noștri."}
+                                {", putem primi la simulare și elevi care nu urmează cursurile noastre de an. În acest caz, taxa de examinare este cu 30 lei mai scumpă la YLE (Starters, Movers, Flyers) și cu 50 lei mai scumpă la nivelurile A2-C2 decât pentru elevii noștri."}
                               </p>
 <p>
-                                {"Pentru mai multe informații (inclusiv despre cum se achita), vă rugăm să ne contactați la 0724 527 838. Vă mulțumim!"}
+                                {"Pentru mai multe informații (inclusiv despre cum se achită), vă rugăm să ne contactați la 0724 527 838. Vă mulțumim!"}
                               </p>
 </section>
 
 <section className="event-section">
-<h4>
+<ContentHeading as="h4" icon={ContentPencilLineIcon}>
                                 {"Modalități de înscriere:"}
-                              </h4>
+                              </ContentHeading>
 <ul className="event-activity-list">
                                 <li>
                                   <span>
@@ -288,17 +293,17 @@ export default function Page() {
 </section>
 
 <section className="event-section">
-<h4>
+<ContentHeading as="h4" icon={ContentPencilLineIcon}>
                                 {"ATENȚIE! Locurile sunt limitate și se vor ocupa în ordinea înscrierii!"}
-                              </h4>
+                              </ContentHeading>
 </section>
 
 <section className="event-section">
-<h3>
+<ContentHeading as="h3" icon={ContentClipboardCheckIcon}>
                                 <span>
                                   {"Mulțumim European Examinations Centre pentru sprijinul acordat la organizarea simulărilor de examen"}
                                 </span>
-                              </h3>
+                              </ContentHeading>
 <span>
                                       <span></span>
                                     </span>
@@ -309,7 +314,7 @@ export default function Page() {
 
 <div className={"course-share"}>
                                             <span>
-                                              {"Share this..."}
+                                              {"Distribuie"}
                                             </span>
                                             <br />
                                             <ul className={"course-share-links"}>
@@ -384,8 +389,8 @@ export default function Page() {
                                                       </g>
                                                     </svg>
                                                   </span>
-                                                  <div title={"Linkedin"}>
-                                                    {"Linkedin"}
+                                                  <div title={"LinkedIn"}>
+                                                    {"LinkedIn"}
                                                   </div>
                                                 </a>
                                               </li>

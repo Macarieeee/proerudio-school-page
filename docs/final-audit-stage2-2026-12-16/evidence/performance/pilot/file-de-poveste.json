@@ -1,0 +1,1466 @@
+{
+  "critical-request-chains": {
+    "id": "critical-request-chains",
+    "title": "Avoid chaining critical requests",
+    "description": "The Critical Request Chains below show you what resources are loaded with a high priority. Consider reducing the length of chains, reducing the download size of resources, or deferring the download of unnecessary resources to improve page load. [Learn how to avoid chaining critical requests](https://developer.chrome.com/docs/lighthouse/performance/critical-request-chains/).",
+    "score": 1,
+    "scoreDisplayMode": "informative",
+    "displayValue": "5 chains found",
+    "details": {
+      "type": "criticalrequestchain",
+      "chains": {
+        "93A834F51A77DB055D4157EA1B6501E2": {
+          "request": {
+            "url": "http://127.0.0.1:54241/file-de-poveste/",
+            "startTime": 98195.37943,
+            "endTime": 98195.39198,
+            "responseReceivedTime": 98195.391118,
+            "transferSize": 10261
+          },
+          "children": {
+            "16392.4": {
+              "request": {
+                "url": "http://127.0.0.1:54241/assets/index-D6kiuPaB.css",
+                "startTime": 98195.423403,
+                "endTime": 98195.433037,
+                "responseReceivedTime": 98195.431763,
+                "transferSize": 23719
+              }
+            },
+            "16392.5": {
+              "request": {
+                "url": "http://127.0.0.1:54241/assets/content-presentation-CVTjVrdj.css",
+                "startTime": 98195.423761,
+                "endTime": 98195.433738,
+                "responseReceivedTime": 98195.43327499999,
+                "transferSize": 1388
+              }
+            },
+            "16392.6": {
+              "request": {
+                "url": "http://127.0.0.1:54241/assets/ExpandableCardGrid-C-Dl03r4.css",
+                "startTime": 98195.424044,
+                "endTime": 98195.448246,
+                "responseReceivedTime": 98195.447874,
+                "transferSize": 460
+              }
+            },
+            "16392.7": {
+              "request": {
+                "url": "http://127.0.0.1:54241/assets/friendly-site-evGNNIG1.css",
+                "startTime": 98195.427074,
+                "endTime": 98195.459331,
+                "responseReceivedTime": 98195.458618,
+                "transferSize": 6335
+              }
+            },
+            "16392.3": {
+              "request": {
+                "url": "http://127.0.0.1:54241/assets/index-BeG1H92O.js",
+                "startTime": 98195.422582,
+                "endTime": 98195.449832,
+                "responseReceivedTime": 98195.446746,
+                "transferSize": 101253
+              }
+            }
+          }
+        }
+      },
+      "longestChain": {
+        "duration": 79.90099999308586,
+        "length": 2,
+        "transferSize": 6335
+      }
+    },
+    "guidanceLevel": 1
+  },
+  "font-display": {
+    "id": "font-display",
+    "title": "All text remains visible during webfont loads",
+    "description": "Leverage the `font-display` CSS feature to ensure text is user-visible while webfonts are loading. [Learn more about `font-display`](https://developer.chrome.com/docs/lighthouse/performance/font-display/).",
+    "score": 1,
+    "scoreDisplayMode": "metricSavings",
+    "warnings": [],
+    "details": {
+      "type": "table",
+      "headings": [
+        {
+          "key": "url",
+          "valueType": "url",
+          "label": "URL"
+        },
+        {
+          "key": "wastedMs",
+          "valueType": "ms",
+          "label": "Est Savings"
+        }
+      ],
+      "items": []
+    },
+    "guidanceLevel": 3
+  },
+  "network-requests": {
+    "id": "network-requests",
+    "title": "Network Requests",
+    "description": "Lists the network requests that were made during page load.",
+    "score": 1,
+    "scoreDisplayMode": "informative",
+    "details": {
+      "type": "table",
+      "headings": [
+        {
+          "key": "url",
+          "valueType": "url",
+          "label": "URL"
+        },
+        {
+          "key": "protocol",
+          "valueType": "text",
+          "label": "Protocol"
+        },
+        {
+          "key": "networkRequestTime",
+          "valueType": "ms",
+          "granularity": 1,
+          "label": "Network Request Time"
+        },
+        {
+          "key": "networkEndTime",
+          "valueType": "ms",
+          "granularity": 1,
+          "label": "Network End Time"
+        },
+        {
+          "key": "transferSize",
+          "valueType": "bytes",
+          "displayUnit": "kb",
+          "granularity": 1,
+          "label": "Transfer Size"
+        },
+        {
+          "key": "resourceSize",
+          "valueType": "bytes",
+          "displayUnit": "kb",
+          "granularity": 1,
+          "label": "Resource Size"
+        },
+        {
+          "key": "statusCode",
+          "valueType": "text",
+          "label": "Status Code"
+        },
+        {
+          "key": "mimeType",
+          "valueType": "text",
+          "label": "MIME Type"
+        },
+        {
+          "key": "resourceType",
+          "valueType": "text",
+          "label": "Resource Type"
+        }
+      ],
+      "items": [
+        {
+          "url": "http://127.0.0.1:54241/file-de-poveste/",
+          "sessionTargetType": "page",
+          "protocol": "http/1.1",
+          "rendererStartTime": 0,
+          "networkRequestTime": 2.0530000030994415,
+          "networkEndTime": 14.60300000011921,
+          "finished": true,
+          "transferSize": 10261,
+          "resourceSize": 70477,
+          "statusCode": 200,
+          "mimeType": "text/html",
+          "resourceType": "Document",
+          "priority": "VeryHigh",
+          "experimentalFromMainFrame": true,
+          "entity": "127.0.0.1"
+        },
+        {
+          "url": "http://127.0.0.1:54241/media/responsive-v1/768/f896d37c50aa1da9180a.webp",
+          "sessionTargetType": "page",
+          "protocol": "http/1.1",
+          "rendererStartTime": 36.28199999034405,
+          "networkRequestTime": 37.5789999961853,
+          "networkEndTime": 75.13099999725819,
+          "finished": true,
+          "transferSize": 28324,
+          "resourceSize": 28172,
+          "statusCode": 200,
+          "mimeType": "image/webp",
+          "resourceType": "Image",
+          "priority": "High",
+          "isLinkPreload": true,
+          "experimentalFromMainFrame": true,
+          "entity": "127.0.0.1"
+        },
+        {
+          "url": "http://127.0.0.1:54241/assets/index-BeG1H92O.js",
+          "sessionTargetType": "page",
+          "protocol": "http/1.1",
+          "rendererStartTime": 36.85799999535084,
+          "networkRequestTime": 45.20499999821186,
+          "networkEndTime": 72.45499999821186,
+          "finished": true,
+          "transferSize": 101253,
+          "resourceSize": 328971,
+          "statusCode": 200,
+          "mimeType": "application/javascript",
+          "resourceType": "Script",
+          "priority": "High",
+          "experimentalFromMainFrame": true,
+          "entity": "127.0.0.1"
+        },
+        {
+          "url": "http://127.0.0.1:54241/assets/index-D6kiuPaB.css",
+          "sessionTargetType": "page",
+          "protocol": "http/1.1",
+          "rendererStartTime": 37.12600000202656,
+          "networkRequestTime": 46.02599999308586,
+          "networkEndTime": 55.65999999642372,
+          "finished": true,
+          "transferSize": 23719,
+          "resourceSize": 132950,
+          "statusCode": 200,
+          "mimeType": "text/css",
+          "resourceType": "Stylesheet",
+          "priority": "VeryHigh",
+          "experimentalFromMainFrame": true,
+          "entity": "127.0.0.1"
+        },
+        {
+          "url": "http://127.0.0.1:54241/assets/content-presentation-CVTjVrdj.css",
+          "sessionTargetType": "page",
+          "protocol": "http/1.1",
+          "rendererStartTime": 37.28099998831749,
+          "networkRequestTime": 46.3839999884367,
+          "networkEndTime": 56.36100000143051,
+          "finished": true,
+          "transferSize": 1388,
+          "resourceSize": 4094,
+          "statusCode": 200,
+          "mimeType": "text/css",
+          "resourceType": "Stylesheet",
+          "priority": "VeryHigh",
+          "experimentalFromMainFrame": true,
+          "entity": "127.0.0.1"
+        },
+        {
+          "url": "http://127.0.0.1:54241/assets/ExpandableCardGrid-C-Dl03r4.css",
+          "sessionTargetType": "page",
+          "protocol": "http/1.1",
+          "rendererStartTime": 37.48499999940395,
+          "networkRequestTime": 46.666999995708466,
+          "networkEndTime": 70.86900000274181,
+          "finished": true,
+          "transferSize": 460,
+          "resourceSize": 550,
+          "statusCode": 200,
+          "mimeType": "text/css",
+          "resourceType": "Stylesheet",
+          "priority": "VeryHigh",
+          "experimentalFromMainFrame": true,
+          "entity": "127.0.0.1"
+        },
+        {
+          "url": "http://127.0.0.1:54241/assets/friendly-site-evGNNIG1.css",
+          "sessionTargetType": "page",
+          "protocol": "http/1.1",
+          "rendererStartTime": 37.599999994039536,
+          "networkRequestTime": 49.69699999690056,
+          "networkEndTime": 81.9539999961853,
+          "finished": true,
+          "transferSize": 6335,
+          "resourceSize": 26671,
+          "statusCode": 200,
+          "mimeType": "text/css",
+          "resourceType": "Stylesheet",
+          "priority": "VeryHigh",
+          "experimentalFromMainFrame": true,
+          "entity": "127.0.0.1"
+        },
+        {
+          "url": "http://127.0.0.1:54241/assets/index-DAD42vT9.js",
+          "sessionTargetType": "page",
+          "protocol": "http/1.1",
+          "rendererStartTime": 37.69300000369549,
+          "networkRequestTime": 50.09299999475479,
+          "networkEndTime": 79.87899999320507,
+          "finished": true,
+          "transferSize": 5047,
+          "resourceSize": 20513,
+          "statusCode": 200,
+          "mimeType": "application/javascript",
+          "resourceType": "Script",
+          "priority": "High",
+          "isLinkPreload": true,
+          "experimentalFromMainFrame": true,
+          "entity": "127.0.0.1"
+        },
+        {
+          "url": "http://127.0.0.1:54241/assets/ProErudioSchoolofEnglish-DZioggq0.svg",
+          "sessionTargetType": "page",
+          "protocol": "http/1.1",
+          "rendererStartTime": 37.89299999177456,
+          "networkRequestTime": 56.71099999547005,
+          "networkEndTime": 84.69699999690056,
+          "finished": true,
+          "transferSize": 11768,
+          "resourceSize": 93463,
+          "statusCode": 200,
+          "mimeType": "image/svg+xml",
+          "resourceType": "Image",
+          "priority": "Medium",
+          "experimentalFromMainFrame": true,
+          "entity": "127.0.0.1"
+        },
+        {
+          "url": "http://127.0.0.1:54241/media/responsive-v1/768/6aca9bfad25129c9731f.webp",
+          "sessionTargetType": "page",
+          "protocol": "http/1.1",
+          "rendererStartTime": 179.53999999165535,
+          "networkRequestTime": 180.27899999916553,
+          "networkEndTime": 197.89599999785423,
+          "finished": true,
+          "transferSize": 35040,
+          "resourceSize": 34888,
+          "statusCode": 200,
+          "mimeType": "image/webp",
+          "resourceType": "Image",
+          "priority": "Low",
+          "experimentalFromMainFrame": true,
+          "entity": "127.0.0.1"
+        },
+        {
+          "url": "http://127.0.0.1:54241/media/responsive-v1/768/9deca7a404f724b9886b.webp",
+          "sessionTargetType": "page",
+          "protocol": "http/1.1",
+          "rendererStartTime": 179.73999999463558,
+          "networkRequestTime": 180.6110000014305,
+          "networkEndTime": 194.24199998378754,
+          "finished": true,
+          "transferSize": 44484,
+          "resourceSize": 44332,
+          "statusCode": 200,
+          "mimeType": "image/webp",
+          "resourceType": "Image",
+          "priority": "Low",
+          "experimentalFromMainFrame": true,
+          "entity": "127.0.0.1"
+        },
+        {
+          "url": "http://127.0.0.1:54241/media/responsive-v1/768/4a72e6822eae5cc905aa.webp",
+          "sessionTargetType": "page",
+          "protocol": "http/1.1",
+          "rendererStartTime": 179.90999999642372,
+          "networkRequestTime": 180.83599999547005,
+          "networkEndTime": 497.92499999701977,
+          "finished": true,
+          "transferSize": 50964,
+          "resourceSize": 50812,
+          "statusCode": 200,
+          "mimeType": "image/webp",
+          "resourceType": "Image",
+          "priority": "Low",
+          "experimentalFromMainFrame": true,
+          "entity": "127.0.0.1"
+        },
+        {
+          "url": "http://127.0.0.1:54241/media/responsive-v1/768/b9b908cd9dfdeed2d49b.webp",
+          "sessionTargetType": "page",
+          "protocol": "http/1.1",
+          "rendererStartTime": 180.12399999797344,
+          "networkRequestTime": 181.98000000417233,
+          "networkEndTime": 197.64300000667572,
+          "finished": true,
+          "transferSize": 37860,
+          "resourceSize": 37708,
+          "statusCode": 200,
+          "mimeType": "image/webp",
+          "resourceType": "Image",
+          "priority": "Low",
+          "experimentalFromMainFrame": true,
+          "entity": "127.0.0.1"
+        },
+        {
+          "url": "http://127.0.0.1:54241/media/responsive-v1/768/9cad36f693c49f1e0be4.webp",
+          "sessionTargetType": "page",
+          "protocol": "http/1.1",
+          "rendererStartTime": 180.27399998903275,
+          "networkRequestTime": 182.23299999535084,
+          "networkEndTime": 203.8809999972582,
+          "finished": true,
+          "transferSize": 34132,
+          "resourceSize": 33980,
+          "statusCode": 200,
+          "mimeType": "image/webp",
+          "resourceType": "Image",
+          "priority": "Low",
+          "experimentalFromMainFrame": true,
+          "entity": "127.0.0.1"
+        },
+        {
+          "url": "http://127.0.0.1:54241/media/responsive-v1/768/5326764c28446e963b47.webp",
+          "sessionTargetType": "page",
+          "protocol": "http/1.1",
+          "rendererStartTime": 180.47400000691414,
+          "networkRequestTime": 182.7889999896288,
+          "networkEndTime": 207.6000000089407,
+          "finished": true,
+          "transferSize": 24784,
+          "resourceSize": 24632,
+          "statusCode": 200,
+          "mimeType": "image/webp",
+          "resourceType": "Image",
+          "priority": "Low",
+          "experimentalFromMainFrame": true,
+          "entity": "127.0.0.1"
+        },
+        {
+          "url": "http://127.0.0.1:54241/media/responsive-v1/768/f7fe61e5256ecd6b52ae.webp",
+          "sessionTargetType": "page",
+          "protocol": "http/1.1",
+          "rendererStartTime": 180.66799999773502,
+          "networkRequestTime": 218.3999999910593,
+          "networkEndTime": 233.8100000023842,
+          "finished": true,
+          "transferSize": 74446,
+          "resourceSize": 74294,
+          "statusCode": 200,
+          "mimeType": "image/webp",
+          "resourceType": "Image",
+          "priority": "Low",
+          "experimentalFromMainFrame": true,
+          "entity": "127.0.0.1"
+        },
+        {
+          "url": "http://127.0.0.1:54241/media/responsive-v1/768/ee17c35e2696a11dba77.webp",
+          "sessionTargetType": "page",
+          "protocol": "http/1.1",
+          "rendererStartTime": 180.94200000166893,
+          "networkRequestTime": 225.01700000464916,
+          "networkEndTime": 237.4239999949932,
+          "finished": true,
+          "transferSize": 30176,
+          "resourceSize": 30024,
+          "statusCode": 200,
+          "mimeType": "image/webp",
+          "resourceType": "Image",
+          "priority": "Low",
+          "experimentalFromMainFrame": true,
+          "entity": "127.0.0.1"
+        },
+        {
+          "url": "http://127.0.0.1:54241/media/responsive-v1/768/d8b969849ee83dd643eb.webp",
+          "sessionTargetType": "page",
+          "protocol": "http/1.1",
+          "rendererStartTime": 181.11599999666214,
+          "networkRequestTime": 225.18099999427795,
+          "networkEndTime": 241.24699999392033,
+          "finished": true,
+          "transferSize": 42384,
+          "resourceSize": 42232,
+          "statusCode": 200,
+          "mimeType": "image/webp",
+          "resourceType": "Image",
+          "priority": "Low",
+          "experimentalFromMainFrame": true,
+          "entity": "127.0.0.1"
+        },
+        {
+          "url": "http://127.0.0.1:54241/assets/ResponsivePhoto--MjyzgEv.js",
+          "sessionTargetType": "page",
+          "protocol": "http/1.1",
+          "rendererStartTime": 188.91799999773502,
+          "networkRequestTime": 189.60500000417233,
+          "networkEndTime": 203.62100000679493,
+          "finished": true,
+          "transferSize": 5520,
+          "resourceSize": 18694,
+          "statusCode": 200,
+          "mimeType": "application/javascript",
+          "resourceType": "Script",
+          "priority": "High",
+          "experimentalFromMainFrame": true,
+          "entity": "127.0.0.1"
+        },
+        {
+          "url": "http://127.0.0.1:54241/assets/ContentPresentation-4PIQpDaa.js",
+          "sessionTargetType": "page",
+          "protocol": "http/1.1",
+          "rendererStartTime": 189.1899999976158,
+          "networkRequestTime": 189.95499999821186,
+          "networkEndTime": 207.29399999976158,
+          "finished": true,
+          "transferSize": 606,
+          "resourceSize": 938,
+          "statusCode": 200,
+          "mimeType": "application/javascript",
+          "resourceType": "Script",
+          "priority": "High",
+          "experimentalFromMainFrame": true,
+          "entity": "127.0.0.1"
+        },
+        {
+          "url": "http://127.0.0.1:54241/assets/page-images-BSbJVGqU.js",
+          "sessionTargetType": "page",
+          "protocol": "http/1.1",
+          "rendererStartTime": 189.43899999558926,
+          "networkRequestTime": 190.39800000190735,
+          "networkEndTime": 211.6650000065565,
+          "finished": true,
+          "transferSize": 5336,
+          "resourceSize": 15786,
+          "statusCode": 200,
+          "mimeType": "application/javascript",
+          "resourceType": "Script",
+          "priority": "High",
+          "experimentalFromMainFrame": true,
+          "entity": "127.0.0.1"
+        },
+        {
+          "url": "http://127.0.0.1:54241/assets/about-classroom-CepwM1Aq.js",
+          "sessionTargetType": "page",
+          "protocol": "http/1.1",
+          "rendererStartTime": 189.6559999883175,
+          "networkRequestTime": 190.64800000190735,
+          "networkEndTime": 211.00999999046326,
+          "finished": true,
+          "transferSize": 291,
+          "resourceSize": 63,
+          "statusCode": 200,
+          "mimeType": "application/javascript",
+          "resourceType": "Script",
+          "priority": "High",
+          "experimentalFromMainFrame": true,
+          "entity": "127.0.0.1"
+        },
+        {
+          "url": "http://127.0.0.1:54241/assets/ExpandableCardGrid-CO6ixJTK.js",
+          "sessionTargetType": "page",
+          "protocol": "http/1.1",
+          "rendererStartTime": 189.94999998807907,
+          "networkRequestTime": 191.03999999165535,
+          "networkEndTime": 212.11299999058247,
+          "finished": true,
+          "transferSize": 1188,
+          "resourceSize": 2273,
+          "statusCode": 200,
+          "mimeType": "application/javascript",
+          "resourceType": "Script",
+          "priority": "High",
+          "experimentalFromMainFrame": true,
+          "entity": "127.0.0.1"
+        },
+        {
+          "url": "http://127.0.0.1:54241/assets/arrow-right-C6OvuByO.js",
+          "sessionTargetType": "page",
+          "protocol": "http/1.1",
+          "rendererStartTime": 190.19400000572205,
+          "networkRequestTime": 191.32299999892712,
+          "networkEndTime": 215.06699998676777,
+          "finished": true,
+          "transferSize": 474,
+          "resourceSize": 333,
+          "statusCode": 200,
+          "mimeType": "application/javascript",
+          "resourceType": "Script",
+          "priority": "High",
+          "experimentalFromMainFrame": true,
+          "entity": "127.0.0.1"
+        },
+        {
+          "url": "http://127.0.0.1:54241/assets/calendar-days-88zD2bPj.js",
+          "sessionTargetType": "page",
+          "protocol": "http/1.1",
+          "rendererStartTime": 190.48899999260902,
+          "networkRequestTime": 191.8180000036955,
+          "networkEndTime": 216.92700000107288,
+          "finished": true,
+          "transferSize": 576,
+          "resourceSize": 662,
+          "statusCode": 200,
+          "mimeType": "application/javascript",
+          "resourceType": "Script",
+          "priority": "High",
+          "experimentalFromMainFrame": true,
+          "entity": "127.0.0.1"
+        },
+        {
+          "url": "http://127.0.0.1:54241/assets/ContentPageLayout-BAnPe55M.js",
+          "sessionTargetType": "page",
+          "protocol": "http/1.1",
+          "rendererStartTime": 190.80099999904633,
+          "networkRequestTime": 192.03399999439716,
+          "networkEndTime": 217.72100000083447,
+          "finished": true,
+          "transferSize": 2465,
+          "resourceSize": 5064,
+          "statusCode": 200,
+          "mimeType": "application/javascript",
+          "resourceType": "Script",
+          "priority": "High",
+          "experimentalFromMainFrame": true,
+          "entity": "127.0.0.1"
+        },
+        {
+          "url": "http://127.0.0.1:54241/assets/Footer-C10MMPbI.js",
+          "sessionTargetType": "page",
+          "protocol": "http/1.1",
+          "rendererStartTime": 191.1030000001192,
+          "networkRequestTime": 192.2980000078678,
+          "networkEndTime": 224.20799998939037,
+          "finished": true,
+          "transferSize": 7201,
+          "resourceSize": 23663,
+          "statusCode": 200,
+          "mimeType": "application/javascript",
+          "resourceType": "Script",
+          "priority": "High",
+          "experimentalFromMainFrame": true,
+          "entity": "127.0.0.1"
+        },
+        {
+          "url": "http://127.0.0.1:54241/assets/ProErudioSchoolofEnglish-CSe8tXha.js",
+          "sessionTargetType": "page",
+          "protocol": "http/1.1",
+          "rendererStartTime": 191.36599999666214,
+          "networkRequestTime": 193.35799999535084,
+          "networkEndTime": 218.20600000023842,
+          "finished": true,
+          "transferSize": 300,
+          "resourceSize": 72,
+          "statusCode": 200,
+          "mimeType": "application/javascript",
+          "resourceType": "Script",
+          "priority": "High",
+          "experimentalFromMainFrame": true,
+          "entity": "127.0.0.1"
+        },
+        {
+          "url": "http://127.0.0.1:54241/assets/arrow-up-right-DpU5y6dG.js",
+          "sessionTargetType": "page",
+          "protocol": "http/1.1",
+          "rendererStartTime": 191.70299999415874,
+          "networkRequestTime": 193.68899999558926,
+          "networkEndTime": 223.84199999272823,
+          "finished": true,
+          "transferSize": 472,
+          "resourceSize": 334,
+          "statusCode": 200,
+          "mimeType": "application/javascript",
+          "resourceType": "Script",
+          "priority": "High",
+          "experimentalFromMainFrame": true,
+          "entity": "127.0.0.1"
+        },
+        {
+          "url": "http://127.0.0.1:54241/assets/camera-D4sxbHkj.js",
+          "sessionTargetType": "page",
+          "protocol": "http/1.1",
+          "rendererStartTime": 192.01599998772144,
+          "networkRequestTime": 193.945999994874,
+          "networkEndTime": 224.47199998795986,
+          "finished": true,
+          "transferSize": 520,
+          "resourceSize": 417,
+          "statusCode": 200,
+          "mimeType": "application/javascript",
+          "resourceType": "Script",
+          "priority": "High",
+          "experimentalFromMainFrame": true,
+          "entity": "127.0.0.1"
+        },
+        {
+          "url": "http://127.0.0.1:54241/favicon.ico",
+          "sessionTargetType": "page",
+          "protocol": "http/1.1",
+          "rendererStartTime": 211.1930000036955,
+          "networkRequestTime": 213.17899999022484,
+          "networkEndTime": 224.8619999885559,
+          "finished": true,
+          "transferSize": 1315,
+          "resourceSize": 1150,
+          "statusCode": 200,
+          "mimeType": "application/octet-stream",
+          "resourceType": "Other",
+          "priority": "High",
+          "experimentalFromMainFrame": true,
+          "entity": "127.0.0.1"
+        }
+      ],
+      "debugData": {
+        "type": "debugdata",
+        "networkStartTimeTs": 98195377377,
+        "initiators": [
+          {
+            "type": "parser",
+            "url": "http://127.0.0.1:54241/file-de-poveste/",
+            "lineNumber": 5,
+            "columnNumber": 379
+          },
+          {
+            "type": "parser",
+            "url": "http://127.0.0.1:54241/file-de-poveste/",
+            "lineNumber": 8,
+            "columnNumber": 70
+          },
+          {
+            "type": "parser",
+            "url": "http://127.0.0.1:54241/file-de-poveste/",
+            "lineNumber": 9,
+            "columnNumber": 73
+          },
+          {
+            "type": "parser",
+            "url": "http://127.0.0.1:54241/file-de-poveste/",
+            "lineNumber": 24,
+            "columnNumber": 72
+          },
+          {
+            "type": "parser",
+            "url": "http://127.0.0.1:54241/file-de-poveste/",
+            "lineNumber": 25,
+            "columnNumber": 70
+          },
+          {
+            "type": "parser",
+            "url": "http://127.0.0.1:54241/file-de-poveste/",
+            "lineNumber": 26,
+            "columnNumber": 65
+          },
+          {
+            "type": "parser",
+            "url": "http://127.0.0.1:54241/file-de-poveste/",
+            "lineNumber": 27,
+            "columnNumber": 71
+          },
+          {
+            "type": "parser",
+            "url": "http://127.0.0.1:54241/file-de-poveste/",
+            "lineNumber": 30,
+            "columnNumber": 3950
+          },
+          {
+            "type": "parser",
+            "url": "http://127.0.0.1:54241/file-de-poveste/",
+            "lineNumber": 33,
+            "columnNumber": 1
+          },
+          {
+            "type": "parser",
+            "url": "http://127.0.0.1:54241/file-de-poveste/",
+            "lineNumber": 33,
+            "columnNumber": 1
+          },
+          {
+            "type": "parser",
+            "url": "http://127.0.0.1:54241/file-de-poveste/",
+            "lineNumber": 33,
+            "columnNumber": 1
+          },
+          {
+            "type": "parser",
+            "url": "http://127.0.0.1:54241/file-de-poveste/",
+            "lineNumber": 33,
+            "columnNumber": 1
+          },
+          {
+            "type": "parser",
+            "url": "http://127.0.0.1:54241/file-de-poveste/",
+            "lineNumber": 33,
+            "columnNumber": 1
+          },
+          {
+            "type": "parser",
+            "url": "http://127.0.0.1:54241/file-de-poveste/",
+            "lineNumber": 33,
+            "columnNumber": 1
+          },
+          {
+            "type": "parser",
+            "url": "http://127.0.0.1:54241/file-de-poveste/",
+            "lineNumber": 33,
+            "columnNumber": 1
+          },
+          {
+            "type": "parser",
+            "url": "http://127.0.0.1:54241/file-de-poveste/",
+            "lineNumber": 33,
+            "columnNumber": 1
+          },
+          {
+            "type": "parser",
+            "url": "http://127.0.0.1:54241/file-de-poveste/",
+            "lineNumber": 33,
+            "columnNumber": 1
+          },
+          {
+            "type": "script",
+            "url": "about:client",
+            "lineNumber": 0,
+            "columnNumber": 0
+          },
+          {
+            "type": "script",
+            "url": "about:client",
+            "lineNumber": 0,
+            "columnNumber": 0
+          },
+          {
+            "type": "script",
+            "url": "about:client",
+            "lineNumber": 0,
+            "columnNumber": 0
+          },
+          {
+            "type": "script",
+            "url": "about:client",
+            "lineNumber": 0,
+            "columnNumber": 0
+          },
+          {
+            "type": "script",
+            "url": "about:client",
+            "lineNumber": 0,
+            "columnNumber": 0
+          },
+          {
+            "type": "script",
+            "url": "about:client",
+            "lineNumber": 0,
+            "columnNumber": 0
+          },
+          {
+            "type": "script",
+            "url": "about:client",
+            "lineNumber": 0,
+            "columnNumber": 0
+          },
+          {
+            "type": "script",
+            "url": "about:client",
+            "lineNumber": 0,
+            "columnNumber": 0
+          },
+          {
+            "type": "script",
+            "url": "about:client",
+            "lineNumber": 0,
+            "columnNumber": 0
+          },
+          {
+            "type": "script",
+            "url": "about:client",
+            "lineNumber": 0,
+            "columnNumber": 0
+          },
+          {
+            "type": "script",
+            "url": "about:client",
+            "lineNumber": 0,
+            "columnNumber": 0
+          },
+          {
+            "type": "script",
+            "url": "about:client",
+            "lineNumber": 0,
+            "columnNumber": 0
+          }
+        ]
+      }
+    }
+  },
+  "largest-contentful-paint-element": {
+    "id": "largest-contentful-paint-element",
+    "title": "Largest Contentful Paint element",
+    "description": "This is the largest contentful element painted within the viewport. [Learn more about the Largest Contentful Paint element](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-largest-contentful-paint/)",
+    "score": 0,
+    "scoreDisplayMode": "metricSavings",
+    "displayValue": "2,950 ms",
+    "metricSavings": {
+      "LCP": 450
+    },
+    "details": {
+      "type": "list",
+      "items": [
+        {
+          "type": "table",
+          "headings": [
+            {
+              "key": "node",
+              "valueType": "node",
+              "label": "Element"
+            }
+          ],
+          "items": [
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-0-IMG",
+                "path": "1,HTML,1,BODY,0,DIV,1,DIV,1,MAIN,0,SECTION,0,IMG",
+                "selector": "div.friendly-home > main#continut-principal > section.desktop-page-hero > img.absolute",
+                "boundingRect": {
+                  "top": 129,
+                  "bottom": 359,
+                  "left": 0,
+                  "right": 412,
+                  "width": 412,
+                  "height": 230
+                },
+                "snippet": "<img alt=\"\" class=\"absolute inset-0 h-full w-full object-cover\" src=\"http://127.0.0.1:54241/media/responsive-v1/768/f896d37c50aa1da9180a.webp\" srcset=\"/media/responsive-v1/480/f896d37c50aa1da9180a.webp 480w, /media/responsive…\" sizes=\"100vw\" width=\"2048\" height=\"1340\" loading=\"eager\" fetchpriority=\"high\" data-preload-hero=\"true\">",
+                "nodeLabel": "div.friendly-home > main#continut-principal > section.desktop-page-hero > img.absolute"
+              }
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headings": [
+            {
+              "key": "phase",
+              "valueType": "text",
+              "label": "Phase"
+            },
+            {
+              "key": "percent",
+              "valueType": "text",
+              "label": "% of LCP"
+            },
+            {
+              "key": "timing",
+              "valueType": "ms",
+              "label": "Timing"
+            }
+          ],
+          "items": [
+            {
+              "phase": "TTFB",
+              "timing": 460.0293,
+              "percent": "16%"
+            },
+            {
+              "phase": "Load Delay",
+              "timing": 92.55271795426398,
+              "percent": "3%"
+            },
+            {
+              "phase": "Load Time",
+              "timing": 497.2337760502918,
+              "percent": "17%"
+            },
+            {
+              "phase": "Render Delay",
+              "timing": 1903.3307059954445,
+              "percent": "64%"
+            }
+          ]
+        }
+      ]
+    },
+    "guidanceLevel": 1
+  },
+  "lcp-lazy-loaded": {
+    "id": "lcp-lazy-loaded",
+    "title": "Largest Contentful Paint image was not lazily loaded",
+    "description": "Above-the-fold images that are lazily loaded render later in the page lifecycle, which can delay the largest contentful paint. [Learn more about optimal lazy loading](https://web.dev/articles/lcp-lazy-loading).",
+    "score": 1,
+    "scoreDisplayMode": "metricSavings",
+    "metricSavings": {
+      "LCP": 0
+    },
+    "details": {
+      "type": "table",
+      "headings": [
+        {
+          "key": "node",
+          "valueType": "node",
+          "label": "Element"
+        }
+      ],
+      "items": [
+        {
+          "node": {
+            "type": "node",
+            "lhId": "1-74-IMG",
+            "path": "1,HTML,1,BODY,0,DIV,1,DIV,1,MAIN,0,SECTION,0,IMG",
+            "selector": "div.friendly-home > main#continut-principal > section.desktop-page-hero > img.absolute",
+            "boundingRect": {
+              "top": 129,
+              "bottom": 359,
+              "left": 0,
+              "right": 412,
+              "width": 412,
+              "height": 230
+            },
+            "snippet": "<img alt=\"\" class=\"absolute inset-0 h-full w-full object-cover\" src=\"http://127.0.0.1:54241/media/responsive-v1/768/f896d37c50aa1da9180a.webp\" srcset=\"/media/responsive-v1/480/f896d37c50aa1da9180a.webp 480w, /media/responsive…\" sizes=\"100vw\" width=\"2048\" height=\"1340\" loading=\"eager\" fetchpriority=\"high\" data-preload-hero=\"true\">",
+            "nodeLabel": "div.friendly-home > main#continut-principal > section.desktop-page-hero > img.absolute"
+          }
+        }
+      ]
+    },
+    "guidanceLevel": 3
+  },
+  "prioritize-lcp-image": {
+    "id": "prioritize-lcp-image",
+    "title": "Preload Largest Contentful Paint image",
+    "description": "If the LCP element is dynamically added to the page, you should preload the image in order to improve LCP. [Learn more about preloading LCP elements](https://web.dev/articles/optimize-lcp#optimize_when_the_resource_is_discovered).",
+    "score": 1,
+    "scoreDisplayMode": "metricSavings",
+    "numericValue": 0,
+    "numericUnit": "millisecond",
+    "displayValue": "",
+    "metricSavings": {
+      "LCP": 0
+    },
+    "details": {
+      "type": "opportunity",
+      "headings": [],
+      "items": [],
+      "overallSavingsMs": 0,
+      "sortedBy": [
+        "wastedMs"
+      ],
+      "debugData": {
+        "type": "debugdata",
+        "initiatorPath": [
+          {
+            "url": "http://127.0.0.1:54241/media/responsive-v1/768/f896d37c50aa1da9180a.webp",
+            "initiatorType": "parser"
+          },
+          {
+            "url": "http://127.0.0.1:54241/file-de-poveste/",
+            "initiatorType": "other"
+          }
+        ],
+        "pathLength": 2
+      }
+    },
+    "guidanceLevel": 4
+  },
+  "render-blocking-resources": {
+    "id": "render-blocking-resources",
+    "title": "Eliminate render-blocking resources",
+    "description": "Resources are blocking the first paint of your page. Consider delivering critical JS/CSS inline and deferring all non-critical JS/styles. [Learn how to eliminate render-blocking resources](https://developer.chrome.com/docs/lighthouse/performance/render-blocking-resources/).",
+    "score": 0,
+    "scoreDisplayMode": "metricSavings",
+    "numericValue": 150,
+    "numericUnit": "millisecond",
+    "displayValue": "Est savings of 150 ms",
+    "metricSavings": {
+      "FCP": 150,
+      "LCP": 0
+    },
+    "details": {
+      "type": "opportunity",
+      "headings": [
+        {
+          "key": "url",
+          "valueType": "url",
+          "label": "URL"
+        },
+        {
+          "key": "totalBytes",
+          "valueType": "bytes",
+          "label": "Transfer Size"
+        },
+        {
+          "key": "wastedMs",
+          "valueType": "timespanMs",
+          "label": "Duration"
+        }
+      ],
+      "items": [
+        {
+          "url": "http://127.0.0.1:54241/assets/friendly-site-evGNNIG1.css",
+          "totalBytes": 6335,
+          "wastedMs": 310
+        },
+        {
+          "url": "http://127.0.0.1:54241/assets/ExpandableCardGrid-C-Dl03r4.css",
+          "totalBytes": 460,
+          "wastedMs": 310
+        },
+        {
+          "url": "http://127.0.0.1:54241/assets/content-presentation-CVTjVrdj.css",
+          "totalBytes": 1388,
+          "wastedMs": 310
+        },
+        {
+          "url": "http://127.0.0.1:54241/assets/index-D6kiuPaB.css",
+          "totalBytes": 23719,
+          "wastedMs": 610
+        }
+      ],
+      "overallSavingsMs": 150
+    },
+    "guidanceLevel": 2
+  },
+  "unused-css-rules": {
+    "id": "unused-css-rules",
+    "title": "Reduce unused CSS",
+    "description": "Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity. [Learn how to reduce unused CSS](https://developer.chrome.com/docs/lighthouse/performance/unused-css-rules/).",
+    "score": 0,
+    "scoreDisplayMode": "metricSavings",
+    "numericValue": 150,
+    "numericUnit": "millisecond",
+    "displayValue": "Est savings of 19 KiB",
+    "metricSavings": {
+      "FCP": 0,
+      "LCP": 150
+    },
+    "details": {
+      "type": "opportunity",
+      "headings": [
+        {
+          "key": "url",
+          "valueType": "url",
+          "label": "URL"
+        },
+        {
+          "key": "totalBytes",
+          "valueType": "bytes",
+          "label": "Transfer Size"
+        },
+        {
+          "key": "wastedBytes",
+          "valueType": "bytes",
+          "label": "Est Savings"
+        }
+      ],
+      "items": [
+        {
+          "url": "http://127.0.0.1:54241/assets/index-D6kiuPaB.css",
+          "wastedBytes": 19928,
+          "wastedPercent": 84.7198194810079,
+          "totalBytes": 23522
+        }
+      ],
+      "overallSavingsMs": 150,
+      "overallSavingsBytes": 19928,
+      "sortedBy": [
+        "wastedBytes"
+      ],
+      "debugData": {
+        "type": "debugdata",
+        "metricSavings": {
+          "FCP": 0,
+          "LCP": 150
+        }
+      }
+    },
+    "guidanceLevel": 1
+  },
+  "unused-javascript": {
+    "id": "unused-javascript",
+    "title": "Reduce unused JavaScript",
+    "description": "Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity. [Learn how to reduce unused JavaScript](https://developer.chrome.com/docs/lighthouse/performance/unused-javascript/).",
+    "score": 0,
+    "scoreDisplayMode": "metricSavings",
+    "numericValue": 150,
+    "numericUnit": "millisecond",
+    "displayValue": "Est savings of 35 KiB",
+    "metricSavings": {
+      "FCP": 150,
+      "LCP": 150
+    },
+    "details": {
+      "type": "opportunity",
+      "headings": [
+        {
+          "key": "url",
+          "valueType": "url",
+          "subItemsHeading": {
+            "key": "source",
+            "valueType": "code"
+          },
+          "label": "URL"
+        },
+        {
+          "key": "totalBytes",
+          "valueType": "bytes",
+          "subItemsHeading": {
+            "key": "sourceBytes"
+          },
+          "label": "Transfer Size"
+        },
+        {
+          "key": "wastedBytes",
+          "valueType": "bytes",
+          "subItemsHeading": {
+            "key": "sourceWastedBytes"
+          },
+          "label": "Est Savings"
+        }
+      ],
+      "items": [
+        {
+          "url": "http://127.0.0.1:54241/assets/index-BeG1H92O.js",
+          "totalBytes": 100843,
+          "wastedBytes": 35486,
+          "wastedPercent": 35.18952257671514
+        }
+      ],
+      "overallSavingsMs": 150,
+      "overallSavingsBytes": 35486,
+      "sortedBy": [
+        "wastedBytes"
+      ],
+      "debugData": {
+        "type": "debugdata",
+        "metricSavings": {
+          "FCP": 150,
+          "LCP": 150
+        }
+      }
+    },
+    "guidanceLevel": 1
+  },
+  "uses-text-compression": {
+    "id": "uses-text-compression",
+    "title": "Enable text compression",
+    "description": "Text-based resources should be served with compression (gzip, deflate or brotli) to minimize total network bytes. [Learn more about text compression](https://developer.chrome.com/docs/lighthouse/performance/uses-text-compression/).",
+    "score": 1,
+    "scoreDisplayMode": "metricSavings",
+    "numericValue": 0,
+    "numericUnit": "millisecond",
+    "displayValue": "",
+    "metricSavings": {
+      "FCP": 0,
+      "LCP": 0
+    },
+    "details": {
+      "type": "opportunity",
+      "headings": [],
+      "items": [],
+      "overallSavingsMs": 0,
+      "overallSavingsBytes": 0,
+      "sortedBy": [
+        "wastedBytes"
+      ],
+      "debugData": {
+        "type": "debugdata",
+        "metricSavings": {
+          "FCP": 0,
+          "LCP": 0
+        }
+      }
+    },
+    "guidanceLevel": 3
+  },
+  "font-display-insight": {
+    "id": "font-display-insight",
+    "title": "Font display",
+    "description": "Consider setting [font-display](https://developer.chrome.com/blog/font-display) to swap or optional to ensure text is consistently visible. swap can be further optimized to mitigate layout shifts with [font metric overrides](https://developer.chrome.com/blog/font-fallbacks).",
+    "score": 1,
+    "scoreDisplayMode": "metricSavings",
+    "metricSavings": {
+      "INP": 0
+    },
+    "details": {
+      "type": "table",
+      "headings": [
+        {
+          "key": "url",
+          "valueType": "url",
+          "label": "URL"
+        },
+        {
+          "key": "wastedMs",
+          "valueType": "ms",
+          "label": "Est Savings"
+        }
+      ],
+      "items": []
+    },
+    "guidanceLevel": 3,
+    "replacesAudits": [
+      "font-display"
+    ]
+  },
+  "lcp-breakdown-insight": {
+    "id": "lcp-breakdown-insight",
+    "title": "LCP breakdown",
+    "description": "Each [subpart has specific improvement strategies](https://web.dev/articles/optimize-lcp#lcp-breakdown). Ideally, most of the LCP time should be spent on loading the resources, not within delays.",
+    "score": 1,
+    "scoreDisplayMode": "informative",
+    "metricSavings": {
+      "LCP": 0
+    },
+    "details": {
+      "type": "list",
+      "items": [
+        {
+          "type": "table",
+          "headings": [
+            {
+              "key": "label",
+              "valueType": "text",
+              "label": "Subpart"
+            },
+            {
+              "key": "duration",
+              "valueType": "ms",
+              "label": "Duration"
+            }
+          ],
+          "items": [
+            {
+              "subpart": "timeToFirstByte",
+              "label": "Time to first byte",
+              "duration": 17.62
+            },
+            {
+              "subpart": "resourceLoadDelay",
+              "label": "Resource load delay",
+              "duration": 22.815
+            },
+            {
+              "subpart": "resourceLoadDuration",
+              "label": "Resource load duration",
+              "duration": 38.849
+            },
+            {
+              "subpart": "elementRenderDelay",
+              "label": "Element render delay",
+              "duration": 143.743
+            }
+          ]
+        },
+        {
+          "type": "node",
+          "lhId": "page-0-IMG",
+          "path": "1,HTML,1,BODY,0,DIV,1,DIV,1,MAIN,0,SECTION,0,IMG",
+          "selector": "div.friendly-home > main#continut-principal > section.desktop-page-hero > img.absolute",
+          "boundingRect": {
+            "top": 129,
+            "bottom": 359,
+            "left": 0,
+            "right": 412,
+            "width": 412,
+            "height": 230
+          },
+          "snippet": "<img alt=\"\" class=\"absolute inset-0 h-full w-full object-cover\" src=\"http://127.0.0.1:54241/media/responsive-v1/768/f896d37c50aa1da9180a.webp\" srcset=\"/media/responsive-v1/480/f896d37c50aa1da9180a.webp 480w, /media/responsive…\" sizes=\"100vw\" width=\"2048\" height=\"1340\" loading=\"eager\" fetchpriority=\"high\" data-preload-hero=\"true\">",
+          "nodeLabel": "div.friendly-home > main#continut-principal > section.desktop-page-hero > img.absolute"
+        }
+      ]
+    },
+    "guidanceLevel": 3,
+    "replacesAudits": [
+      "largest-contentful-paint-element"
+    ]
+  },
+  "lcp-discovery-insight": {
+    "id": "lcp-discovery-insight",
+    "title": "LCP request discovery",
+    "description": "Optimize LCP by making the LCP image [discoverable](https://web.dev/articles/optimize-lcp#1_eliminate_resource_load_delay) from the HTML immediately, and [avoiding lazy-loading](https://web.dev/articles/lcp-lazy-loading)",
+    "score": 1,
+    "scoreDisplayMode": "numeric",
+    "metricSavings": {
+      "LCP": 0
+    },
+    "details": {
+      "type": "list",
+      "items": [
+        {
+          "type": "checklist",
+          "items": {
+            "priorityHinted": {
+              "label": "fetchpriority=high applied",
+              "value": true
+            },
+            "requestDiscoverable": {
+              "label": "Request is discoverable in initial document",
+              "value": true
+            },
+            "eagerlyLoaded": {
+              "label": "lazy load not applied",
+              "value": true
+            }
+          }
+        },
+        {
+          "type": "node",
+          "lhId": "page-0-IMG",
+          "path": "1,HTML,1,BODY,0,DIV,1,DIV,1,MAIN,0,SECTION,0,IMG",
+          "selector": "div.friendly-home > main#continut-principal > section.desktop-page-hero > img.absolute",
+          "boundingRect": {
+            "top": 129,
+            "bottom": 359,
+            "left": 0,
+            "right": 412,
+            "width": 412,
+            "height": 230
+          },
+          "snippet": "<img alt=\"\" class=\"absolute inset-0 h-full w-full object-cover\" src=\"http://127.0.0.1:54241/media/responsive-v1/768/f896d37c50aa1da9180a.webp\" srcset=\"/media/responsive-v1/480/f896d37c50aa1da9180a.webp 480w, /media/responsive…\" sizes=\"100vw\" width=\"2048\" height=\"1340\" loading=\"eager\" fetchpriority=\"high\" data-preload-hero=\"true\">",
+          "nodeLabel": "div.friendly-home > main#continut-principal > section.desktop-page-hero > img.absolute"
+        }
+      ]
+    },
+    "guidanceLevel": 3,
+    "replacesAudits": [
+      "prioritize-lcp-image",
+      "lcp-lazy-loaded"
+    ]
+  },
+  "render-blocking-insight": {
+    "id": "render-blocking-insight",
+    "title": "Render blocking requests",
+    "description": "Requests are blocking the page's initial render, which may delay LCP. [Deferring or inlining](https://web.dev/learn/performance/understanding-the-critical-path#render-blocking_resources) can move these network requests out of the critical path.",
+    "score": 0,
+    "scoreDisplayMode": "metricSavings",
+    "displayValue": "Est savings of 300 ms",
+    "metricSavings": {
+      "FCP": 300,
+      "LCP": 0
+    },
+    "details": {
+      "type": "table",
+      "headings": [
+        {
+          "key": "url",
+          "valueType": "url",
+          "label": "URL"
+        },
+        {
+          "key": "totalBytes",
+          "valueType": "bytes",
+          "label": "Transfer Size"
+        },
+        {
+          "key": "wastedMs",
+          "valueType": "timespanMs",
+          "label": "Duration"
+        }
+      ],
+      "items": [
+        {
+          "url": "http://127.0.0.1:54241/assets/friendly-site-evGNNIG1.css",
+          "totalBytes": 6335,
+          "wastedMs": 310
+        },
+        {
+          "url": "http://127.0.0.1:54241/assets/ExpandableCardGrid-C-Dl03r4.css",
+          "totalBytes": 460,
+          "wastedMs": 310
+        },
+        {
+          "url": "http://127.0.0.1:54241/assets/content-presentation-CVTjVrdj.css",
+          "totalBytes": 1388,
+          "wastedMs": 310
+        },
+        {
+          "url": "http://127.0.0.1:54241/assets/index-D6kiuPaB.css",
+          "totalBytes": 23719,
+          "wastedMs": 610
+        }
+      ]
+    },
+    "guidanceLevel": 3,
+    "replacesAudits": [
+      "render-blocking-resources"
+    ]
+  }
+}

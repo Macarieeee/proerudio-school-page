@@ -1,0 +1,20 @@
+﻿{
+  "status": "PASS",
+  "origin": "http://127.0.0.1:4173",
+  "path": "/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/",
+  "width": 390,
+  "counts": [
+    18,
+    36,
+    54,
+    72,
+    90,
+    108,
+    126,
+    144,
+    162,
+    171
+  ],
+  "focusFirstNewPhoto": true,
+  "lazyOnAll": true
+}

@@ -1,3 +1,6 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
+import { BookOpen as ContentBookOpenIcon, ClipboardCheck as ContentClipboardCheckIcon, Target as ContentTargetIcon, Sparkles as ContentSparklesIcon } from 'lucide-react';
 import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 
@@ -5,7 +8,7 @@ import ContentPageLayout from '@/components/ContentPageLayout';
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta.jpg"} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={"/media/3ca26cae0b3f9fa81264.webp"} srcSet={`${import.meta.env.BASE_URL}media/731a7d0c3307ddbc7078.webp 640w, ${import.meta.env.BASE_URL}media/3ca26cae0b3f9fa81264.webp 1200w`} sizes="100vw" alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/articole-pro-erudio/"}>
@@ -23,7 +26,7 @@ export default function Page() {
           {"Resurse Pro Erudio"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          {"10 motive pentru a invata o limba straina indiferent de varsta"}
+          {"10 motive pentru a învăța o limbă străină indiferent de vârstă"}
         </h1>
         <p className={"mt-6 flex items-center gap-2 text-sm text-background/80"}>
           <svg xmlns={"http://www.w3.org/2000/svg"} width={"24"} height={"24"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"} className={"lucide lucide-calendar-days h-4 w-4"}>
@@ -45,11 +48,11 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
-      <section className={"mobile-page-intro"} aria-label={"10 motive pentru a invata o limba straina indiferent de varsta"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta.jpg"} alt={"10 motive pentru a invata o limba straina indiferent de varsta"} decoding={"async"} />
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-blue">
+      <section className={"mobile-page-intro"} aria-label={"10 motive pentru a învăța o limbă străină indiferent de vârstă"}>
+        <img loading="lazy" src={"/media/3ca26cae0b3f9fa81264.webp"} alt={"10 motive pentru a învăța o limbă străină indiferent de vârstă"} decoding={"async"} />
         <h1>
-          {"10 motive pentru a invata o limba straina indiferent de varsta"}
+          {"10 motive pentru a învăța o limbă străină indiferent de vârstă"}
         </h1>
       </section>
       <div>
@@ -66,7 +69,7 @@ export default function Page() {
                 <div>
                   <div>
                     <div>
-                      <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta.jpg"} alt={""} decoding={"async"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta.jpg 1200w, https://www.proerudio.ro/wp-content/uploads/2016/01/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta-300x120.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2016/01/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta-768x307.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2016/01/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta-1024x410.jpg 1024w, https://www.proerudio.ro/wp-content/uploads/2016/01/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta-260x104.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2016/01/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta-50x20.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta-150x60.jpg 150w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} className={"original-intro-image"} />
+                      <img loading="lazy" src={"/media/3ca26cae0b3f9fa81264.webp"} alt={""} decoding={"async"} srcSet={"/media/3ca26cae0b3f9fa81264.webp 1200w, /media/78ace1a6b49de26daaee.webp 300w, /media/750bd75c24bec3a47cb7.webp 768w, /media/da2d9675fc115109e236.webp 1024w, /media/c055012167a5cf673b51.webp 260w, /media/61b66a6b36899da556e0.webp 50w, /media/c1ad9353f125e351bceb.webp 150w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} className={"original-intro-image"} />
                     </div>
                   </div>
                 </div>
@@ -85,29 +88,25 @@ export default function Page() {
                           <div>
                             <div>
                               <div>
-                                <h2>
-                                  <span>
-                                    {"10 motive pentru a învăța o limbă străină indiferent de vârstă"}
-                                  </span>
-                                </h2>
+
                               </div>
                             </div>
                             <div>
                               <div>
-                                <div data-href={"http://www.proerudio.ro/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta/"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"true"}></div>
+                                <div data-href={"/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta/"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"true"}></div>
                               </div>
                             </div>
                             <div>
                               <div>
-                                <h4>
+                                <ContentHeading as="h2" data-heading-style="h4" icon={ContentBookOpenIcon}>
                                   <strong>
                                     {"Ne străduim să învățăm o limbă străină dintr-o multitudine de motive:"}
                                   </strong>
-                                </h4>
+                                </ContentHeading>
                                 <ul>
                                   <li>
                                     <span>
-                                      {"pentru a studia în străinătate sau chiar munci acolo;"}
+                                      {"pentru a studia în străinătate sau chiar pentru a munci acolo;"}
                                     </span>
                                   </li>
                                   <li>
@@ -132,26 +131,26 @@ export default function Page() {
                               <div>
                                 <i></i>
                               </div>
-                              <p>
+                              <ArticleIntroduction title={"10 motive pentru a învăța o limbă străină indiferent de vârstă"} label={"Idei și povești Pro Erudio"} icon={ContentBookOpenIcon}><p>
                                 {"Fără a încerca să minimizăm importanța celor mai sus enumerate, beneficiile învățării a"}
-                                {" minim o"}
-                                {" limbă străină nu se limitează la ele, ci am putea chiar să spunem că sunt depășite de altele, mai puțin cunoscute poate, dar cel puțin la fel de valoroase."}
-                              </p>
+                                {" cel puțin u"}
+                                {"nei limbi străine nu se limitează la ele, ci am putea chiar să spunem că sunt depășite de altele, mai puțin cunoscute poate, dar cel puțin la fel de valoroase."}
+                              </p></ArticleIntroduction>
                             </div>
                             <div>
                               <div>
                                 <p>
                                   <span>
                                     <strong>
-                                      {"Vă invităm să citiți cele ce urmează pentru a va face o idee mai exactă."}
+                                      {"Vă invităm să citiți cele ce urmează pentru a vă face o idee mai exactă."}
                                     </strong>
                                   </span>
                                 </p>
-                                <p>
+                                <ContentHeading as="h3" icon={ContentBookOpenIcon}>
                                   <span>
                                     {"Învățarea unei limbi străine:"}
                                   </span>
-                                </p>
+                                </ContentHeading>
                               </div>
                             </div>
                             <div>
@@ -160,22 +159,22 @@ export default function Page() {
                                   <div>
                                     <div>
                                       <div>
-                                        <h3>
+                                        <ContentHeading as="h3" icon={ContentClipboardCheckIcon}>
                                           <span>
                                             <span>
                                               {"1. Îmbunătățește calitatea conexiunilor neuronale. "}
                                             </span>
                                           </span>
-                                        </h3>
+                                        </ContentHeading>
                                       </div>
                                     </div>
                                     <div>
                                       <div>
-                                        <h4>
+                                        <ContentHeading as="h4" icon={ContentBookOpenIcon}>
                                           <span>
                                             {"Cu alte cuvinte, ne face mai inteligenți"}
                                           </span>
-                                        </h4>
+                                        </ContentHeading>
                                         <p>
                                           <span>
                                             {"O "}
@@ -183,7 +182,7 @@ export default function Page() {
                                               {"limbă străină"}
                                             </a>
                                             {" este un întreg nou sistem de reguli"}
-                                            {" și înțelesuri ce trebuie corelate, iar în timp ce creierul lucrează pentru a înțelege noul cod de funcționare, își îmbunătățește capacitatea de interpretare, abstractizare și generalizare, de deducere și negocire, de găsire de soluții în vederea comunicării etc."}
+                                            {" și înțelesuri ce trebuie corelate, iar în timp ce creierul lucrează pentru a înțelege noul cod de funcționare, își îmbunătățește capacitatea de interpretare, abstractizare și generalizare, de deducere și negociere, de găsire de soluții în vederea comunicării etc."}
                                           </span>
                                         </p>
                                       </div>
@@ -198,22 +197,22 @@ export default function Page() {
                                   <div>
                                     <div>
                                       <div>
-                                        <h3>
+                                        <ContentHeading as="h3" icon={ContentClipboardCheckIcon}>
                                           <span>
                                             <span>
                                               {"2. Îmbunătățește capacitatea de multitasking"}
                                             </span>
                                           </span>
-                                        </h3>
+                                        </ContentHeading>
                                       </div>
                                     </div>
                                     <div>
                                       <div>
-                                        <h4>
+                                        <ContentHeading as="h4" icon={ContentBookOpenIcon}>
                                           <span>
                                             {"Capacitatea de a jongla cu mai multe sarcini de lucru simultan"}
                                           </span>
-                                        </h4>
+                                        </ContentHeading>
                                         <p>
                                           <span>
                                             {"Vorbitorii de mai multe limbi (cel puțin una maternă și o limbă"}
@@ -232,13 +231,13 @@ export default function Page() {
                                   <div>
                                     <div>
                                       <div>
-                                        <h3>
+                                        <ContentHeading as="h3" icon={ContentBookOpenIcon}>
                                           <span>
                                             <span>
                                               {"3. Întârzie instalarea demenței de bătrânețe și a Alzheimer-ului"}
                                             </span>
                                           </span>
-                                        </h3>
+                                        </ContentHeading>
                                       </div>
                                     </div>
                                     <div>
@@ -266,20 +265,20 @@ export default function Page() {
                                   <div>
                                     <div>
                                       <div>
-                                        <h3>
+                                        <ContentHeading as="h3" icon={ContentClipboardCheckIcon}>
                                           <span>
                                             <span>
                                               {"4. Îmbunătățește memoria"}
                                             </span>
                                           </span>
-                                        </h3>
+                                        </ContentHeading>
                                       </div>
                                     </div>
                                     <div>
                                       <div>
                                         <p>
                                           <span>
-                                            {"Cu cât ne folosim mai mult creierul (ca în cazul în care înveți o limbă străină), cu atât acesta funcționează mai bine. Învățarea unei limbi străine presupune familiarizarea cu vocabularul și regulile de gramatică și folosirea acestor informații pentru comunicare. Acest proces complex antrenează funcțiile creieruluiuiui, care este adesea comparat cu un mușchi fiindcă funcționează mai bine în urma unui exercițiu susținut."}
+                                            {"Cu cât ne folosim mai mult creierul (ca în cazul în care înveți o limbă străină), cu atât acesta funcționează mai bine. Învățarea unei limbi străine presupune familiarizarea cu vocabularul și regulile de gramatică și folosirea acestor informații pentru comunicare. Acest proces complex antrenează funcțiile creierului, care este adesea comparat cu un mușchi fiindcă funcționează mai bine în urma unui exercițiu susținut."}
                                           </span>
                                         </p>
                                       </div>
@@ -294,13 +293,13 @@ export default function Page() {
                                   <div>
                                     <div>
                                       <div>
-                                        <h3>
+                                        <ContentHeading as="h3" icon={ContentBookOpenIcon}>
                                           <span>
                                             <span>
                                               {"5. Te face mai atent la detalii"}
                                             </span>
                                           </span>
-                                        </h3>
+                                        </ContentHeading>
                                       </div>
                                     </div>
                                     <div>
@@ -322,13 +321,13 @@ export default function Page() {
                                   <div>
                                     <div>
                                       <div>
-                                        <h3>
+                                        <ContentHeading as="h3" icon={ContentTargetIcon}>
                                           <span>
                                             <span>
                                               {"6. Îmbunătățește abilitățile de luare de decizii"}
                                             </span>
                                           </span>
-                                        </h3>
+                                        </ContentHeading>
                                       </div>
                                     </div>
                                     <div>
@@ -339,7 +338,7 @@ export default function Page() {
                                             <a href={"/alte-cursuri-pentru-copii/cursuri-de-limba-germana-pentru-copii-si-adolescenti/"}>
                                               {"limba a doua"}
                                             </a>
-                                            {"influențează pozitiv luarea deciziilor."}
+                                            {" influențează pozitiv luarea deciziilor."}
                                           </span>
                                         </p>
                                       </div>
@@ -354,20 +353,20 @@ export default function Page() {
                                   <div>
                                     <div>
                                       <div>
-                                        <h3>
+                                        <ContentHeading as="h3" icon={ContentBookOpenIcon}>
                                           <span>
                                             <span>
                                               {"7. Te ajută să comunici mai bine în limba maternă"}
                                             </span>
                                           </span>
-                                        </h3>
+                                        </ContentHeading>
                                       </div>
                                     </div>
                                     <div>
                                       <div>
                                         <p>
                                           <span>
-                                            {"Învățarea modului de funcționare al unei limbi străine te face mai conștient de modul în care funcționează propria limbă fiindcă acesta este dată, nu învățată cu efort… Te face mai atent la expresii și nuanțe în exprimare, mai pretențios la felul în care transmiți informația și la modul în care se exprimă cei din jur."}
+                                            {"Învățarea modului de funcționare al unei limbi străine te face mai conștient de modul în care funcționează propria limbă fiindcă aceasta este dată, nu învățată cu efort… Te face mai atent la expresii și nuanțe în exprimare, mai pretențios la felul în care transmiți informația și la modul în care se exprimă cei din jur."}
                                           </span>
                                         </p>
                                       </div>
@@ -382,25 +381,25 @@ export default function Page() {
                                   <div>
                                     <div>
                                       <div>
-                                        <h3>
+                                        <ContentHeading as="h3" icon={ContentBookOpenIcon}>
                                           <span>
                                             <span>
-                                              {"8. Crește performanță academică"}
+                                              {"8. Crește performanța academică"}
                                             </span>
                                           </span>
-                                        </h3>
+                                        </ContentHeading>
                                       </div>
                                     </div>
                                     <div>
                                       <div>
-                                        <h4>
+                                        <ContentHeading as="h4" icon={ContentBookOpenIcon}>
                                           <span>
                                             {"în toate celelalte materii de studiu în timpul școlii"}
                                           </span>
-                                        </h4>
+                                        </ContentHeading>
                                         <p>
                                           <span>
-                                            {"Fiindcă creierul are capacitatea de a opera în moduri diferite, dezvoltă o varietate de abilități cognitive. Studiile arată că beneficiile învățării unei limbi străine includ rezultate mai bune la examenele standard la toate disciplinele, incluzând matematica și celalalte științe exacte, la subiecții bilingvi în comparație cu cei monolingvi, în condițiile păstrării tuturor celorlalți factori constanți."}
+                                            {"Fiindcă creierul are capacitatea de a opera în moduri diferite, dezvoltă o varietate de abilități cognitive. Studiile arată că beneficiile învățării unei limbi străine includ rezultate mai bune la examenele standard la toate disciplinele, incluzând matematica și celelalte științe exacte, la subiecții bilingvi în comparație cu cei monolingvi, în condițiile păstrării tuturor celorlalți factori constanți."}
                                           </span>
                                         </p>
                                       </div>
@@ -415,25 +414,25 @@ export default function Page() {
                                   <div>
                                     <div>
                                       <div>
-                                        <h3>
+                                        <ContentHeading as="h3" icon={ContentBookOpenIcon}>
                                           <span>
                                             <span>
                                               {"9. Crește capacitatea de toleranță"}
                                             </span>
                                           </span>
-                                        </h3>
+                                        </ContentHeading>
                                       </div>
                                     </div>
                                     <div>
                                       <div>
-                                        <h4>
+                                        <ContentHeading as="h4" icon={ContentBookOpenIcon}>
                                           <span>
                                             {"față de diversitatea culturală și comportamentală"}
                                           </span>
-                                        </h4>
+                                        </ContentHeading>
                                         <p>
                                           <span>
-                                            {"Din moment ce învățarea unei limbi străine este poartă de intrarea într-o anumită cultură, această deschidere îți permite nu doar să fi mai tolerant, mai flexibil referitor la modul altora de a acționa și aborda diferite aspecte ale vieții, dar îți și conferă poziția privilegiată de a privi lumea cu mai multă înțelegere și înțelepciune."}
+                                            {"Din moment ce învățarea unei limbi străine este o poartă de intrare într-o anumită cultură, această deschidere îți permite nu doar să fii mai tolerant, mai flexibil referitor la modul altora de a acționa și aborda diferite aspecte ale vieții, dar îți și conferă poziția privilegiată de a privi lumea cu mai multă înțelegere și înțelepciune."}
                                           </span>
                                         </p>
                                       </div>
@@ -448,20 +447,20 @@ export default function Page() {
                                   <div>
                                     <div>
                                       <div>
-                                        <h3>
+                                        <ContentHeading as="h3" icon={ContentSparklesIcon}>
                                           <span>
                                             <span>
                                               {"10. Îți oferă un avantaj pe piața muncii"}
                                             </span>
                                           </span>
-                                        </h3>
+                                        </ContentHeading>
                                       </div>
                                     </div>
                                     <div>
                                       <div>
                                         <p>
                                           <span>
-                                            {"În era tehnologiei când totul se află la un click distanță, într-o lume în care suntem dependenți unii de ceilalți ca și națiuni pentru libera circulație a bunurilor, a oamenilor și a informației, într-o lume în care disputele politice, crizele economice și siguranța națională au devenit de interes internațional, învățarea unei limbi străine nu mai reprezintă o necesitate pentru promovare în carieră, ci pentru supraviețuire pe piața muncii. Dacă acum 50 de ani cunoașterea unei limbi străine ținea de etalarea unei culturi solide, acum cunoașterea unei limbi străine de circulație internațională este o necesitate de prim rang și abia cunoașterea celei de-a doua constituie o diferențiere de educație și pe piața muncii. Așa că învață minim o limbă străină!"}
+                                            {"În era tehnologiei când totul se află la un clic distanță, într-o lume în care suntem dependenți unii de ceilalți ca națiuni pentru libera circulație a bunurilor, a oamenilor și a informației, într-o lume în care disputele politice, crizele economice și siguranța națională au devenit de interes internațional, învățarea unei limbi străine nu mai reprezintă o necesitate pentru promovare în carieră, ci pentru supraviețuire pe piața muncii. Dacă acum 50 de ani cunoașterea unei limbi străine ținea de etalarea unei culturi solide, acum cunoașterea unei limbi străine de circulație internațională este o necesitate de prim rang și abia cunoașterea celei de-a doua constituie o diferențiere de educație și pe piața muncii. Așa că învață cel puțin o limbă străină!"}
                                           </span>
                                         </p>
                                       </div>
@@ -488,7 +487,7 @@ export default function Page() {
                                         <p>
                                           <span>
                                             <strong>
-                                              {"Acestea fiind spuse, vă dorim spor la învățat, indiferent ce vârstă aveți! O limbă străină invăț"}
+                                              {"Acestea fiind spuse, vă dorim spor la învățat, indiferent ce vârstă aveți! O limbă străină învăț"}
                                             </strong>
                                             <strong>
                                               {"ată aduce numai beneficii!"}
@@ -525,12 +524,12 @@ export default function Page() {
                                 <div>
                                   <div className={"course-share"}>
                                     <span>
-                                      {"Share this..."}
+                                      {"Distribuie"}
                                     </span>
                                     <br />
                                     <ul className={"course-share-links"}>
                                       <li>
-                                        <a data-site={"facebook"} href={"https://www.facebook.com/sharer.php?t=10 motive pentru a invata o limba straina indiferent de varsta&u=https://www.proerudio.ro/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta/"} target={"_blank"} rel={"noopener noreferrer"}>
+                                        <a data-site={"facebook"} href={"https://www.facebook.com/sharer.php?t=10 motive pentru a învăța o limbă străină indiferent de vârstă&u=https://www.proerudio.ro/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta/"} target={"_blank"} rel={"noopener noreferrer"}>
                                           <span>
                                             <svg xmlns={"http://www.w3.org/2000/svg"} fill={"#fff"} preserveAspectRatio={"xMidYMid meet"} viewBox={"0 0 40 40"}>
                                               <g>
@@ -549,7 +548,7 @@ export default function Page() {
                                         </a>
                                       </li>
                                       <li>
-                                        <a data-site={"pinterest"} href={"https://pinterest.com/pin/create/button/?description=10 motive pentru a invata o limba straina indiferent de varsta&media=&url=https://www.proerudio.ro/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta/"} target={"_blank"} rel={"noopener noreferrer"}>
+                                        <a data-site={"pinterest"} href={"https://pinterest.com/pin/create/button/?description=10 motive pentru a învăța o limbă străină indiferent de vârstă&media=&url=https://www.proerudio.ro/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta/"} target={"_blank"} rel={"noopener noreferrer"}>
                                           <span>
                                             <svg xmlns={"http://www.w3.org/2000/svg"} fill={"#fff"} preserveAspectRatio={"xMidYMid meet"} viewBox={"0 0 40 40"}>
                                               <g>
@@ -568,7 +567,7 @@ export default function Page() {
                                         </a>
                                       </li>
                                       <li>
-                                        <a data-site={"twitter"} href={"https://twitter.com/intent/tweet?text=10 motive pentru a invata o limba straina indiferent de varsta&url=https://www.proerudio.ro/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta/&via="} target={"_blank"} rel={"noopener noreferrer"}>
+                                        <a data-site={"twitter"} href={"https://twitter.com/intent/tweet?text=10 motive pentru a învăța o limbă străină indiferent de vârstă&url=https://www.proerudio.ro/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta/&via="} target={"_blank"} rel={"noopener noreferrer"}>
                                           <span>
                                             <svg viewBox={"0 0 25 25"} fill={"none"} xmlns={"http://www.w3.org/2000/svg"}>
                                               <path d={"M14.4821 11.6218L21.0389 4H19.4852L13.7919 10.6179L9.24467 4H4L10.8763 14.0074L4 22H5.55385L11.5661 15.0113L16.3683 22H21.613L14.4821 11.6218ZM6.11371 5.16972H8.50031L19.4859 20.8835H17.0993L6.11371 5.16972Z"} fill={"white"}></path>
@@ -585,7 +584,7 @@ export default function Page() {
                                         </a>
                                       </li>
                                       <li>
-                                        <a data-site={"linkedin"} href={"https://www.linkedin.com/shareArticle?title=10 motive pentru a invata o limba straina indiferent de varsta&url=https://www.proerudio.ro/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta/"} target={"_blank"} rel={"noopener noreferrer"}>
+                                        <a data-site={"linkedin"} href={"https://www.linkedin.com/shareArticle?title=10 motive pentru a învăța o limbă străină indiferent de vârstă&url=https://www.proerudio.ro/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta/"} target={"_blank"} rel={"noopener noreferrer"}>
                                           <span>
                                             <svg xmlns={"http://www.w3.org/2000/svg"} fill={"#fff"} preserveAspectRatio={"xMidYMid meet"} viewBox={"0 0 40 40"}>
                                               <g>
@@ -600,8 +599,8 @@ export default function Page() {
                                               </g>
                                             </svg>
                                           </span>
-                                          <div title={"Linkedin"}>
-                                            {"Linkedin"}
+                                          <div title={"LinkedIn"}>
+                                            {"LinkedIn"}
                                           </div>
                                         </a>
                                       </li>
@@ -627,8 +626,9 @@ export default function Page() {
         {"Alte articole"}
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
-        <a className={"related-content-card"} href={"/8-motive-sa-mi-trimit-copilul-in-tabara/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/8-motive-sa-mi-trimit-copilul-in-tabara/")}")`}}>
+        <a className={"related-content-card"} href={"/8-motive-sa-mi-trimit-copilul-tabara/"}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/8-motive-sa-mi-trimit-copilul-tabara/")} />
             <h3>
               {"8 motive să-mi trimit copilul în tabără"}
             </h3>
@@ -637,9 +637,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"O tabăra este un mod ideal de a experimenta activități noi (inclusiv exersarea limbii engleze cu trainer nativ),de a se distra și a-și face prieteni noi."}
-            </p>
+            <p>{"Descoperă cum activitățile de tabără le oferă copiilor ocazia să devină mai autonomi, să își facă prieteni și să încerce lucruri noi."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -649,18 +647,17 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/de-ce-limba-engleza/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/de-ce-limba-engleza/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/de-ce-limba-engleza/")} />
             <h3>
-              {"De ce limba engleza?"}
+              {"De ce limba engleză?"}
             </h3>
           </div>
           <div className={"related-content-body"}>
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"De ce limba engleză? Într-o lume dominată de internet și tehnologie – care avansează mai repede decât putem noi ține"}
-            </p>
+            <p>{"Citește despre rolul limbii engleze în accesul la informație, comunicare și oportunități de învățare într-o lume conectată."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -670,7 +667,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2026-2027/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2026-2027/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar-2026-2027/")} />
             <h3>
               {"Structura anului școlar 2026-2027"}
             </h3>
@@ -679,9 +677,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2026-2027 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro Erudio"}
-            </p>
+            <p>{"Consultă structura anului școlar 2026–2027 la Pro Erudio: module, vacanțe, zile libere, teste de progres și evenimente."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -691,7 +687,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/copilul-asculta-doar-daca-tipi-mit-sau-realitate/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/copilul-asculta-doar-daca-tipi-mit-sau-realitate/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/copilul-asculta-doar-daca-tipi-mit-sau-realitate/")} />
             <h3>
               {"Copilul ascultă doar dacă țipi. Mit sau realitate?"}
             </h3>
@@ -700,9 +697,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"O tabăra este un mod ideal de a experimenta activități noi (inclusiv exersarea limbii engleze cu trainer nativ),de a se distra și a-și face prieteni noi."}
-            </p>
+            <p>{"Un articol despre momentele în care părinții ridică vocea și despre alternative pentru comunicarea cu copiii."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -712,7 +707,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar/")} />
             <h3>
               {"Structura anului școlar 2025-2026"}
             </h3>
@@ -721,9 +717,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2025-2026 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro Erudio"}
-            </p>
+            <p>{"Arhiva calendarului Pro Erudio pentru 2025–2026, cu module, vacanțe, zile libere și activități ale școlii."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -733,7 +727,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2024-2025/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2024-2025/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar-2024-2025/")} />
             <h3>
               {"Structura anului școlar 2024-2025"}
             </h3>
@@ -742,9 +737,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2024-2025 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro"}
-            </p>
+            <p>{"Consultă arhiva anului școlar 2024–2025 la Pro Erudio, cu perioadele de curs, vacanțele și activitățile planificate."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>

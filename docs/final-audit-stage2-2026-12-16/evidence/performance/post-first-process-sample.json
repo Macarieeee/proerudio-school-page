@@ -1,0 +1,128 @@
+{
+    "captured":  "2026-12-16T13:35:40.5996356Z",
+    "elapsed":  2.0150739,
+    "logicalCpus":  12,
+    "firstWindowPowerShellPids":  [
+                                      {
+                                          "pid":  26180,
+                                          "stillPresent":  false,
+                                          "lineage":  [
+
+                                                      ]
+                                      },
+                                      {
+                                          "pid":  11300,
+                                          "stillPresent":  false,
+                                          "lineage":  [
+
+                                                      ]
+                                      },
+                                      {
+                                          "pid":  26604,
+                                          "stillPresent":  false,
+                                          "lineage":  [
+
+                                                      ]
+                                      }
+                                  ],
+    "top":  [
+                {
+                    "process":  "explorer",
+                    "pid":  15828,
+                    "hostCpuPercent":  9.3,
+                    "ancestry":  [
+                                     "explorer.exe"
+                                 ]
+                },
+                {
+                    "process":  "chrome-headless-shell",
+                    "pid":  12032,
+                    "hostCpuPercent":  6.2,
+                    "ancestry":  [
+                                     "chrome-headless-shell.exe"
+                                 ]
+                },
+                {
+                    "process":  "powershell",
+                    "pid":  1848,
+                    "hostCpuPercent":  1.74,
+                    "ancestry":  [
+                                     "powershell.exe",
+                                     "codex.exe",
+                                     "Code.exe"
+                                 ]
+                },
+                {
+                    "process":  "Code",
+                    "pid":  7788,
+                    "hostCpuPercent":  0.9,
+                    "ancestry":  [
+                                     "Code.exe"
+                                 ]
+                },
+                {
+                    "process":  "chrome-headless-shell",
+                    "pid":  26640,
+                    "hostCpuPercent":  0.65,
+                    "ancestry":  [
+                                     "chrome-headless-shell.exe",
+                                     "node.exe",
+                                     "python.exe",
+                                     "powershell.exe",
+                                     "codex.exe",
+                                     "Code.exe"
+                                 ]
+                },
+                {
+                    "process":  "python",
+                    "pid":  7196,
+                    "hostCpuPercent":  0.45,
+                    "ancestry":  [
+                                     "python.exe",
+                                     "powershell.exe",
+                                     "codex.exe",
+                                     "Code.exe"
+                                 ]
+                },
+                {
+                    "process":  "wallpaper32",
+                    "pid":  9168,
+                    "hostCpuPercent":  0.32,
+                    "ancestry":  [
+                                     "wallpaper32.exe",
+                                     "explorer.exe"
+                                 ]
+                },
+                {
+                    "process":  "codex",
+                    "pid":  10364,
+                    "hostCpuPercent":  0.32,
+                    "ancestry":  [
+                                     "codex.exe",
+                                     "Code.exe"
+                                 ]
+                },
+                {
+                    "process":  "codex",
+                    "pid":  19612,
+                    "hostCpuPercent":  0.26,
+                    "ancestry":  [
+                                     "codex.exe",
+                                     "Code.exe"
+                                 ]
+                },
+                {
+                    "process":  "node",
+                    "pid":  19532,
+                    "hostCpuPercent":  0.26,
+                    "ancestry":  [
+                                     "node.exe",
+                                     "python.exe",
+                                     "powershell.exe",
+                                     "codex.exe",
+                                     "Code.exe"
+                                 ]
+                }
+            ],
+    "method":  "Post-cohort observation, CPU deltas over two seconds. Only process names, PIDs and parent names; no arguments or account data."
+}

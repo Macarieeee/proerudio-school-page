@@ -1,11 +1,16 @@
-import teacherBanner from '@/assets/2.jpg';
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import teacherBanner640w from '@/assets/optimized/de65556dc03f9a-640w.webp';
+import teacherBanner1280w from '@/assets/optimized/de65556dc03f9a-1280w.webp';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { Languages as ContentLanguagesIcon, GraduationCap as ContentGraduationCapIcon, BriefcaseBusiness as ContentBriefcaseBusinessIcon, UsersRound as ContentUsersRoundIcon } from 'lucide-react';
+import teacherBanner from '@/assets/optimized/de65556dc03f9a-1920w.webp';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
+      <ResponsivePhoto variant="hero" srcSet={`${teacherBanner640w} 640w, ${teacherBanner1280w} 1280w, ${teacherBanner} 1920w`} sizes="100vw" src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -28,9 +33,9 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
       <section className={"mobile-page-intro"} aria-label={"Monica Arsenie"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/monicaarsenie.jpg"} alt={"Monica Arsenie"} decoding={"async"} />
+        <img loading="lazy" src={"/media/edd61ddca35e4f58b366.webp"} alt={"Monica Arsenie"} decoding={"async"} />
         <h1>
           {"Monica Arsenie"}
         </h1>
@@ -48,44 +53,44 @@ export default function Page() {
                         <div>
                           <div>
                             <div>
-                              <h2></h2>
+
                               <h2>
-                                <img decoding={"async"} alt={"monicaarsenie"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/monicaarsenie-226x300.jpg 226w, https://www.proerudio.ro/wp-content/uploads/2016/01/monicaarsenie-110x146.jpg 110w, https://www.proerudio.ro/wp-content/uploads/2016/01/monicaarsenie-38x50.jpg 38w, https://www.proerudio.ro/wp-content/uploads/2016/01/monicaarsenie-56x75.jpg 56w, https://www.proerudio.ro/wp-content/uploads/2016/01/monicaarsenie.jpg 425w"} sizes={"(max-width:767px) 226px, 226px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/monicaarsenie-226x300.jpg"} className={"original-intro-image"} />
+                                <img loading="lazy" decoding={"async"} alt={"monicaarsenie"} srcSet={"/media/297c52feb5496fe3c881.webp 226w, /media/dc8d575a0fb24d9e5f57.webp 110w, /media/b6118472bfd43a0e8aac.webp 38w, /media/b9787b2dad9b29527abb.webp 56w, /media/edd61ddca35e4f58b366.webp 425w"} sizes={"(max-width:767px) 226px, 226px"} src={"/media/297c52feb5496fe3c881.webp"} className={"original-intro-image"} />
                                 {"Monica Arsenie"}
                               </h2>
-                              <h6>
+                              <ContentHeading as="p" data-heading-style="h6" icon={ContentLanguagesIcon}>
                                 <span>
                                   {"PROFESOR LIMBA ENGLEZĂ"}
                                 </span>
-                              </h6>
-                              <h3>
+                              </ContentHeading>
+                              <ContentHeading as="h3" icon={ContentGraduationCapIcon}>
                                 {"Formare profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   {"Licențiată"}
-                                  {" în filologie, specializarea: limba și literatura română – limba și literatura engleză, Universitatea București, 2012"}
+                                  {" în filologie, specializarea: limba și literatura română – limba și literatura engleză, Universitatea din București, 2012"}
                                 </li>
                                 <li>
-                                  {"Absolventă a modulului psiho-pedagogic, nivelul I și II, Facultatea de Psihologie și Științele Educației, Universitatea din București, 2012"}
+                                  {"Absolventă a modulului psihopedagogic, nivelurile I și II, Facultatea de Psihologie și Științele Educației, Universitatea din București, 2012"}
                                 </li>
                                 <li>
                                   {"Absolventă a programului de master “Cultura și"}
-                                  {" civilizația ebraică”, Universitatea București, 2014"}
+                                  {" civilizația ebraică”, Universitatea din București, 2014"}
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentBriefcaseBusinessIcon}>
                                 {"Experiență"}
                                 {" profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
-                                  {"În calitate de profesor de limba engleză a colaborat cu numeroase gradinițe și fundații din București, dintre care amintim Gradinița Blue Fairy, Gradinița Sfantul Andrei, Clubul copiilor și elevilor sector 5, Fundația Nadia Comăneci etc."}
+                                  {"În calitate de profesor de limba engleză a colaborat cu numeroase grădinițe și fundații din București, dintre care amintim Grădinița Blue Fairy, Grădinița Sfântul Andrei, Clubul copiilor și elevilor sector 5, Fundația Nadia Comăneci etc."}
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentUsersRoundIcon}>
                                 {"Participare la cursuri și conferințe"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   {"Participare la programul Youth Exchange în Polonia (2011) și Belgia (2014)"}

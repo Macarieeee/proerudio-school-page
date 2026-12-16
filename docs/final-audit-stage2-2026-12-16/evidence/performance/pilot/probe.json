@@ -1,0 +1,105 @@
+{
+  "source": "dist",
+  "conditions": "Static localhost HTTP, gzip for text resources, Lighthouse mobile defaults (simulated), fresh Chrome profile per URL, one run per page. Synthetic measurements, field INP unavailable.",
+  "routes": {
+    "/file-de-poveste/": {
+      "version": "12.8.2",
+      "device": "mobile",
+      "scores": {
+        "performance": 0.93,
+        "accessibility": 0.98,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "metrics": {
+        "largest-contentful-paint": 2953.1465000000003,
+        "cumulative-layout-shift": 0.04449093424318167,
+        "total-blocking-time": 40,
+        "first-contentful-paint": 1916.5879,
+        "server-response-time": 10.453
+      },
+      "requests": 31,
+      "bytes": 589089,
+      "warnings": []
+    },
+    "/inscriere-cursuri-pentru-copii-si-adolescenti/": {
+      "version": "12.8.2",
+      "device": "mobile",
+      "scores": {
+        "performance": 0.9,
+        "accessibility": 0.98,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "metrics": {
+        "largest-contentful-paint": 3369.1867999999995,
+        "cumulative-layout-shift": 0.04449093424318167,
+        "total-blocking-time": 20,
+        "first-contentful-paint": 2040.5934000000002,
+        "server-response-time": 2.64
+      },
+      "requests": 27,
+      "bytes": 498681,
+      "warnings": []
+    },
+    "/examen-cambridge-english-de-ce-sa-il-sustii/": {
+      "version": "12.8.2",
+      "device": "mobile",
+      "scores": {
+        "performance": 0.97,
+        "accessibility": 0.99,
+        "best-practices": 1,
+        "seo": 1
+      },
+      "metrics": {
+        "largest-contentful-paint": 2165.9848,
+        "cumulative-layout-shift": 0.04449093424318167,
+        "total-blocking-time": 11.5,
+        "first-contentful-paint": 1817.1155,
+        "server-response-time": 3
+      },
+      "requests": 20,
+      "bytes": 212376,
+      "warnings": []
+    }
+  },
+  "assets": {
+    ".webp": {
+      "count": 98,
+      "bytes": 10503590
+    },
+    ".js": {
+      "count": 230,
+      "bytes": 4238922
+    },
+    ".avif": {
+      "count": 1,
+      "bytes": 40772
+    },
+    ".jpg": {
+      "count": 12,
+      "bytes": 1706283
+    },
+    ".png": {
+      "count": 1,
+      "bytes": 83278
+    },
+    ".jpeg": {
+      "count": 5,
+      "bytes": 399715
+    },
+    ".css": {
+      "count": 16,
+      "bytes": 222818
+    },
+    ".svg": {
+      "count": 1,
+      "bytes": 93463
+    }
+  },
+  "entry": {
+    "path": "/assets/index-BeG1H92O.js",
+    "bytes": 328971,
+    "gzip": 101041
+  }
+}

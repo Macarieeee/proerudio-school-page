@@ -1,0 +1,2973 @@
+[
+  {
+    "path": "/cine-suntem/roxana-popescu/",
+    "folder": "roxana-popescu",
+    "status": "PASS",
+    "reviewed": {
+      "title": true,
+      "description": true,
+      "bodyBlocks": 51,
+      "method": "lectură integrală pe blocuri cu deduplicarea textelor identice comune"
+    },
+    "edits": [
+      {
+        "target": "metadata.description",
+        "before": "Licențiată în filologie - Facultatea de Litere, Universitatea din Craiova Specializare: limba și literatura engleză - limba și literatura franceză, 2001Bursă universitară (2000), Universitatea din Corsica \"Pascal Paoli\", FranțaLicențiată în filosofie/sociologie - Facultatea de Istorie, Filosofie și Geografie, Universitatea din Craiova, Specializare: filosofie – sociologie, 2006",
+        "after": "Roxana Popescu are formare în limba și literatura engleză și franceză, filosofie și sociologie și experiență de predare a limbii engleze.",
+        "reason": "Descriere proprie, completă și fără fragmente importate",
+        "certainty": "certain",
+        "sourceDescriptionMatches": true
+      },
+      {
+        "target": "body",
+        "before": "Conferinta Uniscan si EEC",
+        "after": "Conferința Uniscan și EEC",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "concursul locale",
+        "after": "concursuri locale",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "iulie 2013 si 2014",
+        "after": "iulie 2013 și 2014",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "2004 si 2007",
+        "after": "2004 și 2007",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "–“Metode",
+        "after": "– „Metode",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "Sitka- Centrul",
+        "after": "Sitka – Centrul",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 2,
+        "metadataOccurrences": 0
+      }
+    ],
+    "flags": [
+      "2011–prezent: confirmați dacă activitatea din biografie mai este curentă înainte de actualizare."
+    ],
+    "source": "src/pages/roxana-popescu/index.tsx"
+  },
+  {
+    "path": "/simona-luncasu/",
+    "folder": "simona-luncasu",
+    "status": "PASS",
+    "reviewed": {
+      "title": true,
+      "description": true,
+      "bodyBlocks": 29,
+      "method": "lectură integrală pe blocuri cu deduplicarea textelor identice comune"
+    },
+    "edits": [
+      {
+        "target": "metadata.description",
+        "before": "Simona Luncașu Formare profesională Certificat Cambridge Advanced English, nivel C1 – limba engleză, iunie 2010 Licențiată […]",
+        "after": "Descoperă formarea și experiența Simonei Luncașu în predarea limbii engleze pentru copii și adulți.",
+        "reason": "Descriere proprie, completă și fără fragmente importate",
+        "certainty": "certain",
+        "sourceDescriptionMatches": true
+      },
+      {
+        "target": "body",
+        "before": "psiho-pedagogică",
+        "after": "psihopedagogică",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "–FollowMe",
+        "after": "– FollowMe",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      }
+    ],
+    "flags": [],
+    "source": "src/pages/simona-luncasu/index.tsx"
+  },
+  {
+    "path": "/cine-suntem/sorina-dumitru/",
+    "folder": "sorina-dumitru",
+    "status": "PASS",
+    "reviewed": {
+      "title": true,
+      "description": true,
+      "bodyBlocks": 22,
+      "method": "lectură integrală pe blocuri cu deduplicarea textelor identice comune"
+    },
+    "edits": [
+      {
+        "target": "metadata.description",
+        "before": "Sorina Dumitru Formare profesională Licențiată în filologie și absolventă a modulului pedagogic, Facultatea de Limbi și Literaturi Străine, București, specializarea […]",
+        "after": "Sorina Dumitru a studiat limba franceză și spaniolă și are experiență în predare, traducere și analiză media.",
+        "reason": "Descriere proprie, completă și fără fragmente importate",
+        "certainty": "certain",
+        "sourceDescriptionMatches": true
+      },
+      {
+        "target": "body",
+        "before": "Analist Media:",
+        "after": "Analist media:",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "hand-made-ul",
+        "after": "lucrul manual",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      }
+    ],
+    "flags": [],
+    "source": "src/pages/sorina-dumitru/index.tsx"
+  },
+  {
+    "path": "/inscriere-cursuri-pro-erudio/",
+    "folder": "inscriere-cursuri-pro-erudio",
+    "status": "PASS",
+    "reviewed": {
+      "title": true,
+      "description": true,
+      "bodyBlocks": 36,
+      "method": "lectură integrală pe blocuri cu deduplicarea textelor identice comune"
+    },
+    "edits": [
+      {
+        "target": "metadata.description",
+        "before": "Gasiti in aceasta pagina formularul de inscriere la toate cursurile noastre desfasurate in timpul anului scolar. Va puteti inscrie ca si cursant sau parintii isi pot inscrie copiii",
+        "after": "Trimite o solicitare pentru cursul dorit din anul școlar. Secretariatul Pro Erudio confirmă grupa și locurile disponibile.",
+        "reason": "Descriere proprie, completă și fără fragmente importate",
+        "certainty": "certain",
+        "sourceDescriptionMatches": true
+      },
+      {
+        "target": "title-or-body",
+        "before": "Înscriere cursuri Pro Erudio",
+        "after": "Înscriere la cursurile Pro Erudio",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 5,
+        "metadataOccurrences": 2
+      },
+      {
+        "target": "body",
+        "before": "Curs de limba engleza",
+        "after": "Curs de limba engleză",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 8,
+        "metadataOccurrences": 0
+      }
+    ],
+    "flags": [],
+    "source": "src/pages/inscriere-cursuri-pro-erudio/index.tsx"
+  },
+  {
+    "path": "/articole-pro-erudio/",
+    "folder": "articole-pro-erudio",
+    "status": "PASS",
+    "reviewed": {
+      "title": true,
+      "description": true,
+      "bodyBlocks": 24,
+      "method": "lectură integrală pe blocuri cu deduplicarea textelor identice comune"
+    },
+    "edits": [
+      {
+        "target": "metadata.description",
+        "before": "Articolele Pro Erudio sunt scrise pe baza unor cercetari - research-uri facute international. Cumuleaza concluziile cercetatorilor si aplicatiile din experienta noastra",
+        "after": "Descoperă articole Pro Erudio despre educație, limbi străine, parenting și tabere.",
+        "reason": "Descriere proprie, completă și fără fragmente importate",
+        "certainty": "certain",
+        "sourceDescriptionMatches": true
+      }
+    ],
+    "flags": [],
+    "source": "src/pages/articole-pro-erudio/index.tsx"
+  },
+  {
+    "path": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-fce-cae-cpe/",
+    "folder": "curs-de-limba-engleza-head-for-fce-cae-cpe",
+    "status": "PASS",
+    "reviewed": {
+      "title": true,
+      "description": true,
+      "bodyBlocks": 37,
+      "method": "lectură integrală pe blocuri cu deduplicarea textelor identice comune"
+    },
+    "edits": [
+      {
+        "target": "metadata.description",
+        "before": "Cursurile Head for FCE/CAE urmează aceeași structura și au un scop bine-definit: să te ghideze către obținerea acestui certificat prin antrenarea tuturor abilităților: scris, citit, vorbit și întelegerea mesajului audiat pentru creșterea nivelului de cunoștințe la limba engleză.",
+        "after": "Pregătire pentru Cambridge English B2 First, C1 Advanced sau C2 Proficiency, pentru tineri de 14–19 ani, la sediu și online.",
+        "reason": "Descriere proprie, completă și fără fragmente importate",
+        "certainty": "certain",
+        "sourceDescriptionMatches": true
+      },
+      {
+        "target": "body",
+        "before": "Pregătire pentru examenele Cambridge English.Disponibil",
+        "after": "Pregătire pentru examenele Cambridge English. Disponibil",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "title-or-body",
+        "before": "Curs de limba engleza HEAD FOR FCE/CAE/CPE",
+        "after": "Curs de limba engleză HEAD FOR FCE/CAE/CPE",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 2
+      }
+    ],
+    "flags": [],
+    "source": "src/pages/curs-de-limba-engleza-head-for-fce-cae-cpe/index.tsx"
+  },
+  {
+    "path": "/cursuri-de-weekend-in-limba-engleza/cursuri-interactive-de-conversatie-cu-profesori-internationali/",
+    "folder": "cursuri-interactive-de-conversatie-cu-profesori-internationali",
+    "status": "PASS",
+    "reviewed": {
+      "title": true,
+      "description": true,
+      "bodyBlocks": 63,
+      "method": "lectură integrală pe blocuri cu deduplicarea textelor identice comune"
+    },
+    "edits": [
+      {
+        "target": "metadata.description",
+        "before": "Optica părinților și cea a profesorilor cu privire la modul în care ar trebui învățată o limbă străină în zilele noastre diferă extrem de mult: de la părerea că tot ce ai nevoie este să petreci timp într-o țară în care limba maternă este limba țintă a cursantului, până la părerea că așa cum noi am învățat totul din cărți, copiii noștri trebuie să procedeze la fel, ajutați fiind de toate resursele tehnologiei moderne de care noi, evident, nu ne-am bucurat în anii școlii.",
+        "after": "Ateliere interactive și de conversație în limba engleză cu profesori internaționali, cu grupe formate în funcție de vârstă și nivel.",
+        "reason": "Descriere proprie, completă și fără fragmente importate",
+        "certainty": "certain",
+        "sourceDescriptionMatches": true
+      },
+      {
+        "target": "body",
+        "before": "întâmpina copiii",
+        "after": "întâmpină copiii",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "( de exemplu",
+        "after": "(de exemplu",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "o topica greșită",
+        "after": "o topică greșită",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "sub influență limbii materne",
+        "after": "sub influența limbii materne",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "că fiind",
+        "after": "ca fiind",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "de a urmă regulă pentru a formă automatisme",
+        "after": "de a urma regula pentru a forma automatisme",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "interacțiunea cu cu trainer internaționali",
+        "after": "interacțiunea cu profesori internaționali",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "discutii online",
+        "after": "discuții online",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "weekend-ului",
+        "after": "weekendului",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "dintr-o alta cultură",
+        "after": "dintr-o altă cultură",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "Durată curs: 55 minute",
+        "after": "Durată curs: 55 de minute",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      }
+    ],
+    "flags": [
+      "Grupa mai mare apare 12–16 ani și 12+. Confirmați vârsta maximă și actualitatea orarului/tarifului."
+    ],
+    "source": "src/pages/cursuri-interactive-de-conversatie-cu-profesori-internationali/index.tsx"
+  },
+  {
+    "path": "/cursuri-de-limba-japoneza-pentru-copii/",
+    "folder": "cursuri-de-limba-japoneza-pentru-copii",
+    "status": "PASS",
+    "reviewed": {
+      "title": true,
+      "description": true,
+      "bodyBlocks": 118,
+      "method": "lectură integrală pe blocuri cu deduplicarea textelor identice comune"
+    },
+    "edits": [
+      {
+        "target": "metadata.description",
+        "before": "Haide să învățăm limba japoneză! 日本語を勉強しましょう！ Nihongo wo benkyō shimashō!",
+        "after": "Curs introductiv de limba japoneză pentru copii și adolescenți, cu exerciții de scriere, conversație și activități despre cultura Japoniei.",
+        "reason": "Descriere proprie, completă și fără fragmente importate",
+        "certainty": "certain",
+        "sourceDescriptionMatches": false
+      },
+      {
+        "target": "body",
+        "before": "pentru copii și adolescenți.Disponibil",
+        "after": "pentru copii și adolescenți. Disponibil",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "o limbă non-europeană",
+        "after": "o limbă noneuropeană",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "Vom învață jocuri noi",
+        "after": "vom învăța jocuri noi",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "Apprendre en s\\’amusant",
+        "after": "Apprendre en s’amusant",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "9 - 12 ani amântul",
+        "after": "9 - 12 ani. Pământul",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      }
+    ],
+    "flags": [
+      "Cardurile The Earth Is Alive indică 6–10 ani în titlu și 9–12 ani în descriere. Confirmare comercială."
+    ],
+    "source": "src/pages/cursuri-de-limba-japoneza-pentru-copii/index.tsx"
+  },
+  {
+    "path": "/english-summer-courses/",
+    "folder": "english-summer-courses",
+    "status": "PASS",
+    "reviewed": {
+      "title": true,
+      "description": true,
+      "bodyBlocks": 95,
+      "method": "lectură integrală pe blocuri cu deduplicarea textelor identice comune"
+    },
+    "edits": [
+      {
+        "target": "metadata.description",
+        "before": "Disponibil la sediu și online! Doriți să vă înscrieți copilul la un curs de engleză în anul școlar următor? Copilul […]",
+        "after": "Cursuri estivale de engleză pentru copii de 5–13 ani, la sediu și online, cu trei variante pe grupe de vârstă.",
+        "reason": "Descriere proprie, completă și fără fragmente importate",
+        "certainty": "certain",
+        "sourceDescriptionMatches": true
+      },
+      {
+        "target": "body",
+        "before": "în vacanță de vară",
+        "after": "în vacanța de vară",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "Vara aceasta va propunem",
+        "after": "Vara aceasta vă propunem",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "a exersa engleză la nivel conversațional și a îmbunătăți vocabularului tematic",
+        "after": "a exersa engleza la nivel conversațional și de a îmbunătăți vocabularul tematic",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "țînând",
+        "after": "ținând",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "la toate ședințe, în măsură în care",
+        "after": "la toate ședințele, în măsura în care",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "pentru întelegere",
+        "after": "pentru înțelegere",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      }
+    ],
+    "flags": [
+      "Descrierea menționează 28 iunie–6 august, tabelul 22 iunie–31 iulie. Nu se unifică fără confirmare."
+    ],
+    "source": "src/pages/english-summer-courses/index.tsx"
+  },
+  {
+    "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words-2/",
+    "folder": "a-world-of-words-2",
+    "status": "PASS",
+    "reviewed": {
+      "title": true,
+      "description": true,
+      "bodyBlocks": 90,
+      "method": "lectură integrală pe blocuri cu deduplicarea textelor identice comune"
+    },
+    "edits": [
+      {
+        "target": "metadata.description",
+        "before": "A World Of Words 2 | Cursuri de vară la Pro Erudio School of English.",
+        "after": "Curs de vară de conversație în limba engleză pentru copii de 9–12 ani, cu discuții și dezbateri pe teme apropiate de interesele lor.",
+        "reason": "Descriere proprie, completă și fără fragmente importate",
+        "certainty": "certain",
+        "sourceDescriptionMatches": false
+      },
+      {
+        "target": "body",
+        "before": "ne intereseaza",
+        "after": "ne interesează",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "o multime",
+        "after": "o mulțime",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "intrumente muzicale",
+        "after": "instrumente muzicale",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "Incurajarea exprimarii",
+        "after": "Încurajarea exprimării",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "maxim 10 copii în grupă",
+        "after": "maximum 10 copii în grupă",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "începător- elementar (A1-A2)",
+        "after": "începător–elementar (A1–A2)",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      }
+    ],
+    "flags": [],
+    "source": "src/pages/a-world-of-words-2/index.tsx"
+  },
+  {
+    "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-5-8-ani/",
+    "folder": "sprechen-sie-deutsch-copii-5-8-ani",
+    "status": "PASS",
+    "reviewed": {
+      "title": true,
+      "description": true,
+      "bodyBlocks": 84,
+      "method": "lectură integrală pe blocuri cu deduplicarea textelor identice comune"
+    },
+    "edits": [
+      {
+        "target": "metadata.description",
+        "before": "Motivarea pentru invatarea limbii germane va fi deplina fiindca copiii vor avea ocazia sa faca ce le place: sa se joace, sa deseneze, sa confectioneze obiecte, sa puna intrebari, sa cante, sa faca miscare, sa vizioneze episoade de film animat (“Muzzy”), sa invete cantece si sa se prefaca pentru a intra in rolul personajului preferat.",
+        "after": "Curs de vară de limba germană pentru copii de 5–8 ani, cu cântece, povești, jocuri de rol și activități practice.",
+        "reason": "Descriere proprie, completă și fără fragmente importate",
+        "certainty": "certain",
+        "sourceDescriptionMatches": true
+      },
+      {
+        "target": "body",
+        "before": "limba germanăSprechen Sie Deutsch?",
+        "after": "limba germană – Sprechen Sie Deutsch?",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "90 minute",
+        "after": "90 de minute",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "maxim 10 participanți",
+        "after": "maximum 10 participanți",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      }
+    ],
+    "flags": [],
+    "source": "src/pages/sprechen-sie-deutsch-copii-5-8-ani/index.tsx"
+  },
+  {
+    "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/happy-confident-me/",
+    "folder": "happy-confident-me",
+    "status": "PASS",
+    "reviewed": {
+      "title": true,
+      "description": true,
+      "bodyBlocks": 87,
+      "method": "lectură integrală pe blocuri cu deduplicarea textelor identice comune"
+    },
+    "edits": [
+      {
+        "target": "metadata.description",
+        "before": "HAPPY CONFIDENT ME Curs de vară de dezvoltare personală prin limba […]",
+        "after": "Curs de vară de dezvoltare personală în limba engleză pentru copii de 10–13 ani, cu activități despre empatie, comunicare și lucru în echipă.",
+        "reason": "Descriere proprie, completă și fără fragmente importate",
+        "certainty": "certain",
+        "sourceDescriptionMatches": true
+      },
+      {
+        "target": "body",
+        "before": "stimă de sine……sunt",
+        "after": "stimă de sine… sunt",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "sansa de a înțelege",
+        "after": "șansa de a înțelege",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "prepondrent",
+        "after": "preponderent",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "corectarea exprimarii",
+        "after": "corectarea exprimării",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "fiecare activitatea având",
+        "after": "fiecare activitate având",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "comunice ematic și asertiv",
+        "after": "comunice empatic și asertiv",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "non-verbală",
+        "after": "nonverbală",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 2,
+        "metadataOccurrences": 0
+      }
+    ],
+    "flags": [],
+    "source": "src/pages/happy-confident-me/index.tsx"
+  },
+  {
+    "path": "/atelier-de-dansuri-de-craciun/",
+    "folder": "atelier-de-dansuri-de-craciun",
+    "status": "PASS",
+    "reviewed": {
+      "title": true,
+      "description": true,
+      "bodyBlocks": 25,
+      "method": "lectură integrală pe blocuri cu deduplicarea textelor identice comune"
+    },
+    "edits": [
+      {
+        "target": "metadata.description",
+        "before": "🎄 Atelier de Sărbători Zurgălăi pe Beat și HaHaHa pe Repeat! Ho-ho-ho! Duminică, 7 decembrie 2026, spiridușii cu vârste cuprinse între 5 și 11 ani, înscriși la cursurile noastre, sunt invitați […]",
+        "after": "Atelier de dans de Crăciun la Pro Erudio Orizont, cu coregrafii, cântece de sărbători și album foto.",
+        "reason": "Descriere proprie, completă și fără fragmente importate",
+        "certainty": "certain",
+        "sourceDescriptionMatches": true
+      },
+      {
+        "target": "title-or-body",
+        "before": "Atelierul de dansuri de Craciun",
+        "after": "Atelierul de dansuri de Crăciun",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 4,
+        "metadataOccurrences": 2
+      },
+      {
+        "target": "body",
+        "before": "Zurgălăi pe beat.Bucurie",
+        "after": "Zurgălăi pe beat. Bucurie",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "un super atelier",
+        "after": "un superatelier",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "Click aici pentru a vizualiza albumul din 7 decembrie 2025.",
+        "after": "Vezi albumul din 7 decembrie 2025.",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      }
+    ],
+    "flags": [
+      "7 decembrie 2026 cade luni, dar textul indică duminică și leagă albumul din 7 decembrie 2025. Confirmați ediția înainte de actualizare."
+    ],
+    "source": "src/pages/atelier-de-dansuri-de-craciun/index.tsx"
+  },
+  {
+    "path": "/evenimente/simulare-cambridge-english-exams/",
+    "folder": "simulare-cambridge-english-exams",
+    "status": "PASS",
+    "reviewed": {
+      "title": true,
+      "description": true,
+      "bodyBlocks": 68,
+      "method": "lectură integrală pe blocuri cu deduplicarea textelor identice comune"
+    },
+    "edits": [
+      {
+        "target": "metadata.description",
+        "before": "Simularea de examen urmează formatul de examen și rezultatele obținute oferă informații foarte valoroase candidatului și profesorului care îl pregătește",
+        "after": "Află cum se desfășoară simulările Cambridge English și cum îi ajută pe candidați să își evalueze pregătirea înainte de examen.",
+        "reason": "Descriere proprie, completă și fără fragmente importate",
+        "certainty": "certain",
+        "sourceDescriptionMatches": true
+      },
+      {
+        "target": "body",
+        "before": "nivelului așteptat(în",
+        "after": "nivelului așteptat (în",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "Identificarea punctele forte",
+        "after": "Identificarea punctelor forte",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "fiecare proba",
+        "after": "fiecare probă",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "în care se vi se va recomanda",
+        "after": "în care vi se va recomanda",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "Flyers) si cu",
+        "after": "Flyers) și cu",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "cum se achita",
+        "after": "cum se achită",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      }
+    ],
+    "flags": [
+      "Datele din februarie și martie 2026 sunt istorice. Confirmați ediția curentă; nu modificați taxele sau perioadele.",
+      "Starters este Pre A1; formula „nivelurile A1 și A2 (YLE – Starters, Movers și Flyers)” trebuie sincronizată cu nomenclatura, păstrând grupele istorice."
+    ],
+    "source": "src/pages/simulare-cambridge-english-exams/index.tsx"
+  },
+  {
+    "path": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+    "folder": "examen-cambridge-english-de-ce-sa-il-sustii",
+    "status": "PASS",
+    "reviewed": {
+      "title": true,
+      "description": true,
+      "bodyBlocks": 57,
+      "method": "lectură integrală pe blocuri cu deduplicarea textelor identice comune"
+    },
+    "edits": [
+      {
+        "target": "metadata.description",
+        "before": "Un examen Cambridge English are ca scop testarea cunoștințelor de limbă engleză. În urma rezultatelor obținute la examen, candidatul primește un certificat",
+        "after": "Află cum sunt structurate examenele Cambridge English, ce niveluri acoperă și cum te poate ajuta o certificare.",
+        "reason": "Descriere proprie, completă și fără fragmente importate",
+        "certainty": "certain",
+        "sourceDescriptionMatches": true
+      },
+      {
+        "target": "body",
+        "before": "din întreagă lume",
+        "after": "din întreaga lume",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "metodologiei in vigoare",
+        "after": "metodologiei în vigoare",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "aceasta proba",
+        "after": "această probă",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "nu poate fi folosit pentru echivalare",
+        "after": "nu pot fi folosite pentru echivalare",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "candidatul primeste certificat",
+        "after": "candidatul primește un certificat",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "pot solicită",
+        "after": "pot solicita",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "sau dovadă faptului",
+        "after": "sau dovada faptului",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "de la dată examinării",
+        "after": "de la data examinării",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "de vârstă candidatului",
+        "after": "de vârsta candidatului",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "cealalată",
+        "after": "cealaltă",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "tip de sarcina",
+        "after": "tip de sarcină",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      }
+    ],
+    "flags": [
+      "Proza exprimă A1–C2, lista Pre A1–C2. Corectarea nivelului Pre A1 este demonstrată în listă. Vârsta minimă, statistica 2016, recunoașterile și reglementările necesită surse actuale înainte să fie actualizate."
+    ],
+    "source": "src/pages/examen-cambridge-english-de-ce-sa-il-sustii/index.tsx"
+  },
+  {
+    "path": "/cursuri-de-weekend-in-limba-engleza/curs-de-limba-engleza-style-up/",
+    "folder": "curs-de-limba-engleza-style-up",
+    "status": "PASS",
+    "reviewed": {
+      "title": true,
+      "description": true,
+      "bodyBlocks": 29,
+      "method": "lectură integrală pe blocuri cu deduplicarea textelor identice comune"
+    },
+    "edits": [
+      {
+        "target": "metadata.description",
+        "before": "Cursul de creație în limba engleză Style Up! este o combinație de stiluri și tehnici, teorie și practică, materiale și resurse creative. Participarea la acest curs nu necesită experiență, ci doar entuziasm și dorința de a descoperi lucruri noi folosind în același timp pentru comunicare cunoștințele de limba engleză.",
+        "after": "Curs de creație în limba engleză cu activități de bijuterii, accesorii din hârtie, reciclare creativă și quilling.",
+        "reason": "Descriere proprie, completă și fără fragmente importate",
+        "certainty": "certain",
+        "sourceDescriptionMatches": true
+      },
+      {
+        "target": "body",
+        "before": "le vom arată",
+        "after": "le vom arăta",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "fiecare din cele patru",
+        "after": "fiecare dintre cele patru",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "a-ți largi",
+        "after": "a-ți lărgi",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "Artă împăturirii",
+        "after": "Arta împăturirii",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "o coperta de carte",
+        "after": "o copertă de carte",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "( Recycling Addict)",
+        "after": "(Recycling Addict)",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "înainte de a aruncă",
+        "after": "înainte de a arunca",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "vei află",
+        "after": "vei afla",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "( Quilling Secrets)",
+        "after": "(Quilling Secrets)",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "te încânta combinațiile",
+        "after": "te încântă combinațiile",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "felicitări artizanat",
+        "after": "felicitări artizanale",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "nu va faceți",
+        "after": "nu vă faceți",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "vor învațătehnici de baza",
+        "after": "vor învăța tehnici de bază",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "vom învață să lucrăm în echipa",
+        "after": "vom învăța să lucrăm în echipă",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "lucreazăîn",
+        "after": "lucrează în",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "Este necesara înscrierea",
+        "after": "Este necesară înscrierea",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "săptămânăînainte",
+        "after": "săptămână înainte",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      }
+    ],
+    "flags": [],
+    "source": "src/pages/curs-de-limba-engleza-style-up/index.tsx"
+  },
+  {
+    "path": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-sah-pentru-copii/",
+    "folder": "cursuri-de-sah-pentru-copii",
+    "status": "PASS",
+    "reviewed": {
+      "title": true,
+      "description": true,
+      "bodyBlocks": 73,
+      "method": "lectură integrală pe blocuri cu deduplicarea textelor identice comune"
+    },
+    "edits": [
+      {
+        "target": "metadata.description",
+        "before": "Cursuri de șah pentru copii. Practicand jocul de sah, copilul dezvolta notiuni de strategie, planificare, competitie, anticipare, amenintare, autocontrol.",
+        "after": "Cursuri de șah pentru copii, cu lecții de inițiere, exerciții de strategie și jocuri pentru dezvoltarea gândirii logice.",
+        "reason": "Descriere proprie, completă și fără fragmente importate",
+        "certainty": "certain",
+        "sourceDescriptionMatches": true
+      },
+      {
+        "target": "body",
+        "before": "psihologica",
+        "after": "psihologică",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "atunci cand",
+        "after": "atunci când",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "echipăși",
+        "after": "echipă și",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "cunoasterea",
+        "after": "cunoașterea",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "o vârsta frageda",
+        "after": "o vârstă fragedă",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "sacrifiu",
+        "after": "sacrificiu",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "să realizeze legaturi",
+        "after": "să realizeze legături",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "să găseasca",
+        "after": "să găsească",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "cum se realizeaza",
+        "after": "cum se realizează",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "a mutarilor",
+        "after": "a mutărilor",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "Posibilitatile regelui",
+        "after": "Posibilitățile regelui",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "se elibereaza",
+        "after": "se eliberează",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "o coloana",
+        "after": "o coloană",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "(etouffe)",
+        "after": "(étouffé)",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "două mutari",
+        "after": "două mutări",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      }
+    ],
+    "flags": [
+      "Verificați ortografia numelui instructorului MIHELA MIU cu titularul, fără presupuneri.",
+      "Textul „Pentru a completa formularul, accesează pagina originală.” este o etichetă de migrare. Verificați local destinația înainte de reformulare."
+    ],
+    "source": "src/pages/cursuri-de-sah-pentru-copii/index.tsx"
+  },
+  {
+    "path": "/jurnalul-unui-pusti/",
+    "folder": "jurnalul-unui-pusti",
+    "status": "PASS",
+    "reviewed": {
+      "title": true,
+      "description": true,
+      "bodyBlocks": 28,
+      "method": "lectură integrală pe blocuri cu deduplicarea textelor identice comune"
+    },
+    "edits": [
+      {
+        "target": "metadata.description",
+        "before": "Jurnalul unui puști (The Diary of a Wimpy Kid) Întâlnire de gradul trei pentru copiii din grupul nostru de teatru […]",
+        "after": "Copiii de la cursul de teatru Pro Erudio îl întâlnesc pe Jeff Kinney la lansarea unui volum din seria Jurnalul unui puști.",
+        "reason": "Descriere proprie, completă și fără fragmente importate",
+        "certainty": "certain",
+        "sourceDescriptionMatches": true
+      },
+      {
+        "target": "title-or-body",
+        "before": "Jurnalul unui pusti",
+        "after": "Jurnalul unui puști",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 9,
+        "metadataOccurrences": 2
+      },
+      {
+        "target": "body",
+        "before": "gadgeturi.Viața",
+        "after": "gadgeturi. Viața",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "cu adevarat",
+        "after": "cu adevărat",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "intitulatăOld School",
+        "after": "intitulată Old School",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "prezențapovesteapublicării",
+        "after": "prezenta povestea publicării",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "carierei salecailustrator",
+        "after": "carierei sale ca ilustrator",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "despreînceputul",
+        "after": "despre începutul",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "a-i publicabenzile",
+        "after": "a-i publica benzile",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "felul încare",
+        "after": "felul în care",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "seidentificăcu",
+        "after": "se identifică cu",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "rutinalui cascriitor",
+        "after": "rutina lui ca scriitor",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "cum îivin",
+        "after": "cum îi vin",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "îșiadună",
+        "after": "își adună",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "conținecam300",
+        "after": "conține cam 300",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "noteazăîn",
+        "after": "notează în",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "întreguluian",
+        "after": "întregului an",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "careîl",
+        "after": "care îl",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "cândțineînmâini",
+        "after": "când ține în mâini",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "primaoarăprodusul",
+        "after": "prima oară produsul",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "proprieiimaginații",
+        "after": "propriei imaginații",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "carteatipărită",
+        "after": "cartea tipărită",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "șimaipuțin",
+        "after": "și mai puțin",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "dinpartea",
+        "after": "din partea",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "înlimbaengleză",
+        "after": "în limba engleză",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "Câtecărțiintenționeazăsămai scrie",
+        "after": "Câte cărți intenționează să mai scrie",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "Câtedintre personajele cărțiisuntinspiratedin",
+        "after": "Câte dintre personajele cărții sunt inspirate din",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "carteapreferată",
+        "after": "cartea preferată",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "raspunsurile",
+        "after": "răspunsurile",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "au intrat în scena",
+        "after": "au intrat în scenă",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "mobile si a",
+        "after": "mobile și a",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "adoptarii",
+        "after": "adoptării",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "un volum )",
+        "after": "un volum)",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "Dupa ce",
+        "after": "După ce",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "ieșiri pe scena",
+        "after": "ieșiri pe scenă",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "pustiși",
+        "after": "puști și",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "whole-jsx-paragraph",
+        "file": "src/pages/jurnalul-unui-pusti/index.tsx",
+        "before": "În aplauzele copiilor își face apariția Jeff Kinney, pentru a ne prezențapovesteapublicării îndrăgitei serii. Ne-a povestit despre începutul carierei salecailustrator, despreînceputul anevoios (anul 2007) și refuzurile repetate ale diferitelor edituri de a-i publicabenzile desenate, despre nașterea personajului Greg Heffley și felul încare autorul seidentificăcu eroul benzilor desenate, despre rutinalui cascriitor: cum îivin ideile, cum lucrează (în timpul verii 15 ore pe zi), cum îșiadună poantele (fiecare carte conținecam300 de glumițe pe care le noteazăîn caiet de-a lungul întreguluian) și nu în ultimul rând, fiorul pe careîl simte atunci cândțineînmâini pentru primaoarăprodusul proprieiimaginații: carteatipărită. Au urmat întrebările discrete șimaipuțin discrete dinpartea publicului, întrebări adresate predominant înlimbaengleză: Câtecărțiintenționeazăsămai scrie? Câtedintre personajele cărțiisuntinspiratedin realitate? Care este carteapreferată? Ce părere are despre transpunerea peripețiilor lui Greg într-un lungmetraj?",
+        "after": "În aplauzele copiilor își face apariția Jeff Kinney, pentru a ne prezenta povestea publicării îndrăgitei serii. Ne-a povestit despre începutul carierei sale ca ilustrator, despre începutul anevoios (anul 2007) și refuzurile repetate ale diferitelor edituri de a-i publica benzile desenate, despre nașterea personajului Greg Heffley și felul în care autorul se identifică cu eroul benzilor desenate, despre rutina lui ca scriitor: cum îi vin ideile, cum lucrează (în timpul verii, 15 ore pe zi), cum își adună poantele (fiecare carte conține cam 300 de glumițe pe care le notează în caiet de-a lungul întregului an) și, nu în ultimul rând, fiorul pe care îl simte atunci când ține în mâini pentru prima oară produsul propriei imaginații: cartea tipărită. Au urmat întrebările discrete și mai puțin discrete din partea publicului, întrebări adresate predominant în limba engleză: Câte cărți intenționează să mai scrie? Câte dintre personajele cărții sunt inspirate din realitate? Care este cartea preferată? Ce părere are despre transpunerea peripețiilor lui Greg într-un lungmetraj?",
+        "sourceSelector": "<p> whose text starts with În aplauzele copiilor",
+        "reason": "Paragraful este perturbat de span-uri contextMenu, fără delimitare între cuvinte; textul se poate păstra într-un singur paragraf.",
+        "certainty": "certain-rendered"
+      }
+    ],
+    "flags": [],
+    "source": "src/pages/jurnalul-unui-pusti/index.tsx"
+  },
+  {
+    "path": "/storytime-6-8-ani-galerie-foto/",
+    "folder": "storytime-6-8-ani-galerie-foto",
+    "status": "PASS",
+    "reviewed": {
+      "title": true,
+      "description": true,
+      "bodyBlocks": 26,
+      "method": "lectură integrală pe blocuri cu deduplicarea textelor identice comune"
+    },
+    "edits": [
+      {
+        "target": "metadata.description",
+        "before": "Curs de vară de limba engleză Storytime (6-8) ani Am citit, ascultat și vizionat povești în limba engleză, am interpretat […]",
+        "after": "Galerie din arhiva cursurilor Storytime pentru copii de 6–8 ani, cu povești, jocuri și activități în limba engleză.",
+        "reason": "Descriere proprie, completă și fără fragmente importate",
+        "certainty": "certain",
+        "sourceDescriptionMatches": true
+      },
+      {
+        "target": "title-or-body",
+        "before": "Curs de vara de limba engleza STORYTIME",
+        "after": "Curs de vară de limba engleză Storytime",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 7,
+        "metadataOccurrences": 2
+      },
+      {
+        "target": "body",
+        "before": "(6-8) ani",
+        "after": "(6–8 ani)",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 1
+      },
+      {
+        "target": "body",
+        "before": "Galerie foto completa",
+        "after": "Galerie foto completă",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      }
+    ],
+    "flags": [],
+    "source": "src/pages/storytime-6-8-ani-galerie-foto/index.tsx"
+  },
+  {
+    "path": "/conversatie-cu-profesor-nativ-englez-cadoul-meu-de-mos-nicolae/",
+    "folder": "conversatie-cu-profesor-nativ-englez-cadoul-meu-de-mos-nicolae",
+    "status": "PASS",
+    "reviewed": {
+      "title": true,
+      "description": true,
+      "bodyBlocks": 22,
+      "method": "lectură integrală pe blocuri cu deduplicarea textelor identice comune"
+    },
+    "edits": [
+      {
+        "target": "metadata.description",
+        "before": "Conversație cu profesor nativ englez – Cadoul meu de Moș Nicolae De unde o fi știut Moș […]",
+        "after": "O poveste despre cadoul de Moș Nicolae al unei cursante Pro Erudio: un atelier de conversație și jocuri în limba engleză.",
+        "reason": "Descriere proprie, completă și fără fragmente importate",
+        "certainty": "certain",
+        "sourceDescriptionMatches": true
+      },
+      {
+        "target": "body",
+        "before": "zicandu-și",
+        "after": "zicându-și",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "din clasa care începe",
+        "after": "din clasă care începe",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "o anumită litera",
+        "after": "o anumită literă",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "1,2,3,4 Action!",
+        "after": "1, 2, 3, 4, Action!",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      }
+    ],
+    "flags": [],
+    "source": "src/pages/conversatie-cu-profesor-nativ-englez-cadoul-meu-de-mos-nicolae/index.tsx"
+  },
+  {
+    "path": "/ateliere-de-dezvoltare-emotionala-pentru-copii-2/",
+    "folder": "ateliere-de-dezvoltare-emotionala-pentru-copii-2",
+    "status": "PASS",
+    "reviewed": {
+      "title": true,
+      "description": true,
+      "bodyBlocks": 28,
+      "method": "lectură integrală pe blocuri cu deduplicarea textelor identice comune"
+    },
+    "edits": [
+      {
+        "target": "metadata.description",
+        "before": "Ateliere de dezvoltare emoțională cu psiholog Pentru copii de 9 - 12 ani",
+        "after": "Ateliere de dezvoltare emoțională cu psiholog pentru copii de 9–12 ani, cu activități despre înțelegerea și gestionarea temerilor.",
+        "reason": "Descriere proprie, completă și fără fragmente importate",
+        "certainty": "certain",
+        "sourceDescriptionMatches": true
+      },
+      {
+        "target": "body",
+        "before": "Întelegerea",
+        "after": "Înțelegerea",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "Cu totii",
+        "after": "Cu toții",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 2,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "cu atat",
+        "after": "cu atât",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 2,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "îi coplesesc",
+        "after": "îi copleșesc",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "să înteleagă",
+        "after": "să înțeleagă",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "în aceasta privință",
+        "after": "în această privință",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "să le gestionam",
+        "after": "să le gestionăm",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "În primului modul",
+        "after": "În primul modul",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "asculta-ti gandurile",
+        "after": "ascultă-ți gândurile",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "vorbeste pozitiv",
+        "after": "vorbește pozitiv",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "buna-dispozitie",
+        "after": "buna dispoziție",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "zâmbetele sunt premise",
+        "after": "zâmbetele sunt permise",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "jurnalul recunostintei",
+        "after": "jurnalul recunoștinței",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "vom împărtași",
+        "after": "vom împărtăși",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "ambelele module",
+        "after": "ambele module",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      }
+    ],
+    "flags": [],
+    "source": "src/pages/ateliere-de-dezvoltare-emotionala-pentru-copii-2/index.tsx"
+  },
+  {
+    "path": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/planeta-animalelor/",
+    "folder": "planeta-animalelor",
+    "status": "PASS",
+    "reviewed": {
+      "title": true,
+      "description": true,
+      "bodyBlocks": 58,
+      "method": "lectură integrală pe blocuri cu deduplicarea textelor identice comune"
+    },
+    "edits": [
+      {
+        "target": "metadata.description",
+        "before": "Planeta animalelor (pentru copii de 5-7 și 8 - 10 ani) Prezentare generală Lumea animalelor […]",
+        "after": "Atelierul Planeta animalelor îi invită pe copii să exploreze lumea viețuitoarelor prin jocuri, discuții și activități de grup.",
+        "reason": "Descriere proprie, completă și fără fragmente importate",
+        "certainty": "certain",
+        "sourceDescriptionMatches": true
+      },
+      {
+        "target": "body",
+        "before": "Utilizândtehnologia",
+        "after": "Utilizând tehnologia",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "activă.Flexibilitatea curriculeine",
+        "after": "activă. Flexibilitatea curriculei ne",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "permite copiilorsă",
+        "after": "permite copiilor să",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "apelând lamemoria",
+        "after": "apelând la memoria",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "importantă pentru că cei mici",
+        "after": "importantă pentru ca cei mici",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "copiilorîna pune întrebărișia",
+        "after": "copiilor în a pune întrebări și a",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "1 ședința/săptămână",
+        "after": "1 ședință/săptămână",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 2,
+        "metadataOccurrences": 0
+      }
+    ],
+    "flags": [
+      "Detaliul „Vârstă: 1 oră și 30 de minute” tratează durata ca vârstă. Confirmați grupele și durata pe variantă, fără a interpreta datele."
+    ],
+    "source": "src/pages/planeta-animalelor/index.tsx"
+  },
+  {
+    "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-2-copii-8-11-ani/",
+    "folder": "deutsch-durch-geschichten-2-copii-8-11-ani",
+    "status": "PASS",
+    "reviewed": {
+      "title": true,
+      "description": true,
+      "bodyBlocks": 77,
+      "method": "lectură integrală pe blocuri cu deduplicarea textelor identice comune"
+    },
+    "edits": [
+      {
+        "target": "metadata.description",
+        "before": "Prin exerciții distractive, jocuri și fișe de lucru copiii vor fi provocați să își exerseze scrierea, înțelegerea și formarea conexiunilor între diferite concepte. Se urmărește extinderea vocabularului și introducerea unor contexte mai complexe, precum și sedimentarea vocabularului de bază prin utilizarea lui în contexte inedite.",
+        "after": "Curs de vară de germană prin povești, pentru copii care au deja cunoștințe de limba germană.",
+        "reason": "Descriere proprie, completă și fără fragmente importate",
+        "certainty": "certain",
+        "sourceDescriptionMatches": true
+      },
+      {
+        "target": "body",
+        "before": "dezvoltarea exprimarii",
+        "after": "dezvoltarea exprimării",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "lecturăși",
+        "after": "lectură și",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "120 minute",
+        "after": "120 de minute",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 2,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "maxim 10 copii",
+        "after": "maximum 10 copii",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 2,
+        "metadataOccurrences": 0
+      }
+    ],
+    "flags": [
+      "Titlul 9–11 ani, oferta 9–12 ani, slugul 8–11 ani. Confirmați vârsta; păstrați URL-ul."
+    ],
+    "source": "src/pages/deutsch-durch-geschichten-2-copii-8-11-ani/index.tsx"
+  },
+  {
+    "path": "/summer-school-perfect-fit/",
+    "folder": "summer-school-perfect-fit",
+    "status": "PASS",
+    "reviewed": {
+      "title": true,
+      "description": true,
+      "bodyBlocks": 84,
+      "method": "lectură integrală pe blocuri cu deduplicarea textelor identice comune"
+    },
+    "edits": [
+      {
+        "target": "metadata.description",
+        "before": "Cursuri de vară Summer School PERFECT FIT Engleză pentru copii de 6 - 11 ani În sfârșit, după o […]",
+        "after": "Arhiva programului de vară Perfect Fit 2021, cu engleză, cultură generală, activități artistice și jocuri.",
+        "reason": "Descriere proprie, completă și fără fragmente importate",
+        "certainty": "certain",
+        "sourceDescriptionMatches": true
+      },
+      {
+        "target": "body",
+        "before": "sandvis",
+        "after": "sandviș",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "a-și îmbunatăți",
+        "after": "a-și îmbunătăți",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      }
+    ],
+    "flags": [
+      "Ediția 2021 și referințele la măsuri sanitare sunt istorice. Păstrați contextul; nu indicați curs activ fără confirmare."
+    ],
+    "source": "src/pages/summer-school-perfect-fit/index.tsx"
+  },
+  {
+    "path": "/be-your-own-kind-of-beautiful/",
+    "folder": "be-your-own-kind-of-beautiful",
+    "status": "PASS",
+    "reviewed": {
+      "title": true,
+      "description": true,
+      "bodyBlocks": 81,
+      "method": "lectură integrală pe blocuri cu deduplicarea textelor identice comune"
+    },
+    "edits": [
+      {
+        "target": "metadata.description",
+        "before": "Be your own kind of beautiful! Be yourself! Curs de vară de limba engleză pentru adolescenți Disponibil la sediu și online! […]",
+        "after": "Curs de vară de engleză pentru adolescenți despre imaginea de sine, idealurile de frumusețe și influența rețelelor sociale.",
+        "reason": "Descriere proprie, completă și fără fragmente importate",
+        "certainty": "certain",
+        "sourceDescriptionMatches": true
+      },
+      {
+        "target": "body",
+        "before": "față albă ca vărul",
+        "after": "față albă ca varul",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "de la vârstă de 6 ani",
+        "after": "de la vârsta de 6 ani",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "standarul de frumusețe",
+        "after": "standardul de frumusețe",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "de frumusețe devine periculos",
+        "after": "de frumusețe devine periculoasă",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "cea mai bună varianta",
+        "after": "cea mai bună variantă",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "Ne rezervam dreptul de a reprograma cursurile daca nu se inscriu suficienti copii pentru o anumita perioada. Suportul de curs intra in pretul modulului.",
+        "after": "Ne rezervăm dreptul de a reprograma cursurile dacă nu se înscriu suficienți copii pentru o anumită perioadă. Suportul de curs intră în prețul modulului.",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      }
+    ],
+    "flags": [],
+    "source": "src/pages/be-your-own-kind-of-beautiful/index.tsx"
+  },
+  {
+    "path": "/cine-suntem/monica-arsenie/",
+    "folder": "monica-arsenie",
+    "status": "PASS",
+    "reviewed": {
+      "title": true,
+      "description": true,
+      "bodyBlocks": 13,
+      "method": "lectură integrală pe blocuri cu deduplicarea textelor identice comune"
+    },
+    "edits": [
+      {
+        "target": "metadata.description",
+        "before": "Licențiată în filologie, specializarea: limba și literatura română – limba și literatura engleză, Universitatea București, 2012 Absolventă a modulului psiho-pedagogic, nivelul I și II, Facultatea de Psihologie și Științele Educației, Universitatea din București, 2012 Absolventă a programului de master “Cultura și civilizația ebraică”, Universitatea București, 2014",
+        "after": "Descoperă studiile și experiența Monicăi Arsenie în predarea limbii engleze și dezvoltarea profesională.",
+        "reason": "Descriere proprie, completă și fără fragmente importate",
+        "certainty": "certain",
+        "sourceDescriptionMatches": true
+      },
+      {
+        "target": "body",
+        "before": "Universitatea București",
+        "after": "Universitatea din București",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 2,
+        "metadataOccurrences": 2
+      },
+      {
+        "target": "body",
+        "before": "psiho-pedagogic",
+        "after": "psihopedagogic",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 1
+      },
+      {
+        "target": "body",
+        "before": "nivelul I și II",
+        "after": "nivelurile I și II",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 1
+      },
+      {
+        "target": "body",
+        "before": "numeroase gradinițe",
+        "after": "numeroase grădinițe",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "Gradinița Blue Fairy",
+        "after": "Grădinița Blue Fairy",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "Gradinița Sfantul Andrei",
+        "after": "Grădinița Sfântul Andrei",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      }
+    ],
+    "flags": [],
+    "source": "src/pages/monica-arsenie/index.tsx"
+  },
+  {
+    "path": "/cine-suntem/ionela-alina-croitoru/",
+    "folder": "ionela-alina-croitoru",
+    "status": "PASS",
+    "reviewed": {
+      "title": true,
+      "description": true,
+      "bodyBlocks": 16,
+      "method": "lectură integrală pe blocuri cu deduplicarea textelor identice comune"
+    },
+    "edits": [
+      {
+        "target": "metadata.description",
+        "before": "icențiată în filologie : Facultatea de Litere, Universitatea din Craiova, specializare: limba și literatura română – limba și literatura engleză, 2011 Licențiată în Comunicare și relații publice: Facultatea de Litere, Universitatea din Craiova, specializare: Comunicare și relații publice, 2012 Absolventa a Modulului psiho-pedagogic, Nivelul I (2011), Nivelul II (2013), Departamentului pentru pregatirea personalului didactic",
+        "after": "Ionela-Alina Croitoru, profesoară de engleză cu formare în filologie, comunicare și relații publice.",
+        "reason": "Descriere proprie, completă și fără fragmente importate",
+        "certainty": "certain",
+        "sourceDescriptionMatches": true
+      },
+      {
+        "target": "body",
+        "before": "filologie :",
+        "after": "filologie:",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 1
+      },
+      {
+        "target": "body",
+        "before": "Absolventa a Modulului psiho-pedagogic, Nivelul",
+        "after": "Absolventă a modulului psihopedagogic, nivelul",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 1
+      },
+      {
+        "target": "body",
+        "before": "pentru pregatirea",
+        "after": "pentru pregătirea",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 1
+      },
+      {
+        "target": "body",
+        "before": "Grad didactic :",
+        "after": "Grad didactic:",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      }
+    ],
+    "flags": [
+      "Numele Școala Generală „Nicolae” pare incomplet. Verificați numai cu titulara / operatorul."
+    ],
+    "source": "src/pages/ionela-alina-croitoru/index.tsx"
+  },
+  {
+    "path": "/cine-suntem/catalina-irimia/",
+    "folder": "catalina-irimia",
+    "status": "PASS",
+    "reviewed": {
+      "title": true,
+      "description": true,
+      "bodyBlocks": 10,
+      "method": "lectură integrală pe blocuri cu deduplicarea textelor identice comune"
+    },
+    "edits": [
+      {
+        "target": "metadata.description",
+        "before": "Cătălina Irimia Formare profesională Absolventă a Facultății de Litere și Științe, specializarea limbă și literatura română – limbă […]",
+        "after": "Descoperă formarea și experiența Cătălinei Irimia în predarea limbii engleze și participarea la conferințe profesionale.",
+        "reason": "Descriere proprie, completă și fără fragmente importate",
+        "certainty": "certain",
+        "sourceDescriptionMatches": true
+      },
+      {
+        "target": "body",
+        "before": "specializarea limbă și literatura română – limbă și literatura engleză",
+        "after": "specializarea limba și literatura română – limba și literatura engleză",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "Profesor limba engleză",
+        "after": "Profesor de limba engleză",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "Day –Metode",
+        "after": "Day – Metode",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      }
+    ],
+    "flags": [],
+    "source": "src/pages/catalina-irimia/index.tsx"
+  },
+  {
+    "path": "/structura-anului-scolar-2018-2019/",
+    "folder": "structura-anului-scolar-2018-2019",
+    "status": "PASS",
+    "reviewed": {
+      "title": true,
+      "description": true,
+      "bodyBlocks": 53,
+      "method": "lectură integrală pe blocuri cu deduplicarea textelor identice comune"
+    },
+    "edits": [
+      {
+        "target": "metadata.description",
+        "before": "Structura anului școlar 2018-2019 și cele mai importante activități Structura anului școlar la Pro Erudio urmează structura anului școlar din învățământul […]",
+        "after": "Calendarul Pro Erudio pentru anul școlar 2018–2019, cu vacanțe, zile libere, teste de progres și evenimente.",
+        "reason": "Descriere proprie, completă și fără fragmente importate",
+        "certainty": "certain",
+        "sourceDescriptionMatches": true
+      },
+      {
+        "target": "body",
+        "before": "anii antreriori",
+        "after": "anii anteriori",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "cu una mai puține",
+        "after": "cu una mai puțin",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "adica",
+        "after": "adică",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "vacanță intersemestriala",
+        "after": "vacanță intersemestrială",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "vacanță de vara",
+        "after": "vacanță de vară",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "( sâmbătă",
+        "after": "(sâmbătă",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "5 octombrie(Ziua",
+        "after": "5 octombrie (Ziua",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "periodele aglomerate",
+        "after": "perioadele aglomerate",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "perioda tezelor",
+        "after": "perioada tezelor",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "Săptămână dinaintea",
+        "after": "Săptămâna dinaintea",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      }
+    ],
+    "flags": [
+      "Date istorice conservate. Nomenclatura din 2018 poate fi păstrată pentru documentare."
+    ],
+    "source": "src/pages/structura-anului-scolar-2018-2019/index.tsx"
+  },
+  {
+    "path": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/successful-writers-copii-9-12-ani/",
+    "folder": "successful-writers-copii-9-12-ani",
+    "status": "PASS",
+    "reviewed": {
+      "title": true,
+      "description": true,
+      "bodyBlocks": 83,
+      "method": "lectură integrală pe blocuri cu deduplicarea textelor identice comune"
+    },
+    "edits": [
+      {
+        "target": "metadata.description",
+        "before": "Iti place sa citesti, dar ai si talent la scris? Vrei sa-ti imbunatatesti abilitatile de redactare, dar si cele de interpretare a unui text literar si nu numai? Cursul propus de noi se desfasoara pe doua coordonate: mai intai se analizeaza in detaliu un fragment literar sau chiar un text functional, iar apoi se “incearca mana”, adica sunteti invitati sa urmati modelul… Mult succes!",
+        "after": "Curs de vară de redactare în limba engleză, cu exerciții pentru povești, articole, rapoarte, recenzii și scrisori.",
+        "reason": "Descriere proprie, completă și fără fragmente importate",
+        "certainty": "certain",
+        "sourceDescriptionMatches": true
+      },
+      {
+        "target": "body",
+        "before": "adică sunteți invitați să urmați modelul",
+        "after": "adică ești invitat să urmezi modelul",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "scrisoarea ( oficială",
+        "after": "scrisoarea (oficială",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "de vară2015",
+        "after": "de vară 2015",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "120 minute",
+        "after": "120 de minute",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "înscrierii.Cursanții",
+        "after": "înscrierii. Cursanții",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "nivel de cunoștinte",
+        "after": "nivelul de cunoștințe",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      }
+    ],
+    "flags": [
+      "Titlul 9–12 ani, oferta 11–16 ani, numărul de cursanți apare 8 sau 6. Nu ghiciți valorile; calendarul 2019 rămâne istoric."
+    ],
+    "source": "src/pages/successful-writers-copii-9-12-ani/index.tsx"
+  },
+  {
+    "path": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog/",
+    "folder": "curs-de-dezvoltare-personala-cu-psiholog",
+    "status": "PASS",
+    "reviewed": {
+      "title": true,
+      "description": true,
+      "bodyBlocks": 98,
+      "method": "lectură integrală pe blocuri cu deduplicarea textelor identice comune"
+    },
+    "edits": [
+      {
+        "target": "metadata.description",
+        "before": "Curs de dezvoltare personală cu psiholog Dezvoltare emoțională pentru copii de 4 - 7 ani ezvoltare emoțională înseamnă faptul de a […]",
+        "after": "Arhiva atelierului de dezvoltare personală cu psiholog pentru copii de 4–7 ani, despre emoții, relații și autocunoaștere.",
+        "reason": "Descriere proprie, completă și fără fragmente importate",
+        "certainty": "certain",
+        "sourceDescriptionMatches": true
+      },
+      {
+        "target": "body",
+        "before": "personalăcu psiholog",
+        "after": "personală cu psiholog",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "pentru a dezvoltă relații",
+        "after": "pentru a dezvolta relații",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "de auto-acceptare",
+        "after": "de autoacceptare",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "identificarea consecințele",
+        "after": "identificarea consecințelor",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "identificarea emoțiile",
+        "after": "identificarea emoțiilor",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "pentru a-i ajută",
+        "after": "pentru a-i ajuta",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "3 saptamani consecutive",
+        "after": "3 săptămâni consecutive",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "1 ședința individuală",
+        "after": "1 ședință individuală",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      }
+    ],
+    "flags": [
+      "Calendar 2018 cu intrarea „18– 6iulie” incompletă. Nu adăugați luna absentă fără probă."
+    ],
+    "source": "src/pages/curs-de-dezvoltare-personala-cu-psiholog/index.tsx"
+  },
+  {
+    "path": "/de-ce-limba-engleza/",
+    "folder": "de-ce-limba-engleza",
+    "status": "PASS",
+    "reviewed": {
+      "title": true,
+      "description": true,
+      "bodyBlocks": 30,
+      "method": "lectură integrală pe blocuri cu deduplicarea textelor identice comune"
+    },
+    "edits": [
+      {
+        "target": "metadata.description",
+        "before": "De ce limba engleză? Într-o lume dominată de internet și tehnologie – care avansează mai repede decât putem noi ține […]",
+        "after": "Un articol despre folosirea limbii engleze și despre diferite modalități de învățare, de la studiul individual la cursurile în grup.",
+        "reason": "Descriere proprie, completă și fără fragmente importate",
+        "certainty": "certain",
+        "sourceDescriptionMatches": true
+      },
+      {
+        "target": "title-or-body",
+        "before": "De ce limba engleza?",
+        "after": "De ce limba engleză?",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 9,
+        "metadataOccurrences": 2
+      },
+      {
+        "target": "body",
+        "before": "această limba de origine",
+        "after": "această limbă de origine",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "nu mai putem imagina",
+        "after": "nu ne mai putem imagina",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "o altă limba",
+        "after": "o altă limbă",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "Această limba",
+        "after": "Această limbă",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "în cultură tinerilor",
+        "after": "în cultura tinerilor",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "și ușurință cu care",
+        "after": "și ușurința cu care",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "formă de plural",
+        "after": "forma de plural",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "își schimbă formă",
+        "after": "își schimbă forma",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "putem observă",
+        "after": "putem observa",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "a două limba oficială",
+        "after": "a doua limbă oficială",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "prima limba străină",
+        "after": "prima limbă străină",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "Cu evidențele excepții",
+        "after": "Cu evidentele excepții",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "de a analiză",
+        "after": "de a analiza",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "perfomanțele",
+        "after": "performanțele",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "exersarea memorie,",
+        "after": "exersarea memoriei,",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "găsiți in articolul:10",
+        "after": "găsiți în articolul: 10",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "verify-source-boundary",
+        "sourceOccurrences": 0,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "abordare si metode",
+        "after": "abordare și metode",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "într-o clasa",
+        "after": "într-o clasă",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "O altă varianta",
+        "after": "O altă variantă",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "Deși varintă",
+        "after": "Deși varianta",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "putem ajută copiii",
+        "after": "putem ajuta copiii",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      },
+      {
+        "target": "body",
+        "before": "o perspectiva largă",
+        "after": "o perspectivă largă",
+        "reason": "Corectură de ortografie, acord, diacritice sau delimitare",
+        "certainty": "certain-rendered",
+        "sourceOccurrences": 1,
+        "metadataOccurrences": 0
+      }
+    ],
+    "flags": [],
+    "source": "src/pages/de-ce-limba-engleza/index.tsx"
+  },
+  {
+    "path": "/declaratie-de-consimtamant/",
+    "folder": "declaratie-de-consimtamant",
+    "status": "PASS",
+    "reviewed": {
+      "title": true,
+      "description": true,
+      "bodyBlocks": 6,
+      "method": "lectură integrală pe blocuri cu deduplicarea textelor identice comune"
+    },
+    "edits": [
+      {
+        "target": "metadata.description",
+        "before": "Declar prin aceasta că sunt de acord cu participarea copilului meu/minorului aflat sub tutela mea la cursurile organizate de Centrul Pro Erudio SRL. Îmi exprim în mod expres și neechivoc acordul privind prelucrarea următoarelor date cu caracter personal ale Minorului aflat sub tutela mea: nume și prenume, vârstă, școala de proveniență, de către Organizator pe întreaga durată a desfășurării cursurilor.",
+        "after": "Citește declarația Pro Erudio privind participarea la cursuri, prelucrarea datelor personale și retragerea consimțământului.",
+        "reason": "Descriere proprie, completă și fără fragmente importate",
+        "certainty": "certain",
+        "sourceDescriptionMatches": true
+      }
+    ],
+    "flags": [
+      "Text juridic autentic: păstrat ca atare. Corectura din document și aprobarea celor declarate aparțin operatorului. Numai descriere SEO propusă."
+    ],
+    "source": "src/pages/declaratie-de-consimtamant/index.tsx"
+  }
+]

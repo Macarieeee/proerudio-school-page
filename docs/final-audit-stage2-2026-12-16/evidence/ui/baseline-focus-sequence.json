@@ -1,0 +1,878 @@
+[
+  {
+    "route": "/",
+    "firstTab": {
+      "href": "https://wa.me/40724527838",
+      "name": "Scrie-ne pe WhatsApp la 0724 527 838",
+      "selector": "A",
+      "covered": "privacy-banner",
+      "fullCover": true
+    },
+    "covered": [
+      {
+        "href": "https://wa.me/40724527838",
+        "name": "Scrie-ne pe WhatsApp la 0724 527 838",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "/cursuri-de-limba-engleza-pentru-copii-si-adolescenti/",
+        "name": "Vezi cursurile",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "/inscriere-cursuri-pro-erudio/",
+        "name": "Înscrie-te",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "#friendly-courses",
+        "name": "Explorează cursurile",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+        "name": "Detalii curs",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-for-english/",
+        "name": "Detalii curs",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/",
+        "name": "Detalii curs",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-fce-cae-cpe/",
+        "name": "Detalii curs",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/cine-suntem/",
+        "name": "Citește mai multe",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": null,
+        "name": "MăreșteCambridge GOLD 2025–2026",
+        "selector": "BUTTON",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": null,
+        "name": "MăreșteCambridge GOLD 2026–2027",
+        "selector": "BUTTON",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/cine-suntem/",
+        "name": "Educație completăCursuri de limbi străine și activități care dezvoltă calitățile native, echilibrul emoțional și valoril",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/descopera-magia-dansului/",
+        "name": "Cursuri de dansPentru copii de 5 - 9 ani completează oferta noastră educațională, contribuind prin mișcare și expresie a",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/alte-cursuri-pentru-copii/cursuri-de-limba-germana-pentru-copii-si-adolescenti/",
+        "name": "Wieso nicht?Cursuri de limba germană pentru copii și adolescenți (4–16 ani), o provocare pentru cei care cred că germana",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/cursuri-de-vara/",
+        "name": "Cursuri de varăPrograme pentru copii și adolescenți, gândite pe module, pentru vacanțe active cu accent pe dezvoltarea a",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/cursuri-vara/storytime",
+        "name": "Află mai mult",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/cinematics-copii-13-18-ani/",
+        "name": "Află mai mult",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "https://tabere.proerudio.ro",
+        "name": "Află mai mult",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/niveluri-limba-engleza-a1-a2-b1-b2-c1-c2/",
+        "name": "Citește articolul: Nivelurile de limba engleză A1–C2: ce înseamnă și cum îți afli nivelul?",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+        "name": "Citește articolul: Examen Cambridge English: de ce să îl susții?",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/8-motive-sa-mi-trimit-copilul-tabara",
+        "name": "Citește articolul: 8 motive să-mi trimit copilul într-o tabără",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite/",
+        "name": "Citește articolul: Copii fericiți versus copii de succes",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/articole",
+        "name": "Vezi toate articolele",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "mailto:office@proerudio.ro",
+        "name": "office@proerudio.ro",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": null,
+        "name": "Alege preferințele",
+        "selector": "BUTTON",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": null,
+        "name": "Alege preferințele",
+        "selector": "BUTTON",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/cine-suntem/",
+        "name": "Citește mai multe",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/inscriere-cursuri-pro-erudio/",
+        "name": "Înscrie-te",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "/",
+        "name": "",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "https://www.facebook.com/proerudio?locale=ro_RO",
+        "name": "Facebook Pro Erudio",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "https://www.instagram.com/pro_erudio/",
+        "name": "Instagram Pro Erudio",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "https://www.youtube.com/@ProerudioRo",
+        "name": "YouTube Pro Erudio",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/cursuri-de-limba-engleza-pentru-copii-si-adolescenti/",
+        "name": "Cursuri de limba engleză",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "/alte-cursuri-pentru-copii/",
+        "name": "Alte cursuri pentru copii",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "/cursuri-de-vara/",
+        "name": "Cursuri de vară",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "https://tabere.proerudio.ro",
+        "name": "Tabere",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "/cine-suntem/",
+        "name": "Despre noi",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "/cursuri-de-pregatire-pentru-examene/",
+        "name": "Examene Cambridge",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/articole-pro-erudio/",
+        "name": "Ultimele articole",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/inscriere-cursuri-pro-erudio/",
+        "name": "Înscriere cursuri",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "/contact/",
+        "name": "Contact",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "https://wa.me/40724527838",
+        "name": "0724.527.838",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "https://wa.me/40771753323",
+        "name": "0771.753.323",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "mailto:office@proerudio.ro",
+        "name": "office@proerudio.ro",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "/termeni-si-conditii-de-utilizare/",
+        "name": "Termeni și condiții de utilizare",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": null,
+        "name": "Preferințe cookie",
+        "selector": "BUTTON",
+        "covered": "privacy-banner",
+        "fullCover": true
+      }
+    ]
+  },
+  {
+    "route": "/contact/",
+    "firstTab": {
+      "href": "https://wa.me/40724527838",
+      "name": "Scrie-ne pe WhatsApp la 0724 527 838",
+      "selector": "A",
+      "covered": "privacy-banner",
+      "fullCover": true
+    },
+    "covered": [
+      {
+        "href": "https://wa.me/40724527838",
+        "name": "Scrie-ne pe WhatsApp la 0724 527 838",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "mailto:office@proerudio.ro",
+        "name": "Scrie-ne un email",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "https://wa.me/40724527838",
+        "name": "Contactează-ne pe WhatsApp",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "https://wa.me/40771753323",
+        "name": "0771 753 323",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "https://wa.me/40724527838",
+        "name": "0724 527 838",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "https://wa.me/40771753323",
+        "name": "0771 753 323",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "https://wa.me/40724527838",
+        "name": "Solicită o programare pe WhatsApp",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "https://wa.me/40771753323",
+        "name": "0771 753 323",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "https://wa.me/40771753323",
+        "name": "Trimite un mesaj pe WhatsApp",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": null,
+        "name": "Alege preferințele",
+        "selector": "BUTTON",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": null,
+        "name": "Alege preferințele",
+        "selector": "BUTTON",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": null,
+        "name": "Alege preferințele",
+        "selector": "BUTTON",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": null,
+        "name": "Alege preferințele",
+        "selector": "BUTTON",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/",
+        "name": "www.proerudio.ro",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "/structura-anului-scolar-2026-2027/",
+        "name": "Calendar școlarStructura anului școlar 2026–2027",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "https://tabere.proerudio.ro",
+        "name": "Experiențe de neuitatTabere Pro Erudio",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/articole-pro-erudio/",
+        "name": "Inspirație și educațieArticolele noastre",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "/",
+        "name": "",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "https://www.facebook.com/proerudio?locale=ro_RO",
+        "name": "Facebook Pro Erudio",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "https://www.instagram.com/pro_erudio/",
+        "name": "Instagram Pro Erudio",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "https://www.youtube.com/@ProerudioRo",
+        "name": "YouTube Pro Erudio",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "/cursuri-de-limba-engleza-pentru-copii-si-adolescenti/",
+        "name": "Cursuri de limba engleză",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "/alte-cursuri-pentru-copii/",
+        "name": "Alte cursuri pentru copii",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/cursuri-de-vara/",
+        "name": "Cursuri de vară",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "https://tabere.proerudio.ro",
+        "name": "Tabere",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "/cine-suntem/",
+        "name": "Despre noi",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "/cursuri-de-pregatire-pentru-examene/",
+        "name": "Examene Cambridge",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "/articole-pro-erudio/",
+        "name": "Ultimele articole",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "/inscriere-cursuri-pro-erudio/",
+        "name": "Înscriere cursuri",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "/contact/",
+        "name": "Contact",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "https://wa.me/40724527838",
+        "name": "0724.527.838",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "https://wa.me/40771753323",
+        "name": "0771.753.323",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "mailto:office@proerudio.ro",
+        "name": "office@proerudio.ro",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "/termeni-si-conditii-de-utilizare/",
+        "name": "Termeni și condiții de utilizare",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": null,
+        "name": "Preferințe cookie",
+        "selector": "BUTTON",
+        "covered": "privacy-banner",
+        "fullCover": true
+      }
+    ]
+  },
+  {
+    "route": "/inscriere-cursuri-pro-erudio/",
+    "firstTab": {
+      "href": "#continut-principal",
+      "name": "Sari la conținut",
+      "selector": "A",
+      "covered": null,
+      "fullCover": false
+    },
+    "covered": [
+      {
+        "href": null,
+        "name": "Alege cursulCurs de limba engleza – JOIN US IN ENGLISHLANDCurs de limba engleza – JOIN US FOR ENGLISHCurs de limba engle",
+        "selector": "SELECT",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": null,
+        "name": "Alege sediulCoșbucOrizontOnlineFără preferință",
+        "selector": "SELECT",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": null,
+        "name": "schedule",
+        "selector": "INPUT",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": null,
+        "name": "parent",
+        "selector": "INPUT",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": null,
+        "name": "phone",
+        "selector": "INPUT",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": null,
+        "name": "email",
+        "selector": "INPUT",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": null,
+        "name": "consent",
+        "selector": "INPUT",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/declaratie-de-consimtamant/",
+        "name": "Consultă declarația de consimțământ a centrului",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": null,
+        "name": "rules",
+        "selector": "INPUT",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "/regulament-de-ordine-interioara/",
+        "name": "regulamentul de funcționare",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": null,
+        "name": "Trimite solicitarea",
+        "selector": "BUTTON",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/curs-de-limba-engleza-join-us-in-englishland/",
+        "name": "Curs de limba engleza – JOIN US IN ENGLISHLANDDescoperă cursul→",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ketpet/",
+        "name": "Curs de limba engleza Head For Key/PreliminaryDescoperă cursul→",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-fce-cae-cpe/",
+        "name": "Curs de limba engleza HEAD FOR FCE/CAE/CPEDescoperă cursul→",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-ielts/",
+        "name": "Curs de limba engleza HEAD FOR IELTSDescoperă cursul→",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-pentru-tineri-head-for-toefl/",
+        "name": "Curs de limba engleza pentru tineri HEAD FOR TOEFLDescoperă cursul→",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/cursuri-de-weekend-in-limba-engleza/curs-de-limba-engleza-style-up/",
+        "name": "Curs de creație în limba engleză Style Up!Descoperă cursul→",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": null,
+        "name": "Vezi mai mult",
+        "selector": "BUTTON",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/structura-anului-scolar-2026-2027/",
+        "name": "Calendar școlarStructura anului școlar 2026–2027",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "https://tabere.proerudio.ro",
+        "name": "Experiențe de neuitatTabere Pro Erudio",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/articole-pro-erudio/",
+        "name": "Inspirație și educațieArticolele noastre",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/",
+        "name": "",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "https://www.facebook.com/proerudio?locale=ro_RO",
+        "name": "Facebook Pro Erudio",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "https://www.instagram.com/pro_erudio/",
+        "name": "Instagram Pro Erudio",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "https://www.youtube.com/@ProerudioRo",
+        "name": "YouTube Pro Erudio",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/cursuri-de-limba-engleza-pentru-copii-si-adolescenti/",
+        "name": "Cursuri de limba engleză",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "/alte-cursuri-pentru-copii/",
+        "name": "Alte cursuri pentru copii",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "/cursuri-de-vara/",
+        "name": "Cursuri de vară",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "https://tabere.proerudio.ro",
+        "name": "Tabere",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "/cine-suntem/",
+        "name": "Despre noi",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "/cursuri-de-pregatire-pentru-examene/",
+        "name": "Examene Cambridge",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/articole-pro-erudio/",
+        "name": "Ultimele articole",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "/inscriere-cursuri-pro-erudio/",
+        "name": "Înscriere cursuri",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "/contact/",
+        "name": "Contact",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "https://wa.me/40724527838",
+        "name": "0724.527.838",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "https://wa.me/40771753323",
+        "name": "0771.753.323",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": false
+      },
+      {
+        "href": "mailto:office@proerudio.ro",
+        "name": "office@proerudio.ro",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": "/termeni-si-conditii-de-utilizare/",
+        "name": "Termeni și condiții de utilizare",
+        "selector": "A",
+        "covered": "privacy-banner",
+        "fullCover": true
+      },
+      {
+        "href": null,
+        "name": "Preferințe cookie",
+        "selector": "BUTTON",
+        "covered": "privacy-banner",
+        "fullCover": true
+      }
+    ]
+  }
+]

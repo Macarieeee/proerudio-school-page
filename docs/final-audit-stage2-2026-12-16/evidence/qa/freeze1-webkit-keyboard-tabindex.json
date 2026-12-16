@@ -1,0 +1,26 @@
+﻿[
+  {
+    "name": "default",
+    "focus": {
+      "tag": "BUTTON",
+      "id": "",
+      "text": "Second control"
+    }
+  },
+  {
+    "name": "explicit-zero",
+    "focus": {
+      "tag": "A",
+      "id": "first",
+      "text": "Skip link"
+    }
+  },
+  {
+    "name": "positive",
+    "focus": {
+      "tag": "A",
+      "id": "first",
+      "text": "Skip link"
+    }
+  }
+]

@@ -1,3 +1,6 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { ArticleIntroduction, ContentHeading } from '@/components/ContentPresentation';
+import { Sprout as ContentSproutIcon, Puzzle as ContentPuzzleIcon, CalendarDays as ContentCalendarDaysIcon } from 'lucide-react';
 import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 
@@ -5,7 +8,7 @@ import ContentPageLayout from '@/components/ContentPageLayout';
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite.jpg"} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={"/media/c4b3657aaa2b4efdbb26.webp"} srcSet={`${import.meta.env.BASE_URL}media/26214c33e735582ad70a.webp 640w, ${import.meta.env.BASE_URL}media/c4b3657aaa2b4efdbb26.webp 1200w`} sizes="100vw" alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/articole-pro-erudio/"}>
@@ -15,7 +18,7 @@ export default function Page() {
           </svg>
           {"Toate articolele"}
         </a>
-        <p className={"mb-4 flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.2em] text-background/75"}>
+        {" "}<p className={"mb-4 flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.2em] text-background/75"}>
           <svg xmlns={"http://www.w3.org/2000/svg"} width={"24"} height={"24"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"} className={"lucide lucide-book-open h-4 w-4"}>
             <path d={"M12 7v14"}></path>
             <path d={"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"}></path>
@@ -45,9 +48,9 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-purple">
       <section className={"mobile-page-intro"} aria-label={"Copii fericiți versus copii de succes – secretele unei copilării fericite"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite.jpg"} alt={"Copii fericiți versus copii de succes – secretele unei copilării fericite"} decoding={"async"} />
+        <img loading="lazy" src={"/media/c4b3657aaa2b4efdbb26.webp"} alt={"Copii fericiți versus copii de succes – secretele unei copilării fericite"} decoding={"async"} />
         <h1>
           {"Copii fericiți versus copii de succes – secretele unei copilării fericite"}
         </h1>
@@ -66,7 +69,7 @@ export default function Page() {
                 <div>
                   <div>
                     <div>
-                      <img alt={""} decoding={"async"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/Copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite.jpg 1200w, https://www.proerudio.ro/wp-content/uploads/2016/01/Copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite-300x120.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2016/01/Copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite-768x307.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2016/01/Copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite-1024x410.jpg 1024w, https://www.proerudio.ro/wp-content/uploads/2016/01/Copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite-260x104.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2016/01/Copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite-50x20.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/Copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite-150x60.jpg 150w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/Copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite.jpg"} className={"original-intro-image"} />
+                      <img loading="lazy" alt={""} decoding={"async"} srcSet={"/media/c4b3657aaa2b4efdbb26.webp 1200w, /media/bac5e63a1ae2c40fe863.webp 300w, /media/5b263d15443e0e166cc5.webp 768w, /media/4f9d6caf82f8bdb52603.webp 1024w, /media/f0b7afc2513f83ff4a58.webp 260w, /media/609ca03e676d6638df5f.webp 50w, /media/06fb6d81b7a5dba0b22b.webp 150w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"/media/c4b3657aaa2b4efdbb26.webp"} className={"original-intro-image"} />
                     </div>
                   </div>
                 </div>
@@ -87,12 +90,12 @@ export default function Page() {
                             </div>
                             <div>
                               <div>
-                                <div data-href={"http://www.proerudio.ro/copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite/"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"true"}></div>
+                                <div data-href={"/copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite/"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"true"}></div>
                               </div>
                             </div>
                             <div>
                               <div>
-                                <p>
+                                <ArticleIntroduction title={"Copii fericiți versus copii de succes – secretele unei copilării fericite"} label={"Dezvoltare și încredere"} icon={ContentSproutIcon}><p>
                                   {"Când vine vorba de copii, părinții din zilele noastre par să fi înlocuit noțiunea de “"}
                                   <strong>
                                     {"fericire"}
@@ -104,11 +107,12 @@ export default function Page() {
                                   {"”. Evaluează reușitele propriilor copii prin comparație cu cele ale copilului prietenei / vecinei etc."}
                                   <br />
                                   {"\nCe rezultat a obținut la olimpiada de matematică? Care este media generală de anul trecut? La ce vârstă și-a dat "}
-                                  <a href={"http://www.proerudio.ro/client-item/cursuri-pregatire-examene-cambridge/"} target={"_blank"}>
+                                  <a href="/examen-cambridge-english-de-ce-sa-il-sustii/">
                                     {"examenul Cambridge"}
                                   </a>
-                                  {"? Ce nivel? Ce activități extracurriculare mai face? Dar sporturi? La ce facultate (de preferat în străinătate) ar vrea să-l trimită? Cum reușesc ei să aibă un copil atât de sociabil/perseverent/haios etc.? Ce altceva pot face eu ca părinte pentru a avea un copil ca și ei? Iar de aici până la sentimentul de vina că nu am făcut suficient sau că am greșit (având totuși cele mai bune intenții) este doar un pas."}
-                                </p>
+                                  {"? Ce nivel? Ce activități extracurriculare mai face? Dar sporturi? La ce facultate (de preferat în străinătate) ar vrea să-l trimită? Cum reușesc ei să aibă un copil atât de sociabil/perseverent/haios etc.? Ce altceva pot face eu ca părinte pentru a avea un copil ca și ei? Iar de aici până la sentimentul de vină că nu am făcut suficient sau că am greșit (având totuși cele mai bune intenții) este doar un pas."}
+                                </p></ArticleIntroduction>
+
                               </div>
                             </div>
                             <div>
@@ -117,12 +121,12 @@ export default function Page() {
                               </div>
                               <p>
                                 <span>
-                                  {"Convingerea că un părinte “responsabil” ia în considerare toate obstacolele pe care le-ar putea întâmpina în crearea unui copil model și muncește peste măsură pentru a-i asigura acestuia condițiile optime pentru a deveni cel mai bun, cel mai apreciat, cel mai inteligent, etc. pune foarte multă presiune atât pe copil, cât și pe părinte. Acest fapt riscă să compromită relația pe care aceștia ar putea să o clădească în absența acestor comparații demoralizatoare. "}
+                                  {"Convingerea că un părinte “responsabil” ia în considerare toate obstacolele pe care le-ar putea întâmpina în crearea unui copil model și muncește peste măsură pentru a-i asigura acestuia condițiile optime pentru a deveni cel mai bun, cel mai apreciat, cel mai inteligent etc. pune foarte multă presiune atât pe copil, cât și pe părinte. Acest fapt riscă să compromită relația pe care aceștia ar putea să o clădească în absența acestor comparații demoralizatoare. "}
                                 </span>
                               </p>
                               <p>
                                 <span>
-                                  {"În plus, din dorința exagerată de a găsi această formulă “de succes” părinții uită ceva esențial, anume ceea ce își dorește copilul, ceea ce îl face pe el fericit, care sunt nevoile lui, iar uneori răspunsul este atât de simplu încât este neglijat sau desființat pe loc că fiind o prostie."}
+                                  {"În plus, din dorința exagerată de a găsi această formulă “de succes” părinții uită ceva esențial, anume ceea ce își dorește copilul, ceea ce îl face pe el fericit, care sunt nevoile lui, iar uneori răspunsul este atât de simplu încât este neglijat sau desființat pe loc ca fiind o prostie."}
                                 </span>
                               </p>
                             </div>
@@ -133,16 +137,16 @@ export default function Page() {
                                   <strong>
                                     {"de mai puține lucruri decât ne-am putea noi imagina"}
                                   </strong>
-                                  {", iar fericirea lor este atât de ușor de obținut încât"}
+                                  {", iar fericirea lor este atât de ușor de obținut încât "}
                                   <br />
                                   <span>
                                     {"este păcat să nu încercăm"}
                                   </span>
                                   {" măcar."}
                                 </p>
-                                <h4>
+                                <ContentHeading as="p" data-heading-style="h4" icon={ContentSproutIcon}>
                                   {"Iată aici câteva dintre cele mai importante nevoi ale copiilor:"}
-                                </h4>
+                                </ContentHeading>
                               </div>
                             </div>
                             <div>
@@ -151,27 +155,27 @@ export default function Page() {
                                   <div>
                                     <div>
                                       <div>
-                                        <h3>
+                                        <ContentHeading as="h3" icon={ContentSproutIcon}>
                                           <span>
                                             <span>
                                               {"1. Mese regulate și echilibrate"}
                                             </span>
                                           </span>
-                                        </h3>
+                                        </ContentHeading>
                                       </div>
                                     </div>
                                     <div>
                                       <div>
-                                        <h5>
+                                        <ContentHeading as="p" data-heading-style="h5" icon={ContentSproutIcon}>
                                           {"Știu ce gândiți!"}
                                           <br />
                                           {"\nEste prea simplu să asigure fericirea!"}
-                                        </h5>
+                                        </ContentHeading>
                                         <p>
-                                          {"Poate că da, dar s-a întâmplat vreodată să simțiți că nu va mai puteți înțelege cu propriul copil după ce l-ați luat direct de la grădiniță și l-ați dus la înot fără să-i fi dat o gustare înainte fiindcă erați contra-cronometru? Sau poate ați fost la o masă festivă în familie la care felul principal a fost servit cu 2 ore întârziere?"}
+                                          {"Poate că da, dar s-a întâmplat vreodată să simțiți că nu vă mai puteți înțelege cu propriul copil după ce l-ați luat direct de la grădiniță și l-ați dus la înot fără să-i fi dat o gustare înainte fiindcă erați contracronometru? Sau poate ați fost la o masă festivă în familie la care felul principal a fost servit cu 2 ore întârziere?"}
                                         </p>
                                         <p>
-                                          {"Un copil fericit este un copil căruia părinții îi satisfac în primul rând necesitățile de baza la timp. E adevărat că mesele regulate și hrană sănătoasă nu aduc fericirea, însă o susțin, iar absența acestora poate crea neplăceri considerabile de ambele părți."}
+                                          {"Un copil fericit este un copil căruia părinții îi satisfac în primul rând necesitățile de bază la timp. E adevărat că mesele regulate și hrana sănătoasă nu aduc fericirea, însă o susțin, iar absența acestora poate crea neplăceri considerabile de ambele părți."}
                                         </p>
                                       </div>
                                     </div>
@@ -185,13 +189,13 @@ export default function Page() {
                                   <div>
                                     <div>
                                       <div>
-                                        <h3>
+                                        <ContentHeading as="h3" icon={ContentSproutIcon}>
                                           <span>
                                             <span>
                                               {"2. Nevoia de odihnă"}
                                             </span>
                                           </span>
-                                        </h3>
+                                        </ContentHeading>
                                       </div>
                                     </div>
                                     <div>
@@ -216,29 +220,29 @@ export default function Page() {
                                   <div>
                                     <div>
                                       <div>
-                                        <h3>
+                                        <ContentHeading as="h3" icon={ContentPuzzleIcon}>
                                           <span>
                                             <span>
                                               {"3. Joacă liberă"}
                                             </span>
                                           </span>
-                                        </h3>
+                                        </ContentHeading>
                                       </div>
                                     </div>
                                     <div>
                                       <div>
-                                        <h5>
+                                        <ContentHeading as="p" data-heading-style="h5" icon={ContentPuzzleIcon}>
                                           {"Joaca nestructurată a devenit o raritate în zilele noastre."}
-                                        </h5>
+                                        </ContentHeading>
                                         <p>
-                                          {"Pe vremuri, copiii își inventau propriile jocuri. Imaginația zburda și cu câteva mașini făcute din cutii de chibrituri, iar celelalte chibriturile aranjate sub formă de stradă, inventau povești cu super-eroi și curse fantastice. Astfel, se jucau, își îmbogățeau vocabularul, exprimarea, imaginația și mai presus de toate se distrau alături de prietenii lor."}
+                                          {"Pe vremuri, copiii își inventau propriile jocuri. Imaginația zburda și cu câteva mașini făcute din cutii de chibrituri, iar celelalte chibrituri aranjate sub formă de stradă, inventau povești cu supereroi și curse fantastice. Astfel, se jucau, își îmbogățeau vocabularul, exprimarea, imaginația și mai presus de toate se distrau alături de prietenii lor."}
                                           <br />
-                                          {"\nAstăzi copiii sunt copleșiți de jucării sofisticate (care uneori produc singure toată joacă, iar copiii devin spectatori), jocuri pe calculator și alte dispozitive electronice. Viața lor a devenit un scenariu prestabilit de părinți: ore la școală, teme, activități extracurriculare, sporturi la cluburi (nu în față blocului sau în curtea școlii ), meditații, timp petrecut în față calculatorului (în cazul cel mai bun cu limită"}
+                                          {"\nAstăzi copiii sunt copleșiți de jucării sofisticate (care uneori produc singure toată joaca, iar copiii devin spectatori), jocuri pe calculator și alte dispozitive electronice. Viața lor a devenit un scenariu prestabilit de părinți: ore la școală, teme, activități extracurriculare, sporturi la cluburi (nu în fața blocului sau în curtea școlii ), meditații, timp petrecut în fața calculatorului (în cazul cel mai bun cu limită"}
                                           {" de timp) – nu mai este loc nici pentru timpul petrecut în familie, nici pentru prieteni."}
                                         </p>
-                                        <h5>
+                                        <ContentHeading as="p" data-heading-style="h5" icon={ContentSproutIcon}>
                                           {"Nimic mai greșit!"}
-                                        </h5>
+                                        </ContentHeading>
                                         <p>
                                           {"Joaca cu prietenii în absența părinților este esențială pentru dezvoltarea armonioasă a copilului. Doar așa se simt liberi să inventeze, să se exprime, fără stresul adultului care este în spatele lui pentru a-i evalua și corecta fiecare mișcare, fiecare cuvânt, pentru a face o lecție de viață din orice întâmplare."}
                                         </p>
@@ -254,20 +258,20 @@ export default function Page() {
                                   <div>
                                     <div>
                                       <div>
-                                        <h3>
+                                        <ContentHeading as="h3" icon={ContentSproutIcon}>
                                           <span>
                                             <span>
                                               {"4. Acceptarea emoțiilor"}
                                             </span>
                                           </span>
-                                        </h3>
+                                        </ContentHeading>
                                       </div>
                                     </div>
                                     <div>
                                       <div>
-                                        <h5>
+                                        <ContentHeading as="p" data-heading-style="h5" icon={ContentCalendarDaysIcon}>
                                           {"Copiii țipă când sunt nervoși."}
-                                        </h5>
+                                        </ContentHeading>
                                         <p>
                                           {"Plâng când sunt triști. Bat din picioare și chiar aleargă în cerc atunci când sunt forțați să facă ceva ce nu le convine. Dacă acest lucru se întâmplă"}
                                           {" în public, spiritele iau foc."}
@@ -278,7 +282,7 @@ export default function Page() {
                                               {"Vă sună cunoscut? Ce e de făcut?"}
                                             </strong>
                                           </span>
-                                          {" E imposibil să-i liniștești pe loc, iar ochiul critic la adresa proastei creșteri nu ajută chiar deloc… Singur lucru pe care îl putem face este să ne păstrăm calmul și să acceptăm emoțiile copilului oricât de negative ar fi ele."}
+                                          {" E imposibil să-i liniștești pe loc, iar ochiul critic la adresa proastei creșteri nu ajută chiar deloc… Singurul lucru pe care îl putem face este să ne păstrăm calmul și să acceptăm emoțiile copilului oricât de negative ar fi ele."}
                                         </p>
                                         <p>
                                           {"Este de preferat să îndurăm "}
@@ -291,7 +295,7 @@ export default function Page() {
                                           </strong>
                                           {"."}
                                           <br />
-                                          {"\nÎn această abordare trebuie să ținem cont de faptul că normele sociale sunt în consolidare, primitive că și manifestare la copii și doar cu răbdare și înțelegere din partea părinților, aceștia pot depăși momentele dificile."}
+                                          {"\nÎn această abordare trebuie să ținem cont de faptul că normele sociale sunt în consolidare, primitive ca manifestare la copii și doar cu răbdare și înțelegere din partea părinților, aceștia pot depăși momentele dificile."}
                                         </p>
                                       </div>
                                     </div>
@@ -305,20 +309,20 @@ export default function Page() {
                                   <div>
                                     <div>
                                       <div>
-                                        <h3>
+                                        <ContentHeading as="h3" icon={ContentSproutIcon}>
                                           <span>
                                             <span>
                                               {"5. Posibilitatea alegerii"}
                                             </span>
                                           </span>
-                                        </h3>
+                                        </ContentHeading>
                                       </div>
                                     </div>
                                     <div>
                                       <div>
-                                        <h5>
+                                        <ContentHeading as="p" data-heading-style="h5" icon={ContentSproutIcon}>
                                           {"La începutul vieții, copiii au foarte puțin control asupra propriei lor vieți."}
-                                        </h5>
+                                        </ContentHeading>
                                         <p>
                                           {"Li se spune constant ce să facă, cum să se îmbrace, unde să meargă, ce să mănânce, când să se culce, iar părinții uită că pe măsură ce aceștia cresc, sunt capabili să aibă propria părere și să facă propriile alegeri, cel puțin în unele privințe. "}
                                           <span>
@@ -341,25 +345,25 @@ export default function Page() {
                                   <div>
                                     <div>
                                       <div>
-                                        <h3>
+                                        <ContentHeading as="h3" icon={ContentSproutIcon}>
                                           <span>
                                             <span>
                                               {"6. Ascultați-i"}
                                             </span>
                                           </span>
-                                        </h3>
+                                        </ContentHeading>
                                       </div>
                                     </div>
                                     <div>
                                       <div>
-                                        <h5>
+                                        <ContentHeading as="p" data-heading-style="h5" icon={ContentSproutIcon}>
                                           {"Copiii sunt intuitivi."}
-                                        </h5>
+                                        </ContentHeading>
                                         <p>
-                                          {"Chiar și bebelușii simt când părinții le acordă toată atenția și când sunt pe “pilot automat”. Atunci când copiii simt că părinții chiar îi ascultă (indiferent că povestesc despre cea mai bună cursa a lui Fulger McQueen sau despre o colegă de clasă), crește gradul de conectare dintre ei, încrederea în sine și implicit fericirea copilului."}
+                                          {"Chiar și bebelușii simt când părinții le acordă toată atenția și când sunt pe “pilot automat”. Atunci când copiii simt că părinții chiar îi ascultă (indiferent că povestesc despre cea mai bună cursă a lui Fulger McQueen sau despre o colegă de clasă), crește gradul de conectare dintre ei, încrederea în sine și implicit fericirea copilului."}
                                         </p>
                                         <p>
-                                          {"În plus, doar ascultând ceea ce au de spus îi putem cunoaște cu adevărat și doar așa îi putem sfătui sau îi putem ajută să ia cele mai bune decizii."}
+                                          {"În plus, doar ascultând ceea ce au de spus îi putem cunoaște cu adevărat și doar așa îi putem sfătui sau îi putem ajuta să ia cele mai bune decizii."}
                                         </p>
                                       </div>
                                     </div>
@@ -373,22 +377,22 @@ export default function Page() {
                                   <div>
                                     <div>
                                       <div>
-                                        <h3>
+                                        <ContentHeading as="h3" icon={ContentSproutIcon}>
                                           <span>
                                             <span>
                                               {"7. Oferiți-le dragoste necondiționată "}
                                             </span>
                                           </span>
-                                        </h3>
+                                        </ContentHeading>
                                       </div>
                                     </div>
                                     <div>
                                       <div>
-                                        <h5>
+                                        <ContentHeading as="p" data-heading-style="h5" icon={ContentSproutIcon}>
                                           {"Copiii greșesc mereu."}
-                                        </h5>
+                                        </ContentHeading>
                                         <p>
-                                          {"Le spui să nu mai sară pe canapea și o fac din nou. După aceea, plâng. Fac acest lucru din dorința firească de a încerca, de a riscă (uneori fără să știe că o fac), de a verifică limitele (proprii și pe ale noastre). "}
+                                          {"Le spui să nu mai sară pe canapea și o fac din nou. După aceea, plâng. Fac acest lucru din dorința firească de a încerca, de a risca (uneori fără să știe că o fac), de a verifica limitele (proprii și pe ale noastre). "}
                                           <strong>
                                             <span>
                                               {"Iertați-i și iubiți-i necondiționat indiferent ce fac."}
@@ -446,7 +450,7 @@ export default function Page() {
                                 <div>
                                   <div className={"course-share"}>
                                     <span>
-                                      {"Share this..."}
+                                      {"Distribuie"}
                                     </span>
                                     <br />
                                     <ul className={"course-share-links"}>
@@ -521,8 +525,8 @@ export default function Page() {
                                               </g>
                                             </svg>
                                           </span>
-                                          <div title={"Linkedin"}>
-                                            {"Linkedin"}
+                                          <div title={"LinkedIn"}>
+                                            {"LinkedIn"}
                                           </div>
                                         </a>
                                       </li>
@@ -549,7 +553,8 @@ export default function Page() {
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
         <a className={"related-content-card"} href={"/jocul-modul-perfect-de-a-pune-bazele-unei-educatii-solide/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/jocul-modul-perfect-de-a-pune-bazele-unei-educatii-solide/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/jocul-modul-perfect-de-a-pune-bazele-unei-educatii-solide/")} />
             <h3>
               {"JOCUL – modul perfect de a pune bazele unei educatii solide"}
             </h3>
@@ -558,9 +563,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"JOCUL – modul perfect de a pune bazele unei educații solide Orice părinte își dorește ca micuțul să se descurce"}
-            </p>
+            <p>{"Află de ce jocul are un rol important în educația copiilor și cum le susține curiozitatea și învățarea."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -570,7 +573,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2026-2027/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2026-2027/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar-2026-2027/")} />
             <h3>
               {"Structura anului școlar 2026-2027"}
             </h3>
@@ -579,9 +583,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2026-2027 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro Erudio"}
-            </p>
+            <p>{"Consultă structura anului școlar 2026–2027 la Pro Erudio: module, vacanțe, zile libere, teste de progres și evenimente."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -591,7 +593,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/copilul-asculta-doar-daca-tipi-mit-sau-realitate/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/copilul-asculta-doar-daca-tipi-mit-sau-realitate/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/copilul-asculta-doar-daca-tipi-mit-sau-realitate/")} />
             <h3>
               {"Copilul ascultă doar dacă țipi. Mit sau realitate?"}
             </h3>
@@ -600,9 +603,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"O tabăra este un mod ideal de a experimenta activități noi (inclusiv exersarea limbii engleze cu trainer nativ),de a se distra și a-și face prieteni noi."}
-            </p>
+            <p>{"Un articol despre momentele în care părinții ridică vocea și despre alternative pentru comunicarea cu copiii."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -611,8 +612,9 @@ export default function Page() {
             </span>
           </div>
         </a>
-        <a className={"related-content-card"} href={"/8-motive-sa-mi-trimit-copilul-in-tabara/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/8-motive-sa-mi-trimit-copilul-in-tabara/")}")`}}>
+        <a className={"related-content-card"} href={"/8-motive-sa-mi-trimit-copilul-tabara/"}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/8-motive-sa-mi-trimit-copilul-tabara/")} />
             <h3>
               {"8 motive să-mi trimit copilul în tabără"}
             </h3>
@@ -621,9 +623,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"O tabăra este un mod ideal de a experimenta activități noi (inclusiv exersarea limbii engleze cu trainer nativ),de a se distra și a-și face prieteni noi."}
-            </p>
+            <p>{"Descoperă cum activitățile de tabără le oferă copiilor ocazia să devină mai autonomi, să își facă prieteni și să încerce lucruri noi."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -633,7 +633,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar/")} />
             <h3>
               {"Structura anului școlar 2025-2026"}
             </h3>
@@ -642,9 +643,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2025-2026 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro Erudio"}
-            </p>
+            <p>{"Arhiva calendarului Pro Erudio pentru 2025–2026, cu module, vacanțe, zile libere și activități ale școlii."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -654,7 +653,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2024-2025/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2024-2025/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar-2024-2025/")} />
             <h3>
               {"Structura anului școlar 2024-2025"}
             </h3>
@@ -663,9 +663,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2024-2025 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro"}
-            </p>
+            <p>{"Consultă arhiva anului școlar 2024–2025 la Pro Erudio, cu perioadele de curs, vacanțele și activitățile planificate."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>

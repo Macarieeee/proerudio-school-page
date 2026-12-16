@@ -1,3 +1,7 @@
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { getPageImage as getContentPageImage } from '@/lib/page-images';
+import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
+import { Sprout as ContentSproutIcon, PencilLine as ContentPencilLineIcon } from 'lucide-react';
 import CourseDetailsCard from '@/components/CourseDetailsCard';
 import ContentPageLayout from '@/components/ContentPageLayout';
 import image0 from "@/assets/about-classroom.jpg";
@@ -5,7 +9,7 @@ import image0 from "@/assets/about-classroom.jpg";
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={"https://www.proerudio.ro/wp-content/uploads/2023/11/ateliere-de-dezvoltare-emotionala-2.jpg"} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={"/media/ce1871a9076bec4717a1.webp"} srcSet={`${import.meta.env.BASE_URL}media/00ec89da1972e64c4381.webp 640w, ${import.meta.env.BASE_URL}media/ce1871a9076bec4717a1.webp 1200w`} sizes="100vw" alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -28,9 +32,8 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
-      <section className={"mobile-page-intro"} aria-label={"Ateliere de dezvoltare emoțională cu psiholog pentru copii"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2023/11/ateliere-de-dezvoltare-emotionala-2.jpg"} alt={"Ateliere de dezvoltare emoțională cu psiholog pentru copii"} decoding={"async"} />
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-purple">
+      <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"Ateliere de dezvoltare emoțională cu psiholog pentru copii"}>
         <h1>
           {"Ateliere de dezvoltare emoțională cu psiholog pentru copii"}
         </h1>
@@ -49,17 +52,17 @@ export default function Page() {
                           <div>
                             <figure className={"original-intro-image"}>
                               <div>
-                                <img decoding={"async"} alt={""} title={"ateliere-de-dezvoltare-emotionala-2"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2023/11/ateliere-de-dezvoltare-emotionala-2.jpg 1200w, https://www.proerudio.ro/wp-content/uploads/2023/11/ateliere-de-dezvoltare-emotionala-2-300x157.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2023/11/ateliere-de-dezvoltare-emotionala-2-1024x536.jpg 1024w, https://www.proerudio.ro/wp-content/uploads/2023/11/ateliere-de-dezvoltare-emotionala-2-768x402.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2023/11/ateliere-de-dezvoltare-emotionala-2-143x75.jpg 143w, https://www.proerudio.ro/wp-content/uploads/2023/11/ateliere-de-dezvoltare-emotionala-2-480x251.jpg 480w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"https://www.proerudio.ro/wp-content/uploads/2023/11/ateliere-de-dezvoltare-emotionala-2.jpg"} />
+                                <img loading="lazy" decoding={"async"} alt={""} title={"ateliere-de-dezvoltare-emotionala-2"} srcSet={"/media/ce1871a9076bec4717a1.webp 1200w, /media/a1d779383586968c8410.webp 300w, /media/5431be4780e946afd79a.webp 1024w, /media/76be12680a33d2a5d1d0.webp 768w, /media/63ba71d9be83a89c20af.webp 143w, /media/32d65eb32bd50754bed9.webp 480w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"/media/ce1871a9076bec4717a1.webp"} />
                               </div>
                             </figure>
                           </div>
                           <div>
                             <div>
-                              <h2>
+                              <ContentHeading as="h2" icon={ContentSproutIcon}>
                                 <span>
                                   {"Ateliere de dezvoltare emoțională cu psiholog"}
                                 </span>
-                              </h2>
+                              </ContentHeading>
                             </div>
                           </div>
                           <div>
@@ -83,15 +86,16 @@ export default function Page() {
                         <div>
                           <div>
                             <div>
-                              <h2>
-                                {"Întelegerea și gestionarea temerilor"}
-                              </h2>
+                              <ContentHeading as="h2" icon={ContentSproutIcon}>
+                                {"Înțelegerea și gestionarea temerilor"}
+                              </ContentHeading>
                             </div>
                           </div>
                           <div>
                             <div>
-                              <p>
-                                {"Cu totii ne facem griji, cu atat mai mult copiii, care încă descoperă lumea și sunt în curs de autocunoaștere și formare. Teama îi poate îngheța pe cei mici. De multe ori, ajung să evite situații noi, se pot priva de diferite bucurii sau chiar refuza să accepte anumite provocări sau întâlniri cu persoane necunoscute doar pentru a nu resimți această emoție. "}
+                              <ArticleIntroduction title={"Ateliere de dezvoltare emoțională cu psiholog pentru copii"} label={"Dezvoltare și încredere"} icon={ContentSproutIcon}><p>{"Cu toții ne facem griji, cu atât mai mult copiii, care încă descoperă lumea și sunt în curs de autocunoaștere și formare."}</p></ArticleIntroduction>
+<p>
+                                {"Teama îi poate îngheța pe cei mici. De multe ori, ajung să evite situații noi, se pot priva de diferite bucurii sau chiar refuza să accepte anumite provocări sau întâlniri cu persoane necunoscute doar pentru a nu resimți această emoție. "}
                                 <strong>
                                   {"Trăirile fizice care însoțesc teama pot fi foarte intense (plânsete, palpitații, tremur etc.) și copleșesc copilul, acesta neștiind ce se întâmplă cu el."}
                                 </strong>
@@ -101,17 +105,17 @@ export default function Page() {
                           <div>
                             <div>
                               <p>
-                                {"Prin aceste întâlniri în cadrul atelierelor de dezvoltare emoțională, copiii primesc instrumente care îi învață abilitatea de a-și înțelege temerile și de a-și dezvolta competențe în sensul diminuării îngrijorării și îmbunătățirii capacității de a-și gestiona sentimentele pentru a-și face curaj să participe și la activități noi sau provocatoare. Copiii învață și să ceară ajutor dacă temerile îi coplesesc. Temerile normale, pe care toți copiii le simt în fiecare zi, sunt o oportunitate extraordinară de a învăța cum să gestioneze “lucrurile grele” de mai târziu."}
+                                {"Prin aceste întâlniri în cadrul atelierelor de dezvoltare emoțională, copiii primesc instrumente care îi învață abilitatea de a-și înțelege temerile și de a-și dezvolta competențe în sensul diminuării îngrijorării și îmbunătățirii capacității de a-și gestiona sentimentele pentru a-și face curaj să participe și la activități noi sau provocatoare. Copiii învață și să ceară ajutor dacă temerile îi copleșesc. Temerile normale, pe care toți copiii le simt în fiecare zi, sunt o oportunitate extraordinară de a învăța cum să gestioneze “lucrurile grele” de mai târziu."}
                               </p>
                             </div>
                           </div>
                           <div>
                             <div>
-                              <p>
+                              <ContentHeading as="h3" icon={ContentPencilLineIcon}>
                                 <strong>
                                   {"Dintre beneficiile înscrierii copilului la atelierele de dezvoltare emoțională:"}
                                 </strong>
-                              </p>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   {"Ghidarea copilului spre dezvoltarea autocunoașterii și spre conectarea cu propriile senzații și emoții;"}
@@ -135,20 +139,20 @@ export default function Page() {
                             <div>
                               <p>
                                 <span>
-                                  {"Rolul acestor ateliere este să îi ajute pe copii să înteleagă ce le provoacă îngrijorări și ce pot face în aceasta privință. Copiii vor înțelege că grijile sunt normale și sănătoase, însă nu trebuie să le lăsăm să ne controleze, putem să preluăm controlul și să le gestionam într-un mod constructiv pentru a ne bucura mai mult de ce este în jurul nostru."}
+                                  {"Rolul acestor ateliere este să îi ajute pe copii să înțeleagă ce le provoacă îngrijorări și ce pot face în această privință. Copiii vor înțelege că grijile sunt normale și sănătoase, însă nu trebuie să le lăsăm să ne controleze, putem să preluăm controlul și să le gestionăm într-un mod constructiv pentru a ne bucura mai mult de ce este în jurul nostru."}
                                 </span>
                               </p>
                             </div>
                           </div>
                           <div>
                             <div>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentSproutIcon}>
                                 {"Atelierul este împărțit în 2 module a câte 4 ședințe."}
-                              </h3>
+                              </ContentHeading>
                               <p>
                                 {"În "}
                                 <strong>
-                                  {"primului modul"}
+                                  {"primul modul"}
                                 </strong>
                                 {" vorbim despre ce înseamnă temerea, cum ne afectează corpul, despre conștientizarea emoțională și învățăm diverse instrumente și tehnici pe care le putem folosi pentru a gestiona temerile și grijile ("}
                                 <em>
@@ -156,11 +160,11 @@ export default function Page() {
                                 </em>
                                 {", "}
                                 <em>
-                                  {"asculta-ti gandurile"}
+                                  {"ascultă-ți gândurile"}
                                 </em>
                                 {", "}
                                 <em>
-                                  {"vorbeste pozitiv cu tine"}
+                                  {"vorbește pozitiv cu tine"}
                                 </em>
                                 {", "}
                                 <em>
@@ -172,7 +176,7 @@ export default function Page() {
                                 </em>
                                 {", "}
                                 <em>
-                                  {"afirmații pentru buna-dispozitie"}
+                                  {"afirmații pentru buna dispoziție"}
                                 </em>
                                 {", "}
                                 <em>
@@ -189,11 +193,11 @@ export default function Page() {
                                 <strong>
                                   {"modulul al doilea"}
                                 </strong>
-                                {" continuăm cu activități care ne readuc calmul și liniștea: paginile vesele unde doar zâmbetele sunt premise, importanța activității fizice, renunță la griji prin conștientizare ("}
+                                {" continuăm cu activități care ne readuc calmul și liniștea: paginile vesele unde doar zâmbetele sunt permise, importanța activității fizice, renunță la griji prin conștientizare ("}
                                 <em>
-                                  {"jurnalul recunostintei"}
+                                  {"jurnalul recunoștinței"}
                                 </em>
-                                {", activitate cu cuvinte liniștitoare, râsul, importanța somnului, trei zile cu provocarea “dacă” și multe altele). La finalul modulelor vom recapitula tot ceea ce am învățat și vom împărtași din experiențele prin care am trecut în acest proces de autocunoaștere."}
+                                {", activitate cu cuvinte liniștitoare, râsul, importanța somnului, trei zile cu provocarea “dacă” și multe altele). La finalul modulelor vom recapitula tot ceea ce am învățat și vom împărtăși din experiențele prin care am trecut în acest proces de autocunoaștere."}
                               </p>
                             </div>
                           </div>
@@ -207,11 +211,11 @@ export default function Page() {
                         <div>
                           <div>
                             <div>
-                              <h2>
+                              <ContentHeading as="h2" icon={ContentSproutIcon}>
                                 <span>
                                   {"Ateliere de dezvoltare emoțională cu psiholog"}
                                 </span>
-                              </h2>
+                              </ContentHeading>
                             </div>
                           </div>
                           <div>
@@ -231,36 +235,24 @@ export default function Page() {
                             <div>
                               <div>
                                 <div>
-                                  <CourseDetailsCard>
-                                    <div className={"course-details-header"}>
-                                      <div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
-                                        <img decoding={"async"} alt={"ateliere-de-dezvoltare-emotionala-2b"} src={"https://www.proerudio.ro/wp-content/uploads/2023/11/ateliere-de-dezvoltare-emotionala-2b.jpg"} />
-                                      </div>
-                                      <h2>
+                                  <CourseDetailsCard
+  heading={<><h2>
                                         {"Ateliere de dezvoltare emoțională cu psiholog"}
-                                      </h2>
-                                      <div className={"course-price"}>
-                                        <sup>
-                                          {"Lei"}
-                                        </sup>
-                                        <span>
-                                          {"320"}
-                                        </span>
-                                        <sup>
-                                          {"Modul"}
-                                        </sup>
-                                      </div>
-                                      <hr />
-                                      <p>
+                                      </h2></>}
+  category={<><p>
                                         <big>
                                           {"VÂRSTĂ RECOMANDATĂ: 9 - 12 ani"}
                                         </big>
-                                      </p>
-                                    </div>
-                                    <div className={"course-details-facts"}>
+                                      </p></>}
+  image={{ src: getContentPageImage("/ateliere-de-dezvoltare-emotionala-pentru-copii-2/") }}
+  fallbackPhoto={<div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
+                                        <img loading="lazy" decoding={"async"} alt={"ateliere-de-dezvoltare-emotionala-2b"} src={"/media/2a9c2c13e8c1b181b52e.webp"} />
+                                      </div>}
+  tariff={{ kind: 'standard', price: {"amount":"320","currency":"Lei","unit":"modul"} }}
+  facts={<>
                                       <span>
                                         <p></p>
-                                        <ul>
+                                        <ul className="course-facts-list">
                                           <li className={"course-fact"}>
                                             <span className={"course-fact-icon"}>
                                               <svg viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}>
@@ -313,18 +305,18 @@ export default function Page() {
                                           </li>
                                         </ul>
                                         <p>
-                                          {"*BONUS pentru copiii care vor participa la ambelele module: o ședință de jumătate de oră de feedback cu părinții."}
+                                          {"*BONUS pentru copiii care vor participa la ambele module: o ședință de jumătate de oră de feedback cu părinții."}
                                         </p>
                                       </span>
-                                    </div>
-                                    <div className={"course-details-footer"}>
+                                    </>}
+  action={<>
                                       <a href={"/inscriere-cursuri-pentru-copii-si-adolescenti/"} title={"Înscrie-te la acest curs"} className={"course-enroll-button"}>
                                         <span>
                                           {"Înscrie-te la acest curs"}
                                         </span>
                                       </a>
-                                    </div>
-                                  </CourseDetailsCard>
+                                    </>}
+/>
                                 </div>
                               </div>
                             </div>
@@ -340,7 +332,7 @@ export default function Page() {
                                 <div>
                                   <div className={"course-share"}>
                                     <span>
-                                      {"Share this..."}
+                                      {"Distribuie"}
                                     </span>
                                     <br />
                                     <ul className={"course-share-links"}>
@@ -415,8 +407,8 @@ export default function Page() {
                                               </g>
                                             </svg>
                                           </span>
-                                          <div title={"Linkedin"}>
-                                            {"Linkedin"}
+                                          <div title={"LinkedIn"}>
+                                            {"LinkedIn"}
                                           </div>
                                         </a>
                                       </li>

@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import ConsentEmbed from "@/components/ConsentEmbed";
 import { Button } from "@/components/ui/button";
 import { Mail, MessageSquare, Phone, UserRound } from "lucide-react";
 
@@ -58,7 +59,7 @@ const TestimonialsSection = () => {
           ].map((location) => (
             <figure key={location.name} className="min-w-0 overflow-hidden rounded-2xl bg-background shadow-xl">
               <div className="aspect-video bg-foreground">
-                <iframe
+                <ConsentEmbed
                   className="h-full w-full"
                   src={location.src}
                   title={`Prezentarea sediului Pro Erudio ${location.name}`}

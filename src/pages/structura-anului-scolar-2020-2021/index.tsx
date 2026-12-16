@@ -1,3 +1,6 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
+import { CalendarDays as ContentCalendarDaysIcon, Info as ContentInfoIcon, BookOpen as ContentBookOpenIcon } from 'lucide-react';
 import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 
@@ -5,7 +8,7 @@ import ContentPageLayout from '@/components/ContentPageLayout';
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={"https://www.proerudio.ro/wp-content/uploads/2019/04/IMG-20230403-WA0018.jpg"} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={"/media/46995417d8e8b72e146b.webp"} srcSet={`${import.meta.env.BASE_URL}media/be021205fb9c044d122d.webp 640w, ${import.meta.env.BASE_URL}media/1c7e07255b28e53c1453.webp 1280w, ${import.meta.env.BASE_URL}media/46995417d8e8b72e146b.webp 2016w`} sizes="100vw" alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/articole-pro-erudio/"}>
@@ -45,9 +48,9 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-blue">
       <section className={"mobile-page-intro"} aria-label={"Structura anului școlar 2020-2021"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2019/04/IMG-20230403-WA0018.jpg"} alt={"Structura anului școlar 2020-2021"} decoding={"async"} />
+        <img loading="lazy" src={"/media/46995417d8e8b72e146b.webp"} alt={"Structura anului școlar 2020-2021"} decoding={"async"} />
         <h1>
           {"Structura anului școlar 2020-2021"}
         </h1>
@@ -66,7 +69,7 @@ export default function Page() {
                 <div>
                   <div>
                     <div>
-                      <img alt={""} decoding={"async"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2019/04/IMG-20230403-WA0018-837x628.jpg 837w, https://www.proerudio.ro/wp-content/uploads/2019/04/IMG-20230403-WA0018-300x225.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2019/04/IMG-20230403-WA0018-1024x768.jpg 1024w, https://www.proerudio.ro/wp-content/uploads/2019/04/IMG-20230403-WA0018-768x576.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2019/04/IMG-20230403-WA0018-1536x1152.jpg 1536w, https://www.proerudio.ro/wp-content/uploads/2019/04/IMG-20230403-WA0018-100x75.jpg 100w, https://www.proerudio.ro/wp-content/uploads/2019/04/IMG-20230403-WA0018-480x360.jpg 480w, https://www.proerudio.ro/wp-content/uploads/2019/04/IMG-20230403-WA0018.jpg 2016w"} sizes={"(max-width:767px) 480px, (max-width:837px) 100vw, 837px"} src={"https://www.proerudio.ro/wp-content/uploads/2019/04/IMG-20230403-WA0018-837x628.jpg"} className={"original-intro-image"} />
+                      <img loading="lazy" alt={""} decoding={"async"} srcSet={"/media/19c7bff9c81264d5c03a.webp 837w, /media/de9025186bd7aa3b252f.webp 300w, /media/5f804f7b3fa9071c0529.webp 1024w, /media/f931037ce6e4f12e88f1.webp 768w, /media/59fc09b9496ad37139fe.webp 1536w, /media/f8628362a70b281d0ff9.webp 100w, /media/890020d715b1cfd6810c.webp 480w, /media/46995417d8e8b72e146b.webp 2016w"} sizes={"(max-width:767px) 480px, (max-width:837px) 100vw, 837px"} src={"/media/19c7bff9c81264d5c03a.webp"} className={"original-intro-image"} />
                     </div>
                   </div>
                 </div>
@@ -85,7 +88,7 @@ export default function Page() {
                           <div>
                             <div>
                               <div>
-                                <h2>
+                                <ContentHeading as="h2" icon={ContentCalendarDaysIcon}>
                                   <span>
                                     <span>
                                       {"Structura anului școlar 2020-2021"}
@@ -93,7 +96,7 @@ export default function Page() {
                                       {"\nși cele mai importante activități"}
                                     </span>
                                   </span>
-                                </h2>
+                                </ContentHeading>
                               </div>
                             </div>
                             <div>
@@ -101,7 +104,8 @@ export default function Page() {
                             </div>
                             <div>
                               <div>
-                                <p>
+                                <ArticleIntroduction title={"Structura anului școlar 2020-2021"} label={"Calendar școlar"} icon={ContentCalendarDaysIcon}><p>Calendarul arhivat cuprinde semestrele, vacanțele, zilele libere și testele de progres din anul școlar 2020–2021.</p></ArticleIntroduction>
+<p>
                                   <span>
                                     <strong>
                                       {"Structura anului școlar la Pro Erudio urmează structura anului școlar din învățământul de stat, așa cum este prezentată în Ordinul ministrului Educației și Cercetării nr. 3.125/2020 privind structura anului școlar 2020-2021"}
@@ -117,7 +121,7 @@ export default function Page() {
                               <div>
                                 <p>
                                   <span>
-                                    {"Ca și în anii antreriori, "}
+                                    {"Ca și în anii anteriori, "}
                                     <strong>
                                       {"singura vacanță școlară de care nu vom ține cont"}
                                     </strong>
@@ -128,13 +132,13 @@ export default function Page() {
                             </div>
                             <div>
                               <div>
-                                <h4>
+                                <ContentHeading as="p" data-heading-style="h4" icon={ContentCalendarDaysIcon}>
                                   {"Anul școlar 2020-2021 la Pro Erudio cuprinde "}
                                   <strong>
                                     {"34 de săptămâni de cursuri"}
                                   </strong>
                                   {"distribuite astfel:"}
-                                </h4>
+                                </ContentHeading>
                               </div>
                             </div>
                             <div>
@@ -159,7 +163,7 @@ export default function Page() {
                                     <strong>
                                       {"Vacanța intersemestrială:"}
                                     </strong>
-                                    {" sambata, 30 ianuarie – duminica, 7 februarie 2021"}
+                                    {" sâmbătă, 30 ianuarie – duminica, 7 februarie 2021"}
                                     <br />
                                   </span>
                                 </p>
@@ -191,21 +195,21 @@ export default function Page() {
                                 </ul>
                                 <p>
                                   <span>
-                                    {"Vacanță de vara: începând din 19 iunie 2021, dupa ultimul curs."}
+                                    {"Vacanță de vară: începând din 19 iunie 2021, după ultimul curs."}
                                   </span>
                                 </p>
                               </div>
                             </div>
                             <div>
                               <div>
-                                <p>
+                                <ContentHeading as="h3" icon={ContentCalendarDaysIcon}>
                                   <span>
                                     <strong>
                                       {"ZILE LIBERE"}
                                     </strong>
                                     {"până la sfârșitul anului școlar 2020-2021 vor fi:"}
                                   </span>
-                                </p>
+                                </ContentHeading>
                                 <ul>
                                   <li>
                                     <span>
@@ -214,12 +218,12 @@ export default function Page() {
                                   </li>
                                   <li>
                                     <span>
-                                      {"Ziua Marii Uniri (marti, 1 decembrie)"}
+                                      {"Ziua Marii Uniri (marți, 1 decembrie)"}
                                     </span>
                                   </li>
                                   <li>
                                     <span>
-                                      {"Ziua Copilului (marti, 1 iunie)"}
+                                      {"Ziua Copilului (marți, 1 iunie)"}
                                     </span>
                                   </li>
                                 </ul>
@@ -227,11 +231,11 @@ export default function Page() {
                             </div>
                             <div>
                               <div>
-                                <h4>
+                                <ContentHeading as="h4" icon={ContentInfoIcon}>
                                   <strong>
                                     {"IMPORTANT!"}
                                   </strong>
-                                </h4>
+                                </ContentHeading>
                                 <ol>
                                   <li>
                                     <span>
@@ -264,18 +268,18 @@ export default function Page() {
                             </div>
                             <div>
                               <div>
-                                <h4>
+                                <ContentHeading as="h4" icon={ContentCalendarDaysIcon}>
                                   <strong>
                                     {"Perioade teste de progres"}
                                   </strong>
-                                </h4>
+                                </ContentHeading>
                                 <p>
                                   <span>
                                     {"Începând de anul acesta vom avea"}
                                     <strong>
                                       {"două perioade alocate testărilor"}
                                     </strong>
-                                    {"de progres (se va evalua progresul înregistrat pentru fiecare competență lingvistică în parte, în funcție de vârsta cursantului). Testele vor fi programate astfel încât să nu se suprapună cu periodele aglomerate la școală, respectiv cu perioda tezelor:"}
+                                    {"de progres (se va evalua progresul înregistrat pentru fiecare competență lingvistică în parte, în funcție de vârsta cursantului). Testele vor fi programate astfel încât să nu se suprapună cu perioadele aglomerate la școală, respectiv cu perioada tezelor:"}
                                   </span>
                                 </p>
                                 <ul>
@@ -295,11 +299,11 @@ export default function Page() {
                             </div>
                             <div>
                               <div>
-                                <h4>
+                                <ContentHeading as="h4" icon={ContentBookOpenIcon}>
                                   <strong>
                                     {"Alte activități:"}
                                   </strong>
-                                </h4>
+                                </ContentHeading>
                                 <ul>
                                   <li>
                                     <span>
@@ -335,7 +339,7 @@ export default function Page() {
                                 </p>
                                 <p>
                                   <span>
-                                    {"Săptămână dinaintea sărbătorilor importante va fi dedicată învățării vocabularului specific și/sau familiarizării copiilor cu obiceiuri și tradiții din spațiul țărilor vorbitoare de limbă engleză/germană, prin comparație cu tradițiile și obiceiurile noastre."}
+                                    {"Săptămâna dinaintea sărbătorilor importante va fi dedicată învățării vocabularului specific și/sau familiarizării copiilor cu obiceiuri și tradiții din spațiul țărilor vorbitoare de limbă engleză/germană, prin comparație cu tradițiile și obiceiurile noastre."}
                                   </span>
                                 </p>
                                 <p>
@@ -369,7 +373,7 @@ export default function Page() {
                                 <div>
                                   <div className={"course-share"}>
                                     <span>
-                                      {"Share this..."}
+                                      {"Distribuie"}
                                     </span>
                                     <br />
                                     <ul className={"course-share-links"}>
@@ -444,8 +448,8 @@ export default function Page() {
                                               </g>
                                             </svg>
                                           </span>
-                                          <div title={"Linkedin"}>
-                                            {"Linkedin"}
+                                          <div title={"LinkedIn"}>
+                                            {"LinkedIn"}
                                           </div>
                                         </a>
                                       </li>
@@ -472,7 +476,8 @@ export default function Page() {
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2026-2027/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2026-2027/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar-2026-2027/")} />
             <h3>
               {"Structura anului școlar 2026-2027"}
             </h3>
@@ -481,9 +486,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2026-2027 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro Erudio"}
-            </p>
+            <p>{"Consultă structura anului școlar 2026–2027 la Pro Erudio: module, vacanțe, zile libere, teste de progres și evenimente."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -493,7 +496,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar/")} />
             <h3>
               {"Structura anului școlar 2025-2026"}
             </h3>
@@ -502,9 +506,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2025-2026 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro Erudio"}
-            </p>
+            <p>{"Arhiva calendarului Pro Erudio pentru 2025–2026, cu module, vacanțe, zile libere și activități ale școlii."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -514,7 +516,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2024-2025/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2024-2025/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar-2024-2025/")} />
             <h3>
               {"Structura anului școlar 2024-2025"}
             </h3>
@@ -523,9 +526,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2024-2025 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro"}
-            </p>
+            <p>{"Consultă arhiva anului școlar 2024–2025 la Pro Erudio, cu perioadele de curs, vacanțele și activitățile planificate."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -535,7 +536,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2023-2024/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2023-2024/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar-2023-2024/")} />
             <h3>
               {"Structura anului școlar 2023-2024"}
             </h3>
@@ -544,9 +546,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2023-2024 și cele mai importante activități Structura anului școlar la Pro Erudio o urmează"}
-            </p>
+            <p>{"Arhivă pentru anul școlar 2023–2024 la Pro Erudio: perioade de curs, vacanțe, teste de progres și evenimente."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -556,7 +556,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2021-2022/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2021-2022/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar-2021-2022/")} />
             <h3>
               {"Structura anului școlar 2021-2022"}
             </h3>
@@ -565,9 +566,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar la Pro Erudio o urmează pe cea din învățământul de stat, așa cum este prezentată în Ordinul ministrului Educației și Cercetării"}
-            </p>
+            <p>{"Arhivă a calendarului Pro Erudio pentru 2021–2022, cu semestrele, vacanțele și activitățile din acel an școlar."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -577,7 +576,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2018-2019/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2018-2019/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar-2018-2019/")} />
             <h3>
               {"Structura anului școlar 2018-2019"}
             </h3>
@@ -586,9 +586,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2018-2019 și cele mai importante activități Structura anului școlar la Pro Erudio urmează structura anului școlar din învățământul"}
-            </p>
+            <p>{"Vezi calendarul arhivat al Pro Erudio pentru 2018–2019, cu perioadele de curs, vacanțele și principalele activități."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>

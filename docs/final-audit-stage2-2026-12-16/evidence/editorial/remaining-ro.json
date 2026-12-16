@@ -1,0 +1,703 @@
+{
+  "method": "Citire editorială a sursei după restore-ro.cjs. Propuneri precise pentru noduri text JSX. Nicio pagină modificată de această verificare.",
+  "pages": [
+    {
+      "file": "src/pages/termeni-si-conditii-de-utilizare/index.tsx",
+      "excluded": [
+        "Trimiterile la lege, scopurile și categoriile prelucrării de date, răspunderea și funcțiile istorice de cont/forum necesită validarea titularului.",
+        "Formulările cu interpretări juridice multiple rămân identice."
+      ],
+      "edits": [
+        {
+          "line": 2,
+          "column": 333,
+          "before": "Termeni şi condiţii",
+          "after": "Termeni și condiții",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 437,
+          "before": "PROERUDIO.RO(denumit în continuare “site-ul”) este proprietatea societății PROERUDIO.",
+          "after": "PROERUDIO.RO (denumit în continuare „site-ul”) este proprietatea societății PROERUDIO.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 533,
+          "before": "Acest document stabileste termenii și condițiile în care puteți utiliza site-ul.",
+          "after": "Acest document stabilește termenii și condițiile în care puteți utiliza site-ul.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 624,
+          "before": "Accesul și utilizarea site-ului se face sub autoritatea acestor reguli, în termenii și condițiile de mai jos. Utilizarea site-ului ca și vizitator, înregistrarea ca și utilizator și accesul la serviciile oferite de acesta presupune implicit acceptarea acestor termeni și condiții, cu toate consecințele care decurg din acceptarea acestora.",
+          "after": "Accesul și utilizarea site-ului se fac sub autoritatea acestor reguli, în termenii și condițiile de mai jos. Utilizarea site-ului ca vizitator, înregistrarea ca utilizator și accesul la serviciile oferite de acesta presupun implicit acceptarea acestor termeni și condiții, cu toate consecințele care decurg din acceptarea acestora.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 1002,
+          "before": "Scopul permis pentru utilizarea site-ului este obtinerea de informații și accesul la serviciile oferite prin intermediul acestuia. Orice utilizare în alte scopuri decât acesta nu este permisa. Pentru a obtine acces la site și la serviciile și informațiile puse la dispoziție prin intermediul acestuia trebuie sa obtineti acces la World Wide Web, direct sau cu ajutorul altor dispozitive prin care se pot accesa servicii Internet, platind orice taxa asociata cu acest acces. În plus, trebuie sa aveți la dispoziție tot echipamentul necesar pentru a realiza aceasta conexiune la World Wide Web, inclusiv un computer și un modem sau alt echipament de acces. PROERUDIO nu își asumă responsabilitatea pentru securitatea acestui site sau a liniei dvs. de comunicare cu acesta. Prin termenul “vizitator” al site-ului se înțelege orice persoană fizica sau juridica care va accesa site-ul. Prin termenul “utilizator” al site-ului se înțelege orice “vizitator” care se inregistreaza ca și “utilizator” prin completarea unui formular de înregistrare.",
+          "after": "Scopul permis pentru utilizarea site-ului este obținerea de informații și accesul la serviciile oferite prin intermediul acestuia. Orice utilizare în alte scopuri decât cel menționat nu este permisă. Pentru a obține acces la site și la serviciile și informațiile puse la dispoziție prin intermediul acestuia trebuie să obțineți acces la World Wide Web, direct sau cu ajutorul altor dispozitive prin care se pot accesa servicii Internet, plătind orice taxă asociată cu acest acces. În plus, trebuie să aveți la dispoziție tot echipamentul necesar pentru a realiza această conexiune la World Wide Web, inclusiv un computer și un modem sau alt echipament de acces. PROERUDIO nu își asumă responsabilitatea pentru securitatea acestui site sau a liniei dvs. de comunicare cu acesta. Prin termenul „vizitator” al site-ului se înțelege orice persoană fizică sau juridică care va accesa site-ul. Prin termenul „utilizator” al site-ului se înțelege orice „vizitator” care se înregistrează ca „utilizator” prin completarea unui formular de înregistrare.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 2057,
+          "before": "DREPTURI DE AUTOR, MARCA ȘI PROPRIETATE INTELECTUALA:",
+          "after": "DREPTURI DE AUTOR, MARCĂ ȘI PROPRIETATE INTELECTUALĂ:",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 2127,
+          "before": "PROERUDIO oferă acces liber la site și va autorizeaza sa vizualizati, imprimati și sa transmiteti informații existente pe site doar în scopuri personale, non-comerciale. Dreptul de autor pentru informațiile existente pe acest site este detinut de PROERUDIO sau de afiliatii/partenerii sai. Niciun material de pe acest site nu poate fi reprodus partial, integral sau modificat fără permisiunea explicita, scrisa a PROERUDIO.",
+          "after": "PROERUDIO oferă acces liber la site și vă autorizează să vizualizați, imprimați și să transmiteți informații existente pe site doar în scopuri personale, necomerciale. Dreptul de autor pentru informațiile existente pe acest site este deținut de PROERUDIO sau de afiliații/partenerii săi. Niciun material de pe acest site nu poate fi reprodus parțial, integral sau modificat fără permisiunea explicită, scrisă a PROERUDIO.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 2561,
+          "before": "Conținutul acestui site, textele, grafica, fotografiile, software-ul, logo-urile și orice alte materiale prezente pe site sunt protejate de legea dreptului de autor și sunt proprietatea Societății PROERUDIO sau a afiliatilor/partenerilor sai. Este interzisă crearea de legături cu acest site ale altor site-uri sau invers, fără un acord prealabil scris. În situațiile în care acest lucru se intampla fără acordul scris al PROERUDIO, aceasta nu își asumă responsabilitatea pentru site-urile neafiliate cu care site-ul ar putea fi legat, pentru materialele postate pe acest site de către alte persoane decât cele autorizate de societatea PROERUDIO și își rezervă dreptul de a solicita sanctionarea conform legislatiei în vigoare a oricarei acțiuni de acest tip.",
+          "after": "Conținutul acestui site, textele, grafica, fotografiile, software-ul, logo-urile și orice alte materiale prezente pe site sunt protejate de legea dreptului de autor și sunt proprietatea Societății PROERUDIO sau a afiliaților/partenerilor săi. Este interzisă crearea de legături cu acest site ale altor site-uri sau invers, fără un acord prealabil scris. În situațiile în care acest lucru se întâmplă fără acordul scris al PROERUDIO, aceasta nu își asumă responsabilitatea pentru site-urile neafiliate cu care site-ul ar putea fi legat, pentru materialele postate pe acest site de către alte persoane decât cele autorizate de societatea PROERUDIO și își rezervă dreptul de a solicita sancționarea conform legislației în vigoare a oricărei acțiuni de acest tip.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 3331,
+          "before": "Societatea PROERUDIO sau terțe părți pot furniza autorizat, prin intermediul site-ului, legături (“link”-uri) către alte pagini sau resurse World Wide Web. PROERUDIO nu garanteaza, nu este și nu poate fi responsabila în niciun fel de disponibilitatea acestora, de forma, conținutul, publicitatea, produsele sau alte materiale disponibile pe site-urile respective. Societatea PROERUDIO nu va fi responsabila sau pasibila de a plati despagubiri, direct sau indirect, pentru orice paguba sau pierdere cauzata sau presupusa a fi fost cauzata de/sau în legătură cu folosirea sau încrederea în informațiile, conținutul, bunurile sau serviciile puse la dispoziție de site-urile respective.",
+          "after": "Societatea PROERUDIO sau terțe părți pot furniza autorizat, prin intermediul site-ului, legături („link”-uri) către alte pagini sau resurse World Wide Web. PROERUDIO nu garantează, nu este și nu poate fi responsabilă în niciun fel de disponibilitatea acestora, de forma, conținutul, publicitatea, produsele sau alte materiale disponibile pe site-urile respective. Societatea PROERUDIO nu va fi responsabilă sau pasibilă de a plăti despăgubiri, direct sau indirect, pentru orice pagubă sau pierdere cauzată sau presupusă a fi fost cauzată de/sau în legătură cu folosirea sau încrederea în informațiile, conținutul, bunurile sau serviciile puse la dispoziție de site-urile respective.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 4024,
+          "before": "Reproducerea, copierea, multiplicarea, vinderea, revinderea sau exploatarea unei părți a serviciilor, accesul sau folosirea serviciilor sau informațiilor puse la dispoziție de Societatea PROERUDIO prin intermediul site-ului într-un mod care violeaza legislatia romaneasca sau internationala în materie de drept de autor și proprietate intelectuala, implica răspunderea civila sau penala pentru astfel de acțiuni.",
+          "after": "Reproducerea, copierea, multiplicarea, vinderea, revinderea sau exploatarea unei părți a serviciilor, accesul sau folosirea serviciilor sau informațiilor puse la dispoziție de Societatea PROERUDIO prin intermediul site-ului într-un mod care violează legislația românească sau internațională în materie de drept de autor și proprietate intelectuală implică răspunderea civilă sau penală pentru astfel de acțiuni.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 4447,
+          "before": "Societatea PROERUDIO își rezervă dreptul de a impiedica prin orice mijloace și de a solicita sanctionarea conform legislatiei în vigoare a persoanelor implicate în distrugerea sau alterarea site-ului, a conținutului sau securitatii acestuia sau incercarea de a ataca sau discredita Societatea PROERUDIO sau pe partenerii sai, produsele, serviciile și angajatii acestora. Orice eventual litigiu în legătură cu acest site este de competenta instantelor de drept comun din Romania.",
+          "after": "Societatea PROERUDIO își rezervă dreptul de a împiedica prin orice mijloace și de a solicita sancționarea conform legislației în vigoare a persoanelor implicate în distrugerea sau alterarea site-ului, a conținutului sau securității acestuia sau în încercarea de a ataca sau discredita Societatea PROERUDIO sau pe partenerii săi, produsele, serviciile și angajații acestora. Orice eventual litigiu în legătură cu acest site este de competența instanțelor de drept comun din România.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 5210,
+          "before": "– incercarea de a interveni, prin orice mijloace, în conținutul acestui site, ștergerea sau modificarea prin orice mijloace a materialelor și informațiilor publicate, sau incercarea de a actiona în acest scop;",
+          "after": "– încercarea de a interveni, prin orice mijloace, în conținutul acestui site, ștergerea sau modificarea prin orice mijloace a materialelor și informațiilor publicate sau încercarea de a acționa în acest scop;",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 5430,
+          "before": "– incercarea de a scana, sonda sau a testa vulnerabilitatea oricărui sistem din reteaua Societății PROERUDIO sau accesarea oricaror servere sau servicii din reteaua PROERUDIO care nu sunt publice, fără autorizatie explicita în scris din partea societății PROERUDIO;",
+          "after": "– încercarea de a scana, sonda sau a testa vulnerabilitatea oricărui sistem din rețeaua Societății PROERUDIO sau accesarea oricăror servere sau servicii din rețeaua PROERUDIO care nu sunt publice, fără autorizație explicită în scris din partea societății PROERUDIO;",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 5706,
+          "before": "– incercarea de a interveni în functionarea serverelor de hosting sau în reteaua Societății PROERUDIO prin orice mijloace, inclusiv atacarea acestora prin “flooding” sau “DOS”;",
+          "after": "– încercarea de a interveni în funcționarea serverelor de hosting sau în rețeaua Societății PROERUDIO prin orice mijloace, inclusiv atacarea acestora prin „flooding” sau „DOS”;",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 5893,
+          "before": "– folosirea oricaror adrese de e-mail publicate prin intermediul site-ului pentru distribuirea lor pe liste de mailing sau pentru trimiterea de e-mailuri comerciale (“spamming”) sau pentru orice alt scop în afara de trimiterea de e-mailuri personale justificate, fără acordul scris al posesorilor acestor adrese;",
+          "after": "– folosirea oricăror adrese de e-mail publicate prin intermediul site-ului pentru distribuirea lor pe liste de mailing sau pentru trimiterea de e-mailuri comerciale („spamming”) sau pentru orice alt scop în afară de trimiterea de e-mailuri personale justificate, fără acordul scris al posesorilor acestor adrese;",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 6216,
+          "before": "Violarea oricarei dintre aceste reguli atrage după sine răspunderea civila sau penala. Societatea PROERUDIO va investiga faptele care implica asemenea incalcari, cooperand cu autoritatile pentru prevenirea sau impiedicarea unor astfel de incalcari.",
+          "after": "Violarea oricărei dintre aceste reguli atrage după sine răspunderea civilă sau penală. Societatea PROERUDIO va investiga faptele care implică asemenea încălcări, cooperând cu autoritățile pentru prevenirea sau împiedicarea unor astfel de încălcări.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 6525,
+          "before": "Societatea PROERUDIO își rezervă dreptul de a modifica sau de a intrerupe, temporar sau permanent, partial sau în totalitate, serviciile puse la dispozitia vizitatorilor și a utilizatorilor prin intermediul acestui site, cu sau fără o notificare prealabila. Societatea PROERUDIO nu este raspunzatoare față de utilizatori, orice terta persoană fizica sau juridica sau institutie pentru modificarea, suspendarea sau intreruperea serviciilor disponibile prin intermediul site-ului. Societatea PROERUDIO poate schimba în orice moment conținutul și condițiile de folosire a site-ului. Noile condiții devin valabile în momentul în care au fost facute publice prin înscriere în acest site și nu au caracter retroactiv.",
+          "after": "Societatea PROERUDIO își rezervă dreptul de a modifica sau de a întrerupe, temporar sau permanent, parțial sau în totalitate, serviciile puse la dispoziția vizitatorilor și a utilizatorilor prin intermediul acestui site, cu sau fără o notificare prealabilă. Societatea PROERUDIO nu este răspunzătoare față de utilizatori, orice terță persoană fizică sau juridică sau instituție pentru modificarea, suspendarea sau întreruperea serviciilor disponibile prin intermediul site-ului. Societatea PROERUDIO poate schimba în orice moment conținutul și condițiile de folosire a site-ului. Noile condiții devin valabile în momentul în care au fost făcute publice prin înscriere în acest site și nu au caracter retroactiv.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 7252,
+          "before": "ABSOLVIREA DE RASPUNDERE",
+          "after": "ABSOLVIREA DE RĂSPUNDERE",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 7293,
+          "before": "Acceptand sa utilizati acest site, declarati în mod expres și implicit ca intelegeti ca sunteți de acord cu urmatoarele:",
+          "after": "Acceptând să utilizați acest site, declarați în mod expres și implicit că înțelegeți că sunteți de acord cu următoarele:",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 7424,
+          "before": "– utilizarea site-ului se face pe propria raspundere;",
+          "after": "– utilizarea site-ului se face pe propria răspundere;",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 7488,
+          "before": "Societatea PROERUDIO se absolva în mod expres de toate raspunderile de orice fel, exprimate direct sau indirect, inclusiv, dar nu limitat la, garantiile indirecte de vanzare sau conformitate cu specificatiile pentru un anume scop.",
+          "after": "Societatea PROERUDIO se absolvă în mod expres de toate răspunderile de orice fel, exprimate direct sau indirect, inclusiv, dar fără a se limita la, garanțiile indirecte de vânzare sau conformitate cu specificațiile pentru un anume scop.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 7729,
+          "before": "Societatea PROERUDIO nu oferă nicio garantie ca:",
+          "after": "Societatea PROERUDIO nu oferă nicio garanție că:",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 7788,
+          "before": "– informațiile vor implini toate cerintele dumneavoastra;",
+          "after": "– informațiile vor împlini toate cerințele dumneavoastră;",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 7856,
+          "before": "– serviciile vor fi neintrerupte, la timp, sigure sau fără erori;",
+          "after": "– serviciile vor fi neîntrerupte, la timp, sigure sau fără erori;",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 7932,
+          "before": "– rezultatele ce se vor putea obtine din folosirea informațiilor site-ului vor fi corecte sau de incredere;",
+          "after": "– rezultatele ce se vor putea obține din folosirea informațiilor site-ului vor fi corecte sau de încredere;",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 8050,
+          "before": "– calitatea oricaror produse, servicii, informații sau altor materiale cumparate sau obtinute de dumneavoastra prin intermediul site-ului, va satisface toate cerintele;",
+          "after": "– calitatea oricăror produse, servicii, informații sau altor materiale cumpărate sau obținute de dumneavoastră prin intermediul site-ului va satisface toate cerințele;",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 8229,
+          "before": "– orice eroare de program va fi corectata.",
+          "after": "– orice eroare de program va fi corectată.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 8282,
+          "before": "Utilizatorul este singura persoană responsabila de eventualele distrugeri cauzate sistemelor de calcul sau retelei de pe care acceseaza site-ul sau de orice alte pierderi de date, care ar putea fi rezultatul descarcarii de informații și servicii din conținutul site-ului. Niciun sfat sau alte informații orale sau scrise, obtinute de la site sau prin intermediul serviciilor site-ului nu constituie o garantie, dacă nu este stipulata expres în termenii și condițiile de utilizare.",
+          "after": "Utilizatorul este singura persoană responsabilă de eventualele distrugeri cauzate sistemelor de calcul sau rețelei de pe care accesează site-ul sau de orice alte pierderi de date care ar putea fi rezultatul descărcării de informații și servicii din conținutul site-ului. Niciun sfat sau alte informații orale sau scrise, obținute de la site sau prin intermediul serviciilor site-ului, nu constituie o garanție, dacă nu este stipulată expres în termenii și condițiile de utilizare.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 8778,
+          "before": "LIMITAREA RASPUNDERII:",
+          "after": "LIMITAREA RĂSPUNDERII:",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 8817,
+          "before": "Societatea PROERUDIO nu va fi raspunzatoare pentru niciun fel de pagube directe, indirecte, accidentale, speciale, inclusiv, dar nu limitat la, pagube pentru pierderi de profit, bunavointa, posibilitatii de folosire, date sau alte pierderi intangibile sau incomensurabile (chiar dacă Societatea PROERUDIO a fost informata anterior de posibilitatea aparitiei unor asemenea pierderi), rezultand din:",
+          "after": "Societatea PROERUDIO nu va fi răspunzătoare pentru niciun fel de pagube directe, indirecte, accidentale, speciale, inclusiv, dar fără a se limita la, pagube pentru pierderi de profit, bunăvoință, posibilității de folosire, date sau alte pierderi intangibile sau incomensurabile (chiar dacă Societatea PROERUDIO a fost informată anterior de posibilitatea apariției unor asemenea pierderi), rezultând din:",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 9225,
+          "before": "– utilizarea sau imposibilitatea utilizarii informațiilor site-ului;",
+          "after": "– utilizarea sau imposibilitatea utilizării informațiilor site-ului;",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 9304,
+          "before": "– costul procurarii de bunuri sau servicii complementare rezultand din orice bunuri, date, informații sau servicii achizitionate sau obtinute, mesaje primite, tranzactii incepute prin/de pe site;",
+          "after": "– costul procurării de bunuri sau servicii complementare rezultând din orice bunuri, date, informații sau servicii achiziționate sau obținute, mesaje primite, tranzacții începute prin/de pe site;",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 9510,
+          "before": "– acces neautorizat la, sau deteriorarea transmisiilor sau datelor utilizatorului;",
+          "after": "– acces neautorizat la sau deteriorarea transmisiilor sau datelor utilizatorului;",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 9603,
+          "before": "– declaratii sau acțiuni ale oricarei terțe părți asupra serviciilor site-ului;",
+          "after": "– declarații sau acțiuni ale oricărei terțe părți asupra serviciilor site-ului;",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 9693,
+          "before": "– orice alta problema legata de serviciile site-ului.",
+          "after": "– orice altă problemă legată de serviciile site-ului.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 9757,
+          "before": "Dacă se considera ca orice material pus la dispoziție pe site, postat pe site de către terți sau utilizatori, violeaza drepturile de copyright sau orice alte drepturi, este necesara semnalarea acestei situații la adresa de corespondenta de email office@PROERUDIO.RO",
+          "after": "Dacă se consideră că orice material pus la dispoziție pe site, postat pe site de către terți sau utilizatori, violează drepturile de copyright sau orice alte drepturi, este necesară semnalarea acestei situații la adresa de corespondență de e-mail office@PROERUDIO.RO",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 10033,
+          "before": "Pentru sectiunile site-ului care pot cuprinde opinii ale cititorilor, răspunderea asupra conținutului opiniilor revine în întregime autorilor acestora. Societatea PROERUDIO își rezervă dreptul de a șterge de pe site acele opinii care contravin termenilor și condițiilor de utilizare a site-ului sau pe care le considera daunatoare, sub orice forma, propriei imagini, partenerilor sau tertilor.",
+          "after": "Pentru secțiunile site-ului care pot cuprinde opinii ale cititorilor, răspunderea asupra conținutului opiniilor revine în întregime autorilor acestora. Societatea PROERUDIO își rezervă dreptul de a șterge de pe site acele opinii care contravin termenilor și condițiilor de utilizare a site-ului sau pe care le consideră dăunătoare, sub orice formă, propriei imagini, partenerilor sau terților.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 10437,
+          "before": "Acest site este oferit în aceasta forma fără alte garanții. Societatea PROERUDIO nu este și nu poate fi responsabila pentru nepotriviri, indisponibilitati sau alte defecte ale acestui site sau ale conținutului sau.",
+          "after": "Acest site este oferit în această formă fără alte garanții. Societatea PROERUDIO nu este și nu poate fi responsabilă pentru nepotriviri, indisponibilități sau alte defecte ale acestui site sau ale conținutului său.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 10725,
+          "before": "Conform cerințelor Legii nr. 677/2001 pentru protecția persoanelor cu privire la prelucrarea datelor cu caracter personal și libera circulatie a acestor date, modificată și completată și ale Legii nr. 506/2004 privind prelucrarea datelor cu caracter personal și protecția vietii private în sectorul comunicatiilor electronice PROERUDIO are obligația de a administra în condiții de siguranță și numai pentru scopurile specificate, datele personale pe care ni le furnizați despre dumneavoastra, un membru al familiei dumneavoastra ori o alta persoană. Scopurile colectarii datelor sunt marketing, reclamă și publicitate, statistică și servicii de comunicații electronice. Refuzul de a furniza datele va interzice participarea în cadrul concursurilor sau accesul la unele servicii ale site-urilor Societății.",
+          "after": "Conform cerințelor Legii nr. 677/2001 pentru protecția persoanelor cu privire la prelucrarea datelor cu caracter personal și libera circulație a acestor date, modificată și completată și ale Legii nr. 506/2004 privind prelucrarea datelor cu caracter personal și protecția vieții private în sectorul comunicațiilor electronice, PROERUDIO are obligația de a administra în condiții de siguranță și numai pentru scopurile specificate datele personale pe care ni le furnizați despre dumneavoastră, un membru al familiei dumneavoastră ori o altă persoană. Scopurile colectării datelor sunt marketing, reclamă și publicitate, statistică și servicii de comunicații electronice. Refuzul de a furniza datele va interzice participarea în cadrul concursurilor sau accesul la unele servicii ale site-urilor Societății.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 11541,
+          "before": "Categoriile de date prelucrate de Societate sunt numele și prenumele, sexul, data și locul nașterii, cetățenia, semnătura, telefon/fax, adresa (domiciliu/reședință), formare profesionala/diplome/studii, e-mail, imagine și voce. Câștigătorilor concursurilor organizate de Societate li se va solicita o copie a CI/BI în vederea verificarii corectitudinii datelor furnizate la înscriere, astfel încât premiile să fie acordate câștigătorilor de drept; totodată datele continute în CI/BI sunt necesare în scopul reținerii și virării la bugetul de stat a impozitului aferent premiilor câștigate. Datele prelucrate vor fi stocate în baze de date computerizate.",
+          "after": "Categoriile de date prelucrate de Societate sunt numele și prenumele, sexul, data și locul nașterii, cetățenia, semnătura, telefon/fax, adresa (domiciliu/reședință), formare profesională/diplome/studii, e-mail, imagine și voce. Câștigătorilor concursurilor organizate de Societate li se va solicita o copie a CI/BI în vederea verificării corectitudinii datelor furnizate la înscriere, astfel încât premiile să fie acordate câștigătorilor de drept; totodată datele conținute în CI/BI sunt necesare în scopul reținerii și virării la bugetul de stat a impozitului aferent premiilor câștigate. Datele prelucrate vor fi stocate în baze de date computerizate.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 12205,
+          "before": "Prin participarea la concursurile sau accesul la unele servicii ale site-urilor PROERUDIO, sunteți de acord sa primiți informații despre produsele, serviciile, evenimentele etc. oferite de Societate, partenerii contractuali ai operatorului, alte companii din același grup cu operatorul, furnizori de servicii și bunuri și mass-media.",
+          "after": "Prin participarea la concursurile sau accesul la unele servicii ale site-urilor PROERUDIO, sunteți de acord să primiți informații despre produsele, serviciile, evenimentele etc. oferite de Societate, partenerii contractuali ai operatorului, alte companii din același grup cu operatorul, furnizori de servicii și bunuri și mass-media.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 12676,
+          "before": "Utilizatorul este în întregime responsabil pentru păstrarea confidențialității asupra parolei asociate accesului la serviciile site-ului, conditionate de logare.",
+          "after": "Utilizatorul este în întregime responsabil pentru păstrarea confidențialității asupra parolei asociate accesului la serviciile site-ului, condiționate de logare.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 12848,
+          "before": "Utilizatorul este în întregime responsabil de toate informațiile care sunt facute publice din contul sau. În cazul accesării neautorizate a contului de către terțe persoane, Societatea PROERUDIO nu își asumă nicio responsabilitate față de consecințele care pot apărea.",
+          "after": "Utilizatorul este în întregime responsabil de toate informațiile care sunt făcute publice din contul său. În cazul accesării neautorizate a contului de către terțe persoane, Societatea PROERUDIO nu își asumă nicio responsabilitate față de consecințele care pot apărea.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 13127,
+          "before": "Conform Legii nr. 677/2001, beneficiați de dreptul de acces, de intervenție asupra datelor, dreptul de a nu fi supus unei decizii individuale și dreptul de a va adresa justiției. Totodată, aveți dreptul să va opuneti prelucrării datelor personale care va privesc și să solicitati ștergerea datelor. Pentru exercitarea acestor drepturi, va puteți adresa printr-un email la office@PROERUDIO.RO. De asemenea, va este recunoscut dreptul de a va adresa justiției. Datele dumneavoastre NU vor fi transferate în străinătate.",
+          "after": "Conform Legii nr. 677/2001, beneficiați de dreptul de acces, de intervenție asupra datelor, dreptul de a nu fi supus unei decizii individuale și dreptul de a vă adresa justiției. Totodată, aveți dreptul să vă opuneți prelucrării datelor personale care vă privesc și să solicitați ștergerea datelor. Pentru exercitarea acestor drepturi, vă puteți adresa printr-un e-mail la office@PROERUDIO.RO. De asemenea, vă este recunoscut dreptul de a vă adresa justiției. Datele dumneavoastre NU vor fi transferate în străinătate.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 13655,
+          "before": "Dacă unele din datele despre dumneavoastra sunt incorecte, va rugăm să ne informati cat mai curând posibil.",
+          "after": "Dacă unele din datele despre dumneavoastră sunt incorecte, vă rugăm să ne informați cât mai curând posibil.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 13773,
+          "before": "Societatea PROERUDIO se obligă să nu faca publică adresa de e-mail a utilizatorilor și să nu o dezvăluie unei terțe părți, dacă aceasta nu se afla între partenerii agreati în mod expres, în afara cazului în care acest lucru este necesar pentru a respecta legea și/sau procedurile judiciare.",
+          "after": "Societatea PROERUDIO se obligă să nu facă publică adresa de e-mail a utilizatorilor și să nu o dezvăluie unei terțe părți, dacă aceasta nu se află între partenerii agreați în mod expres, în afara cazului în care acest lucru este necesar pentru a respecta legea și/sau procedurile judiciare.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 14074,
+          "before": "Societatea PROERUDIO nu răspunde de atacurile avand ca scop furtul sau vandalismul și care ar putea conduce la dezvăluirea sau compromiterea datelor.",
+          "after": "Societatea PROERUDIO nu răspunde de atacurile având ca scop furtul sau vandalismul și care ar putea conduce la dezvăluirea sau compromiterea datelor.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 14481,
+          "before": "Dacă utilizatorii site-ului trimit materiale nesolicitate, Societatea PROERUDIO își rezervă dreptul de a considera aceste materiale neconfidentiale și lipsite de protecția dreptului de autor. Astfel de materiale devin proprietatea Societatea PROERUDIO, libere de orice pretenții emise de o persoană sau un grup de persoane, putand fi utilizate în orice scop de către Societatea PROERUDIO, fără obligația de a acorda compensații pentru utilizarea lor.",
+          "after": "Dacă utilizatorii site-ului trimit materiale nesolicitate, Societatea PROERUDIO își rezervă dreptul de a considera aceste materiale neconfidențiale și lipsite de protecția dreptului de autor. Astfel de materiale devin proprietatea Societății PROERUDIO, libere de orice pretenții emise de o persoană sau un grup de persoane, putând fi utilizate în orice scop de către Societatea PROERUDIO, fără obligația de a acorda compensații pentru utilizarea lor.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 14942,
+          "before": "Identitatea utilizatorilor nu va fi dezvăluită în cazul în care, prin informațiile postate, acestia ar putea fi puși în pericol. La înregistrare, utilizatorii vor folosi adresa de email ca identificator (username/email) și parola (password).",
+          "after": "Identitatea utilizatorilor nu va fi dezvăluită în cazul în care, prin informațiile postate, aceștia ar putea fi puși în pericol. La înregistrare, utilizatorii vor folosi adresa de e-mail ca identificator (username/email) și parola (password).",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 15452,
+          "before": "Pe site pot fi prezente reclame și/sau legături către pagini ale unor terțe părți, inclusiv parteneri, furnizori de publicitate sau sponsori. Informațiile furnizate unor pagini externe nu se afla sub controlul Societatea PROERUDIO și orice publicare a unor date personale pe alte pagini de pe Internet se face pe propriul risc.",
+          "after": "Pe site pot fi prezente reclame și/sau legături către pagini ale unor terțe părți, inclusiv parteneri, furnizori de publicitate sau sponsori. Informațiile furnizate unor pagini externe nu se află sub controlul Societății PROERUDIO și orice publicare a unor date personale pe alte pagini de pe Internet se face pe propriul risc.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 15790,
+          "before": "Societatea PROERUDIO își rezervă dreptul de a modifica, revizui, completa aceste reguli în orice moment. Orice modificare va fi făcută publică în aceasta pagina și va intra efectiv în vigoare din momentul postarii ei pe site.",
+          "after": "Societatea PROERUDIO își rezervă dreptul de a modifica, revizui, completa aceste reguli în orice moment. Orice modificare va fi făcută publică în această pagină și va intra efectiv în vigoare din momentul postării ei pe site.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 16343,
+          "before": "– este interzisă postarea materialelor abuzive, vulgare, scrise cu ura sau cu resentimente față de un alt membru al site-ului, care sa conțină amenințări sau sa violeze intimitatea, viața privată a cuiva sau care încalcă legea;",
+          "after": "– este interzisă postarea materialelor abuzive, vulgare, scrise cu ură sau cu resentimente față de un alt membru al site-ului, care să conțină amenințări sau să violeze intimitatea, viața privată a cuiva sau care încalcă legea;",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 16771,
+          "before": "– sunt interzise spamul, invazia de mesaje, reclamă, scrisorile în lant, schemele piramidale și orice alte solicitari de acest tip;",
+          "after": "– sunt interzise spamul, invazia de mesaje, reclama, scrisorile în lanț, schemele piramidale și orice alte solicitări de acest tip;",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 16913,
+          "before": "– sunt interzise mesajele cu caracter xenofob sau rasist mesajele obscene și orice linkuri către site-uri cu caracter pornografic;",
+          "after": "– sunt interzise mesajele cu caracter xenofob sau rasist, mesajele obscene și orice linkuri către site-uri cu caracter pornografic;",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 17054,
+          "before": "– mesajele postate nu sunt monitorizate în fiecare secunda și, în consecință, site-ul nu își asumă responsabilitatea pentru conținutul lor;",
+          "after": "– mesajele postate nu sunt monitorizate în fiecare secundă și, în consecință, site-ul nu își asumă responsabilitatea pentru conținutul lor;",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 17483,
+          "before": "– societatea PROERUDIO își rezervă dreptul de a șterge conținutul discutabil, într-un timp rezonabil, iar dacă se considera necesar va fi interzis accesul utilizatorului respectiv, acesta fiind un proces manual, astfel încât nu va fi posibilă ștergerea sau modificarea mesajelor instantaneu;",
+          "after": "– societatea PROERUDIO își rezervă dreptul de a șterge conținutul discutabil, într-un timp rezonabil, iar dacă se consideră necesar, va fi interzis accesul utilizatorului respectiv, acesta fiind un proces manual, astfel încât nu va fi posibilă ștergerea sau modificarea mesajelor instantaneu;",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 17785,
+          "before": "– identitatea utilizatorului, în cazul în care acesta aduce informații care l-ar putea pune cumva în pericol, va fi protejata;",
+          "after": "– identitatea utilizatorului, în cazul în care acesta aduce informații care l-ar putea pune cumva în pericol, va fi protejată;",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 17922,
+          "before": "– utilizatorul trebuie să ia în considerare ca, ori de cate ori posteaza un mesaj, adresa sa de IP este înregistrată pentru cazul în care se va interzice accesul la forumul site-ului (sau va fi contactat providerul de servicii Internet). Aceasta măsură va fi luată numai în cazul constatării unei violari grave ale termenilor și condițiilor prezente;",
+          "after": "– utilizatorul trebuie să ia în considerare că, ori de câte ori postează un mesaj, adresa sa de IP este înregistrată pentru cazul în care se va interzice accesul la forumul site-ului (sau va fi contactat providerul de servicii Internet). Această măsură va fi luată numai în cazul constatării unei violări grave ale termenilor și condițiilor prezente;",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 2,
+          "column": 18468,
+          "before": "Avertisment: utilizatorul este singurul responsabil de conținutul mesajelor și își asumă eventualele daune, în cazul unor acțiuni legale împotriva celor publicate, cu excepția mesajelor trimise direct moderatorului sau administratorului. Nu va fi implicata în niciun fel răspunderea acestui forum sau a oricărui site web cu legătură la acest forum.",
+          "after": "Avertisment: utilizatorul este singurul responsabil de conținutul mesajelor și își asumă eventualele daune, în cazul unor acțiuni legale împotriva celor publicate, cu excepția mesajelor trimise direct moderatorului sau administratorului. Nu va fi implicată în niciun fel răspunderea acestui forum sau a oricărui site web cu legătură la acest forum.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        }
+      ]
+    },
+    {
+      "file": "src/pages/curs-pentru-dezvoltarea-inteligentei-emotionale-la-copii/index.tsx",
+      "excluded": [
+        "Citat atribuit lui Daniel Goleman – doar diacritice, punctuație și ghilimele, cu formularea și atribuirea păstrate.",
+        "Afirmația comparativă despre coeficientul de inteligență, oferta arhivată, costurile, numărul de cursanți și identitatea formatorului nu au fost validate factual.",
+        "Linkurile și atributele tehnice rămân intacte în acest set editorial."
+      ],
+      "edits": [
+        {
+          "line": 80,
+          "column": 182,
+          "before": "“Cei care au constiinta de sine dau dovada de o anumita subtilitate în viața afectiva… Sunt oameni independenti, cu o minte sănătoasă, care au simtul masurii și o conceptie pozitiva despre viața. Atunci când sunt într-o dispoziție proasta, ei nu se framanta prea mult și sunt capabili sa scape repede de ea. Cunoașterea emotiilor inseamna sa poti sa le identifici. Stapanirea lor este capacitatea de a le adapta în functie de fiecare situatie, de a putea amâna satisfacerea dorintelor, de a reprima impulsurile. Ei au capacitatea de a organiza grupuri de a negocia solutii și a percepe sentimentele, motivatiile și preocuparile celorlalți. Aceasta înțelegere permite o mai mare intimitate și aparitia unui sentiment de simpatie. Aceasta aptitudine o întâlnim la consilierii buni sau la psihoterapeuti, la marii romancieri, la liderii innascuti, la actorii buni și la vanzatorii eficienti”, spunea Daniel Goleman, în cartea sa “Inteligența emoțională”.",
+          "after": "„Cei care au conștiință de sine dau dovadă de o anumită subtilitate în viața afectivă… Sunt oameni independenți, cu o minte sănătoasă, care au simțul măsurii și o concepție pozitivă despre viața. Atunci când sunt într-o dispoziție proastă, ei nu se frământă prea mult și sunt capabili să scape repede de ea. Cunoașterea emoțiilor înseamnă să poți să le identifici. Stăpânirea lor este capacitatea de a le adapta în funcție de fiecare situație, de a putea amâna satisfacerea dorințelor, de a reprima impulsurile. Ei au capacitatea de a organiza grupuri, de a negocia soluții și de a percepe sentimentele, motivațiile și preocuparile celorlalți. Această înțelegere permite o mai mare intimitate și apariția unui sentiment de simpatie. Această aptitudine o întâlnim la consilierii buni sau la psihoterapeuți, la marii romancieri, la liderii înnăscuți, la actorii buni și la vânzătorii eficienți”, spunea Daniel Goleman, în cartea sa „Inteligența emoțională”.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 83,
+          "column": 34,
+          "before": "Cu alte cuvinte, inteligența emoțională și continuarea ei – inteligența sociala – este acea abilitate a omului de a se adapta cu succes mediului, de a influenta viața celor din jur, de a se integra cu usurinta în grupul de prieteni și acasa, deoarece cu totii suntem interconectati… și fiecare interactiune umana este un fel de dans emoțional al sentimentelor. Vestea buna este, așa cum foarte bine observa și Daniel Goleman în studiile sale, ca ",
+          "after": "Cu alte cuvinte, inteligența emoțională și continuarea ei – inteligența socială – sunt acea abilitate a omului de a se adapta cu succes mediului, de a influența viața celor din jur, de a se integra cu ușurință în grupul de prieteni și acasă, deoarece cu toții suntem interconectați… și fiecare interacțiune umană este un fel de dans emoțional al sentimentelor. Vestea bună este, așa cum foarte bine observă și Daniel Goleman în studiile sale, că ",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 85,
+          "column": 36,
+          "before": "inteligența emoțională se poate dezvolta incepand de la orice vârsta",
+          "after": "inteligența emoțională se poate dezvolta începând de la orice vârstă",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 87,
+          "column": 34,
+          "before": ", chiar și de la una foarte fragedă. În plus, s-a dovedit ca potențialul nostru de a face față situațiilor de viața, de a ne controla impulsurile și emoțiile negative, este ",
+          "after": ", chiar și de la una foarte fragedă. În plus, s-a dovedit că potențialul nostru de a face față situațiilor de viață, de a ne controla impulsurile și emoțiile negative este ",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 89,
+          "column": 36,
+          "before": "de patru ori mai important decât coeficientul de inteligența",
+          "after": "de patru ori mai important decât coeficientul de inteligență",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 93,
+          "column": 35,
+          "before": "Cursul de dezvoltare a inteligenței emoționale la copii le oferă acestora posibilitatea de a se cunoaște mai bine pe sine, de a-și descoperi resursele personale și de a le valorifica în interacțiunea cu ceilalți, astfel încât aceasta să fie productivă pentru fiecare. Pentru micuții care se afla la vârsta descoperirilor, un astfel de grup le deschide drumul pentru creionarea unei personalități adaptate cerințelor sistemului social. Succesul este asigurat de interacțiunea la nivel nonverbal, de prezentarea eficientă a propriei persoane, de modelarea interacțiunilor sociale și de luarea în calcul a nevoilor celorlalți și acționarea în consecință. Indiferent de vârsta, personalitatea și talentul copilului, cursul este gândit în așa fel încât copiii să se simtă bine, să se distreze și să plece încântați de la ore și cu un bagaj de informații utile.",
+          "after": "Cursul de dezvoltare a inteligenței emoționale la copii le oferă acestora posibilitatea de a se cunoaște mai bine, de a-și descoperi resursele personale și de a le valorifica în interacțiunea cu ceilalți, astfel încât aceasta să fie productivă pentru fiecare. Pentru micuții care se află la vârsta descoperirilor, un astfel de grup le deschide drumul pentru creionarea unei personalități adaptate cerințelor sistemului social. Succesul este asigurat de interacțiunea la nivel nonverbal, de prezentarea eficientă a propriei persoane, de modelarea interacțiunilor sociale și de luarea în calcul a nevoilor celorlalți și acționarea în consecință. Indiferent de vârsta, personalitatea și talentul copilului, cursul este gândit în așa fel încât copiii să se simtă bine, să se distreze și să plece încântați de la ore și cu un bagaj de informații utile.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 99,
+          "column": 34,
+          "before": " (conform particularităților de vârsta). Jocul oferă simultan și libertate și rigoare, dezvoltând încrederea în sine, creând posibilitatea de a-ți descoperi și folosi cele mai bune abilități, fiind cel mai bun stimulent pentru capacitatea de expresie a copilului. Jocul are ",
+          "after": " (conform particularităților de vârstă). Jocul oferă simultan libertate și rigoare, dezvoltând încrederea în sine, creând posibilitatea de a-ți descoperi și folosi cele mai bune abilități, fiind cel mai bun stimulent pentru capacitatea de expresie a copilului. Jocul are ",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 109,
+          "column": 34,
+          "before": " poveștile, colajul, jocuri structurate, interacțiuni specifice, experimentarea unor situații posibile, dialogul tematic, jocul de rol, activități pentru dezvoltarea motricității, expunerea, autoanaliza, brainstorming-ul, lucrul cu metafora etc.",
+          "after": " poveștile, colajul, jocuri structurate, interacțiuni specifice, experimentarea unor situații posibile, dialogul tematic, jocul de rol, activități pentru dezvoltarea motricității, expunerea, autoanaliza, brainstormingul, lucrul cu metafora etc.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 112,
+          "column": 34,
+          "before": "Inteligența emoțională inseamna faptul de ",
+          "after": "Inteligența emoțională înseamnă faptul de ",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 116,
+          "column": 34,
+          "before": " de senzații corporale (tensiune, destindere, prospețime, căldură, culoare, zgomote, contactul pielii etc.) și sentimente (frică, bucurie, furie, tristețe), de a le exprimă, de a le identifica, de a le comunica, de a controla și de a amâna impulsurile pentru un beneficiu, de a recunoaște ce depinde de sine și ce aparține celuilalt, de a integra nevoile sale în comportamente coerente, adaptandu-le realității exterioare, și, în sfârșit, de a observa și a ghici sentimentele și nevoile celorlalți (intuiție) pentru a dezvolta relații mai armonioase în recunoașterea reciprocă.",
+          "after": " de senzații corporale (tensiune, destindere, prospețime, căldură, culoare, zgomote, contactul pielii etc.) și sentimente (frică, bucurie, furie, tristețe), de a le exprima, de a le identifica, de a le comunica, de a controla și de a amâna impulsurile pentru un beneficiu, de a recunoaște ce depinde de sine și ce aparține celuilalt, de a integra nevoile sale în comportamente coerente, adaptându-le realității exterioare, și, în sfârșit, de a observa și a ghici sentimentele și nevoile celorlalți (intuiție) pentru a dezvolta relații mai armonioase în recunoașterea reciprocă.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 119,
+          "column": 34,
+          "before": "Pentru a putea dezvolta aceasta inteligența, sunt importante două etape: simpatia și empatia. Prima etapă, ",
+          "after": "Pentru a putea dezvolta această inteligență, sunt importante două etape: simpatia și empatia. Prima etapă, ",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 123,
+          "column": 34,
+          "before": ", este capacitatea de a ne identifica atat cu experiența, cat și cu emoția pe care le trăiește persoană din fața noastră, ca și cum am fi acea persoană: a plânge, a râde, a-i simți frică. Dar niciodată nu trebuie să uităm acest “ca și cum”. A două etapă este ",
+          "after": ", este capacitatea de a ne identifica atât cu experiența, cât și cu emoția pe care le trăiește persoana din fața noastră, ca și cum am fi acea persoană: a plânge, a râde, a-i simți frica. Dar niciodată nu trebuie să uităm acest „ca și cum”. A doua etapă este ",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 127,
+          "column": 34,
+          "before": " propriu-zisa, care este capacitatea de a te detașa de celălalt, de a nu ne identifica pentru a evita amestecul emoției noastre cu a celuilalt sau a problemei noastre cu a celuilalt și pentru a fi astfel și mai capabili de a-l ghici, a-l înțelege și de a-l ajuta pe celălalt.",
+          "after": " propriu-zisă, care este capacitatea de a ne detașa de celălalt, de a nu ne identifica pentru a evita amestecul emoției noastre cu a celuilalt sau a problemei noastre cu a celuilalt și pentru a fi astfel și mai capabili de a-l ghici, a-l înțelege și de a-l ajuta pe celălalt.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 137,
+          "column": 34,
+          "before": "\n– cunoașterea și controlul propriului corp, ale propriilor emoții și stări de spirit etc",
+          "after": "\n– cunoașterea și controlul propriului corp, al propriilor emoții și stări de spirit etc.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 139,
+          "column": 34,
+          "before": "\n– îmbunătățirea spiritului de observație, al ascultarii active și al capacității de concentrare",
+          "after": "\n– îmbunătățirea spiritului de observație, a ascultării active și a capacității de concentrare",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 145,
+          "column": 34,
+          "before": "\n– dezvoltarea capacității de a-și exprimă punctul de vedere în fața altora",
+          "after": "\n– dezvoltarea capacității de a-și exprima punctul de vedere în fața altora",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 180,
+          "column": 44,
+          "before": "CURS DE DEZVOLTARE PERSONALA",
+          "after": "CURS DE DEZVOLTARE PERSONALĂ",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 200,
+          "column": 48,
+          "before": "Durata curs:",
+          "after": "Durata unei ședințe:",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 215,
+          "column": 46,
+          "before": "12 sedinte de curs/modul",
+          "after": "12 ședințe de curs/modul",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 226,
+          "column": 48,
+          "before": "Participanti / grupa: ",
+          "after": "Participanți pe grupă: ",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 228,
+          "column": 46,
+          "before": "5-10 copii",
+          "after": "5–10 copii",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 241,
+          "column": 46,
+          "before": "4 - 9 ani",
+          "after": "4–9 ani",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 250,
+          "column": 44,
+          "before": "Inscrie-te la acest curs",
+          "after": "Înscrie-te la acest curs",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 259,
+          "column": 44,
+          "before": "Cursul va fi sustinut de doamna Loreta Negruta-Neculai",
+          "after": "Cursul va fi susținut de doamna Loreta Negruta-Neculai",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 263,
+          "column": 42,
+          "before": "Este bine sa constientizam importanta pe care o alocam inteligenței emoționale și sociale și modului prin care ne putem antrena pentru a o dezvolta cat mai repede și eficient. Investind în inteligența emoțională, putem creste calitatea vietii la cote pe care nici macar nu am indraznit sa le imaginam.",
+          "after": "Este bine să conștientizăm importanța pe care o alocăm inteligenței emoționale și sociale și modului în care ne putem antrena pentru a o dezvolta cât mai repede și eficient. Investind în inteligența emoțională, putem crește calitatea vieții la cote pe care nici măcar nu am îndrăznit să le imaginăm.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 313,
+          "column": 48,
+          "before": "Share this...",
+          "after": "Distribuie",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 389,
+          "column": 54,
+          "before": "Linkedin",
+          "after": "LinkedIn",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 440,
+          "column": 38,
+          "before": "Cursuri de limba germană Wieso nicht? pentru copii și adolescenți de 5 - 17 ani, niveluri Pre-A1–B1, la sediu și online. Grupe de maximum 9 participanți.",
+          "after": "Cursuri de limba germană Wieso nicht? pentru copii și adolescenți de 5–17 ani, niveluri Pre-A1–B1, la sediu și online. Grupe de maximum 9 participanți.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 461,
+          "column": 38,
+          "before": "Cursuri de limba spaniolă pentru copii cu profesori nativi spanioli. Spaniola nu este numai limba telenovelelor, dar și a exprimarii pasiunii, limba iubirii",
+          "after": "Cursuri de limba spaniolă pentru copii cu profesori nativi spanioli. Spaniola este limba telenovelelor, dar și a exprimării pasiunii și a iubirii.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 482,
+          "column": 38,
+          "before": "Teatru pentru copii - Cursuri în care dezvoltam expresivitatea copiilor prin exercitii de respiratie, mimica, controlarea expresiilor de mirare, fericire",
+          "after": "Teatru pentru copii – Cursuri în care dezvoltăm expresivitatea copiilor prin exerciții de respirație, de mimică și de control al expresiilor de mirare și de fericire.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 503,
+          "column": 38,
+          "before": "Cursuri de șah pentru copii. Practicand jocul de sah, copilul dezvolta notiuni de strategie, planificare, competitie, anticipare, amenintare, autocontrol.",
+          "after": "Cursuri de șah pentru copii. Practicând jocul de șah, copilul dezvoltă noțiuni de strategie, planificare, competiție, anticipare, amenințare, autocontrol.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 524,
+          "column": 38,
+          "before": "Creioane și culori (pentru copii de 5-7 și 8 - 10 ani) Prezentare generală Desenul este",
+          "after": "Creioane și culori (pentru copii de 5–7 și 8–10 ani)",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 545,
+          "column": 38,
+          "before": "Planeta animalelor (pentru copii de 5-7 și 8 - 10 ani) Prezentare generală Lumea animalelor",
+          "after": "Planeta animalelor (pentru copii de 5–7 și 8–10 ani)",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 558,
+          "column": 38,
+          "before": "Clubul Iubeste ARTA",
+          "after": "Clubul Iubește ARTA",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 566,
+          "column": 38,
+          "before": "De ce arta? Arta are o multitudine de forme și toate ajută la dezvoltarea copiilor: dansul, muzica, teatrul și nu în ultimul rând, artele plastice.",
+          "after": "De ce arta? Arta are o multitudine de forme și toate ajută la dezvoltarea copiilor: dansul, muzica, teatrul și, nu în ultimul rând, artele plastice.",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 629,
+          "column": 38,
+          "before": "Când ne gândim la pictură ne gândim la marii artiști ai trecutului și prezentului, la tablouri care se vând cu milioane de dolari, la picturi murale și mulți ani de exercițiu pentru a dobândi abilitățile și cunoștințele necesare pentru a stăpâni această formă de artă… sau nu?",
+          "after": "Când ne gândim la pictură, ne gândim la marii artiști ai trecutului și prezentului, la tablouri care se vând cu milioane de dolari, la picturi murale și mulți ani de exercițiu pentru a dobândi abilitățile și cunoștințele necesare pentru a stăpâni această formă de artă… sau nu?",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 642,
+          "column": 38,
+          "before": "Parler français, c\\’est cool!",
+          "after": "Parler français, c’est cool!",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        },
+        {
+          "line": 650,
+          "column": 38,
+          "before": "Parler français, c’est cool! Cursuri pentru copii de peste 10 ani “Limba lui Molière”",
+          "after": "Parler français, c’est cool! Cursuri pentru copii de peste 10 ani „Limba lui Molière”",
+          "reason": "Diacritice, ortografie, punctuație sau acord în context."
+        }
+      ]
+    }
+  ]
+}

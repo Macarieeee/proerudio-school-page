@@ -1,0 +1,47 @@
+{
+  "engine": "chromium",
+  "origin": "http://127.0.0.1:4173/",
+  "results": [
+    {
+      "name": "Metadata după navigare SPA",
+      "status": "PASS"
+    },
+    {
+      "name": "Timeout real de client, HTTP 503 și retry",
+      "status": "PASS"
+    },
+    {
+      "name": "Primul Tab real și saltul la conținut",
+      "status": "FAIL",
+      "error": "The first real Tab did not focus the skip link",
+      "trace": "docs\\final-audit-stage2-2026-12-16\\evidence\\qa\\baseline-stage2-traces\\chromium-flow-3.zip"
+    },
+    {
+      "name": "Focus vizibil în formular cu bannerul activ",
+      "status": "FAIL",
+      "error": "Focused form control not fully visible above banner: course",
+      "cause": "page.waitForFunction: Timeout 2500ms exceeded.",
+      "trace": "docs\\final-audit-stage2-2026-12-16\\evidence\\qa\\baseline-stage2-traces\\chromium-flow-4.zip"
+    },
+    {
+      "name": "Accesare directă 410 și rută retrasă",
+      "status": "FAIL",
+      "error": "locator.waitFor: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('heading', { name: /pagină de tabără a fost arhivată/i, level: 1 }) to be visible\u001b[22m\n",
+      "trace": "docs\\final-audit-stage2-2026-12-16\\evidence\\qa\\baseline-stage2-traces\\chromium-flow-5.zip"
+    },
+    {
+      "name": "Numere WhatsApp și adrese de email în pagina de contact",
+      "status": "PASS"
+    },
+    {
+      "name": "Selecția articolelor, meniul Evenimente și certificatele Cambridge",
+      "status": "FAIL",
+      "error": "Expected values to be strictly equal:\n\n0 !== 2\n",
+      "trace": "docs\\final-audit-stage2-2026-12-16\\evidence\\qa\\baseline-stage2-traces\\chromium-flow-7.zip"
+    },
+    {
+      "name": "Fotografii hero pe Storytime și File de poveste",
+      "status": "PASS"
+    }
+  ]
+}

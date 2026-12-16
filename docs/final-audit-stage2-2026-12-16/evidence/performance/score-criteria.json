@@ -1,0 +1,281 @@
+{
+  "criteria": [
+    {
+      "id": "C08.1",
+      "criterion": "Performance ≥90 pe mobil",
+      "baseline": {
+        "status": "FAIL",
+        "numerator": 6,
+        "denominator": 9,
+        "evidence": [
+          "evidence/performance/baseline/medians.json",
+          "evidence/performance/baseline/runs.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 9,
+        "denominator": 9,
+        "evidence": [
+          "evidence/performance/final/medians.json",
+          "evidence/performance/final/runs.json"
+        ]
+      },
+      "confidence": "redusă pentru viteza intrinsecă",
+      "limitations": "Nouă rute principale, mediana a trei navigări la rece pe rută și profil Lighthouse. Date de laborator. Delta înainte/după este N/A deoarece încărcarea gazdei nu a îndeplinit pragul de comparabilitate."
+    },
+    {
+      "id": "C08.2",
+      "criterion": "LCP ≤2,5 s pe mobil",
+      "baseline": {
+        "status": "FAIL",
+        "numerator": 1,
+        "denominator": 9,
+        "evidence": [
+          "evidence/performance/baseline/medians.json",
+          "evidence/performance/baseline/runs.json"
+        ]
+      },
+      "final": {
+        "status": "FAIL",
+        "numerator": 6,
+        "denominator": 9,
+        "evidence": [
+          "evidence/performance/final/medians.json",
+          "evidence/performance/final/runs.json"
+        ]
+      },
+      "confidence": "redusă pentru viteza intrinsecă",
+      "limitations": "Nouă rute principale, mediana a trei navigări la rece pe rută și profil Lighthouse. Date de laborator. Delta înainte/după este N/A deoarece încărcarea gazdei nu a îndeplinit pragul de comparabilitate."
+    },
+    {
+      "id": "C08.3",
+      "criterion": "CLS ≤0,1 pe mobil",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 9,
+        "denominator": 9,
+        "evidence": [
+          "evidence/performance/baseline/medians.json",
+          "evidence/performance/baseline/runs.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 9,
+        "denominator": 9,
+        "evidence": [
+          "evidence/performance/final/medians.json",
+          "evidence/performance/final/runs.json"
+        ]
+      },
+      "confidence": "redusă pentru viteza intrinsecă",
+      "limitations": "Nouă rute principale, mediana a trei navigări la rece pe rută și profil Lighthouse. Date de laborator. Delta înainte/după este N/A deoarece încărcarea gazdei nu a îndeplinit pragul de comparabilitate."
+    },
+    {
+      "id": "C08.4",
+      "criterion": "TBT ≤200 ms pe mobil",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 9,
+        "denominator": 9,
+        "evidence": [
+          "evidence/performance/baseline/medians.json",
+          "evidence/performance/baseline/runs.json"
+        ]
+      },
+      "final": {
+        "status": "FAIL",
+        "numerator": 8,
+        "denominator": 9,
+        "evidence": [
+          "evidence/performance/final/medians.json",
+          "evidence/performance/final/runs.json"
+        ]
+      },
+      "confidence": "redusă pentru viteza intrinsecă",
+      "limitations": "Nouă rute principale, mediana a trei navigări la rece pe rută și profil Lighthouse. Date de laborator. Delta înainte/după este N/A deoarece încărcarea gazdei nu a îndeplinit pragul de comparabilitate."
+    },
+    {
+      "id": "C09.1",
+      "criterion": "Performance ≥95 pe desktop",
+      "baseline": {
+        "status": "FAIL",
+        "numerator": 8,
+        "denominator": 9,
+        "evidence": [
+          "evidence/performance/baseline/medians.json",
+          "evidence/performance/baseline/runs.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 9,
+        "denominator": 9,
+        "evidence": [
+          "evidence/performance/final/medians.json",
+          "evidence/performance/final/runs.json"
+        ]
+      },
+      "confidence": "redusă pentru viteza intrinsecă",
+      "limitations": "Nouă rute principale, mediana a trei navigări la rece pe rută și profil Lighthouse. Date de laborator. Delta înainte/după este N/A deoarece încărcarea gazdei nu a îndeplinit pragul de comparabilitate."
+    },
+    {
+      "id": "C09.2",
+      "criterion": "LCP ≤2,5 s pe desktop",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 9,
+        "denominator": 9,
+        "evidence": [
+          "evidence/performance/baseline/medians.json",
+          "evidence/performance/baseline/runs.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 9,
+        "denominator": 9,
+        "evidence": [
+          "evidence/performance/final/medians.json",
+          "evidence/performance/final/runs.json"
+        ]
+      },
+      "confidence": "redusă pentru viteza intrinsecă",
+      "limitations": "Nouă rute principale, mediana a trei navigări la rece pe rută și profil Lighthouse. Date de laborator. Delta înainte/după este N/A deoarece încărcarea gazdei nu a îndeplinit pragul de comparabilitate."
+    },
+    {
+      "id": "C09.3",
+      "criterion": "CLS ≤0,1 pe desktop",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 9,
+        "denominator": 9,
+        "evidence": [
+          "evidence/performance/baseline/medians.json",
+          "evidence/performance/baseline/runs.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 9,
+        "denominator": 9,
+        "evidence": [
+          "evidence/performance/final/medians.json",
+          "evidence/performance/final/runs.json"
+        ]
+      },
+      "confidence": "redusă pentru viteza intrinsecă",
+      "limitations": "Nouă rute principale, mediana a trei navigări la rece pe rută și profil Lighthouse. Date de laborator. Delta înainte/după este N/A deoarece încărcarea gazdei nu a îndeplinit pragul de comparabilitate."
+    },
+    {
+      "id": "C09.4",
+      "criterion": "TBT ≤200 ms pe desktop",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 9,
+        "denominator": 9,
+        "evidence": [
+          "evidence/performance/baseline/medians.json",
+          "evidence/performance/baseline/runs.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 9,
+        "denominator": 9,
+        "evidence": [
+          "evidence/performance/final/medians.json",
+          "evidence/performance/final/runs.json"
+        ]
+      },
+      "confidence": "redusă pentru viteza intrinsecă",
+      "limitations": "Nouă rute principale, mediana a trei navigări la rece pe rută și profil Lighthouse. Date de laborator. Delta înainte/după este N/A deoarece încărcarea gazdei nu a îndeplinit pragul de comparabilitate."
+    },
+    {
+      "id": "C10.1",
+      "criterion": "LCP de laborator ≤2,5 s",
+      "baseline": {
+        "status": "FAIL",
+        "numerator": 10,
+        "denominator": 18,
+        "evidence": [
+          "evidence/performance/baseline/medians.json",
+          "evidence/performance/baseline/runs.json"
+        ]
+      },
+      "final": {
+        "status": "FAIL",
+        "numerator": 15,
+        "denominator": 18,
+        "evidence": [
+          "evidence/performance/final/medians.json",
+          "evidence/performance/final/runs.json"
+        ]
+      },
+      "confidence": "redusă pentru viteza intrinsecă",
+      "limitations": "Proxy de laborator pentru 18 combinații rută–dispozitiv, trei navigări pentru fiecare combinație. Delta înainte/după este N/A deoarece încărcarea gazdei nu a îndeplinit pragul de comparabilitate."
+    },
+    {
+      "id": "C10.2",
+      "criterion": "CLS de laborator ≤0,1",
+      "baseline": {
+        "status": "PASS",
+        "numerator": 18,
+        "denominator": 18,
+        "evidence": [
+          "evidence/performance/baseline/medians.json",
+          "evidence/performance/baseline/runs.json"
+        ]
+      },
+      "final": {
+        "status": "PASS",
+        "numerator": 18,
+        "denominator": 18,
+        "evidence": [
+          "evidence/performance/final/medians.json",
+          "evidence/performance/final/runs.json"
+        ]
+      },
+      "confidence": "redusă pentru viteza intrinsecă",
+      "limitations": "Proxy de laborator pentru 18 combinații rută–dispozitiv, trei navigări pentru fiecare combinație. Delta înainte/după este N/A deoarece încărcarea gazdei nu a îndeplinit pragul de comparabilitate."
+    },
+    {
+      "id": "C10.3",
+      "criterion": "INP field cu trafic suficient",
+      "baseline": {
+        "status": "BLOCKED",
+        "evidence": [
+          "FINAL_PERFORMANCE_REPORT.md"
+        ]
+      },
+      "final": {
+        "status": "BLOCKED",
+        "evidence": [
+          "FINAL_PERFORMANCE_REPORT.md"
+        ]
+      },
+      "confidence": "N/A",
+      "limitations": "Sursa locală nu furnizează trafic real pentru acest build."
+    },
+    {
+      "id": "C10.4",
+      "criterion": "LCP și CLS field cu populație și interval documentate",
+      "baseline": {
+        "status": "BLOCKED",
+        "evidence": [
+          "FINAL_PERFORMANCE_REPORT.md"
+        ]
+      },
+      "final": {
+        "status": "BLOCKED",
+        "evidence": [
+          "FINAL_PERFORMANCE_REPORT.md"
+        ]
+      },
+      "confidence": "N/A",
+      "limitations": "Sursa locală nu furnizează trafic real pentru acest build."
+    }
+  ],
+  "comparisonStatus": "FAIL"
+}

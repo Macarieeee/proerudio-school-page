@@ -1,0 +1,344 @@
+ M .gitignore
+ M README.md
+ M index.html
+ M package-lock.json
+ M package.json
+ M public/robots.txt
+ M public/sitemap.xml
+ M scripts/build-static-pages.cjs
+ M scripts/card-images.test.cjs
+ M scripts/content-layout.test.cjs
+ M scripts/content-presentation.test.cjs
+ M scripts/course-comparison.test.cjs
+ M scripts/course-details-card.test.cjs
+ M scripts/event-pages.test.cjs
+ M scripts/friendly-home.test.cjs
+ M scripts/render-pages.tsx
+ M src/App.tsx
+ M src/components/AboutUsSection.tsx
+ M src/components/BlogSection.tsx
+ M src/components/ContactDetails.tsx
+ M src/components/ContentPageLayout.tsx
+ M src/components/ContentPresentation.tsx
+ M src/components/CourseComparison.tsx
+ M src/components/CourseDetailsCard.tsx
+ M src/components/CourseRegistrationForm.tsx
+ M src/components/CoursesSection.tsx
+ M src/components/DetailLayout.tsx
+ M src/components/DiplomasFacebookPost.tsx
+ M src/components/EnhancedHeader.tsx
+ M src/components/EventCards.tsx
+ M src/components/ExpandableCardGrid.tsx
+ M src/components/Footer.tsx
+ M src/components/FriendlyHero.tsx
+ M src/components/Header.tsx
+ M src/components/MobilePageIntro.tsx
+ M src/components/PlaydayDetails.tsx
+ M src/components/SchoolYearArchive.tsx
+ M src/components/SiteRouting.tsx
+ M src/components/SummerCampsSection.tsx
+ M src/components/SummerRegistrationForm.tsx
+ M src/components/TeamGrid.tsx
+ M src/components/TestimonialsSection.tsx
+ M src/components/WhatsAppButton.tsx
+ D src/components/ui/badge.tsx
+ D src/components/ui/button.tsx
+ M src/components/ui/command.tsx
+ D src/components/ui/form.tsx
+ D src/components/ui/navigation-menu.tsx
+ D src/components/ui/sidebar.tsx
+ D src/components/ui/sonner.tsx
+ M src/components/ui/textarea.tsx
+ D src/components/ui/toggle.tsx
+ M src/data/events.json
+ M src/data/page-primary-images.ts
+ M src/data/pages.json
+ M src/data/route-aliases.json
+ M src/data/team-members.json
+ D src/lib/content-icons.ts
+ M src/lib/page-images.ts
+ M src/main.tsx
+ M src/pages/10-motive-pentru-a-invata-o-limba-straina-indiferent-de-varsta/index.tsx
+ D src/pages/8-motive-sa-mi-trimit-copilul-in-tabara/index.tsx
+ M src/pages/8-motive-sa-mi-trimit-copilul-tabara/index.tsx
+ M src/pages/a-world-of-words-2/index.tsx
+ M src/pages/a-world-of-words/index.tsx
+ M src/pages/adelina-chirieci/index.tsx
+ M src/pages/adelina-gheorghe/index.tsx
+ M src/pages/adelinda-selaru/index.tsx
+ M src/pages/alexandra-florina-matei/index.tsx
+ M src/pages/alexandru-lica/index.tsx
+ M src/pages/alte-cursuri-pentru-copii/index.tsx
+ M src/pages/ana-maria-barbu/index.tsx
+ M src/pages/anamaria-mihai/index.tsx
+ M src/pages/andra-vasile/index.tsx
+ M src/pages/animal-kingdom/index.tsx
+ M src/pages/apprendre-en-samusant/index.tsx
+ M src/pages/articole-pro-erudio/index.tsx
+ M src/pages/arts-and-crafts/index.tsx
+ M src/pages/atelier-de-dansuri-de-craciun/index.tsx
+ M src/pages/atelier-de-dansuri-populare/index.tsx
+ M src/pages/ateliere-de-dezvoltare-emotionala-pentru-copii-2/index.tsx
+ M src/pages/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/index.tsx
+ M src/pages/atelierul-lui-mos-craciun/index.tsx
+ M src/pages/aura-taranu/index.tsx
+ M src/pages/be-dramatic-copii-9-12-ani/index.tsx
+ M src/pages/be-your-own-kind-of-beautiful/index.tsx
+ M src/pages/bring-a-friend-week/index.tsx
+ D src/pages/british-camps-2015-jurnal-de-tabara-ziua-1/index.tsx
+ D src/pages/british-camps-2015-jurnal-de-tabara-ziua-2/index.tsx
+ D src/pages/british-camps-2015-jurnal-de-tabara-ziua-3/index.tsx
+ D src/pages/british-camps-2015-jurnal-de-tabara-ziua-4/index.tsx
+ D src/pages/british-camps-2015-jurnal-de-tabara-ziua-5/index.tsx
+ D src/pages/british-camps-2015-jurnal-de-tabara-ziua-6/index.tsx
+ D src/pages/british-camps-2015-jurnal-de-tabara-ziua-7/index.tsx
+ D src/pages/british-camps-2016-jurnal-de-tabara-ziua-1/index.tsx
+ D src/pages/british-camps-2016-jurnal-de-tabara-ziua-2/index.tsx
+ D src/pages/british-camps-2016-jurnal-de-tabara-ziua-3/index.tsx
+ D src/pages/british-camps-2016-jurnal-de-tabara-ziua-4/index.tsx
+ D src/pages/british-camps-2016-jurnal-de-tabara-ziua-5/index.tsx
+ D src/pages/british-camps-2016-jurnal-de-tabara-ziua-6/index.tsx
+ D src/pages/british-camps-2016-jurnal-de-tabara-ziua-7/index.tsx
+ M src/pages/british-games-cursuri-intensive-de-vara/index.tsx
+ M src/pages/calatorie-in-pasi-de-dans/index.tsx
+ M src/pages/cambridge-mock-tests/index.tsx
+ M src/pages/catalina-irimia/index.tsx
+ M src/pages/christmas-is-coming/index.tsx
+ M src/pages/cine-suntem/index.tsx
+ M src/pages/cinematics-copii-13-18-ani/index.tsx
+ M src/pages/clubul-iubeste-arta/index.tsx
+ M src/pages/contact-2/index.tsx
+ M src/pages/conversatie-cu-profesor-nativ-englez-cadoul-meu-de-mos-nicolae/index.tsx
+ M src/pages/copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite/index.tsx
+ M src/pages/copilul-asculta-doar-daca-tipi-mit-sau-realitate/index.tsx
+ M src/pages/corina-gugulus/index.tsx
+ M src/pages/creioane-si-culori-10604/index.tsx
+ M src/pages/creioane-si-culori/index.tsx
+ M src/pages/cristina-raluca-oprea/index.tsx
+ M src/pages/cum-sa-i-cultiv-copilului-meu-dragul-de-lectura/index.tsx
+ M src/pages/curs-de-dezvoltare-emotionala-cu-psiholog/index.tsx
+ M src/pages/curs-de-dezvoltare-personala-cu-psiholog-2/index.tsx
+ M src/pages/curs-de-dezvoltare-personala-cu-psiholog-3/index.tsx
+ M src/pages/curs-de-dezvoltare-personala-cu-psiholog/index.tsx
+ M src/pages/curs-de-limba-engleza-act-out/index.tsx
+ M src/pages/curs-de-limba-engleza-head-for-fce-cae-cpe/index.tsx
+ M src/pages/curs-de-limba-engleza-head-for-ielts/index.tsx
+ M src/pages/curs-de-limba-engleza-head-for-ketpet/index.tsx
+ M src/pages/curs-de-limba-engleza-join-us-for-english/index.tsx
+ M src/pages/curs-de-limba-engleza-join-us-in-englishland/index.tsx
+ M src/pages/curs-de-limba-engleza-pentru-tineri-head-for-toefl/index.tsx
+ M src/pages/curs-de-limba-engleza-style-up/index.tsx
+ M src/pages/curs-in-limba-engleza-speak-up/index.tsx
+ M src/pages/curs-pentru-dezvoltarea-inteligentei-emotionale-la-copii/index.tsx
+ M src/pages/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/index.tsx
+ M src/pages/cursuri-de-limba-engleza-pentru-copii-de-4-11-ani/index.tsx
+ M src/pages/cursuri-de-limba-engleza-pentru-copii-si-adolescenti/index.tsx
+ M src/pages/cursuri-de-limba-germana-pentru-copii-si-adolescenti/index.tsx
+ M src/pages/cursuri-de-limba-japoneza-pentru-copii/index.tsx
+ M src/pages/cursuri-de-limba-spaniola-pentru-copii/index.tsx
+ M src/pages/cursuri-de-pregatire-pentru-examene/index.tsx
+ M src/pages/cursuri-de-sah-pentru-copii/index.tsx
+ M src/pages/cursuri-de-teatru-pentru-copii/index.tsx
+ M src/pages/cursuri-de-vara-de-dezvoltare-personala/index.tsx
+ M src/pages/cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1/index.tsx
+ M src/pages/cursuri-de-vara-in-limba-engleza/index.tsx
+ M src/pages/cursuri-de-vara-in-limba-germana/index.tsx
+ M src/pages/cursuri-de-vara/index.tsx
+ M src/pages/cursuri-interactive-de-conversatie-cu-profesori-internationali/index.tsx
+ M src/pages/cutiuta-magica/index.tsx
+ M src/pages/da-valoare-diplomelor-tale/index.tsx
+ M src/pages/de-ce-limba-engleza/index.tsx
+ M src/pages/descopera-magia-dansului/index.tsx
+ M src/pages/deutsch-durch-geschichten-1-copii-8-11-ani/index.tsx
+ M src/pages/deutsch-durch-geschichten-2-copii-8-11-ani/index.tsx
+ M src/pages/dig-into-reading/index.tsx
+ M src/pages/dilan-yalcin/index.tsx
+ M src/pages/distractie-la-caldurica/index.tsx
+ M src/pages/echipa-pro-erudio/index.tsx
+ M src/pages/editors-club/index.tsx
+ M src/pages/elena-marin/index.tsx
+ M src/pages/english-over-a-glass-of-lemonade-copii-13-18-ani/index.tsx
+ M src/pages/english-summer-boost/index.tsx
+ M src/pages/english-summer-courses/index.tsx
+ M src/pages/english-through-songs-copii-9-12-ani/index.tsx
+ M src/pages/evenimente/index.tsx
+ M src/pages/examen-cambridge-english-de-ce-sa-il-sustii/index.tsx
+ M src/pages/expresii-din-limbi-straine-folosite-in-viata-de-zi-cu-zi/index.tsx
+ M src/pages/fa-o-fapta-buna/index.tsx
+ M src/pages/galerii-foto/index.tsx
+ M src/pages/georgeta-nedelcu/index.tsx
+ M src/pages/halloween-party-2015/index.tsx
+ M src/pages/halloween-party-2016/index.tsx
+ M src/pages/halloween-party/index.tsx
+ M src/pages/happy-confident-me/index.tsx
+ M src/pages/head-for-exams-copii-13-18-ani/index.tsx
+ M src/pages/hola-spaniola/index.tsx
+ M src/pages/hunter-wilson/index.tsx
+ M src/pages/inscriere-cursuri-pentru-copii-si-adolescenti/index.tsx
+ M src/pages/inscriere-cursuri-pro-erudio/index.tsx
+ M src/pages/ioana-marin/index.tsx
+ M src/pages/ioana-zabava/index.tsx
+ M src/pages/ionela-alina-croitoru/index.tsx
+ M src/pages/its-funny-and-you-know-it/index.tsx
+ M src/pages/japonia-cool/index.tsx
+ M src/pages/jocul-modul-perfect-de-a-pune-bazele-unei-educatii-solide/index.tsx
+ D src/pages/join-us-in-englishland-2/index.tsx
+ D src/pages/jurnal-de-tabara-british-camps-2015-seria-1/index.tsx
+ D src/pages/jurnal-de-tabara-british-camps-2015-seria-2/index.tsx
+ D src/pages/jurnal-de-tabara-british-camps-2016/index.tsx
+ D src/pages/jurnal-de-tabara-english-adventure-camp-2015-ziua-1/index.tsx
+ D src/pages/jurnal-de-tabara-english-adventure-camp-2015-ziua-2/index.tsx
+ D src/pages/jurnal-de-tabara-english-adventure-camp-2015-ziua-3/index.tsx
+ D src/pages/jurnal-de-tabara-english-adventure-camp-2015-ziua-4/index.tsx
+ D src/pages/jurnal-de-tabara-english-adventure-camp-2015-ziua-5/index.tsx
+ D src/pages/jurnal-de-tabara-english-adventure-camp-2015-ziua-6/index.tsx
+ D src/pages/jurnal-de-tabara-english-adventure-camp-2015-ziua-7/index.tsx
+ D src/pages/jurnal-de-tabara-english-explorers-camp-2021/index.tsx
+ M src/pages/jurnalul-unui-pusti/index.tsx
+ M src/pages/loreta-neculai/index.tsx
+ M src/pages/love-gaming-learn-english/index.tsx
+ M src/pages/luis-fernandez/index.tsx
+ M src/pages/maria-mirabela-chirculete/index.tsx
+ M src/pages/miguel-angel-villaescusa/index.tsx
+ M src/pages/modul-optional-de-pregatire-pentru-examenele-cambridge-english/index.tsx
+ M src/pages/monica-arsenie/index.tsx
+ M src/pages/mos-nicolae-vine-cu-surprize-la-pro-erudio/index.tsx
+ M src/pages/not-found/index.tsx
+ M src/pages/o-lume-de-poveste/index.tsx
+ M src/pages/parinti-informati-copii-motivati-galerie-foto/index.tsx
+ M src/pages/parler-francais-cest-cool/index.tsx
+ M src/pages/paula-vasii/index.tsx
+ M src/pages/petreceri-halloween-2017/index.tsx
+ M src/pages/pictaaam/index.tsx
+ M src/pages/planeta-animalelor-10618/index.tsx
+ M src/pages/planeta-animalelor/index.tsx
+ M src/pages/playday-la-pro-erudio/index.tsx
+ M src/pages/playday-pro-erudio/index.tsx
+ M src/pages/pro-erudio-2/index.tsx
+ M src/pages/proiectul-arta/index.tsx
+ M src/pages/puppet-theatre-13-24-iulie/index.tsx
+ M src/pages/puppet-theatre-copii-4-6-ani/index.tsx
+ M src/pages/roxana-popescu/index.tsx
+ D src/pages/scoala-de-vara-de-limba-engleza-la-dublin/index.tsx
+ M src/pages/simona-luncasu/index.tsx
+ M src/pages/simulare-cambridge-english-exams/index.tsx
+ M src/pages/sorina-dumitru/index.tsx
+ M src/pages/speranta-atasiei-2/index.tsx
+ M src/pages/sprechen-sie-deutsch-copii-5-8-ani/index.tsx
+ M src/pages/sprechen-sie-deutsch-copii-9-13-ani/index.tsx
+ M src/pages/storytime-13-24-iulie/index.tsx
+ M src/pages/storytime-5-6-ani-galerie-foto/index.tsx
+ M src/pages/storytime-6-8-ani-galerie-foto/index.tsx
+ M src/pages/storytime-copii-4-7-ani/index.tsx
+ M src/pages/storytime-copii-8-11-ani/index.tsx
+ M src/pages/structura-anului-scolar-2015-2016/index.tsx
+ M src/pages/structura-anului-scolar-2016-2017/index.tsx
+ M src/pages/structura-anului-scolar-2017-2018/index.tsx
+ M src/pages/structura-anului-scolar-2018-2019/index.tsx
+ M src/pages/structura-anului-scolar-2020-2021/index.tsx
+ M src/pages/structura-anului-scolar-2021-2022/index.tsx
+ M src/pages/structura-anului-scolar-2023-2024/index.tsx
+ M src/pages/structura-anului-scolar-2024-2025/index.tsx
+ M src/pages/structura-anului-scolar-2026-2027/index.tsx
+ M src/pages/structura-anului-scolar/index.tsx
+ M src/pages/successful-writers-copii-9-12-ani/index.tsx
+ M src/pages/summer-fun-with-my-favourite-teacher/index.tsx
+ M src/pages/summer-school-perfect-fit/index.tsx
+ D src/pages/tabara-de-limba-engleza-british-camps-seria-2-ziua-1/index.tsx
+ D src/pages/tabara-de-limba-engleza-british-camps-seria-2-ziua-2/index.tsx
+ D src/pages/tabara-de-limba-engleza-british-camps-seria-2-ziua-3/index.tsx
+ D src/pages/tabara-de-limba-engleza-british-camps-seria-2-ziua-4/index.tsx
+ D src/pages/tabara-de-limba-engleza-british-camps-seria-2-ziua-5/index.tsx
+ D src/pages/tabara-de-limba-engleza-british-camps-seria-2-ziua-6/index.tsx
+ D src/pages/tabara-de-limba-engleza-british-camps-seria-2-ziua-7/index.tsx
+ D src/pages/tabara-de-limba-engleza-si-aventura-in-romania-moinesti-2026/index.tsx
+ D src/pages/tabara-de-limba-engleza-si-aventura-in-romania-moinesti/index.tsx
+ D src/pages/tabara-de-limba-engleza-si-aventura-in-romania-poiana-marului-2025/index.tsx
+ D src/pages/tabara-de-limba-engleza-si-aventura-in-romania-poiana-marului-2026/index.tsx
+ D src/pages/tabara-in-anglia-2018/index.tsx
+ D src/pages/tabara-in-marea-britanie-grosvenor-hall-activity-centre/index.tsx
+ M src/pages/test-de-plasare/index.tsx
+ M src/pages/the-earth-is-alive-copii-6-10-ani/index.tsx
+ M src/pages/titica-iasmina/index.tsx
+ M src/pages/tomorrows-leaders/index.tsx
+ M src/pages/ziua-certificatelor-cambridge/index.tsx
+ M src/styles/friendly-home.css
+ M tailwind.config.ts
+ M tsconfig.app.json
+ M vite.config.ts
+?? .env.example
+?? backend/
+?? docs/
+?? migration/camp-archive/
+?? migration/inactive-pages/
+?? public/api/
+?? public/media/
+?? scripts/apache-production.htaccess
+?? scripts/apply-approved-course-age.cjs
+?? scripts/content-model-icon-rules.cjs
+?? scripts/generate-site-manifests.cjs
+?? scripts/migrate-assets-check.py
+?? scripts/migrate-assets.py
+?? scripts/migrate-content-model.cjs
+?? scripts/performance-images.py
+?? scripts/performance-lab.mjs
+?? scripts/performance-local-heroes.py
+?? scripts/performance-report.py
+?? scripts/qa-browser.cjs
+?? scripts/qa-course-age.cjs
+?? scripts/qa-crawl.cjs
+?? scripts/remediate-pages.cjs
+?? scripts/write-remediation-reports.mjs
+?? src/assets/niveluri-limba-engleza-a1-a2-b1-b2-c1-c2.jpg
+?? src/assets/optimized/
+?? src/components/AppShell.tsx
+?? src/components/CambridgeExamOptions.tsx
+?? src/components/ConsentEmbed.tsx
+?? src/components/HistoricalOfferNotice.tsx
+?? src/components/PrivacyConsent.tsx
+?? src/components/RetiredCampPage.tsx
+?? src/components/RouteErrorBoundary.tsx
+?? src/components/SchoolNavigation.tsx
+?? src/components/ScrollToPage.tsx
+?? src/components/ui/badge-utils.ts
+?? src/components/ui/badge-view.tsx
+?? src/components/ui/badge.ts
+?? src/components/ui/button-utils.ts
+?? src/components/ui/button-view.tsx
+?? src/components/ui/button.ts
+?? src/components/ui/form-utils.ts
+?? src/components/ui/form-view.tsx
+?? src/components/ui/form.ts
+?? src/components/ui/navigation-menu-utils.ts
+?? src/components/ui/navigation-menu-view.tsx
+?? src/components/ui/navigation-menu.ts
+?? src/components/ui/sidebar-utils.ts
+?? src/components/ui/sidebar-view.tsx
+?? src/components/ui/sidebar.ts
+?? src/components/ui/sonner-view.tsx
+?? src/components/ui/sonner.ts
+?? src/components/ui/toggle-utils.ts
+?? src/components/ui/toggle-view.tsx
+?? src/components/ui/toggle.ts
+?? src/data/approved-course-facts.ts
+?? src/data/migrated-assets.json
+?? src/data/retired-routes.json
+?? src/data/site-images.generated.json
+?? src/data/site-metadata.generated.json
+?? src/data/site-page-loaders.generated.ts
+?? src/data/site-routes.generated.json
+?? src/lib/analytics.ts
+?? src/lib/consent.ts
+?? src/lib/page-loader.ts
+?? src/lib/site-metadata.ts
+?? src/lib/site-routes.ts
+?? src/pages/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/ChristmasGallery.tsx
+?? src/pages/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/photos.json
+?? src/pages/declaratie-de-consimtamant/
+?? src/pages/niveluri-limba-engleza-a1-a2-b1-b2-c1-c2/
+?? src/pages/regulament-de-ordine-interioara/
+?? src/pages/termeni-si-conditii-de-utilizare/
+?? src/styles/cambridge-exam-options.css
+?? src/styles/camp-benefits.css
+?? src/styles/privacy-consent.css
+?? src/styles/school-navigation.css

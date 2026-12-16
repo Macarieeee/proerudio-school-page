@@ -19,7 +19,7 @@ export default function FriendlyHome() {
 
   return <div className="friendly-home min-h-screen">
     <Header />
-    <main ref={content} className="pt-[var(--site-header-height,88px)]">
+    <main id="continut-principal" tabIndex={-1} ref={content} className="pt-[var(--site-header-height,88px)]">
       <FriendlyHero />
       <div className="friendly-stats"><StatsSection /></div>
       <div id="friendly-courses" className="friendly-part friendly-courses"><FriendlyDoodles theme="study" /><CoursesSection /></div>

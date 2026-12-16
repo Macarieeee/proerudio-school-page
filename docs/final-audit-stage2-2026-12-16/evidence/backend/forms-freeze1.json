@@ -1,0 +1,50 @@
+{
+  "normalContract": "PASS",
+  "noJsFallback": "FAIL",
+  "rows": [
+    {
+      "path": "inscriere-cursuri-pro-erudio",
+      "api": "/api/registration.php",
+      "method": "post",
+      "encType": "application/x-www-form-urlencoded",
+      "actualHeading": "h2",
+      "fields": [
+        "course",
+        "site",
+        "schedule",
+        "parent",
+        "phone",
+        "email",
+        "consent",
+        "rules",
+        "website"
+      ],
+      "normalContract": true,
+      "ssrSubmitDisabled": false,
+      "hasNoscriptContact": false,
+      "noJsFallback": "FAIL"
+    },
+    {
+      "path": "inscriere-cursuri-pentru-copii-si-adolescenti",
+      "api": "/api/registration.php",
+      "method": "post",
+      "encType": "application/x-www-form-urlencoded",
+      "actualHeading": "h2",
+      "fields": [
+        "course",
+        "site",
+        "schedule",
+        "parent",
+        "phone",
+        "email",
+        "consent",
+        "rules",
+        "website"
+      ],
+      "normalContract": true,
+      "ssrSubmitDisabled": false,
+      "hasNoscriptContact": false,
+      "noJsFallback": "FAIL"
+    }
+  ]
+}

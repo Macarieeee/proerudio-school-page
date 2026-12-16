@@ -1,83 +1,36 @@
 # Pro Erudio
 
-## Pagini locale
+Site React + TypeScript + Vite, cu HTML prerandat pentru fiecare rută și backend PHP independent pentru solicitările de înscriere. Producția vizată este cPanel/Apache. Nu necesită WordPress.
 
-Fiecare pagină accesibilă are propriul folder `src/pages/<nume>/index.tsx`, cu conținut JSX editabil. `src/data/pages.json` conține doar metadatele și asocierea dintre URL și folder; `src/data/route-aliases.json` păstrează adresele alternative. Pagina 404 se află în `src/pages/not-found`.
+## Dezvoltare
 
-`ContentPageLayout` gestionează structura comună și galeriile. Meniul, subsolul și bara laterală rămân componente comune. Imaginile locale sunt în `src/assets`; imaginile găzduite pe site-ul anterior își păstrează URL-urile.
+Folosește Node.js 22.19 sau mai nou și npm. Rulează `npm ci`, apoi `npm run dev`. Serverul ascultă implicit numai pe `127.0.0.1:8080`. `DEV_LAN=1` permite explicit testarea în rețeaua locală.
 
-Build-ul nu importă pagini WordPress și nu descarcă HTML. `npm run build` compilează paginile React și generează HTML static și sitemap din aceleași componente. `npm run build:github` aplică și prefixul de găzduire GitHub Pages.
+`npm run build` generează manifestele compacte, bundle-ul client, rendererul SSR, paginile HTML, sitemap, redirecturile și configurația Apache în `dist`. `npm run preview` servește build-ul la `127.0.0.1:4173`; nu emulează PHP sau statusurile Apache 301/410.
 
-Au fost păstrate paginile accesibile din meniuri, carduri, liste extinse și linkurile din conținut. Arhivele automate, paginile de atașamente și paginile fără legături din interfață nu mai sunt publicate.
+## Conținut și migrare
 
-## Project info
+- `src/pages/*/index.tsx`: pagini editabile, păstrate în cod.
+- `src/data/pages.json`: catalogul sursă, fără import în bundle-ul client.
+- `src/data/site-*.generated.json`: manifeste compacte generate înainte de dezvoltare/build.
+- `src/data/route-aliases.json`: destinații canonice și redirecturi verificate.
+- `src/data/retired-routes.json`: arhive retrase fără destinație echivalentă; status 410, fără sitemap.
+- `public/media`: imagini și documente migrate local.
+- `migration/camp-archive`: surse istorice păstrate în afara site-ului activ pentru migrare controlată. Repository-ul taberelor nu a fost modificat.
 
-**URL**: https://lovable.dev/projects/9cdc1373-5af8-4453-8032-5c36119fac0b
+## Formulare și confidențialitate
 
-## How can I edit this code?
+API-ul din `public/api/registration.php` utilizează aplicația privată `backend/registration`, în afara document root. SQLite păstrează solicitările și deduplică reîncercările; un worker CLI gestionează emailurile. Configurația este descrisă în `.env.example` și în raportul formularelor. Datele de test nu se trimit către școală.
 
-There are several ways of editing your application.
+Media externă și măsurarea conversiilor sunt blocate înainte de acord. Preferințele se pot schimba din subsolul paginii. GTM/GA4 sunt opționale și inactive fără identificatori configurați. Textele juridice originale sunt păstrate, dar aprobarea lor pentru noul flux trebuie făcută de școală înaintea lansării.
 
-**Use Lovable**
+## Verificări
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/9cdc1373-5af8-4453-8032-5c36119fac0b) and start prompting.
+- `npm run typecheck`
+- `npm run lint`
+- `npm run build`
+- `node scripts/qa-crawl.cjs`
+- `node scripts/qa-browser.cjs` după pornirea preview-ului
+- `node --test backend/tests/registration.test.mjs` cu PHP și PDO SQLite disponibile
 
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/9cdc1373-5af8-4453-8032-5c36119fac0b) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Rapoartele, limitele verificărilor și pașii de lansare sunt în `docs/`. Publicarea în producție necesită aprobarea proprietarului.

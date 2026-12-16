@@ -1,5 +1,6 @@
 import { Facebook, Instagram, Mail, MapPin, Phone, Youtube } from "lucide-react";
 import { Link } from "react-router-dom";
+import { openPrivacySettings } from "@/lib/consent";
 import logoImage from "@/assets/ProErudioSchoolofEnglish.svg";
 
 const Footer = () => {
@@ -35,20 +36,20 @@ const Footer = () => {
           </div>
 
           <div>
-            <h4 className="text-base font-bold mb-3">Link-uri rapide</h4>
+            <h4 className="text-base font-bold mb-3">Linkuri rapide</h4>
             <ul className="space-y-2">
               <li>
-                <Link to="/cursuri-engleza" className="text-background/80 hover:text-primary transition-colors">
+                <Link to="/cursuri-de-limba-engleza-pentru-copii-si-adolescenti/" className="text-background/80 hover:text-primary transition-colors">
                   Cursuri de limba engleză
                 </Link>
               </li>
               <li>
-                <Link to="/cursuri-copii" className="text-background/80 hover:text-primary transition-colors">
+                <Link to="/alte-cursuri-pentru-copii/" className="text-background/80 hover:text-primary transition-colors">
                   Alte cursuri pentru copii
                 </Link>
               </li>
               <li>
-                <Link to="/cursuri-vara" className="text-background/80 hover:text-primary transition-colors">
+                <Link to="/cursuri-de-vara/" className="text-background/80 hover:text-primary transition-colors">
                   Cursuri de vară
                 </Link>
               </li>
@@ -58,7 +59,7 @@ const Footer = () => {
                 </Link>
               </li>
               <li>
-                <Link to="/despre" className="text-background/80 hover:text-primary transition-colors">
+                <Link to="/cine-suntem/" className="text-background/80 hover:text-primary transition-colors">
                   Despre noi
                 </Link>
               </li>
@@ -69,27 +70,22 @@ const Footer = () => {
             <h4 className="text-base font-bold mb-3">Resurse</h4>
             <ul className="space-y-2">
               <li>
-                <Link to="/examene-cambridge" className="text-background/80 hover:text-primary transition-colors">
+                <Link to="/cursuri-de-pregatire-pentru-examene/" className="text-background/80 hover:text-primary transition-colors">
                   Examene Cambridge
                 </Link>
               </li>
               <li>
-                <Link to="/blog" className="text-background/80 hover:text-primary transition-colors">
+                <Link to="/articole-pro-erudio/" className="text-background/80 hover:text-primary transition-colors">
                   Ultimele articole
                 </Link>
               </li>
               <li>
-                <Link to="/inscriere" className="text-background/80 hover:text-primary transition-colors">
-                  Înscriere cursuri
+                <Link to="/inscriere-cursuri-pro-erudio/" className="text-background/80 hover:text-primary transition-colors">
+                  Înscriere la cursuri
                 </Link>
               </li>
               <li>
-                <Link to="/intrebari-frecvente" className="text-background/80 hover:text-primary transition-colors">
-                  Întrebări frecvente
-                </Link>
-              </li>
-              <li>
-                <Link to="/contact" className="text-background/80 hover:text-primary transition-colors">
+                <Link to="/contact/" className="text-background/80 hover:text-primary transition-colors">
                   Contact
                 </Link>
               </li>
@@ -117,7 +113,9 @@ const Footer = () => {
                   {phoneNumbers.map((phone) => (
                     <a
                       key={phone}
-                      href={`tel:${phone.replace(/\./g, "")}`}
+                      href={`https://wa.me/4${phone.replace(/\./g, "")}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="text-background/80 hover:text-primary transition-colors"
                     >
                       {phone}
@@ -140,13 +138,14 @@ const Footer = () => {
             <p className="text-background/70 text-sm">
               © 2026 Pro Erudio English School. Toate drepturile rezervate.
             </p>
-            <div className="flex gap-6 text-sm">
-              <Link to="/politica-confidentialitate" className="text-background/70 hover:text-primary transition-colors">
-                Politica de confidențialitate
+            <div className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm">
+              <Link to="/termeni-si-conditii-de-utilizare/" className="text-background/70 hover:text-primary transition-colors">
+                Termeni și condiții de utilizare
               </Link>
-              <Link to="/cookies" className="text-background/70 hover:text-primary transition-colors">
-                Cookies
-              </Link>
+              <button type="button" className="text-background/70 hover:text-primary transition-colors"
+                onClick={openPrivacySettings}>
+                Preferințe cookie
+              </button>
             </div>
           </div>
         </div>

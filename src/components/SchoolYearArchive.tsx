@@ -22,7 +22,8 @@ const yearArticles: Article[] = schoolYears.map((year) => ({
   category: "An școlar",
   excerpt: `Calendarul anului școlar ${year}: perioade de cursuri, vacanțe și date importante pentru elevi și părinți.`,
 
-  href: `https://www.proerudio.ro/structura-anului-scolar-${year}/`,
+  href: `/structura-anului-scolar-${year}/`,
+  internal: true,
 }));
 
 export default function SchoolYearArchive() {

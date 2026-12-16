@@ -1,11 +1,16 @@
-import teacherBanner from '@/assets/2.jpg';
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import teacherBanner640w from '@/assets/optimized/de65556dc03f9a-640w.webp';
+import teacherBanner1280w from '@/assets/optimized/de65556dc03f9a-1280w.webp';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { UsersRound as ContentUsersRoundIcon, GraduationCap as ContentGraduationCapIcon, Theater as ContentTheaterIcon } from 'lucide-react';
+import teacherBanner from '@/assets/optimized/de65556dc03f9a-1920w.webp';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
+      <ResponsivePhoto variant="hero" srcSet={`${teacherBanner640w} 640w, ${teacherBanner1280w} 1280w, ${teacherBanner} 1920w`} sizes="100vw" src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -28,9 +33,9 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
       <section className={"mobile-page-intro"} aria-label={"Loreta Neculai"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/loretaneculai.jpg"} alt={"Loreta Neculai"} decoding={"async"} />
+        <img loading="lazy" src={"/media/6443ba0d2eddd355f407.webp"} alt={"Loreta Neculai"} decoding={"async"} />
         <h1>
           {"Loreta Neculai"}
         </h1>
@@ -48,20 +53,16 @@ export default function Page() {
                         <div>
                           <div>
                             <div>
-                              <h2>
-                                <img decoding={"async"} alt={"loretaneculai"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/loretaneculai-226x300.jpg 226w, https://www.proerudio.ro/wp-content/uploads/2016/01/loretaneculai-110x146.jpg 110w, https://www.proerudio.ro/wp-content/uploads/2016/01/loretaneculai-38x50.jpg 38w, https://www.proerudio.ro/wp-content/uploads/2016/01/loretaneculai-56x75.jpg 56w, https://www.proerudio.ro/wp-content/uploads/2016/01/loretaneculai.jpg 425w"} sizes={"(max-width:767px) 226px, 226px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/loretaneculai-226x300.jpg"} className={"original-intro-image"} />
-                              </h2>
-                              <h2>
+                              <figure>
+                                <img loading="lazy" decoding={"async"} alt={"Loreta Neculai"} srcSet={"/media/fa5db6acaaff29927a04.webp 226w, /media/a15c4a642ffdee2f6e76.webp 110w, /media/db0c3a64b27dd7908857.webp 38w, /media/fe0ed08ec5581bebd806.webp 56w, /media/6443ba0d2eddd355f407.webp 425w"} sizes={"(max-width:767px) 226px, 226px"} src={"/media/fa5db6acaaff29927a04.webp"} className={"original-intro-image"} />
+                              </figure>
+                              <ContentHeading as="h2" icon={ContentUsersRoundIcon}>
                                 {"Loreta Neculai"}
-                              </h2>
-                              <h6>
-                                <span>
-                                  {"PROFESOR TEATRU"}
-                                </span>
-                              </h6>
-                              <h3>
+                              </ContentHeading>
+                              <p className="font-semibold">{"Profesor de teatru"}</p>
+                              <ContentHeading as="h3" icon={ContentGraduationCapIcon}>
                                 {"Formare profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   {"2014 – Master în Psihologie, Specializarea – Consilierea și educația familiei"}
@@ -70,19 +71,19 @@ export default function Page() {
                                   {"2005 – Doctorat în Teatrologie, UNATC, București"}
                                 </li>
                                 <li>
-                                  {"1996-2000 – Universitatea de Arte “G. Enescu”, Iași, Facultatea: Compoziție, Muzicologie și Teatru, Specializarea – actorie, profesor – D.Vitcu"}
+                                  {"1996-2000 – Universitatea de Arte “G. Enescu”, Iași, Facultatea: Compoziție, Muzicologie și Teatru, Specializarea – actorie, profesor – D. Vitcu"}
                                 </li>
                                 <li>
                                   {"1990-1995 – școala de Arte Populare “V. Poleacov”, Chișinău"}
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentUsersRoundIcon}>
                                 {"Experiență"}
                                 {" artistică"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
-                                  {"2011 – prezent- trupa Passe-Partout Dan Puric și trupa “Zurli”, București"}
+                                  {"2011 – prezent – trupa Passe-Partout Dan Puric și trupa “Zurli”, București"}
                                 </li>
                                 <li>
                                   {"2010 – actor trupa “Libelula”, București"}
@@ -91,14 +92,14 @@ export default function Page() {
                                   {"2006 – workshop de film cu Nikita Mihalkov"}
                                 </li>
                                 <li>
-                                  {"2004 – 2005 – Profesoară de Arta Actorului, școlile Centerstage și Pygmalion, Bucuresti"}
+                                  {"2004 – 2005 – Profesoară de Arta Actorului, școlile Centerstage și Pygmalion, București"}
                                 </li>
                                 <li>
                                   {"2004 – curs de dicție și poezie, Ipotești, cu Iosif Hertea și Ion Caramitru"}
                                 </li>
                                 <li>
                                   {"2003 – 2009 – actriță"}
-                                  {" la Teatrul Municipal “Gh.Pastia”, Focsani"}
+                                  {" la Teatrul Municipal „Gh. Pastia”, Focșani"}
                                 </li>
                                 <li>
                                   {"2002 – workshop de dans și improvizație cu Gigi Căciuleanu"}
@@ -115,15 +116,15 @@ export default function Page() {
                                   {"– canto și actorie, Belgrad, Iugoslavia"}
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentUsersRoundIcon}>
                                 {"Participare la festivaluri"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   {"2011- STD RF, Moscova"}
                                 </li>
                                 <li>
-                                  {"2002 – Bari, Italia; Chișinău, R Moldova, “Bucur-Esti-Vest”, România"}
+                                  {"2002 – Bari, Italia; Chișinău, Republica Moldova, “Bucur-Esti-Vest”, România"}
                                 </li>
                                 <li>
                                   {"1999 – “Gala tânărului actor”, București, “Eurodans”, “Cătălina”, “Performance” – Iași, “Non Profesional”, “Vrsac” – Iugoslavia"}
@@ -132,12 +133,12 @@ export default function Page() {
                                   {"1995 – “Eminesciana” – Chișinău – loc I, “E.Ionesco”, laureată"}
                                 </li>
                                 <li>
-                                  {"1993 – “Top – adolescenta” – Iasi – loc I"}
+                                  {"1993 – “Top – adolescenta” – Iași – loc I"}
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentTheaterIcon}>
                                 {"Repertoriu: Teatru, Film și Radio"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   {"Ofelia în “Hamlet”, Shakespeare"}
@@ -152,7 +153,7 @@ export default function Page() {
                                   {"Spiridon și Zita, “O noapte furtunoasă”"}
                                 </li>
                                 <li>
-                                  {"Vica – “Chitimia”, Baiesu"}
+                                  {"Vica – “Chitimia”, Băieșu"}
                                 </li>
                                 <li>
                                   {"Alice – “Henric II”, Shakespeare"}
@@ -183,7 +184,7 @@ export default function Page() {
                                   {"Soția lui Păcală, cumnata lui Dănila Prepeleac în “Povești pentru pitici”"}
                                 </li>
                                 <li>
-                                  {"actrită piese pentru copii în diverse companii particulare, București"}
+                                  {"actriță în piese pentru copii în diverse companii particulare, București"}
                                 </li>
                               </ul>
                             </div>

@@ -1,11 +1,16 @@
-import teacherBanner from '@/assets/2.jpg';
+import { ResponsivePhoto } from '@/components/ResponsivePhoto';
+import teacherBanner640w from '@/assets/optimized/de65556dc03f9a-640w.webp';
+import teacherBanner1280w from '@/assets/optimized/de65556dc03f9a-1280w.webp';
+import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
+import { GraduationCap as ContentGraduationCapIcon, BriefcaseBusiness as ContentBriefcaseBusinessIcon, BookOpen as ContentBookOpenIcon, UsersRound as ContentUsersRoundIcon } from 'lucide-react';
+import teacherBanner from '@/assets/optimized/de65556dc03f9a-1920w.webp';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
 
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
+      <ResponsivePhoto variant="hero" srcSet={`${teacherBanner640w} 640w, ${teacherBanner1280w} 1280w, ${teacherBanner} 1920w`} sizes="100vw" src={teacherBanner} alt={""} className={"absolute inset-0 h-full w-full object-cover object-top"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/"}>
@@ -28,7 +33,7 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
+    <article className="page-content teacher-profile-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
       <div>
         <div itemProp={"mainContentOfPage"}>
           <div data-id={"58"}></div>
@@ -43,16 +48,16 @@ export default function Page() {
                           <div>
                             <div>
                               <section className={"team-profile-header"}>
-                                <img decoding={"async"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/elenamarin-226x300.jpg"} alt={"Elena Marin"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/elenamarin-226x300.jpg 226w, https://www.proerudio.ro/wp-content/uploads/2016/01/elenamarin-110x146.jpg 110w, https://www.proerudio.ro/wp-content/uploads/2016/01/elenamarin-38x50.jpg 38w, https://www.proerudio.ro/wp-content/uploads/2016/01/elenamarin-56x75.jpg 56w, https://www.proerudio.ro/wp-content/uploads/2016/01/elenamarin.jpg 425w"} sizes={"180px"} />
+                                <img loading="lazy" decoding={"async"} src={"/media/cc03256c7fd128934087.webp"} alt={"Elena Marin"} srcSet={"/media/cc03256c7fd128934087.webp 226w, /media/0eecb6dded369584108c.webp 110w, /media/c4dac869b5270e9a5681.webp 38w, /media/41019de8edbf8f18ee2e.webp 56w, /media/0d824c40487e606a8f00.jpg 425w"} sizes={"180px"} />
                                 <div>
                                   <h2>
                                     {"Elena Marin"}
                                   </h2>
-                                  <h6>
+                                  <p data-heading-style="h6">
                                     <span>
                                       {"TRAINER LIMBA ENGLEZĂ"}
                                     </span>
-                                  </h6>
+                                  </p>
                                   <a href={"/echipa-pro-erudio/"}>
                                     {"← Înapoi la echipă"}
                                   </a>
@@ -77,11 +82,11 @@ export default function Page() {
                         <div>
                           <div>
                             <div>
-                              <h2>
+                              <ContentHeading as="h2" icon={ContentGraduationCapIcon}>
                                 <span>
                                   {"Formare profesională"}
                                 </span>
-                              </h2>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   {"Licențiată"}
@@ -98,9 +103,9 @@ export default function Page() {
                                   {"Certificare Teaching Knowledge Test (YLE), 1 aprilie 2019"}
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentBriefcaseBusinessIcon}>
                                 {"Experiență profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   {"Profesor colaborator de limba engleză pentru clubul “Britteen”, Consiliul Britanic, București, 2012 – prezent"}
@@ -110,9 +115,9 @@ export default function Page() {
                                   {" și limba română, “Life After Work”, 2012 – prezent"}
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentGraduationCapIcon}>
                                 {"Participare la cursuri de dezvoltare profesională"}
-                              </h3>
+                              </ContentHeading>
                               <ul>
                                 <li>
                                   <em>
@@ -124,13 +129,13 @@ export default function Page() {
                                   <em>
                                     {"Teaching English in the Age of Digital Culture"}
                                   </em>
-                                  {", Express Publishing si Uniscan Group Educational, București, 28 mai 2016;"}
+                                  {", Express Publishing și Uniscan Group Educational, București, 28 mai 2016;"}
                                 </li>
                                 <li>
                                   <em>
                                     {"Fun and games and language learning"}
                                   </em>
-                                  {", Active Learning Training Centre si Express Publishing –"}
+                                  {", Active Learning Training Centre și Express Publishing"}
                                   {", Uniscan Group, București, octombrie 2016;"}
                                 </li>
                                 <li>
@@ -138,10 +143,10 @@ export default function Page() {
                                   <em>
                                     {"Keeping It Active, "}
                                   </em>
-                                  {"Express Publishing, Uniscan Group Educational si EEC, București, 5 noiembrie 2017;"}
+                                  {"Express Publishing, Uniscan Group Educational și EEC, București, 5 noiembrie 2017;"}
                                 </li>
                                 <li>
-                                  {"Conferinta Uniscan si EEC "}
+                                  {"Conferința Uniscan și EEC "}
                                   <em>
                                     {"Re-Imagining English Language Teaching: Involve, Evolve, Inspire"}
                                   </em>
@@ -151,7 +156,7 @@ export default function Page() {
                                   {"Preparing Students for FCE, British Council, București, ianuarie 2019;"}
                                 </li>
                                 <li>
-                                  {"Preparing Students for YLE, British Council, Bucuresti, 12 mai 2019."}
+                                  {"Preparing Students for YLE, British Council, București, 12 mai 2019."}
                                 </li>
                                 <li>
                                   {"“Preparing Students for YLE”, British Council, 2013"}
@@ -182,24 +187,24 @@ export default function Page() {
                                   {"TKT, European Examinations Centre, septembrie 2015"}
                                 </li>
                               </ul>
-                              <h3>
+                              <ContentHeading as="h3" icon={ContentBookOpenIcon}>
                                 {"Alte activități"}
-                              </h3>
-                              <p>
+                              </ContentHeading>
+                              <ArticleIntroduction title={"Elena Marin"} label={"Profesorii Pro Erudio"} icon={ContentUsersRoundIcon}><p>
                                 {"Coordonator tabere de limba engleză și aventură „English Explorer Camps”, din 2016"}
-                              </p>
+                              </p></ArticleIntroduction>
                               <p>
                                 {"Coordonator grup tabăra educațională de limba engleză"}
                                 {" în România Consiliul Britanic, zona Bran, vara 2014"}
                               </p>
                               <p>
-                                {"Proiectarea activității în cadrul clubului Britteen pentru copii de 9 - 14 ani"}
+                                {"Proiectarea activității în cadrul clubului Britteen pentru copii de 9–14 ani"}
                               </p>
                               <p>
                                 {"Organizator evenimente în cadrul programului „Life After Work”"}
                               </p>
                               <p>
-                                {"Organizator teambuilding pentru parteneri, atât în limba română, cât și în limba engleză (Vodafone, Erikson, Michelin, The Group, Strauss, Butan Gas, etc)"}
+                                {"Organizator teambuilding pentru parteneri, atât în limba română, cât și în limba engleză (Vodafone, Erikson, Michelin, The Group, Strauss, Butan Gas etc.)"}
                               </p>
                               <p>
                                 {"Participare la concursuri de publicitate, locul 2 la faza europeană cu proiectul de creștere a conștiinței despre poluarea mediului prin utilizarea autoturismelor convenționale, prin prezentarea beneficiilor autoturismelor hibride (“Eco-cars”)"}

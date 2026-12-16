@@ -1,0 +1,135 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-12-16T14:14:55.335Z",
+  "snapshot": "C:\\Users\\Mihai\\AppData\\Local\\Temp\\proerudio-stage2-before-20261216-141102",
+  "previousReports": [
+    {
+      "file": "docs/AUDIT_REMEDIATION_TRACKER.md",
+      "before": "929f0c320fc76353ed3e11108799d74b823c1e0a8ec1fa66f60fcf11c987726e",
+      "after": "929f0c320fc76353ed3e11108799d74b823c1e0a8ec1fa66f60fcf11c987726e"
+    },
+    {
+      "file": "docs/commercial-dates-inventory.json",
+      "before": "64db61cd280321703ff075caed9d7a6c8a4ec0f4dad5a9323c706de5b974a8d5",
+      "after": "64db61cd280321703ff075caed9d7a6c8a4ec0f4dad5a9323c706de5b974a8d5"
+    },
+    {
+      "file": "docs/CONTENT_MODEL_REPORT.md",
+      "before": "f31615391a14186246a7aeb77776bbac9a6f43935e61c387647446682dd6ee88",
+      "after": "f31615391a14186246a7aeb77776bbac9a6f43935e61c387647446682dd6ee88"
+    },
+    {
+      "file": "docs/dependency-audit.json",
+      "before": "99450a30139e0ed0ca92354c3f423c19935e8e6ca0e10c4b8ebba11053f07237",
+      "after": "99450a30139e0ed0ca92354c3f423c19935e8e6ca0e10c4b8ebba11053f07237"
+    },
+    {
+      "file": "docs/DEPLOYMENT_GUIDE.md",
+      "before": "383667da3d370872c83e182b96770ac57302222854623fc94365c589b0c5f7a9",
+      "after": "383667da3d370872c83e182b96770ac57302222854623fc94365c589b0c5f7a9"
+    },
+    {
+      "file": "docs/FORMS_IMPLEMENTATION_REPORT.md",
+      "before": "b57e336cbc199340c32d0490a30063bcc0f6b80250939476fdfad90209b55446",
+      "after": "b57e336cbc199340c32d0490a30063bcc0f6b80250939476fdfad90209b55446"
+    },
+    {
+      "file": "docs/media-migration-failures.json",
+      "before": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+      "after": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f"
+    },
+    {
+      "file": "docs/page-remediation-evidence.json",
+      "before": "b9c68e0a331fa63491f8ecf206e4b7b776723d03685f44f896f7f2ea7083079d",
+      "after": "b9c68e0a331fa63491f8ecf206e4b7b776723d03685f44f896f7f2ea7083079d"
+    },
+    {
+      "file": "docs/PERFORMANCE_REPORT.md",
+      "before": "c742f5c638259916c84cd5f63b069296a63094767ff72bd775e054fa7c383407",
+      "after": "c742f5c638259916c84cd5f63b069296a63094767ff72bd775e054fa7c383407"
+    },
+    {
+      "file": "docs/PRIVACY_AND_ANALYTICS.md",
+      "before": "899c8d35450616bcdc6a677c1188a7903850f3873417549b0c6c1c75315fbe65",
+      "after": "899c8d35450616bcdc6a677c1188a7903850f3873417549b0c6c1c75315fbe65"
+    },
+    {
+      "file": "docs/PRODUCTION_READINESS_REPORT.md",
+      "before": "127c9f9f2e96adac3c988435b0fe7290d4d9e41493cfcba744c464ea7022f422",
+      "after": "127c9f9f2e96adac3c988435b0fe7290d4d9e41493cfcba744c464ea7022f422"
+    },
+    {
+      "file": "docs/QA_TEST_REPORT.md",
+      "before": "fcdf2ce0c6d6e1ef20fb83c13ebcb11ea29282a091ef276baf19b945170e8d2f",
+      "after": "fcdf2ce0c6d6e1ef20fb83c13ebcb11ea29282a091ef276baf19b945170e8d2f"
+    },
+    {
+      "file": "docs/redirects-before.json",
+      "before": "345039a40a2d72b0b0d2fda03223f716ae9d5019a69cba773ad88afe3d0f94b0",
+      "after": "345039a40a2d72b0b0d2fda03223f716ae9d5019a69cba773ad88afe3d0f94b0"
+    },
+    {
+      "file": "docs/REMEDIATION_BRIEF.md",
+      "before": "3b3165d21339a4a4630d85079b8aa77e989940d6a441753e8d5bc375b7d4a425",
+      "after": "3b3165d21339a4a4630d85079b8aa77e989940d6a441753e8d5bc375b7d4a425"
+    },
+    {
+      "file": "docs/SECURITY_REPORT.md",
+      "before": "aa13168bc79e6575ae2c5f0f19eb6b866ea6e3fe952f60cb572f52275da20cfe",
+      "after": "aa13168bc79e6575ae2c5f0f19eb6b866ea6e3fe952f60cb572f52275da20cfe"
+    },
+    {
+      "file": "docs/SEO_IMPLEMENTATION_REPORT.md",
+      "before": "306fbc47a944b94284ca885d91a804e08e24cd8b17b08bae33c1164c302bbfe6",
+      "after": "306fbc47a944b94284ca885d91a804e08e24cd8b17b08bae33c1164c302bbfe6"
+    },
+    {
+      "file": "docs/UI_IMPLEMENTATION_REPORT.md",
+      "before": "275660714fd301e480b89da313fad9cdc0550c6286c05c7b6d18681b7ea2bed9",
+      "after": "275660714fd301e480b89da313fad9cdc0550c6286c05c7b6d18681b7ea2bed9"
+    },
+    {
+      "file": "docs/url-inventory-before.json",
+      "before": "b9ed81654f1d7e63472348ad43a0429454588e53615ecdd82437969626e5605f",
+      "after": "b9ed81654f1d7e63472348ad43a0429454588e53615ecdd82437969626e5605f"
+    },
+    {
+      "file": "docs/URL_REDIRECT_MAP.md",
+      "before": "6acb8df4e9792b48196c4089df4306a0157d92f0fefb838041af965d469fb876",
+      "after": "6acb8df4e9792b48196c4089df4306a0157d92f0fefb838041af965d469fb876"
+    },
+    {
+      "file": "docs/WORDPRESS_MIGRATION_REPORT.md",
+      "before": "e971e528eed14125594c441646f533e898d873316be74aa4a16d396fcd4fa411",
+      "after": "e971e528eed14125594c441646f533e898d873316be74aa4a16d396fcd4fa411"
+    }
+  ],
+  "commercialAndRouteData": [
+    {
+      "file": "backend/registration/course-catalog.json",
+      "before": "e59551032ec9dffd3d1d8c14d6dff1fdfa82a90ad8892fec6287ffd9c393b2db",
+      "after": "e59551032ec9dffd3d1d8c14d6dff1fdfa82a90ad8892fec6287ffd9c393b2db"
+    },
+    {
+      "file": "src/data/approved-course-facts.ts",
+      "before": "cf9eb7ab4996e918610f30a2644a465583790ae3eafa14429ea36063207a0287",
+      "after": "cf9eb7ab4996e918610f30a2644a465583790ae3eafa14429ea36063207a0287"
+    },
+    {
+      "file": "src/data/summer-registration.json",
+      "before": "49325bc5e3578a345eb9466ef4eac574a5d2ac5625db0872572b191f25953ec4",
+      "after": "49325bc5e3578a345eb9466ef4eac574a5d2ac5625db0872572b191f25953ec4"
+    },
+    {
+      "file": "src/data/route-aliases.json",
+      "before": "56866244a0bb0b55dbb428dcfb61194823e586ed92884d460844a057851ed67e",
+      "after": "56866244a0bb0b55dbb428dcfb61194823e586ed92884d460844a057851ed67e"
+    },
+    {
+      "file": "src/data/retired-routes.json",
+      "before": "688e33daea9fc29d68036034b3601166c24a03737ef5d1e92c857bec0a35fa5f",
+      "after": "688e33daea9fc29d68036034b3601166c24a03737ef5d1e92c857bec0a35fa5f"
+    }
+  ],
+  "failures": []
+}

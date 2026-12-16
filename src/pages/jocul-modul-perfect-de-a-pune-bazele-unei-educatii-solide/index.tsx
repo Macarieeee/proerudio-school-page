@@ -1,3 +1,6 @@
+import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
+import { ArticleIntroduction, ContentHeading } from '@/components/ContentPresentation';
+import { Puzzle as ContentPuzzleIcon, GraduationCap as ContentGraduationCapIcon, Sparkles as ContentSparklesIcon } from 'lucide-react';
 import { getPageImage } from "@/lib/page-images";
 import ContentPageLayout from '@/components/ContentPageLayout';
 
@@ -5,7 +8,7 @@ import ContentPageLayout from '@/components/ContentPageLayout';
 export default function Page() {
   return <ContentPageLayout bodyClass="detail-page-body bg-muted/35 py-16 md:py-24" hero={
     <section className={"desktop-page-hero page-hero relative isolate overflow-hidden bg-foreground text-background"}>
-      <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/JOCUL-modul-perfect-de-a-pune-bazele-unei-educatii-solide.jpg"} alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
+      <ResponsivePhoto variant="hero" src={"/media/d5e5511df4336e519088.webp"} srcSet={`${import.meta.env.BASE_URL}media/97d4a26c6c0022ba221f.webp 640w, ${import.meta.env.BASE_URL}media/d5e5511df4336e519088.webp 1200w`} sizes="100vw" alt={""} className={"absolute inset-0 h-full w-full object-cover"} />
       <div className={"absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/65 to-foreground/20"}></div>
       <div className={"container relative mx-auto max-w-6xl px-4 py-20 md:py-24"}>
         <a className={"mb-8 inline-flex items-center gap-2 text-sm font-semibold text-background/80"} href={"/articole-pro-erudio/"}>
@@ -23,7 +26,7 @@ export default function Page() {
           {"Resurse Pro Erudio"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          {"JOCUL – modul perfect de a pune bazele unei educatii solide"}
+          {"JOCUL – modul perfect de a pune bazele unei educații solide"}
         </h1>
         <p className={"mt-6 flex items-center gap-2 text-sm text-background/80"}>
           <svg xmlns={"http://www.w3.org/2000/svg"} width={"24"} height={"24"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"} className={"lucide lucide-calendar-days h-4 w-4"}>
@@ -45,11 +48,11 @@ export default function Page() {
       </div>
     </section>
   }>
-    <article className={"page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
-      <section className={"mobile-page-intro"} aria-label={"JOCUL – modul perfect de a pune bazele unei educatii solide"}>
-        <img src={"https://www.proerudio.ro/wp-content/uploads/2016/01/JOCUL-modul-perfect-de-a-pune-bazele-unei-educatii-solide.jpg"} alt={"JOCUL – modul perfect de a pune bazele unei educatii solide"} decoding={"async"} />
+    <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
+      <section className={"mobile-page-intro"} aria-label={"JOCUL – modul perfect de a pune bazele unei educații solide"}>
+        <img loading="lazy" src={"/media/d5e5511df4336e519088.webp"} alt={"JOCUL – modul perfect de a pune bazele unei educații solide"} decoding={"async"} />
         <h1>
-          {"JOCUL – modul perfect de a pune bazele unei educatii solide"}
+          {"JOCUL – modul perfect de a pune bazele unei educații solide"}
         </h1>
       </section>
       <div>
@@ -66,7 +69,7 @@ export default function Page() {
                 <div>
                   <div>
                     <div>
-                      <img alt={""} decoding={"async"} srcSet={"https://www.proerudio.ro/wp-content/uploads/2016/01/JOCUL-modul-perfect-de-a-pune-bazele-unei-educatii-solide.jpg 1200w, https://www.proerudio.ro/wp-content/uploads/2016/01/JOCUL-modul-perfect-de-a-pune-bazele-unei-educatii-solide-300x120.jpg 300w, https://www.proerudio.ro/wp-content/uploads/2016/01/JOCUL-modul-perfect-de-a-pune-bazele-unei-educatii-solide-768x307.jpg 768w, https://www.proerudio.ro/wp-content/uploads/2016/01/JOCUL-modul-perfect-de-a-pune-bazele-unei-educatii-solide-1024x410.jpg 1024w, https://www.proerudio.ro/wp-content/uploads/2016/01/JOCUL-modul-perfect-de-a-pune-bazele-unei-educatii-solide-260x104.jpg 260w, https://www.proerudio.ro/wp-content/uploads/2016/01/JOCUL-modul-perfect-de-a-pune-bazele-unei-educatii-solide-50x20.jpg 50w, https://www.proerudio.ro/wp-content/uploads/2016/01/JOCUL-modul-perfect-de-a-pune-bazele-unei-educatii-solide-150x60.jpg 150w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/JOCUL-modul-perfect-de-a-pune-bazele-unei-educatii-solide.jpg"} className={"original-intro-image"} />
+                      <img loading="lazy" alt={""} decoding={"async"} srcSet={"/media/d5e5511df4336e519088.webp 1200w, /media/0efc20af55c5cd6825c7.webp 300w, /media/5162d05d6199b3114f79.webp 768w, /media/feae8a485f66eb455f08.webp 1024w, /media/88e0c950b70651b899c5.webp 260w, /media/0f27cd18888794cdb340.webp 50w, /media/8bdeb89a24bf64e506ec.webp 150w"} sizes={"(max-width:767px) 480px, (max-width:1200px) 100vw, 1200px"} src={"/media/d5e5511df4336e519088.webp"} className={"original-intro-image"} />
                     </div>
                   </div>
                 </div>
@@ -85,23 +88,17 @@ export default function Page() {
                           <div>
                             <div>
                               <div>
-                                <h2>
-                                  <span>
-                                    {"JOCUL – modul perfect"}
-                                    <br />
-                                    {"\nde a pune bazele unei educații solide"}
-                                  </span>
-                                </h2>
+
                               </div>
                             </div>
                             <div>
                               <div>
-                                <div data-href={"https://www.proerudio.ro/jocul-modul-perfect-de-a-pune-bazele-unei-educatii-solide/"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"true"}></div>
+                                <div data-href={"/jocul-modul-perfect-de-a-pune-bazele-unei-educatii-solide/"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"true"}></div>
                               </div>
                             </div>
                             <div>
                               <div>
-                                <p>
+                                <ArticleIntroduction title={"JOCUL – modul perfect de a pune bazele unei educații solide"} label={"Învățare prin joacă"} icon={ContentPuzzleIcon}><p>
                                   {"Orice părinte își dorește ca micuțul să se descurce foarte bine la școală și nu numai. Secretul pentru ca acest lucru să se întâmple poate părea paradoxal: jocul."}
                                   <br />
                                   {"\nMulți părinți consideră că "}
@@ -109,10 +106,10 @@ export default function Page() {
                                     {"jocul și învățătura"}
                                   </a>
                                   {" nu au nimic în comun și îl asociază cu lenea, timp pierdut, lipsa de activitate, iar doar în cazul cel mai bun recreere."}
-                                </p>
+                                </p></ArticleIntroduction>
                                 <p>
-                                  {"„Nu te mai juca și treci la treaba!” am auzit adesea în anii noștri de școală"}
-                                  {" și acum probabil avem tendința să adresam aceleași imperative și copiilor noștri. Totuși, așa cum intuiți deja probabil, prin joacă"}
+                                  {"„Nu te mai juca și treci la treabă!” am auzit adesea în anii noștri de școală"}
+                                  {" și acum probabil avem tendința să adresăm aceleași imperative și copiilor noștri. Totuși, așa cum intuiți deja probabil, prin joacă"}
                                   {" învățăm o mulțime de lucruri fără de care învățatul devine aproape imposibil."}
                                 </p>
                               </div>
@@ -127,9 +124,9 @@ export default function Page() {
                             </div>
                             <div>
                               <div>
-                                <h3>
+                                <ContentHeading as="h3" icon={ContentGraduationCapIcon}>
                                   {"Importanța jocului în formarea copilului"}
-                                </h3>
+                                </ContentHeading>
                               </div>
                             </div>
                             <div>
@@ -138,17 +135,16 @@ export default function Page() {
                                   <div>
                                     <div>
                                       <div>
-                                        <p></p>
                                         <p>
-                                          <img decoding={"async"} alt={"jocul-216x300"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/jocul-216x300.jpg"} className="article-photo" />
-                                          {"Înainte de orice altă formă de educație, un copil va deprinde aptitudinile cu care va rămâne toată viață prin joc și interacțiune cu alți copii. Este demonstrat că o activitate distractivă, plăcută pentru cei mici are mai mult potențial de învățare decât orice altă activitate. Importanța"}
+                                          <img loading="lazy" decoding={"async"} alt={"jocul-216x300"} src={"/media/dbaa1cdaee1d10c3751c.webp"} className="article-photo" />
+                                          {"Înainte de orice altă formă de educație, un copil va deprinde aptitudinile cu care va rămâne toată viața prin joc și interacțiune cu alți copii. Este demonstrat că o activitate distractivă, plăcută pentru cei mici are mai mult potențial de învățare decât orice altă activitate. Importanța"}
                                           {" distracției devine aparentă dacă luăm în considerare deschiderea și motivația copiilor de a învăța atunci când învățarea se face indirect, prin joc, într-un grup social în care copilul interacționează ușor și cu plăcere."}
                                         </p>
                                         <p>
-                                          {"A învață este o disciplină în sine, iar primele eforturi de a învăța ar trebui încurajate de activități care să-i încânte pe cei mici. Evident, la diferite vârste jocurile vor fi diferite, concentrându-se pe funcții motorii, cognitive și emoționale de baza, apoi din ce în ce mai complexe. Învățăm să ne jucăm din primele luni de viață: începem prin a ne juca cu degetele și obiectele din imediată apropiere, apoi cu diferite piese de construcție și jucării, inventăm povești folosindu-ne imaginația, exersându-ne exprimarea și puterea de convingere, dar și umorul, cunoștințele despre viață și experiență personală."}
+                                          {"A învăța este o disciplină în sine, iar primele eforturi de a învăța ar trebui încurajate de activități care să-i încânte pe cei mici. Evident, la diferite vârste jocurile vor fi diferite, concentrându-se pe funcții motorii, cognitive și emoționale de bază, apoi din ce în ce mai complexe. Învățăm să ne jucăm din primele luni de viață: începem prin a ne juca cu degetele și obiectele din imediata apropiere, apoi cu diferite piese de construcție și jucării, inventăm povești folosindu-ne imaginația, exersându-ne exprimarea și puterea de convingere, dar și umorul, cunoștințele despre viață și experiență personală."}
                                         </p>
                                         <p>
-                                          {"O figura ilustră în domeniul dezvoltării mentale și psihologice ale copiilor, Dr. Bruce D. Perry declara: „Jocul ia multiple forme, dar la baza oricărui joc stă plăcerea – o componentă importantă a procesului de învățare”. Jocul are potențialul de a îmbunătăți o mulțime de abilități fizice de la a merge, a alerga, a lovi cu piciorul, a sări, a se coordona, a-și menține echilibrul, apoi putem vorbi despre abilități de finețe și artistice, de a desena, a colora sau a picta."}
+                                          {"O figură ilustră în domeniul dezvoltării mentale și psihologice a copiilor, Dr. Bruce D. Perry declara: „Jocul ia multiple forme, dar la baza oricărui joc stă plăcerea – o componentă importantă a procesului de învățare”. Jocul are potențialul de a îmbunătăți o mulțime de abilități fizice de la a merge, a alerga, a lovi cu piciorul, a sări, a se coordona, a-și menține echilibrul, apoi putem vorbi despre abilități de finețe și artistice, de a desena, a colora sau a picta."}
                                         </p>
                                       </div>
                                     </div>
@@ -157,7 +153,7 @@ export default function Page() {
                                         <i></i>
                                       </div>
                                       <p>
-                                        {"Jocul va antrena abilitățile micuților de a comunica, de a lucra în echipă, de a se coordona unii cu alții, de a crea strategii, de a anticipa mișcările adversarului, de a intui următoarea mișcare a co-echipierului."}
+                                        {"Jocul va antrena abilitățile micuților de a comunica, de a lucra în echipă, de a se coordona unii cu alții, de a crea strategii, de a anticipa mișcările adversarului, de a intui următoarea mișcare a coechipierului."}
                                       </p>
                                     </div>
                                   </div>
@@ -170,20 +166,19 @@ export default function Page() {
                                   <div>
                                     <div>
                                       <div>
-                                        <h3>
+                                        <ContentHeading as="h3" icon={ContentSparklesIcon}>
                                           {"De ce este bună „plictiseala”?"}
-                                        </h3>
+                                        </ContentHeading>
                                       </div>
                                     </div>
                                     <div>
                                       <div>
-                                        <p></p>
                                         <p>
-                                          <img decoding={"async"} alt={"jocul-plictiselii-150x150"} src={"https://www.proerudio.ro/wp-content/uploads/2016/01/jocul-plictiselii-150x150.jpg"} className="article-photo" />
-                                          {"În era tehnologiei și a internetului, permitem din ce în ce mai puțin copiilor să-și manifeste creativitatea și spiritul inovator, iar în absența jocului pe calculator, aceștia declara prea repede că s-au plictisit. Paradoxal sau nu, „plictiseală” joacă un rol vital în educația copiilor. În momentele de plictiseală create de singurătate sau de absența stimulilor externi, copiii creează jocuri din orice au la îndemână: creioanele stau în picioare și devin personaje, obiectele de îmbrăcăminte devin peisaje, o măzgăleală prinde viață într-o poveste inventată etc. În plus, în solitudine copilul își dezvoltă gândirea și imaginația prin simplă analiză (joacă cu ideile) a evenimentelor pe care le-a trăit, prin restructurare și reorganizare lor, prin fantasmare în dialoguri cu diferite persoane reale, personaje din povești sau chiar imaginare. În absența sentimentului de plictiseală, copilul nu are șansă să-și dezvolte toate aceste abilități, ci dimpotrivă își cultivă nevoia de diversitate continuă și imediată, iar sentimentul de nemulțumire nu va întârzia să apară."}
+                                          <img loading="lazy" decoding={"async"} alt={"jocul-plictiselii-150x150"} src={"/media/68762b011044c3402327.webp"} className="article-photo" />
+                                          {"În era tehnologiei și a internetului, permitem din ce în ce mai puțin copiilor să-și manifeste creativitatea și spiritul inovator, iar în absența jocului pe calculator, aceștia declară prea repede că s-au plictisit. Paradoxal sau nu, „plictiseala” joacă un rol vital în educația copiilor. În momentele de plictiseală create de singurătate sau de absența stimulilor externi, copiii creează jocuri din orice au la îndemână: creioanele stau în picioare și devin personaje, obiectele de îmbrăcăminte devin peisaje, o măzgăleală prinde viață într-o poveste inventată etc. În plus, în solitudine copilul își dezvoltă gândirea și imaginația prin simpla analiză (joacă cu ideile) a evenimentelor pe care le-a trăit, prin restructurarea și reorganizarea lor, prin fantasmare în dialoguri cu diferite persoane reale, personaje din povești sau chiar imaginare. În absența sentimentului de plictiseală, copilul nu are șansa să-și dezvolte toate aceste abilități, ci dimpotrivă își cultivă nevoia de diversitate continuă și imediată, iar sentimentul de nemulțumire nu va întârzia să apară."}
                                         </p>
                                         <p>
-                                          {"Primul inhibator al jocului era până acum aproximativ 10 ani televizorul întrucât privitul la televizor este o activitate pasivă și necreativă. În ultimii ani locul televizorului a fost luat de calculator și tabletă, dar și de supraaglomerarea copilului cu programul de după-școală sau alte activități. Desigur că nu vom pleda aici pentru lipsa activităților, fiecare joacă rolul ei în dezvoltarea copilului, însă insistăm asupra faptului că momentele de așa-numită plictiseală în lipsa oricărui stimul extern (incluzând aici familia și grupul de prieteni) sunt la fel de importante și nu trebuie devalorizate sub nicio formă."}
+                                          {"Primul inhibitor al jocului era până acum aproximativ 10 ani televizorul întrucât privitul la televizor este o activitate pasivă și necreativă. În ultimii ani locul televizorului a fost luat de calculator și tabletă, dar și de supraaglomerarea copilului cu programul de după-școală sau alte activități. Desigur că nu vom pleda aici pentru lipsa activităților, fiecare joacă rolul ei în dezvoltarea copilului, însă insistăm asupra faptului că momentele de așa-numită plictiseală în lipsa oricărui stimul extern (incluzând aici familia și grupul de prieteni) sunt la fel de importante și nu trebuie devalorizate sub nicio formă."}
                                         </p>
                                       </div>
                                     </div>
@@ -197,9 +192,9 @@ export default function Page() {
                                   <div>
                                     <div>
                                       <div>
-                                        <h3>
+                                        <ContentHeading as="h3" icon={ContentPuzzleIcon}>
                                           {"Recomandări pentru părinți"}
-                                        </h3>
+                                        </ContentHeading>
                                       </div>
                                     </div>
                                     <div>
@@ -209,7 +204,7 @@ export default function Page() {
                                           <a href={"https://ro.wikipedia.org/wiki/Drepturile_omului"} target={"_blank"}>
                                             {"Drepturile Omului"}
                                           </a>
-                                          {" a declarat in 1989 ca „jocul” este un drept fundamental al oricărui copil. Din păcate, statisticile arată ca în ultimii 25 de ani, timpul petrecut de copii jucându-se a scăzut din ce în ce mai mult. Efectele acestei descreșteri în timpul de joacă și creșteri în timpul petrecut academic, sunt surprinzătoare pentru mulți oameni și deloc pozitive: de la depresie, la anxietate și stres, ceea ce conduce la boli cronice la vârste fragede."}
+                                          {" a declarat în 1989 că „jocul” este un drept fundamental al oricărui copil. Din păcate, statisticile arată că în ultimii 25 de ani, timpul petrecut de copii jucându-se a scăzut din ce în ce mai mult. Efectele acestei descreșteri în timpul de joacă și creșteri în timpul petrecut academic, sunt surprinzătoare pentru mulți oameni și deloc pozitive: de la depresie, la anxietate și stres, ceea ce conduce la boli cronice la vârste fragede."}
                                         </p>
                                       </div>
                                     </div>
@@ -218,15 +213,15 @@ export default function Page() {
                                         <i></i>
                                       </div>
                                       <p>
-                                        {"Academia Americana a Pediatrilor"}
-                                        {" susține că jocul este cel care ajută dezvoltarea abilităților sociale ale copiilor, abilități vitale în societate: lucrul in echipă, a împărți, a negocia, a rezolva conflicte și a fi auto-didact. De asemenea, Academia Americana a Pediatrilor face o serie de recomandari pentru orice părinte ce dorește să readucă echilibrul în viața copilului său:"}
+                                        {"Academia Americană de Pediatrie"}
+                                        {" susține că jocul este cel care ajută dezvoltarea abilităților sociale ale copiilor, abilități vitale în societate: lucrul în echipă, a împărți, a negocia, a rezolva conflicte și a fi autodidact. De asemenea, Academia Americană de Pediatrie face o serie de recomandări pentru orice părinte ce dorește să readucă echilibrul în viața copilului său:"}
                                       </p>
                                     </div>
                                     <div>
                                       <div>
                                         <ul>
                                           <li>
-                                            {"Permiteți copilului să se joace nestructurat pentru a-și pune în valoare creativitatea, puterea de reflexie și să se relaxeze"}
+                                            {"Permiteți copilului să se joace nestructurat pentru a-și pune în valoare creativitatea, capacitatea de reflecție și să se relaxeze"}
                                           </li>
                                           <li>
                                             {"Încercați să"}
@@ -236,20 +231,20 @@ export default function Page() {
                                             {" știe că dvs reprezentați o resursă valoroasă, dar și că el este capabil să se descurce singur."}
                                           </li>
                                           <li>
-                                            {"Încurajați copii să se joace activ, alergând, cățărându-se, în locul distracției pasive, de tipul televizor sau computer"}
+                                            {"Încurajați copiii să se joace activ, alergând, cățărându-se, în locul distracției pasive, de tipul televizor sau computer"}
                                           </li>
                                           <li>
-                                            {"Cumpărați pentru copii dumneavoastră jucării „adevărate”, care să le pună la lucru imaginația si creativitatea"}
+                                            {"Cumpărați pentru copiii dumneavoastră jucării „adevărate”, care să le pună la lucru imaginația și creativitatea"}
                                           </li>
                                           <li>
-                                            {"Petreceți timp liber, neplanificat și nestructurat cu copii dumneavoastră"}
+                                            {"Petreceți timp liber, neplanificat și nestructurat cu copiii dumneavoastră"}
                                           </li>
                                           <li>
-                                            {"Permiteți copiilor să participe la alegerea activităților extracuriculare"}
+                                            {"Permiteți copiilor să participe la alegerea activităților extracurriculare"}
                                           </li>
                                         </ul>
                                         <p>
-                                          {"Nici o extremă nu va fi benefică pentru dezvoltarea copiilor, deci recomandarea mea finală ar fi să încercăm mereu să găsim un echilibru între joc liber, structură și disciplină, pentru a-i pregăti pe cei mici pentru încercările vieții."}
+                                          {"Nicio extremă nu va fi benefică pentru dezvoltarea copiilor, deci recomandarea mea finală ar fi să încercăm mereu să găsim un echilibru între joc liber, structură și disciplină, pentru a-i pregăti pe cei mici pentru încercările vieții."}
                                         </p>
                                       </div>
                                     </div>
@@ -281,12 +276,12 @@ export default function Page() {
                                 <div>
                                   <div className={"course-share"}>
                                     <span>
-                                      {"Share this..."}
+                                      {"Distribuie"}
                                     </span>
                                     <br />
                                     <ul className={"course-share-links"}>
                                       <li>
-                                        <a data-site={"facebook"} href={"https://www.facebook.com/sharer.php?t=JOCUL – modul perfect de a pune bazele unei educatii solide&u=https://www.proerudio.ro/jocul-modul-perfect-de-a-pune-bazele-unei-educatii-solide/"} target={"_blank"} rel={"noopener noreferrer"}>
+                                        <a data-site={"facebook"} href={"https://www.facebook.com/sharer.php?t=JOCUL – modul perfect de a pune bazele unei educații solide&u=https://www.proerudio.ro/jocul-modul-perfect-de-a-pune-bazele-unei-educatii-solide/"} target={"_blank"} rel={"noopener noreferrer"}>
                                           <span>
                                             <svg xmlns={"http://www.w3.org/2000/svg"} fill={"#fff"} preserveAspectRatio={"xMidYMid meet"} viewBox={"0 0 40 40"}>
                                               <g>
@@ -305,7 +300,7 @@ export default function Page() {
                                         </a>
                                       </li>
                                       <li>
-                                        <a data-site={"pinterest"} href={"https://pinterest.com/pin/create/button/?description=JOCUL – modul perfect de a pune bazele unei educatii solide&media=&url=https://www.proerudio.ro/jocul-modul-perfect-de-a-pune-bazele-unei-educatii-solide/"} target={"_blank"} rel={"noopener noreferrer"}>
+                                        <a data-site={"pinterest"} href={"https://pinterest.com/pin/create/button/?description=JOCUL – modul perfect de a pune bazele unei educații solide&media=&url=https://www.proerudio.ro/jocul-modul-perfect-de-a-pune-bazele-unei-educatii-solide/"} target={"_blank"} rel={"noopener noreferrer"}>
                                           <span>
                                             <svg xmlns={"http://www.w3.org/2000/svg"} fill={"#fff"} preserveAspectRatio={"xMidYMid meet"} viewBox={"0 0 40 40"}>
                                               <g>
@@ -324,7 +319,7 @@ export default function Page() {
                                         </a>
                                       </li>
                                       <li>
-                                        <a data-site={"twitter"} href={"https://twitter.com/intent/tweet?text=JOCUL – modul perfect de a pune bazele unei educatii solide&url=https://www.proerudio.ro/jocul-modul-perfect-de-a-pune-bazele-unei-educatii-solide/&via="} target={"_blank"} rel={"noopener noreferrer"}>
+                                        <a data-site={"twitter"} href={"https://twitter.com/intent/tweet?text=JOCUL – modul perfect de a pune bazele unei educații solide&url=https://www.proerudio.ro/jocul-modul-perfect-de-a-pune-bazele-unei-educatii-solide/&via="} target={"_blank"} rel={"noopener noreferrer"}>
                                           <span>
                                             <svg viewBox={"0 0 25 25"} fill={"none"} xmlns={"http://www.w3.org/2000/svg"}>
                                               <path d={"M14.4821 11.6218L21.0389 4H19.4852L13.7919 10.6179L9.24467 4H4L10.8763 14.0074L4 22H5.55385L11.5661 15.0113L16.3683 22H21.613L14.4821 11.6218ZM6.11371 5.16972H8.50031L19.4859 20.8835H17.0993L6.11371 5.16972Z"} fill={"white"}></path>
@@ -341,7 +336,7 @@ export default function Page() {
                                         </a>
                                       </li>
                                       <li>
-                                        <a data-site={"linkedin"} href={"https://www.linkedin.com/shareArticle?title=JOCUL – modul perfect de a pune bazele unei educatii solide&url=https://www.proerudio.ro/jocul-modul-perfect-de-a-pune-bazele-unei-educatii-solide/"} target={"_blank"} rel={"noopener noreferrer"}>
+                                        <a data-site={"linkedin"} href={"https://www.linkedin.com/shareArticle?title=JOCUL – modul perfect de a pune bazele unei educații solide&url=https://www.proerudio.ro/jocul-modul-perfect-de-a-pune-bazele-unei-educatii-solide/"} target={"_blank"} rel={"noopener noreferrer"}>
                                           <span>
                                             <svg xmlns={"http://www.w3.org/2000/svg"} fill={"#fff"} preserveAspectRatio={"xMidYMid meet"} viewBox={"0 0 40 40"}>
                                               <g>
@@ -356,8 +351,8 @@ export default function Page() {
                                               </g>
                                             </svg>
                                           </span>
-                                          <div title={"Linkedin"}>
-                                            {"Linkedin"}
+                                          <div title={"LinkedIn"}>
+                                            {"LinkedIn"}
                                           </div>
                                         </a>
                                       </li>
@@ -384,7 +379,8 @@ export default function Page() {
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
         <a className={"related-content-card"} href={"/copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/copii-fericiti-versus-copii-de-succes-secretele-unei-copilarii-fericite/")} />
             <h3>
               {"Copii fericiți versus copii de succes – secretele unei copilării fericite"}
             </h3>
@@ -393,9 +389,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Copii fericiți versus copii de succes – secretele unei copilării fericite – Când vine vorba de copii, părinții din zilele"}
-            </p>
+            <p>{"Un articol despre echilibrul dintre performanță și fericire în copilărie, cu reflecții despre așteptările părinților."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -405,7 +399,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2026-2027/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2026-2027/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar-2026-2027/")} />
             <h3>
               {"Structura anului școlar 2026-2027"}
             </h3>
@@ -414,9 +409,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2026-2027 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro Erudio"}
-            </p>
+            <p>{"Consultă structura anului școlar 2026–2027 la Pro Erudio: module, vacanțe, zile libere, teste de progres și evenimente."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -426,7 +419,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/copilul-asculta-doar-daca-tipi-mit-sau-realitate/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/copilul-asculta-doar-daca-tipi-mit-sau-realitate/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/copilul-asculta-doar-daca-tipi-mit-sau-realitate/")} />
             <h3>
               {"Copilul ascultă doar dacă țipi. Mit sau realitate?"}
             </h3>
@@ -435,9 +429,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"O tabăra este un mod ideal de a experimenta activități noi (inclusiv exersarea limbii engleze cu trainer nativ),de a se distra și a-și face prieteni noi."}
-            </p>
+            <p>{"Un articol despre momentele în care părinții ridică vocea și despre alternative pentru comunicarea cu copiii."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -446,8 +438,9 @@ export default function Page() {
             </span>
           </div>
         </a>
-        <a className={"related-content-card"} href={"/8-motive-sa-mi-trimit-copilul-in-tabara/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/8-motive-sa-mi-trimit-copilul-in-tabara/")}")`}}>
+        <a className={"related-content-card"} href={"/8-motive-sa-mi-trimit-copilul-tabara/"}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/8-motive-sa-mi-trimit-copilul-tabara/")} />
             <h3>
               {"8 motive să-mi trimit copilul în tabără"}
             </h3>
@@ -456,9 +449,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"O tabăra este un mod ideal de a experimenta activități noi (inclusiv exersarea limbii engleze cu trainer nativ),de a se distra și a-și face prieteni noi."}
-            </p>
+            <p>{"Descoperă cum activitățile de tabără le oferă copiilor ocazia să devină mai autonomi, să își facă prieteni și să încerce lucruri noi."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -468,7 +459,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar/")} />
             <h3>
               {"Structura anului școlar 2025-2026"}
             </h3>
@@ -477,9 +469,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2025-2026 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro Erudio"}
-            </p>
+            <p>{"Arhiva calendarului Pro Erudio pentru 2025–2026, cu module, vacanțe, zile libere și activități ale școlii."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>
@@ -489,7 +479,8 @@ export default function Page() {
           </div>
         </a>
         <a className={"related-content-card"} href={"/structura-anului-scolar-2024-2025/"}>
-          <div className={"related-content-media"} style={{"backgroundImage": `url("${getPageImage("/structura-anului-scolar-2024-2025/")}")`}}>
+          <div className="related-content-media isolate">
+            <CardBackgroundPhoto src={getPageImage("/structura-anului-scolar-2024-2025/")} />
             <h3>
               {"Structura anului școlar 2024-2025"}
             </h3>
@@ -498,9 +489,7 @@ export default function Page() {
             <span className={"related-content-badge"}>
               {"Articole"}
             </span>
-            <p>
-              {"Structura anului școlar 2024-2025 la Pro Erudio și cele mai importante activități Structura anului școlar la Pro"}
-            </p>
+            <p>{"Consultă arhiva anului școlar 2024–2025 la Pro Erudio, cu perioadele de curs, vacanțele și activitățile planificate."}</p>
             <span className={"related-content-action"}>
               {"Citește articolul"}
               <span aria-hidden={"true"}>

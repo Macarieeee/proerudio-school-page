@@ -1,0 +1,3889 @@
+{
+  "reviewed": 33,
+  "changed": 31,
+  "edits": 528,
+  "checks": [
+    "Source parsed with TypeScript TSX before and after",
+    "Exact href and src sequences unchanged",
+    "Toate cele 33 fișiere TSX parsează după corecturile manuale; niciun atribut CF7 sau mesaj de formular original în eșantion."
+  ],
+  "routes": [
+    {
+      "route": "/cine-suntem/roxana-popescu/",
+      "file": "src/pages/roxana-popescu/index.tsx",
+      "changed": true,
+      "edits": [
+        {
+          "type": "text",
+          "line": 162,
+          "before": "“Metode moderne și perspective globale în predarea limbii engleze”, martie 2019;",
+          "after": "„Metode moderne și perspective globale în predarea limbii engleze”, martie 2019;"
+        },
+        {
+          "type": "text",
+          "line": 165,
+          "before": "Conferinta Uniscan si EEC",
+          "after": "Conferința Uniscan și EEC"
+        },
+        {
+          "type": "text",
+          "line": 178,
+          "before": "Sitka- Centrul",
+          "after": "Sitka – Centrul"
+        },
+        {
+          "type": "text",
+          "line": 181,
+          "before": "Sitka- Centrul",
+          "after": "Sitka – Centrul"
+        },
+        {
+          "type": "text",
+          "line": 270,
+          "before": "iulie 2013 si 2014",
+          "after": "iulie 2013 și 2014"
+        },
+        {
+          "type": "text",
+          "line": 283,
+          "before": "concursul locale",
+          "after": "concursuri locale"
+        },
+        {
+          "type": "text",
+          "line": 293,
+          "before": "2004 si 2007",
+          "after": "2004 și 2007"
+        }
+      ],
+      "deferredMetadata": [
+        {
+          "target": "metadata.description",
+          "before": "Licențiată în filologie - Facultatea de Litere, Universitatea din Craiova Specializare: limba și literatura engleză - limba și literatura franceză, 2001Bursă universitară (2000), Universitatea din Corsica \"Pascal Paoli\", FranțaLicențiată în filosofie/sociologie - Facultatea de Istorie, Filosofie și Geografie, Universitatea din Craiova, Specializare: filosofie – sociologie, 2006",
+          "after": "Roxana Popescu are formare în limba și literatura engleză și franceză, filosofie și sociologie și experiență de predare a limbii engleze.",
+          "reason": "Descriere proprie, completă și fără fragmente importate",
+          "certainty": "certain",
+          "sourceDescriptionMatches": true
+        }
+      ],
+      "flags": [
+        "2011–prezent: confirmați dacă activitatea din biografie mai este curentă înainte de actualizare."
+      ],
+      "unresolvedBoundarySuggestions": [
+        "–“Metode"
+      ]
+    },
+    {
+      "route": "/simona-luncasu/",
+      "file": "src/pages/simona-luncasu/index.tsx",
+      "changed": true,
+      "edits": [
+        {
+          "type": "text",
+          "line": 106,
+          "before": "psiho-pedagogică",
+          "after": "psihopedagogică"
+        }
+      ],
+      "deferredMetadata": [
+        {
+          "target": "metadata.description",
+          "before": "Simona Luncașu Formare profesională Certificat Cambridge Advanced English, nivel C1 – limba engleză, iunie 2010 Licențiată […]",
+          "after": "Descoperă formarea și experiența Simonei Luncașu în predarea limbii engleze pentru copii și adulți.",
+          "reason": "Descriere proprie, completă și fără fragmente importate",
+          "certainty": "certain",
+          "sourceDescriptionMatches": true
+        }
+      ],
+      "flags": [],
+      "unresolvedBoundarySuggestions": [
+        "–FollowMe"
+      ]
+    },
+    {
+      "route": "/cine-suntem/sorina-dumitru/",
+      "file": "src/pages/sorina-dumitru/index.tsx",
+      "changed": true,
+      "edits": [
+        {
+          "type": "text",
+          "line": 115,
+          "before": "Analist Media:",
+          "after": "Analist media:"
+        },
+        {
+          "type": "text",
+          "line": 214,
+          "before": "hand-made-ul",
+          "after": "lucrul manual"
+        }
+      ],
+      "deferredMetadata": [
+        {
+          "target": "metadata.description",
+          "before": "Sorina Dumitru Formare profesională Licențiată în filologie și absolventă a modulului pedagogic, Facultatea de Limbi și Literaturi Străine, București, specializarea […]",
+          "after": "Sorina Dumitru a studiat limba franceză și spaniolă și are experiență în predare, traducere și analiză media.",
+          "reason": "Descriere proprie, completă și fără fragmente importate",
+          "certainty": "certain",
+          "sourceDescriptionMatches": true
+        }
+      ],
+      "flags": [],
+      "unresolvedBoundarySuggestions": []
+    },
+    {
+      "route": "/inscriere-cursuri-pro-erudio/",
+      "file": "src/pages/inscriere-cursuri-pro-erudio/index.tsx",
+      "changed": true,
+      "edits": [
+        {
+          "type": "text",
+          "line": 29,
+          "before": "Înscriere cursuri Pro Erudio",
+          "after": "Înscriere la cursurile Pro Erudio"
+        },
+        {
+          "type": "text",
+          "line": 35,
+          "before": "Înscriere cursuri Pro Erudio",
+          "after": "Înscriere la cursurile Pro Erudio"
+        },
+        {
+          "type": "text",
+          "line": 36,
+          "before": "Înscriere cursuri Pro Erudio",
+          "after": "Înscriere la cursurile Pro Erudio"
+        },
+        {
+          "type": "text",
+          "line": 38,
+          "before": "Înscriere cursuri Pro Erudio",
+          "after": "Înscriere la cursurile Pro Erudio"
+        },
+        {
+          "type": "text",
+          "line": 45,
+          "before": "Înscriere cursuri Pro Erudio",
+          "after": "Înscriere la cursurile Pro Erudio"
+        },
+        {
+          "type": "text",
+          "line": 116,
+          "before": "Curs de limba engleza",
+          "after": "Curs de limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 120,
+          "before": "Curs de limba engleza",
+          "after": "Curs de limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 132,
+          "before": "Curs de limba engleza",
+          "after": "Curs de limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 136,
+          "before": "Curs de limba engleza",
+          "after": "Curs de limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 152,
+          "before": "Curs de limba engleza",
+          "after": "Curs de limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 168,
+          "before": "Curs de limba engleza",
+          "after": "Curs de limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 184,
+          "before": "Curs de limba engleza",
+          "after": "Curs de limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 312,
+          "before": "Curs de limba engleza",
+          "after": "Curs de limba engleză"
+        }
+      ],
+      "deferredMetadata": [
+        {
+          "target": "metadata.description",
+          "before": "Gasiti in aceasta pagina formularul de inscriere la toate cursurile noastre desfasurate in timpul anului scolar. Va puteti inscrie ca si cursant sau parintii isi pot inscrie copiii",
+          "after": "Trimite o solicitare pentru cursul dorit din anul școlar. Secretariatul Pro Erudio confirmă grupa și locurile disponibile.",
+          "reason": "Descriere proprie, completă și fără fragmente importate",
+          "certainty": "certain",
+          "sourceDescriptionMatches": true
+        }
+      ],
+      "flags": [],
+      "unresolvedBoundarySuggestions": []
+    },
+    {
+      "route": "/articole-pro-erudio/",
+      "file": "src/pages/articole-pro-erudio/index.tsx",
+      "changed": false,
+      "edits": [],
+      "deferredMetadata": [
+        {
+          "target": "metadata.description",
+          "before": "Articolele Pro Erudio sunt scrise pe baza unor cercetari - research-uri facute international. Cumuleaza concluziile cercetatorilor si aplicatiile din experienta noastra",
+          "after": "Descoperă articole Pro Erudio despre educație, limbi străine, parenting și tabere.",
+          "reason": "Descriere proprie, completă și fără fragmente importate",
+          "certainty": "certain",
+          "sourceDescriptionMatches": true
+        }
+      ],
+      "flags": [],
+      "unresolvedBoundarySuggestions": []
+    },
+    {
+      "route": "/cursuri-de-limba-engleza-pentru-copii-de-12-19-ani/curs-de-limba-engleza-head-for-fce-cae-cpe/",
+      "file": "src/pages/curs-de-limba-engleza-head-for-fce-cae-cpe/index.tsx",
+      "changed": true,
+      "edits": [
+        {
+          "type": "text",
+          "line": 59,
+          "before": "Curs de limba engleza HEAD FOR FCE/CAE/CPE",
+          "after": "Curs de limba engleză HEAD FOR FCE/CAE/CPE"
+        }
+      ],
+      "deferredMetadata": [
+        {
+          "target": "metadata.description",
+          "before": "Cursurile Head for FCE/CAE urmează aceeași structura și au un scop bine-definit: să te ghideze către obținerea acestui certificat prin antrenarea tuturor abilităților: scris, citit, vorbit și întelegerea mesajului audiat pentru creșterea nivelului de cunoștințe la limba engleză.",
+          "after": "Pregătire pentru Cambridge English B2 First, C1 Advanced sau C2 Proficiency, pentru tineri de 14–19 ani, la sediu și online.",
+          "reason": "Descriere proprie, completă și fără fragmente importate",
+          "certainty": "certain",
+          "sourceDescriptionMatches": true
+        }
+      ],
+      "flags": [],
+      "unresolvedBoundarySuggestions": [
+        "Pregătire pentru examenele Cambridge English.Disponibil"
+      ]
+    },
+    {
+      "route": "/cursuri-de-weekend-in-limba-engleza/cursuri-interactive-de-conversatie-cu-profesori-internationali/",
+      "file": "src/pages/cursuri-interactive-de-conversatie-cu-profesori-internationali/index.tsx",
+      "changed": true,
+      "edits": [
+        {
+          "type": "text",
+          "line": 70,
+          "before": "întâmpina copiii",
+          "after": "întâmpină copiii"
+        },
+        {
+          "type": "text",
+          "line": 70,
+          "before": "( de exemplu",
+          "after": "(de exemplu"
+        },
+        {
+          "type": "text",
+          "line": 73,
+          "before": "o topica greșită",
+          "after": "o topică greșită"
+        },
+        {
+          "type": "text",
+          "line": 73,
+          "before": "sub influență limbii materne",
+          "after": "sub influența limbii materne"
+        },
+        {
+          "type": "text",
+          "line": 77,
+          "before": "că fiind",
+          "after": "ca fiind"
+        },
+        {
+          "type": "text",
+          "line": 80,
+          "before": "de a urmă regulă pentru a formă automatisme",
+          "after": "de a urma regula pentru a forma automatisme"
+        },
+        {
+          "type": "text",
+          "line": 85,
+          "before": "interacțiunea cu cu trainer internaționali",
+          "after": "interacțiunea cu profesori internaționali"
+        },
+        {
+          "type": "text",
+          "line": 102,
+          "before": "discutii online",
+          "after": "discuții online"
+        },
+        {
+          "type": "text",
+          "line": 108,
+          "before": "weekend-ului",
+          "after": "weekendului"
+        },
+        {
+          "type": "text",
+          "line": 138,
+          "before": "dintr-o alta cultură",
+          "after": "dintr-o altă cultură"
+        },
+        {
+          "type": "text",
+          "line": 250,
+          "before": "55 minute",
+          "after": "55 de minute"
+        }
+      ],
+      "deferredMetadata": [
+        {
+          "target": "metadata.description",
+          "before": "Optica părinților și cea a profesorilor cu privire la modul în care ar trebui învățată o limbă străină în zilele noastre diferă extrem de mult: de la părerea că tot ce ai nevoie este să petreci timp într-o țară în care limba maternă este limba țintă a cursantului, până la părerea că așa cum noi am învățat totul din cărți, copiii noștri trebuie să procedeze la fel, ajutați fiind de toate resursele tehnologiei moderne de care noi, evident, nu ne-am bucurat în anii școlii.",
+          "after": "Ateliere interactive și de conversație în limba engleză cu profesori internaționali, cu grupe formate în funcție de vârstă și nivel.",
+          "reason": "Descriere proprie, completă și fără fragmente importate",
+          "certainty": "certain",
+          "sourceDescriptionMatches": true
+        }
+      ],
+      "flags": [
+        "Grupa mai mare apare 12–16 ani și 12+. Confirmați vârsta maximă și actualitatea orarului/tarifului."
+      ],
+      "unresolvedBoundarySuggestions": [
+        "Durată curs: 55 minute"
+      ]
+    },
+    {
+      "route": "/cursuri-de-limba-japoneza-pentru-copii/",
+      "file": "src/pages/cursuri-de-limba-japoneza-pentru-copii/index.tsx",
+      "changed": true,
+      "edits": [
+        {
+          "type": "text",
+          "line": 193,
+          "before": "unei limbi non-europene",
+          "after": "unei limbi noneuropene"
+        },
+        {
+          "type": "text",
+          "line": 642,
+          "before": "Cursuri de vara de limba engleza",
+          "after": "Cursuri de vară de limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 663,
+          "before": "noi vom invata",
+          "after": "noi vom învăța"
+        },
+        {
+          "type": "text",
+          "line": 663,
+          "before": "cu ajutorul caruia putem sa ne deplasam in timp si spatiu si sa traim",
+          "after": "cu ajutorul căruia putem să ne deplasăm în timp și spațiu și să trăim"
+        },
+        {
+          "type": "text",
+          "line": 663,
+          "before": "la fiecare ora o alta poveste",
+          "after": "la fiecare oră o altă poveste"
+        },
+        {
+          "type": "text",
+          "line": 684,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 684,
+          "before": "vom canta",
+          "after": "vom cânta"
+        },
+        {
+          "type": "text",
+          "line": 684,
+          "before": "vom invata",
+          "after": "vom învăța"
+        },
+        {
+          "type": "text",
+          "line": 684,
+          "before": "Sunteti gata",
+          "after": "Sunteți gata"
+        },
+        {
+          "type": "text",
+          "line": 684,
+          "before": "sa inceapa distractia",
+          "after": "să înceapă distracția"
+        },
+        {
+          "type": "text",
+          "line": 684,
+          "before": "La sfarsitul cursului",
+          "after": "La sfârșitul cursului"
+        },
+        {
+          "type": "text",
+          "line": 684,
+          "before": "placerea de a citi si de a asculta povesti",
+          "after": "plăcerea de a citi și de a asculta povești"
+        },
+        {
+          "type": "text",
+          "line": 684,
+          "before": "copiii:Vor",
+          "after": "copiii: vor"
+        },
+        {
+          "type": "text",
+          "line": 705,
+          "before": "inscrie-te la cursurile de vara Be DRAMAtic si invata sa transpui",
+          "after": "Înscrie-te la cursurile de vară Be DRAMAtic și învață să transpui"
+        },
+        {
+          "type": "text",
+          "line": 705,
+          "before": "etaleaza-ti talentele actoricesti",
+          "after": "etalează-ți talentele actoricești"
+        },
+        {
+          "type": "text",
+          "line": 705,
+          "before": "Te vom initia in tainele dulcelui grai englezesc, iti vei exersa intonatia si dezvolta prezenta scenica",
+          "after": "Te vom iniția în tainele graiului englezesc, îți vei exersa intonația și îți vei dezvolta prezența scenică"
+        },
+        {
+          "type": "text",
+          "line": 747,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 831,
+          "before": "Motivarea pentru invatarea limbii germane va fi deplina",
+          "after": "Motivarea pentru învățarea limbii germane va fi deplină"
+        },
+        {
+          "type": "text",
+          "line": 831,
+          "before": "sa faca ce le place: sa se joace, sa deseneze, sa confectioneze obiecte, sa puna intrebari, sa cante, sa faca miscare, sa vizioneze episoade de film animat",
+          "after": "să facă ce le place: să se joace, să deseneze, să confecționeze obiecte, să pună întrebări, să cânte, să facă mișcare, să vizioneze episoade de film animat"
+        },
+        {
+          "type": "text",
+          "line": 831,
+          "before": "sa invete cantece si sa se prefaca",
+          "after": "să învețe cântece și să se prefacă"
+        },
+        {
+          "type": "text",
+          "line": 873,
+          "before": "9 - 12 ani amântul",
+          "after": "9 - 12 ani. Pământul"
+        },
+        {
+          "type": "text",
+          "line": 894,
+          "before": "Vom învață jocuri noi",
+          "after": "vom învăța jocuri noi"
+        },
+        {
+          "type": "text",
+          "line": 957,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 1054,
+          "before": "Apprendre en s\\’amusant",
+          "after": "Apprendre en s’amusant"
+        },
+        {
+          "type": "text",
+          "line": 1125,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        }
+      ],
+      "deferredMetadata": [
+        {
+          "target": "metadata.description",
+          "before": "Haide să învățăm limba japoneză! 日本語を勉強しましょう！ Nihongo wo benkyō shimashō!",
+          "after": "Curs introductiv de limba japoneză pentru copii și adolescenți, cu exerciții de scriere, conversație și activități despre cultura Japoniei.",
+          "reason": "Descriere proprie, completă și fără fragmente importate",
+          "certainty": "certain",
+          "sourceDescriptionMatches": false
+        }
+      ],
+      "flags": [
+        "Cardurile The Earth Is Alive indică 6–10 ani în titlu și 9–12 ani în descriere. Confirmare comercială."
+      ],
+      "unresolvedBoundarySuggestions": [
+        "pentru copii și adolescenți.Disponibil",
+        "o limbă non-europeană",
+        "Apprendre en s\\’amusant"
+      ]
+    },
+    {
+      "route": "/english-summer-courses/",
+      "file": "src/pages/english-summer-courses/index.tsx",
+      "changed": true,
+      "edits": [
+        {
+          "type": "text",
+          "line": 104,
+          "before": "în vacanță de vară",
+          "after": "în vacanța de vară"
+        },
+        {
+          "type": "text",
+          "line": 136,
+          "before": "Vara aceasta va propunem",
+          "after": "Vara aceasta vă propunem"
+        },
+        {
+          "type": "text",
+          "line": 158,
+          "before": "a exersa engleză la nivel conversațional și a îmbunătăți vocabularului tematic",
+          "after": "a exersa engleza la nivel conversațional și de a îmbunătăți vocabularul tematic"
+        },
+        {
+          "type": "text",
+          "line": 184,
+          "before": "țînând",
+          "after": "ținând"
+        },
+        {
+          "type": "text",
+          "line": 184,
+          "before": "la toate ședințe, în măsură în care",
+          "after": "la toate ședințele, în măsura în care"
+        },
+        {
+          "type": "text",
+          "line": 410,
+          "before": "pentru întelegere",
+          "after": "pentru înțelegere"
+        },
+        {
+          "type": "text",
+          "line": 554,
+          "before": "Cursuri de vara de limba engleza",
+          "after": "Cursuri de vară de limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 575,
+          "before": "noi vom invata",
+          "after": "noi vom învăța"
+        },
+        {
+          "type": "text",
+          "line": 575,
+          "before": "cu ajutorul caruia putem sa ne deplasam in timp si spatiu si sa traim",
+          "after": "cu ajutorul căruia putem să ne deplasăm în timp și spațiu și să trăim"
+        },
+        {
+          "type": "text",
+          "line": 575,
+          "before": "la fiecare ora o alta poveste",
+          "after": "la fiecare oră o altă poveste"
+        },
+        {
+          "type": "text",
+          "line": 596,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 596,
+          "before": "vom canta",
+          "after": "vom cânta"
+        },
+        {
+          "type": "text",
+          "line": 596,
+          "before": "vom invata",
+          "after": "vom învăța"
+        },
+        {
+          "type": "text",
+          "line": 596,
+          "before": "Sunteti gata",
+          "after": "Sunteți gata"
+        },
+        {
+          "type": "text",
+          "line": 596,
+          "before": "sa inceapa distractia",
+          "after": "să înceapă distracția"
+        },
+        {
+          "type": "text",
+          "line": 596,
+          "before": "La sfarsitul cursului",
+          "after": "La sfârșitul cursului"
+        },
+        {
+          "type": "text",
+          "line": 596,
+          "before": "placerea de a citi si de a asculta povesti",
+          "after": "plăcerea de a citi și de a asculta povești"
+        },
+        {
+          "type": "text",
+          "line": 596,
+          "before": "copiii:Vor",
+          "after": "copiii: vor"
+        },
+        {
+          "type": "text",
+          "line": 617,
+          "before": "inscrie-te la cursurile de vara Be DRAMAtic si invata sa transpui",
+          "after": "Înscrie-te la cursurile de vară Be DRAMAtic și învață să transpui"
+        },
+        {
+          "type": "text",
+          "line": 617,
+          "before": "etaleaza-ti talentele actoricesti",
+          "after": "etalează-ți talentele actoricești"
+        },
+        {
+          "type": "text",
+          "line": 617,
+          "before": "Te vom initia in tainele dulcelui grai englezesc, iti vei exersa intonatia si dezvolta prezenta scenica",
+          "after": "Te vom iniția în tainele graiului englezesc, îți vei exersa intonația și îți vei dezvolta prezența scenică"
+        },
+        {
+          "type": "text",
+          "line": 659,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 743,
+          "before": "Motivarea pentru invatarea limbii germane va fi deplina",
+          "after": "Motivarea pentru învățarea limbii germane va fi deplină"
+        },
+        {
+          "type": "text",
+          "line": 743,
+          "before": "sa faca ce le place: sa se joace, sa deseneze, sa confectioneze obiecte, sa puna intrebari, sa cante, sa faca miscare, sa vizioneze episoade de film animat",
+          "after": "să facă ce le place: să se joace, să deseneze, să confecționeze obiecte, să pună întrebări, să cânte, să facă mișcare, să vizioneze episoade de film animat"
+        },
+        {
+          "type": "text",
+          "line": 743,
+          "before": "sa invete cantece si sa se prefaca",
+          "after": "să învețe cântece și să se prefacă"
+        },
+        {
+          "type": "text",
+          "line": 785,
+          "before": "9 - 12 ani amântul",
+          "after": "9 - 12 ani. Pământul"
+        },
+        {
+          "type": "text",
+          "line": 806,
+          "before": "La acest curs Vom învață jocuri noi",
+          "after": "La acest curs vom învăța jocuri noi"
+        },
+        {
+          "type": "text",
+          "line": 869,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 945,
+          "before": "Apprendre en s\\’amusant",
+          "after": "Apprendre en s’amusant"
+        },
+        {
+          "type": "text",
+          "line": 1016,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        }
+      ],
+      "deferredMetadata": [
+        {
+          "target": "metadata.description",
+          "before": "Disponibil la sediu și online! Doriți să vă înscrieți copilul la un curs de engleză în anul școlar următor? Copilul […]",
+          "after": "Cursuri estivale de engleză pentru copii de 5–13 ani, la sediu și online, cu trei variante pe grupe de vârstă.",
+          "reason": "Descriere proprie, completă și fără fragmente importate",
+          "certainty": "certain",
+          "sourceDescriptionMatches": true
+        }
+      ],
+      "flags": [
+        "Descrierea menționează 28 iunie–6 august, tabelul 22 iunie–31 iulie. Nu se unifică fără confirmare."
+      ],
+      "unresolvedBoundarySuggestions": []
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words-2/",
+      "file": "src/pages/a-world-of-words-2/index.tsx",
+      "changed": true,
+      "edits": [
+        {
+          "type": "text",
+          "line": 128,
+          "before": "ne intereseaza",
+          "after": "ne interesează"
+        },
+        {
+          "type": "text",
+          "line": 128,
+          "before": "o multime",
+          "after": "o mulțime"
+        },
+        {
+          "type": "text",
+          "line": 138,
+          "before": "intrumente muzicale",
+          "after": "instrumente muzicale"
+        },
+        {
+          "type": "text",
+          "line": 160,
+          "before": "Incurajarea exprimarii",
+          "after": "Încurajarea exprimării"
+        },
+        {
+          "type": "text",
+          "line": 259,
+          "before": "maxim 10 copii în grupă",
+          "after": "maximum 10 copii în grupă"
+        },
+        {
+          "type": "text",
+          "line": 272,
+          "before": "începător- elementar (A1-A2)",
+          "after": "începător–elementar (A1–A2)"
+        },
+        {
+          "type": "text",
+          "line": 458,
+          "before": "Cursuri de vara de limba engleza",
+          "after": "Cursuri de vară de limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 479,
+          "before": "noi vom invata",
+          "after": "noi vom învăța"
+        },
+        {
+          "type": "text",
+          "line": 479,
+          "before": "cu ajutorul caruia putem sa ne deplasam in timp si spatiu si sa traim",
+          "after": "cu ajutorul căruia putem să ne deplasăm în timp și spațiu și să trăim"
+        },
+        {
+          "type": "text",
+          "line": 479,
+          "before": "la fiecare ora o alta poveste",
+          "after": "la fiecare oră o altă poveste"
+        },
+        {
+          "type": "text",
+          "line": 500,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 500,
+          "before": "vom canta",
+          "after": "vom cânta"
+        },
+        {
+          "type": "text",
+          "line": 500,
+          "before": "vom invata",
+          "after": "vom învăța"
+        },
+        {
+          "type": "text",
+          "line": 500,
+          "before": "Sunteti gata",
+          "after": "Sunteți gata"
+        },
+        {
+          "type": "text",
+          "line": 500,
+          "before": "sa inceapa distractia",
+          "after": "să înceapă distracția"
+        },
+        {
+          "type": "text",
+          "line": 500,
+          "before": "La sfarsitul cursului",
+          "after": "La sfârșitul cursului"
+        },
+        {
+          "type": "text",
+          "line": 500,
+          "before": "placerea de a citi si de a asculta povesti",
+          "after": "plăcerea de a citi și de a asculta povești"
+        },
+        {
+          "type": "text",
+          "line": 500,
+          "before": "copiii:Vor",
+          "after": "copiii: vor"
+        },
+        {
+          "type": "text",
+          "line": 521,
+          "before": "inscrie-te la cursurile de vara Be DRAMAtic si invata sa transpui",
+          "after": "Înscrie-te la cursurile de vară Be DRAMAtic și învață să transpui"
+        },
+        {
+          "type": "text",
+          "line": 521,
+          "before": "etaleaza-ti talentele actoricesti",
+          "after": "etalează-ți talentele actoricești"
+        },
+        {
+          "type": "text",
+          "line": 521,
+          "before": "Te vom initia in tainele dulcelui grai englezesc, iti vei exersa intonatia si dezvolta prezenta scenica",
+          "after": "Te vom iniția în tainele graiului englezesc, îți vei exersa intonația și îți vei dezvolta prezența scenică"
+        },
+        {
+          "type": "text",
+          "line": 563,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 647,
+          "before": "Motivarea pentru invatarea limbii germane va fi deplina",
+          "after": "Motivarea pentru învățarea limbii germane va fi deplină"
+        },
+        {
+          "type": "text",
+          "line": 647,
+          "before": "sa faca ce le place: sa se joace, sa deseneze, sa confectioneze obiecte, sa puna intrebari, sa cante, sa faca miscare, sa vizioneze episoade de film animat",
+          "after": "să facă ce le place: să se joace, să deseneze, să confecționeze obiecte, să pună întrebări, să cânte, să facă mișcare, să vizioneze episoade de film animat"
+        },
+        {
+          "type": "text",
+          "line": 647,
+          "before": "sa invete cantece si sa se prefaca",
+          "after": "să învețe cântece și să se prefacă"
+        },
+        {
+          "type": "text",
+          "line": 689,
+          "before": "9 - 12 ani amântul",
+          "after": "9 - 12 ani. Pământul"
+        },
+        {
+          "type": "text",
+          "line": 710,
+          "before": "La acest curs Vom învață jocuri noi",
+          "after": "La acest curs vom învăța jocuri noi"
+        },
+        {
+          "type": "text",
+          "line": 752,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 849,
+          "before": "Apprendre en s\\’amusant",
+          "after": "Apprendre en s’amusant"
+        },
+        {
+          "type": "text",
+          "line": 920,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        }
+      ],
+      "deferredMetadata": [
+        {
+          "target": "metadata.description",
+          "before": "A World Of Words 2 | Cursuri de vară la Pro Erudio School of English.",
+          "after": "Curs de vară de conversație în limba engleză pentru copii de 9–12 ani, cu discuții și dezbateri pe teme apropiate de interesele lor.",
+          "reason": "Descriere proprie, completă și fără fragmente importate",
+          "certainty": "certain",
+          "sourceDescriptionMatches": false
+        }
+      ],
+      "flags": [],
+      "unresolvedBoundarySuggestions": []
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-5-8-ani/",
+      "file": "src/pages/sprechen-sie-deutsch-copii-5-8-ani/index.tsx",
+      "changed": true,
+      "edits": [
+        {
+          "type": "text",
+          "line": 209,
+          "before": "90 minute",
+          "after": "90 de minute"
+        },
+        {
+          "type": "text",
+          "line": 303,
+          "before": "maxim 10 participanți",
+          "after": "maximum 10 participanți"
+        },
+        {
+          "type": "text",
+          "line": 468,
+          "before": "Cursuri de vara de limba engleza",
+          "after": "Cursuri de vară de limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 489,
+          "before": "noi vom invata",
+          "after": "noi vom învăța"
+        },
+        {
+          "type": "text",
+          "line": 489,
+          "before": "cu ajutorul caruia putem sa ne deplasam in timp si spatiu si sa traim",
+          "after": "cu ajutorul căruia putem să ne deplasăm în timp și spațiu și să trăim"
+        },
+        {
+          "type": "text",
+          "line": 489,
+          "before": "la fiecare ora o alta poveste",
+          "after": "la fiecare oră o altă poveste"
+        },
+        {
+          "type": "text",
+          "line": 510,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 510,
+          "before": "vom canta",
+          "after": "vom cânta"
+        },
+        {
+          "type": "text",
+          "line": 510,
+          "before": "vom invata",
+          "after": "vom învăța"
+        },
+        {
+          "type": "text",
+          "line": 510,
+          "before": "Sunteti gata",
+          "after": "Sunteți gata"
+        },
+        {
+          "type": "text",
+          "line": 510,
+          "before": "sa inceapa distractia",
+          "after": "să înceapă distracția"
+        },
+        {
+          "type": "text",
+          "line": 510,
+          "before": "La sfarsitul cursului",
+          "after": "La sfârșitul cursului"
+        },
+        {
+          "type": "text",
+          "line": 510,
+          "before": "placerea de a citi si de a asculta povesti",
+          "after": "plăcerea de a citi și de a asculta povești"
+        },
+        {
+          "type": "text",
+          "line": 510,
+          "before": "copiii:Vor",
+          "after": "copiii: vor"
+        },
+        {
+          "type": "text",
+          "line": 531,
+          "before": "inscrie-te la cursurile de vara Be DRAMAtic si invata sa transpui",
+          "after": "Înscrie-te la cursurile de vară Be DRAMAtic și învață să transpui"
+        },
+        {
+          "type": "text",
+          "line": 531,
+          "before": "etaleaza-ti talentele actoricesti",
+          "after": "etalează-ți talentele actoricești"
+        },
+        {
+          "type": "text",
+          "line": 531,
+          "before": "Te vom initia in tainele dulcelui grai englezesc, iti vei exersa intonatia si dezvolta prezenta scenica",
+          "after": "Te vom iniția în tainele graiului englezesc, îți vei exersa intonația și îți vei dezvolta prezența scenică"
+        },
+        {
+          "type": "text",
+          "line": 573,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 678,
+          "before": "9 - 12 ani amântul",
+          "after": "9 - 12 ani. Pământul"
+        },
+        {
+          "type": "text",
+          "line": 699,
+          "before": "La acest curs Vom învață jocuri noi",
+          "after": "La acest curs vom învăța jocuri noi"
+        },
+        {
+          "type": "text",
+          "line": 762,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 859,
+          "before": "Apprendre en s\\’amusant",
+          "after": "Apprendre en s’amusant"
+        },
+        {
+          "type": "text",
+          "line": 930,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        }
+      ],
+      "deferredMetadata": [
+        {
+          "target": "metadata.description",
+          "before": "Motivarea pentru invatarea limbii germane va fi deplina fiindca copiii vor avea ocazia sa faca ce le place: sa se joace, sa deseneze, sa confectioneze obiecte, sa puna intrebari, sa cante, sa faca miscare, sa vizioneze episoade de film animat (“Muzzy”), sa invete cantece si sa se prefaca pentru a intra in rolul personajului preferat.",
+          "after": "Curs de vară de limba germană pentru copii de 5–8 ani, cu cântece, povești, jocuri de rol și activități practice.",
+          "reason": "Descriere proprie, completă și fără fragmente importate",
+          "certainty": "certain",
+          "sourceDescriptionMatches": true
+        }
+      ],
+      "flags": [],
+      "unresolvedBoundarySuggestions": [
+        "limba germanăSprechen Sie Deutsch?"
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/happy-confident-me/",
+      "file": "src/pages/happy-confident-me/index.tsx",
+      "changed": true,
+      "edits": [
+        {
+          "type": "text",
+          "line": 96,
+          "before": "…sunt doar câțiva",
+          "after": "sunt doar câțiva"
+        },
+        {
+          "type": "text",
+          "line": 109,
+          "before": "sansa de a înțelege",
+          "after": "șansa de a înțelege"
+        },
+        {
+          "type": "text",
+          "line": 128,
+          "before": "prepondrent",
+          "after": "preponderent"
+        },
+        {
+          "type": "text",
+          "line": 131,
+          "before": "corectarea exprimarii",
+          "after": "corectarea exprimării"
+        },
+        {
+          "type": "text",
+          "line": 152,
+          "before": "non-verbală",
+          "after": "nonverbală"
+        },
+        {
+          "type": "text",
+          "line": 169,
+          "before": "fiecare activitatea având",
+          "after": "fiecare activitate având"
+        },
+        {
+          "type": "text",
+          "line": 182,
+          "before": "non-verbală",
+          "after": "nonverbală"
+        },
+        {
+          "type": "text",
+          "line": 185,
+          "before": "comunice ematic și asertiv",
+          "after": "comunice empatic și asertiv"
+        },
+        {
+          "type": "text",
+          "line": 478,
+          "before": "Cursuri de vara de limba engleza",
+          "after": "Cursuri de vară de limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 499,
+          "before": "noi vom invata",
+          "after": "noi vom învăța"
+        },
+        {
+          "type": "text",
+          "line": 499,
+          "before": "cu ajutorul caruia putem sa ne deplasam in timp si spatiu si sa traim",
+          "after": "cu ajutorul căruia putem să ne deplasăm în timp și spațiu și să trăim"
+        },
+        {
+          "type": "text",
+          "line": 499,
+          "before": "la fiecare ora o alta poveste",
+          "after": "la fiecare oră o altă poveste"
+        },
+        {
+          "type": "text",
+          "line": 520,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 520,
+          "before": "vom canta",
+          "after": "vom cânta"
+        },
+        {
+          "type": "text",
+          "line": 520,
+          "before": "vom invata",
+          "after": "vom învăța"
+        },
+        {
+          "type": "text",
+          "line": 520,
+          "before": "Sunteti gata",
+          "after": "Sunteți gata"
+        },
+        {
+          "type": "text",
+          "line": 520,
+          "before": "sa inceapa distractia",
+          "after": "să înceapă distracția"
+        },
+        {
+          "type": "text",
+          "line": 520,
+          "before": "La sfarsitul cursului",
+          "after": "La sfârșitul cursului"
+        },
+        {
+          "type": "text",
+          "line": 520,
+          "before": "placerea de a citi si de a asculta povesti",
+          "after": "plăcerea de a citi și de a asculta povești"
+        },
+        {
+          "type": "text",
+          "line": 520,
+          "before": "copiii:Vor",
+          "after": "copiii: vor"
+        },
+        {
+          "type": "text",
+          "line": 541,
+          "before": "inscrie-te la cursurile de vara Be DRAMAtic si invata sa transpui",
+          "after": "Înscrie-te la cursurile de vară Be DRAMAtic și învață să transpui"
+        },
+        {
+          "type": "text",
+          "line": 541,
+          "before": "etaleaza-ti talentele actoricesti",
+          "after": "etalează-ți talentele actoricești"
+        },
+        {
+          "type": "text",
+          "line": 541,
+          "before": "Te vom initia in tainele dulcelui grai englezesc, iti vei exersa intonatia si dezvolta prezenta scenica",
+          "after": "Te vom iniția în tainele graiului englezesc, îți vei exersa intonația și îți vei dezvolta prezența scenică"
+        },
+        {
+          "type": "text",
+          "line": 583,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 667,
+          "before": "Motivarea pentru invatarea limbii germane va fi deplina",
+          "after": "Motivarea pentru învățarea limbii germane va fi deplină"
+        },
+        {
+          "type": "text",
+          "line": 667,
+          "before": "sa faca ce le place: sa se joace, sa deseneze, sa confectioneze obiecte, sa puna intrebari, sa cante, sa faca miscare, sa vizioneze episoade de film animat",
+          "after": "să facă ce le place: să se joace, să deseneze, să confecționeze obiecte, să pună întrebări, să cânte, să facă mișcare, să vizioneze episoade de film animat"
+        },
+        {
+          "type": "text",
+          "line": 667,
+          "before": "sa invete cantece si sa se prefaca",
+          "after": "să învețe cântece și să se prefacă"
+        },
+        {
+          "type": "text",
+          "line": 709,
+          "before": "9 - 12 ani amântul",
+          "after": "9 - 12 ani. Pământul"
+        },
+        {
+          "type": "text",
+          "line": 730,
+          "before": "La acest curs Vom învață jocuri noi",
+          "after": "La acest curs vom învăța jocuri noi"
+        },
+        {
+          "type": "text",
+          "line": 793,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 890,
+          "before": "Apprendre en s\\’amusant",
+          "after": "Apprendre en s’amusant"
+        },
+        {
+          "type": "text",
+          "line": 940,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        }
+      ],
+      "deferredMetadata": [
+        {
+          "target": "metadata.description",
+          "before": "HAPPY CONFIDENT ME Curs de vară de dezvoltare personală prin limba […]",
+          "after": "Curs de vară de dezvoltare personală în limba engleză pentru copii de 10–13 ani, cu activități despre empatie, comunicare și lucru în echipă.",
+          "reason": "Descriere proprie, completă și fără fragmente importate",
+          "certainty": "certain",
+          "sourceDescriptionMatches": true
+        }
+      ],
+      "flags": [],
+      "unresolvedBoundarySuggestions": [
+        "stimă de sine……sunt"
+      ]
+    },
+    {
+      "route": "/atelier-de-dansuri-de-craciun/",
+      "file": "src/pages/atelier-de-dansuri-de-craciun/index.tsx",
+      "changed": true,
+      "edits": [
+        {
+          "type": "text",
+          "line": 28,
+          "before": "Atelierul de dansuri de Craciun",
+          "after": "Atelierul de dansuri de Crăciun"
+        },
+        {
+          "type": "text",
+          "line": 51,
+          "before": "Atelierul de dansuri de Craciun",
+          "after": "Atelierul de dansuri de Crăciun"
+        },
+        {
+          "type": "text",
+          "line": 52,
+          "before": "Atelierul de dansuri de Craciun",
+          "after": "Atelierul de dansuri de Crăciun"
+        },
+        {
+          "type": "text",
+          "line": 54,
+          "before": "Atelierul de dansuri de Craciun",
+          "after": "Atelierul de dansuri de Crăciun"
+        },
+        {
+          "type": "text",
+          "line": 61,
+          "before": "super atelier",
+          "after": "superatelier"
+        },
+        {
+          "type": "link-label",
+          "before": "Click aici pentru a vizualiza albumul din 7 decembrie 2025.",
+          "after": "Vezi albumul din 7 decembrie 2025.",
+          "reason": "Nume de link descriptiv. Destinația rămâne identică."
+        }
+      ],
+      "deferredMetadata": [
+        {
+          "target": "metadata.description",
+          "before": "🎄 Atelier de Sărbători Zurgălăi pe Beat și HaHaHa pe Repeat! Ho-ho-ho! Duminică, 7 decembrie 2026, spiridușii cu vârste cuprinse între 5 și 11 ani, înscriși la cursurile noastre, sunt invitați […]",
+          "after": "Atelier de dans de Crăciun la Pro Erudio Orizont, cu coregrafii, cântece de sărbători și album foto.",
+          "reason": "Descriere proprie, completă și fără fragmente importate",
+          "certainty": "certain",
+          "sourceDescriptionMatches": true
+        }
+      ],
+      "flags": [
+        "7 decembrie 2026 cade luni, dar textul indică duminică și leagă albumul din 7 decembrie 2025. Confirmați ediția înainte de actualizare."
+      ],
+      "unresolvedBoundarySuggestions": [
+        "Zurgălăi pe beat.Bucurie",
+        "un super atelier",
+        "Click aici pentru a vizualiza albumul din 7 decembrie 2025."
+      ]
+    },
+    {
+      "route": "/evenimente/simulare-cambridge-english-exams/",
+      "file": "src/pages/simulare-cambridge-english-exams/index.tsx",
+      "changed": true,
+      "edits": [
+        {
+          "type": "text",
+          "line": 70,
+          "before": "(în acest sens, vă invităm să discutați",
+          "after": " (în acest sens, vă invităm să discutați"
+        },
+        {
+          "type": "text",
+          "line": 99,
+          "before": "nivelurile A1 și A2 (YLE",
+          "after": "nivelurile Pre A1, A1 și A2 (YLE"
+        },
+        {
+          "type": "text",
+          "line": 124,
+          "before": "Identificarea punctele forte",
+          "after": "Identificarea punctelor forte"
+        },
+        {
+          "type": "text",
+          "line": 165,
+          "before": "fiecare proba",
+          "after": "fiecare probă"
+        },
+        {
+          "type": "text",
+          "line": 187,
+          "before": "în care se vi se va recomanda",
+          "after": "în care vi se va recomanda"
+        },
+        {
+          "type": "text",
+          "line": 241,
+          "before": "Flyers) si cu",
+          "after": "Flyers) și cu"
+        },
+        {
+          "type": "text",
+          "line": 244,
+          "before": "cum se achita",
+          "after": "cum se achită"
+        }
+      ],
+      "deferredMetadata": [
+        {
+          "target": "metadata.description",
+          "before": "Simularea de examen urmează formatul de examen și rezultatele obținute oferă informații foarte valoroase candidatului și profesorului care îl pregătește",
+          "after": "Află cum se desfășoară simulările Cambridge English și cum îi ajută pe candidați să își evalueze pregătirea înainte de examen.",
+          "reason": "Descriere proprie, completă și fără fragmente importate",
+          "certainty": "certain",
+          "sourceDescriptionMatches": true
+        }
+      ],
+      "flags": [
+        "Datele din februarie și martie 2026 sunt istorice. Confirmați ediția curentă; nu modificați taxele sau perioadele.",
+        "Starters este Pre A1; formula „nivelurile A1 și A2 (YLE – Starters, Movers și Flyers)” trebuie sincronizată cu nomenclatura, păstrând grupele istorice."
+      ],
+      "unresolvedBoundarySuggestions": [
+        "nivelului așteptat(în"
+      ]
+    },
+    {
+      "route": "/examen-cambridge-english-de-ce-sa-il-sustii/",
+      "file": "src/pages/examen-cambridge-english-de-ce-sa-il-sustii/index.tsx",
+      "changed": true,
+      "edits": [
+        {
+          "type": "text",
+          "line": 129,
+          "before": "din întreagă lume",
+          "after": "din întreaga lume"
+        },
+        {
+          "type": "text",
+          "line": 168,
+          "before": "cel mai mic nivel (A1)",
+          "after": "cel mai mic nivel (Pre A1)"
+        },
+        {
+          "type": "text",
+          "line": 171,
+          "before": "de la A1 până la C2",
+          "after": "de la Pre A1 până la C2"
+        },
+        {
+          "type": "text",
+          "line": 266,
+          "before": "metodologiei in vigoare",
+          "after": "metodologiei în vigoare"
+        },
+        {
+          "type": "text",
+          "line": 289,
+          "before": "aceasta proba",
+          "after": "această probă"
+        },
+        {
+          "type": "text",
+          "line": 296,
+          "before": "nu poate fi folosit pentru echivalare",
+          "after": "nu pot fi folosite pentru echivalare"
+        },
+        {
+          "type": "text",
+          "line": 296,
+          "before": "candidatul primeste certificat",
+          "after": "candidatul primește un certificat"
+        },
+        {
+          "type": "text",
+          "line": 319,
+          "before": "pot solicită",
+          "after": "pot solicita"
+        },
+        {
+          "type": "text",
+          "line": 319,
+          "before": "sau dovadă faptului",
+          "after": "sau dovada faptului"
+        },
+        {
+          "type": "text",
+          "line": 319,
+          "before": "de la dată examinării",
+          "after": "de la data examinării"
+        },
+        {
+          "type": "text",
+          "line": 337,
+          "before": "de vârstă candidatului",
+          "after": "de vârsta candidatului"
+        },
+        {
+          "type": "text",
+          "line": 340,
+          "before": "cealalată",
+          "after": "cealaltă"
+        },
+        {
+          "type": "text",
+          "line": 361,
+          "before": "tip de sarcina",
+          "after": "tip de sarcină"
+        }
+      ],
+      "deferredMetadata": [
+        {
+          "target": "metadata.description",
+          "before": "Un examen Cambridge English are ca scop testarea cunoștințelor de limbă engleză. În urma rezultatelor obținute la examen, candidatul primește un certificat",
+          "after": "Află cum sunt structurate examenele Cambridge English, ce niveluri acoperă și cum te poate ajuta o certificare.",
+          "reason": "Descriere proprie, completă și fără fragmente importate",
+          "certainty": "certain",
+          "sourceDescriptionMatches": true
+        }
+      ],
+      "flags": [
+        "Proza exprimă A1–C2, lista Pre A1–C2. Corectarea nivelului Pre A1 este demonstrată în listă. Vârsta minimă, statistica 2016, recunoașterile și reglementările necesită surse actuale înainte să fie actualizate."
+      ],
+      "unresolvedBoundarySuggestions": []
+    },
+    {
+      "route": "/cursuri-de-weekend-in-limba-engleza/curs-de-limba-engleza-style-up/",
+      "file": "src/pages/curs-de-limba-engleza-style-up/index.tsx",
+      "changed": true,
+      "edits": [
+        {
+          "type": "text",
+          "line": 89,
+          "before": "le vom arată",
+          "after": "le vom arăta"
+        },
+        {
+          "type": "text",
+          "line": 96,
+          "before": "fiecare din cele patru",
+          "after": "fiecare dintre cele patru"
+        },
+        {
+          "type": "text",
+          "line": 104,
+          "before": "a-ți largi",
+          "after": "a-ți lărgi"
+        },
+        {
+          "type": "text",
+          "line": 112,
+          "before": "Artă împăturirii",
+          "after": "Arta împăturirii"
+        },
+        {
+          "type": "text",
+          "line": 112,
+          "before": "o coperta de carte",
+          "after": "o copertă de carte"
+        },
+        {
+          "type": "text",
+          "line": 117,
+          "before": "( Recycling Addict)",
+          "after": "(Recycling Addict)"
+        },
+        {
+          "type": "text",
+          "line": 120,
+          "before": "înainte de a aruncă",
+          "after": "înainte de a arunca"
+        },
+        {
+          "type": "text",
+          "line": 120,
+          "before": "vei află",
+          "after": "vei afla"
+        },
+        {
+          "type": "text",
+          "line": 125,
+          "before": "( Quilling Secrets)",
+          "after": "(Quilling Secrets)"
+        },
+        {
+          "type": "text",
+          "line": 128,
+          "before": "te încânta combinațiile",
+          "after": "te încântă combinațiile"
+        },
+        {
+          "type": "text",
+          "line": 128,
+          "before": "felicitări artizanat",
+          "after": "felicitări artizanale"
+        },
+        {
+          "type": "text",
+          "line": 138,
+          "before": "nu va faceți",
+          "after": "nu vă faceți"
+        },
+        {
+          "type": "text",
+          "line": 142,
+          "before": "vor învață",
+          "after": "vor învăța"
+        },
+        {
+          "type": "text",
+          "line": 145,
+          "before": "tehnici de baza",
+          "after": " tehnici de bază"
+        },
+        {
+          "type": "text",
+          "line": 147,
+          "before": "pe baza de inel",
+          "after": "pe bază de inel"
+        },
+        {
+          "type": "text",
+          "line": 147,
+          "before": "memorie,cum",
+          "after": "memorie, cum"
+        },
+        {
+          "type": "text",
+          "line": 161,
+          "before": "vom învață să lucrăm în echipa",
+          "after": "vom învăța să lucrăm în echipă"
+        },
+        {
+          "type": "text",
+          "line": 280,
+          "before": "lucreazăîn",
+          "after": "lucrează în"
+        },
+        {
+          "type": "text",
+          "line": 286,
+          "before": "Este necesara înscrierea",
+          "after": "Este necesară înscrierea"
+        },
+        {
+          "type": "text",
+          "line": 286,
+          "before": "săptămânăînainte",
+          "after": "săptămână înainte"
+        }
+      ],
+      "deferredMetadata": [
+        {
+          "target": "metadata.description",
+          "before": "Cursul de creație în limba engleză Style Up! este o combinație de stiluri și tehnici, teorie și practică, materiale și resurse creative. Participarea la acest curs nu necesită experiență, ci doar entuziasm și dorința de a descoperi lucruri noi folosind în același timp pentru comunicare cunoștințele de limba engleză.",
+          "after": "Curs de creație în limba engleză cu activități de bijuterii, accesorii din hârtie, reciclare creativă și quilling.",
+          "reason": "Descriere proprie, completă și fără fragmente importate",
+          "certainty": "certain",
+          "sourceDescriptionMatches": true
+        }
+      ],
+      "flags": [],
+      "unresolvedBoundarySuggestions": [
+        "vor învațătehnici de baza"
+      ]
+    },
+    {
+      "route": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/cursuri-de-sah-pentru-copii/",
+      "file": "src/pages/cursuri-de-sah-pentru-copii/index.tsx",
+      "changed": true,
+      "edits": [
+        {
+          "type": "empty-heading",
+          "before": "<h5></h5>",
+          "after": ""
+        },
+        {
+          "type": "empty-heading",
+          "before": "<h5></h5>",
+          "after": ""
+        },
+        {
+          "type": "legacy-attribute",
+          "before": "id={\"wpcf7-f184-p300-o1\"}",
+          "after": ""
+        },
+        {
+          "type": "legacy-attribute",
+          "before": "lang={\"en-US\"}",
+          "after": ""
+        },
+        {
+          "type": "legacy-attribute",
+          "before": "dir={\"ltr\"}",
+          "after": ""
+        },
+        {
+          "type": "legacy-attribute",
+          "before": "data-wpcf7-id={\"184\"}",
+          "after": ""
+        },
+        {
+          "type": "empty-legacy-status",
+          "before": "<div>\n                                      <p role={\"status\"} aria-live={\"polite\"} aria-atomic={\"true\"}></p>\n                                      <ul></ul>\n                                    </div>",
+          "after": ""
+        },
+        {
+          "type": "legacy-placeholder",
+          "before": "Pentru a completa formularul, accesează pagina originală.",
+          "after": "removed; existing local action retained"
+        },
+        {
+          "type": "text",
+          "line": 93,
+          "before": "stiințific",
+          "after": "științific"
+        },
+        {
+          "type": "text",
+          "line": 99,
+          "before": "psihologica",
+          "after": "psihologică"
+        },
+        {
+          "type": "text",
+          "line": 113,
+          "before": "atunci cand",
+          "after": "atunci când"
+        },
+        {
+          "type": "text",
+          "line": 156,
+          "before": "citeste mai multe",
+          "after": "citește mai multe"
+        },
+        {
+          "type": "text",
+          "line": 179,
+          "before": "cunoasterea",
+          "after": "cunoașterea"
+        },
+        {
+          "type": "text",
+          "line": 179,
+          "before": "o vârsta frageda",
+          "after": "o vârstă fragedă"
+        },
+        {
+          "type": "text",
+          "line": 183,
+          "before": "sacrifiu",
+          "after": "sacrificiu"
+        },
+        {
+          "type": "text",
+          "line": 191,
+          "before": "să realizeze legaturi",
+          "after": "să realizeze legături"
+        },
+        {
+          "type": "text",
+          "line": 193,
+          "before": "să găseasca",
+          "after": "să găsească"
+        },
+        {
+          "type": "text",
+          "line": 283,
+          "before": "cum se realizeaza",
+          "after": "cum se realizează"
+        },
+        {
+          "type": "text",
+          "line": 302,
+          "before": "a mutarilor",
+          "after": "a mutărilor"
+        },
+        {
+          "type": "text",
+          "line": 333,
+          "before": "Posibilitatile regelui",
+          "after": "Posibilitățile regelui"
+        },
+        {
+          "type": "text",
+          "line": 401,
+          "before": "se elibereaza",
+          "after": "se eliberează"
+        },
+        {
+          "type": "text",
+          "line": 401,
+          "before": "o coloana",
+          "after": "o coloană"
+        },
+        {
+          "type": "text",
+          "line": 429,
+          "before": "(etouffe)",
+          "after": "(étouffé)"
+        },
+        {
+          "type": "text",
+          "line": 449,
+          "before": "două mutari",
+          "after": "două mutări"
+        },
+        {
+          "type": "text",
+          "line": 959,
+          "before": "Parler français, c\\’est cool!",
+          "after": "Parler français, c’est cool!"
+        }
+      ],
+      "deferredMetadata": [
+        {
+          "target": "metadata.description",
+          "before": "Cursuri de șah pentru copii. Practicand jocul de sah, copilul dezvolta notiuni de strategie, planificare, competitie, anticipare, amenintare, autocontrol.",
+          "after": "Cursuri de șah pentru copii, cu lecții de inițiere, exerciții de strategie și jocuri pentru dezvoltarea gândirii logice.",
+          "reason": "Descriere proprie, completă și fără fragmente importate",
+          "certainty": "certain",
+          "sourceDescriptionMatches": true
+        }
+      ],
+      "flags": [
+        "Verificați ortografia numelui instructorului MIHELA MIU cu titularul, fără presupuneri.",
+        "Textul „Pentru a completa formularul, accesează pagina originală.” este o etichetă de migrare. Verificați local destinația înainte de reformulare."
+      ],
+      "unresolvedBoundarySuggestions": [
+        "echipăși"
+      ]
+    },
+    {
+      "route": "/jurnalul-unui-pusti/",
+      "file": "src/pages/jurnalul-unui-pusti/index.tsx",
+      "changed": true,
+      "edits": [
+        {
+          "type": "phrase",
+          "before": "În aplauzele copiilor își face apariția Jeff Kinney, pentru a ne prezențapovesteapublicării îndrăgitei serii. Ne-a povestit despre începutul carierei salecailustrator, despreînceputul anevoios (anul 2007) și refuzurile repetate ale diferitelor edituri de a-i publicabenzile desenate, despre nașterea personajului Greg Heffley și felul încare autorul seidentificăcu eroul benzilor desenate, despre rutinalui cascriitor: cum îivin ideile, cum lucrează (în timpul verii 15 ore pe zi), cum îșiadună poantele (fiecare carte conținecam300 de glumițe pe care le noteazăîn caiet de-a lungul întreguluian) și nu în ultimul rând, fiorul pe careîl simte atunci cândțineînmâini pentru primaoarăprodusul proprieiimaginații: carteatipărită. Au urmat întrebările discrete șimaipuțin discrete dinpartea publicului, întrebări adresate predominant înlimbaengleză: Câtecărțiintenționeazăsămai scrie? Câtedintre personajele cărțiisuntinspiratedin realitate? Care este carteapreferată? Ce părere are despre transpunerea peripețiilor lui Greg într-un lungmetraj?",
+          "after": "În aplauzele copiilor își face apariția Jeff Kinney, pentru a ne prezenta povestea publicării îndrăgitei serii. Ne-a povestit despre începutul carierei sale ca ilustrator, despre începutul anevoios (anul 2007) și refuzurile repetate ale diferitelor edituri de a-i publica benzile desenate, despre nașterea personajului Greg Heffley și felul în care autorul se identifică cu eroul benzilor desenate, despre rutina lui ca scriitor: cum îi vin ideile, cum lucrează (în timpul verii, 15 ore pe zi), cum își adună poantele (fiecare carte conține cam 300 de glumițe pe care le notează în caiet de-a lungul întregului an) și, nu în ultimul rând, fiorul pe care îl simte atunci când ține în mâini pentru prima oară produsul propriei imaginații: cartea tipărită. Au urmat întrebările discrete și mai puțin discrete din partea publicului, întrebări adresate predominant în limba engleză: Câte cărți intenționează să mai scrie? Câte dintre personajele cărții sunt inspirate din realitate? Care este cartea preferată? Ce părere are despre transpunerea peripețiilor lui Greg într-un lungmetraj?"
+        },
+        {
+          "type": "text",
+          "line": 28,
+          "before": "Jurnalul unui pusti",
+          "after": "Jurnalul unui puști"
+        },
+        {
+          "type": "text",
+          "line": 52,
+          "before": "Jurnalul unui pusti",
+          "after": "Jurnalul unui puști"
+        },
+        {
+          "type": "text",
+          "line": 53,
+          "before": "Jurnalul unui pusti",
+          "after": "Jurnalul unui puști"
+        },
+        {
+          "type": "text",
+          "line": 55,
+          "before": "Jurnalul unui pusti",
+          "after": "Jurnalul unui puști"
+        },
+        {
+          "type": "text",
+          "line": 95,
+          "before": "Viața de azi are avantajele",
+          "after": " Viața de azi are avantajele"
+        },
+        {
+          "type": "text",
+          "line": 99,
+          "before": "cu adevarat",
+          "after": "cu adevărat"
+        },
+        {
+          "type": "text",
+          "line": 103,
+          "before": ", intitulată",
+          "after": ", intitulată "
+        },
+        {
+          "type": "text",
+          "line": 132,
+          "before": "raspunsurile",
+          "after": "răspunsurile"
+        },
+        {
+          "type": "text",
+          "line": 132,
+          "before": "au intrat în scena",
+          "after": "au intrat în scenă"
+        },
+        {
+          "type": "text",
+          "line": 132,
+          "before": "mobile si a",
+          "after": "mobile și a"
+        },
+        {
+          "type": "text",
+          "line": 132,
+          "before": "adoptarii",
+          "after": "adoptării"
+        },
+        {
+          "type": "text",
+          "line": 145,
+          "before": "un volum )",
+          "after": "un volum)"
+        },
+        {
+          "type": "text",
+          "line": 150,
+          "before": "Dupa ce",
+          "after": "După ce"
+        },
+        {
+          "type": "text",
+          "line": 153,
+          "before": "ieșiri pe scena",
+          "after": "ieșiri pe scenă"
+        },
+        {
+          "type": "text",
+          "line": 155,
+          "before": "Jurnalul unui pusti",
+          "after": "Jurnalul unui puști"
+        },
+        {
+          "type": "text",
+          "line": 157,
+          "before": "și unul dintre cei mai influenți",
+          "after": " și unul dintre cei mai influenți"
+        }
+      ],
+      "deferredMetadata": [
+        {
+          "target": "metadata.description",
+          "before": "Jurnalul unui puști (The Diary of a Wimpy Kid) Întâlnire de gradul trei pentru copiii din grupul nostru de teatru […]",
+          "after": "Copiii de la cursul de teatru Pro Erudio îl întâlnesc pe Jeff Kinney la lansarea unui volum din seria Jurnalul unui puști.",
+          "reason": "Descriere proprie, completă și fără fragmente importate",
+          "certainty": "certain",
+          "sourceDescriptionMatches": true
+        }
+      ],
+      "flags": [],
+      "unresolvedBoundarySuggestions": [
+        "gadgeturi.Viața",
+        "intitulatăOld School",
+        "prezențapovesteapublicării",
+        "carierei salecailustrator",
+        "despreînceputul",
+        "a-i publicabenzile",
+        "felul încare",
+        "seidentificăcu",
+        "rutinalui cascriitor",
+        "cum îivin",
+        "îșiadună",
+        "conținecam300",
+        "noteazăîn",
+        "întreguluian",
+        "careîl",
+        "cândțineînmâini",
+        "primaoarăprodusul",
+        "proprieiimaginații",
+        "carteatipărită",
+        "șimaipuțin",
+        "dinpartea",
+        "înlimbaengleză",
+        "Câtecărțiintenționeazăsămai scrie",
+        "Câtedintre personajele cărțiisuntinspiratedin",
+        "carteapreferată",
+        "pustiși"
+      ]
+    },
+    {
+      "route": "/storytime-6-8-ani-galerie-foto/",
+      "file": "src/pages/storytime-6-8-ani-galerie-foto/index.tsx",
+      "changed": true,
+      "edits": [
+        {
+          "type": "text",
+          "line": 29,
+          "before": "Curs de vara de limba engleza",
+          "after": "Curs de vară de limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 53,
+          "before": "Curs de vara de limba engleza STORYTIME",
+          "after": "Curs de vară de limba engleză Storytime"
+        },
+        {
+          "type": "text",
+          "line": 54,
+          "before": "Curs de vara de limba engleza STORYTIME",
+          "after": "Curs de vară de limba engleză Storytime"
+        },
+        {
+          "type": "text",
+          "line": 56,
+          "before": "Curs de vara de limba engleza",
+          "after": "Curs de vară de limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 95,
+          "before": "(6-8) ani",
+          "after": "(6–8 ani)"
+        },
+        {
+          "type": "text",
+          "line": 107,
+          "before": "Curs de vara de limba engleza STORYTIME",
+          "after": "Curs de vară de limba engleză Storytime"
+        },
+        {
+          "type": "text",
+          "line": 126,
+          "before": "Curs de vara de limba engleza",
+          "after": "Curs de vară de limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 139,
+          "before": "Curs de vara de limba engleza",
+          "after": "Curs de vară de limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 154,
+          "before": "Galerie foto completa",
+          "after": "Galerie foto completă"
+        },
+        {
+          "type": "text",
+          "line": 292,
+          "before": "Curs de vara de limba engleza",
+          "after": "Curs de vară de limba engleză"
+        }
+      ],
+      "deferredMetadata": [
+        {
+          "target": "metadata.description",
+          "before": "Curs de vară de limba engleză Storytime (6-8) ani Am citit, ascultat și vizionat povești în limba engleză, am interpretat […]",
+          "after": "Galerie din arhiva cursurilor Storytime pentru copii de 6–8 ani, cu povești, jocuri și activități în limba engleză.",
+          "reason": "Descriere proprie, completă și fără fragmente importate",
+          "certainty": "certain",
+          "sourceDescriptionMatches": true
+        }
+      ],
+      "flags": [],
+      "unresolvedBoundarySuggestions": []
+    },
+    {
+      "route": "/conversatie-cu-profesor-nativ-englez-cadoul-meu-de-mos-nicolae/",
+      "file": "src/pages/conversatie-cu-profesor-nativ-englez-cadoul-meu-de-mos-nicolae/index.tsx",
+      "changed": true,
+      "edits": [
+        {
+          "type": "text",
+          "line": 127,
+          "before": "zicandu-și",
+          "after": "zicându-și"
+        },
+        {
+          "type": "text",
+          "line": 155,
+          "before": "din clasa care începe",
+          "after": "din clasă care începe"
+        },
+        {
+          "type": "text",
+          "line": 155,
+          "before": "o anumită litera",
+          "after": "o anumită literă"
+        },
+        {
+          "type": "text",
+          "line": 178,
+          "before": "1,2,3,4 Action",
+          "after": "1, 2, 3, 4, Action"
+        }
+      ],
+      "deferredMetadata": [
+        {
+          "target": "metadata.description",
+          "before": "Conversație cu profesor nativ englez – Cadoul meu de Moș Nicolae De unde o fi știut Moș […]",
+          "after": "O poveste despre cadoul de Moș Nicolae al unei cursante Pro Erudio: un atelier de conversație și jocuri în limba engleză.",
+          "reason": "Descriere proprie, completă și fără fragmente importate",
+          "certainty": "certain",
+          "sourceDescriptionMatches": true
+        }
+      ],
+      "flags": [],
+      "unresolvedBoundarySuggestions": [
+        "1,2,3,4 Action!"
+      ]
+    },
+    {
+      "route": "/ateliere-de-dezvoltare-emotionala-pentru-copii-2/",
+      "file": "src/pages/ateliere-de-dezvoltare-emotionala-pentru-copii-2/index.tsx",
+      "changed": true,
+      "edits": [
+        {
+          "type": "duplicate-introduction",
+          "before": "Cu totii ne facem griji, cu atat mai mult copiii, care încă descoperă lumea și sunt în curs de autocunoaștere și formare.",
+          "after": "removed repeated prefix; preserved introduction and paragraph continuation"
+        },
+        {
+          "type": "text",
+          "line": 89,
+          "before": "Întelegerea",
+          "after": "Înțelegerea"
+        },
+        {
+          "type": "text",
+          "line": 95,
+          "before": "Cu totii",
+          "after": "Cu toții"
+        },
+        {
+          "type": "text",
+          "line": 95,
+          "before": "cu atat",
+          "after": "cu atât"
+        },
+        {
+          "type": "text",
+          "line": 107,
+          "before": "îi coplesesc",
+          "after": "îi copleșesc"
+        },
+        {
+          "type": "text",
+          "line": 141,
+          "before": "să înteleagă",
+          "after": "să înțeleagă"
+        },
+        {
+          "type": "text",
+          "line": 141,
+          "before": "în aceasta privință",
+          "after": "în această privință"
+        },
+        {
+          "type": "text",
+          "line": 141,
+          "before": "să le gestionam",
+          "after": "să le gestionăm"
+        },
+        {
+          "type": "text",
+          "line": 154,
+          "before": "primului modul",
+          "after": "primul modul"
+        },
+        {
+          "type": "text",
+          "line": 162,
+          "before": "asculta-ti gandurile",
+          "after": "ascultă-ți gândurile"
+        },
+        {
+          "type": "text",
+          "line": 166,
+          "before": "vorbeste pozitiv",
+          "after": "vorbește pozitiv"
+        },
+        {
+          "type": "text",
+          "line": 178,
+          "before": "buna-dispozitie",
+          "after": "buna dispoziție"
+        },
+        {
+          "type": "text",
+          "line": 195,
+          "before": "zâmbetele sunt premise",
+          "after": "zâmbetele sunt permise"
+        },
+        {
+          "type": "text",
+          "line": 197,
+          "before": "jurnalul recunostintei",
+          "after": "jurnalul recunoștinței"
+        },
+        {
+          "type": "text",
+          "line": 199,
+          "before": "vom împărtași",
+          "after": "vom împărtăși"
+        },
+        {
+          "type": "text",
+          "line": 307,
+          "before": "ambelele module",
+          "after": "ambele module"
+        }
+      ],
+      "deferredMetadata": [
+        {
+          "target": "metadata.description",
+          "before": "Ateliere de dezvoltare emoțională cu psiholog Pentru copii de 9 - 12 ani",
+          "after": "Ateliere de dezvoltare emoțională cu psiholog pentru copii de 9–12 ani, cu activități despre înțelegerea și gestionarea temerilor.",
+          "reason": "Descriere proprie, completă și fără fragmente importate",
+          "certainty": "certain",
+          "sourceDescriptionMatches": true
+        }
+      ],
+      "flags": [],
+      "unresolvedBoundarySuggestions": [
+        "În primului modul"
+      ]
+    },
+    {
+      "route": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/planeta-animalelor/",
+      "file": "src/pages/planeta-animalelor/index.tsx",
+      "changed": true,
+      "edits": [
+        {
+          "type": "empty-heading",
+          "before": "<h2></h2>",
+          "after": ""
+        },
+        {
+          "type": "duplicate-introduction",
+          "before": "Lumea animalelor este fascinantă și extrem de diversă, iar cei mici prezintă o atracție naturală față de viețuitoarele care îi înconjoară.",
+          "after": "removed repeated prefix; preserved introduction and paragraph continuation"
+        },
+        {
+          "type": "empty-heading",
+          "before": "<h2></h2>",
+          "after": ""
+        },
+        {
+          "type": "text",
+          "line": 89,
+          "before": "Utilizând",
+          "after": "Utilizând "
+        },
+        {
+          "type": "text",
+          "line": 101,
+          "before": "Flexibilitatea curriculei",
+          "after": " Flexibilitatea curriculei "
+        },
+        {
+          "type": "text",
+          "line": 107,
+          "before": "permite copiilor",
+          "after": "permite copiilor "
+        },
+        {
+          "type": "text",
+          "line": 113,
+          "before": "apelând la",
+          "after": "apelând la "
+        },
+        {
+          "type": "text",
+          "line": 119,
+          "before": "importantă pentru că cei mici",
+          "after": "importantă pentru ca cei mici"
+        },
+        {
+          "type": "text",
+          "line": 144,
+          "before": "încurajarea copiilor",
+          "after": "încurajarea copiilor "
+        },
+        {
+          "type": "text",
+          "line": 148,
+          "before": "a pune întrebări",
+          "after": "a pune întrebări "
+        },
+        {
+          "type": "text",
+          "line": 152,
+          "before": "a lua cuvântul",
+          "after": " a lua cuvântul"
+        },
+        {
+          "type": "text",
+          "line": 216,
+          "before": "1 ședința/săptămână",
+          "after": "1 ședință/săptămână"
+        },
+        {
+          "type": "text",
+          "line": 265,
+          "before": "1 ședința/săptămână",
+          "after": "1 ședință/săptămână"
+        },
+        {
+          "type": "text",
+          "line": 661,
+          "before": "Parler français, c\\’est cool!",
+          "after": "Parler français, c’est cool!"
+        },
+        {
+          "type": "text-boundary",
+          "before": "în a pune întrebări",
+          "after": "în a pune întrebări",
+          "reason": "Spațiu explicit în JSX între „în” și „a pune”; înainte se afișa „îna pune”."
+        }
+      ],
+      "deferredMetadata": [
+        {
+          "target": "metadata.description",
+          "before": "Planeta animalelor (pentru copii de 5-7 și 8 - 10 ani) Prezentare generală Lumea animalelor […]",
+          "after": "Atelierul Planeta animalelor îi invită pe copii să exploreze lumea viețuitoarelor prin jocuri, discuții și activități de grup.",
+          "reason": "Descriere proprie, completă și fără fragmente importate",
+          "certainty": "certain",
+          "sourceDescriptionMatches": true
+        }
+      ],
+      "flags": [
+        "Detaliul „Vârstă: 1 oră și 30 de minute” tratează durata ca vârstă. Confirmați grupele și durata pe variantă, fără a interpreta datele."
+      ],
+      "unresolvedBoundarySuggestions": [
+        "Utilizândtehnologia",
+        "activă.Flexibilitatea curriculeine",
+        "permite copiilorsă",
+        "apelând lamemoria",
+        "copiilorîna pune întrebărișia"
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/deutsch-durch-geschichten-2-copii-8-11-ani/",
+      "file": "src/pages/deutsch-durch-geschichten-2-copii-8-11-ani/index.tsx",
+      "changed": true,
+      "edits": [
+        {
+          "type": "duplicate-introduction",
+          "before": "Pentru copiii ce au deja cunoștințe de limba germană, am pregătit un curs de vară ce își propune să le arate un alt mod de a învăța o limbă străină: germana prin povești.",
+          "after": "removed repeated prefix; preserved introduction and paragraph continuation"
+        },
+        {
+          "type": "text",
+          "line": 83,
+          "before": "dezvoltarea exprimarii",
+          "after": "dezvoltarea exprimării"
+        },
+        {
+          "type": "text",
+          "line": 86,
+          "before": "lecturăși",
+          "after": "lectură și"
+        },
+        {
+          "type": "text",
+          "line": 134,
+          "before": "120 minute",
+          "after": "120 de minute"
+        },
+        {
+          "type": "text",
+          "line": 150,
+          "before": "maxim 10 copii",
+          "after": "maximum 10 copii"
+        },
+        {
+          "type": "text",
+          "line": 175,
+          "before": "120 minute",
+          "after": "120 de minute"
+        },
+        {
+          "type": "text",
+          "line": 191,
+          "before": "maxim 10 copii",
+          "after": "maximum 10 copii"
+        },
+        {
+          "type": "text",
+          "line": 398,
+          "before": "Cursuri de vara de limba engleza",
+          "after": "Cursuri de vară de limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 419,
+          "before": "noi vom invata",
+          "after": "noi vom învăța"
+        },
+        {
+          "type": "text",
+          "line": 419,
+          "before": "cu ajutorul caruia putem sa ne deplasam in timp si spatiu si sa traim",
+          "after": "cu ajutorul căruia putem să ne deplasăm în timp și spațiu și să trăim"
+        },
+        {
+          "type": "text",
+          "line": 419,
+          "before": "la fiecare ora o alta poveste",
+          "after": "la fiecare oră o altă poveste"
+        },
+        {
+          "type": "text",
+          "line": 440,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 440,
+          "before": "vom canta",
+          "after": "vom cânta"
+        },
+        {
+          "type": "text",
+          "line": 440,
+          "before": "vom invata",
+          "after": "vom învăța"
+        },
+        {
+          "type": "text",
+          "line": 440,
+          "before": "Sunteti gata",
+          "after": "Sunteți gata"
+        },
+        {
+          "type": "text",
+          "line": 440,
+          "before": "sa inceapa distractia",
+          "after": "să înceapă distracția"
+        },
+        {
+          "type": "text",
+          "line": 440,
+          "before": "La sfarsitul cursului",
+          "after": "La sfârșitul cursului"
+        },
+        {
+          "type": "text",
+          "line": 440,
+          "before": "placerea de a citi si de a asculta povesti",
+          "after": "plăcerea de a citi și de a asculta povești"
+        },
+        {
+          "type": "text",
+          "line": 440,
+          "before": "copiii:Vor",
+          "after": "copiii: vor"
+        },
+        {
+          "type": "text",
+          "line": 461,
+          "before": "inscrie-te la cursurile de vara Be DRAMAtic si invata sa transpui",
+          "after": "Înscrie-te la cursurile de vară Be DRAMAtic și învață să transpui"
+        },
+        {
+          "type": "text",
+          "line": 461,
+          "before": "etaleaza-ti talentele actoricesti",
+          "after": "etalează-ți talentele actoricești"
+        },
+        {
+          "type": "text",
+          "line": 461,
+          "before": "Te vom initia in tainele dulcelui grai englezesc, iti vei exersa intonatia si dezvolta prezenta scenica",
+          "after": "Te vom iniția în tainele graiului englezesc, îți vei exersa intonația și îți vei dezvolta prezența scenică"
+        },
+        {
+          "type": "text",
+          "line": 503,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 566,
+          "before": "Motivarea pentru invatarea limbii germane va fi deplina",
+          "after": "Motivarea pentru învățarea limbii germane va fi deplină"
+        },
+        {
+          "type": "text",
+          "line": 566,
+          "before": "sa faca ce le place: sa se joace, sa deseneze, sa confectioneze obiecte, sa puna intrebari, sa cante, sa faca miscare, sa vizioneze episoade de film animat",
+          "after": "să facă ce le place: să se joace, să deseneze, să confecționeze obiecte, să pună întrebări, să cânte, să facă mișcare, să vizioneze episoade de film animat"
+        },
+        {
+          "type": "text",
+          "line": 566,
+          "before": "sa invete cantece si sa se prefaca",
+          "after": "să învețe cântece și să se prefacă"
+        },
+        {
+          "type": "text",
+          "line": 608,
+          "before": "9 - 12 ani amântul",
+          "after": "9 - 12 ani. Pământul"
+        },
+        {
+          "type": "text",
+          "line": 629,
+          "before": "La acest curs Vom învață jocuri noi",
+          "after": "La acest curs vom învăța jocuri noi"
+        },
+        {
+          "type": "text",
+          "line": 692,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 789,
+          "before": "Apprendre en s\\’amusant",
+          "after": "Apprendre en s’amusant"
+        },
+        {
+          "type": "text",
+          "line": 860,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        }
+      ],
+      "deferredMetadata": [
+        {
+          "target": "metadata.description",
+          "before": "Prin exerciții distractive, jocuri și fișe de lucru copiii vor fi provocați să își exerseze scrierea, înțelegerea și formarea conexiunilor între diferite concepte. Se urmărește extinderea vocabularului și introducerea unor contexte mai complexe, precum și sedimentarea vocabularului de bază prin utilizarea lui în contexte inedite.",
+          "after": "Curs de vară de germană prin povești, pentru copii care au deja cunoștințe de limba germană.",
+          "reason": "Descriere proprie, completă și fără fragmente importate",
+          "certainty": "certain",
+          "sourceDescriptionMatches": true
+        }
+      ],
+      "flags": [
+        "Titlul 9–11 ani, oferta 9–12 ani, slugul 8–11 ani. Confirmați vârsta; păstrați URL-ul."
+      ],
+      "unresolvedBoundarySuggestions": []
+    },
+    {
+      "route": "/summer-school-perfect-fit/",
+      "file": "src/pages/summer-school-perfect-fit/index.tsx",
+      "changed": true,
+      "edits": [
+        {
+          "type": "text",
+          "line": 133,
+          "before": "sandvis",
+          "after": "sandviș"
+        },
+        {
+          "type": "text",
+          "line": 153,
+          "before": "a-și îmbunatăți",
+          "after": "a-și îmbunătăți"
+        },
+        {
+          "type": "text",
+          "line": 452,
+          "before": "Cursuri de vara de limba engleza",
+          "after": "Cursuri de vară de limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 473,
+          "before": "noi vom invata",
+          "after": "noi vom învăța"
+        },
+        {
+          "type": "text",
+          "line": 473,
+          "before": "cu ajutorul caruia putem sa ne deplasam in timp si spatiu si sa traim",
+          "after": "cu ajutorul căruia putem să ne deplasăm în timp și spațiu și să trăim"
+        },
+        {
+          "type": "text",
+          "line": 473,
+          "before": "la fiecare ora o alta poveste",
+          "after": "la fiecare oră o altă poveste"
+        },
+        {
+          "type": "text",
+          "line": 494,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 494,
+          "before": "vom canta",
+          "after": "vom cânta"
+        },
+        {
+          "type": "text",
+          "line": 494,
+          "before": "vom invata",
+          "after": "vom învăța"
+        },
+        {
+          "type": "text",
+          "line": 494,
+          "before": "Sunteti gata",
+          "after": "Sunteți gata"
+        },
+        {
+          "type": "text",
+          "line": 494,
+          "before": "sa inceapa distractia",
+          "after": "să înceapă distracția"
+        },
+        {
+          "type": "text",
+          "line": 494,
+          "before": "La sfarsitul cursului",
+          "after": "La sfârșitul cursului"
+        },
+        {
+          "type": "text",
+          "line": 494,
+          "before": "placerea de a citi si de a asculta povesti",
+          "after": "plăcerea de a citi și de a asculta povești"
+        },
+        {
+          "type": "text",
+          "line": 494,
+          "before": "copiii:Vor",
+          "after": "copiii: vor"
+        },
+        {
+          "type": "text",
+          "line": 515,
+          "before": "inscrie-te la cursurile de vara Be DRAMAtic si invata sa transpui",
+          "after": "Înscrie-te la cursurile de vară Be DRAMAtic și învață să transpui"
+        },
+        {
+          "type": "text",
+          "line": 515,
+          "before": "etaleaza-ti talentele actoricesti",
+          "after": "etalează-ți talentele actoricești"
+        },
+        {
+          "type": "text",
+          "line": 515,
+          "before": "Te vom initia in tainele dulcelui grai englezesc, iti vei exersa intonatia si dezvolta prezenta scenica",
+          "after": "Te vom iniția în tainele graiului englezesc, îți vei exersa intonația și îți vei dezvolta prezența scenică"
+        },
+        {
+          "type": "text",
+          "line": 557,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 641,
+          "before": "Motivarea pentru invatarea limbii germane va fi deplina",
+          "after": "Motivarea pentru învățarea limbii germane va fi deplină"
+        },
+        {
+          "type": "text",
+          "line": 641,
+          "before": "sa faca ce le place: sa se joace, sa deseneze, sa confectioneze obiecte, sa puna intrebari, sa cante, sa faca miscare, sa vizioneze episoade de film animat",
+          "after": "să facă ce le place: să se joace, să deseneze, să confecționeze obiecte, să pună întrebări, să cânte, să facă mișcare, să vizioneze episoade de film animat"
+        },
+        {
+          "type": "text",
+          "line": 641,
+          "before": "sa invete cantece si sa se prefaca",
+          "after": "să învețe cântece și să se prefacă"
+        },
+        {
+          "type": "text",
+          "line": 683,
+          "before": "9 - 12 ani amântul",
+          "after": "9 - 12 ani. Pământul"
+        },
+        {
+          "type": "text",
+          "line": 704,
+          "before": "La acest curs Vom învață jocuri noi",
+          "after": "La acest curs vom învăța jocuri noi"
+        },
+        {
+          "type": "text",
+          "line": 767,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 843,
+          "before": "Apprendre en s\\’amusant",
+          "after": "Apprendre en s’amusant"
+        },
+        {
+          "type": "text",
+          "line": 914,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        }
+      ],
+      "deferredMetadata": [
+        {
+          "target": "metadata.description",
+          "before": "Cursuri de vară Summer School PERFECT FIT Engleză pentru copii de 6 - 11 ani În sfârșit, după o […]",
+          "after": "Arhiva programului de vară Perfect Fit 2021, cu engleză, cultură generală, activități artistice și jocuri.",
+          "reason": "Descriere proprie, completă și fără fragmente importate",
+          "certainty": "certain",
+          "sourceDescriptionMatches": true
+        }
+      ],
+      "flags": [
+        "Ediția 2021 și referințele la măsuri sanitare sunt istorice. Păstrați contextul; nu indicați curs activ fără confirmare."
+      ],
+      "unresolvedBoundarySuggestions": []
+    },
+    {
+      "route": "/be-your-own-kind-of-beautiful/",
+      "file": "src/pages/be-your-own-kind-of-beautiful/index.tsx",
+      "changed": true,
+      "edits": [
+        {
+          "type": "text",
+          "line": 99,
+          "before": "față albă ca vărul",
+          "after": "față albă ca varul"
+        },
+        {
+          "type": "text",
+          "line": 99,
+          "before": "de la vârstă de 6 ani",
+          "after": "de la vârsta de 6 ani"
+        },
+        {
+          "type": "text",
+          "line": 99,
+          "before": "standarul de frumusețe",
+          "after": "standardul de frumusețe"
+        },
+        {
+          "type": "text",
+          "line": 113,
+          "before": "de frumusețe devine periculos",
+          "after": "de frumusețe devine periculoasă"
+        },
+        {
+          "type": "text",
+          "line": 150,
+          "before": "cea mai bună varianta",
+          "after": "cea mai bună variantă"
+        },
+        {
+          "type": "text",
+          "line": 275,
+          "before": "rezervam dreptul",
+          "after": "rezervăm dreptul"
+        },
+        {
+          "type": "text",
+          "line": 275,
+          "before": "cursurile daca",
+          "after": "cursurile dacă"
+        },
+        {
+          "type": "text",
+          "line": 275,
+          "before": "nu se inscriu suficienti",
+          "after": "nu se înscriu suficienți"
+        },
+        {
+          "type": "text",
+          "line": 275,
+          "before": "o anumita perioada",
+          "after": "o anumită perioadă"
+        },
+        {
+          "type": "text",
+          "line": 277,
+          "before": "curs intra in pretul",
+          "after": "curs intră în prețul"
+        },
+        {
+          "type": "text",
+          "line": 458,
+          "before": "Cursuri de vara de limba engleza",
+          "after": "Cursuri de vară de limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 479,
+          "before": "noi vom invata",
+          "after": "noi vom învăța"
+        },
+        {
+          "type": "text",
+          "line": 479,
+          "before": "cu ajutorul caruia putem sa ne deplasam in timp si spatiu si sa traim",
+          "after": "cu ajutorul căruia putem să ne deplasăm în timp și spațiu și să trăim"
+        },
+        {
+          "type": "text",
+          "line": 479,
+          "before": "la fiecare ora o alta poveste",
+          "after": "la fiecare oră o altă poveste"
+        },
+        {
+          "type": "text",
+          "line": 500,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 500,
+          "before": "vom canta",
+          "after": "vom cânta"
+        },
+        {
+          "type": "text",
+          "line": 500,
+          "before": "vom invata",
+          "after": "vom învăța"
+        },
+        {
+          "type": "text",
+          "line": 500,
+          "before": "Sunteti gata",
+          "after": "Sunteți gata"
+        },
+        {
+          "type": "text",
+          "line": 500,
+          "before": "sa inceapa distractia",
+          "after": "să înceapă distracția"
+        },
+        {
+          "type": "text",
+          "line": 500,
+          "before": "La sfarsitul cursului",
+          "after": "La sfârșitul cursului"
+        },
+        {
+          "type": "text",
+          "line": 500,
+          "before": "placerea de a citi si de a asculta povesti",
+          "after": "plăcerea de a citi și de a asculta povești"
+        },
+        {
+          "type": "text",
+          "line": 500,
+          "before": "copiii:Vor",
+          "after": "copiii: vor"
+        },
+        {
+          "type": "text",
+          "line": 521,
+          "before": "inscrie-te la cursurile de vara Be DRAMAtic si invata sa transpui",
+          "after": "Înscrie-te la cursurile de vară Be DRAMAtic și învață să transpui"
+        },
+        {
+          "type": "text",
+          "line": 521,
+          "before": "etaleaza-ti talentele actoricesti",
+          "after": "etalează-ți talentele actoricești"
+        },
+        {
+          "type": "text",
+          "line": 521,
+          "before": "Te vom initia in tainele dulcelui grai englezesc, iti vei exersa intonatia si dezvolta prezenta scenica",
+          "after": "Te vom iniția în tainele graiului englezesc, îți vei exersa intonația și îți vei dezvolta prezența scenică"
+        },
+        {
+          "type": "text",
+          "line": 563,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 647,
+          "before": "Motivarea pentru invatarea limbii germane va fi deplina",
+          "after": "Motivarea pentru învățarea limbii germane va fi deplină"
+        },
+        {
+          "type": "text",
+          "line": 647,
+          "before": "sa faca ce le place: sa se joace, sa deseneze, sa confectioneze obiecte, sa puna intrebari, sa cante, sa faca miscare, sa vizioneze episoade de film animat",
+          "after": "să facă ce le place: să se joace, să deseneze, să confecționeze obiecte, să pună întrebări, să cânte, să facă mișcare, să vizioneze episoade de film animat"
+        },
+        {
+          "type": "text",
+          "line": 647,
+          "before": "sa invete cantece si sa se prefaca",
+          "after": "să învețe cântece și să se prefacă"
+        },
+        {
+          "type": "text",
+          "line": 689,
+          "before": "9 - 12 ani amântul",
+          "after": "9 - 12 ani. Pământul"
+        },
+        {
+          "type": "text",
+          "line": 710,
+          "before": "La acest curs Vom învață jocuri noi",
+          "after": "La acest curs vom învăța jocuri noi"
+        },
+        {
+          "type": "text",
+          "line": 773,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 870,
+          "before": "Apprendre en s\\’amusant",
+          "after": "Apprendre en s’amusant"
+        },
+        {
+          "type": "text",
+          "line": 941,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        }
+      ],
+      "deferredMetadata": [
+        {
+          "target": "metadata.description",
+          "before": "Be your own kind of beautiful! Be yourself! Curs de vară de limba engleză pentru adolescenți Disponibil la sediu și online! […]",
+          "after": "Curs de vară de engleză pentru adolescenți despre imaginea de sine, idealurile de frumusețe și influența rețelelor sociale.",
+          "reason": "Descriere proprie, completă și fără fragmente importate",
+          "certainty": "certain",
+          "sourceDescriptionMatches": true
+        }
+      ],
+      "flags": [],
+      "unresolvedBoundarySuggestions": [
+        "Ne rezervam dreptul de a reprograma cursurile daca nu se inscriu suficienti copii pentru o anumita perioada. Suportul de curs intra in pretul modulului."
+      ]
+    },
+    {
+      "route": "/cine-suntem/monica-arsenie/",
+      "file": "src/pages/monica-arsenie/index.tsx",
+      "changed": true,
+      "edits": [
+        {
+          "type": "empty-heading",
+          "before": "<h2></h2>",
+          "after": ""
+        },
+        {
+          "type": "text",
+          "line": 71,
+          "before": "Universitatea București",
+          "after": "Universitatea din București"
+        },
+        {
+          "type": "text",
+          "line": 74,
+          "before": "psiho-pedagogic",
+          "after": "psihopedagogic"
+        },
+        {
+          "type": "text",
+          "line": 74,
+          "before": "nivelul I și II",
+          "after": "nivelurile I și II"
+        },
+        {
+          "type": "text",
+          "line": 78,
+          "before": "Universitatea București",
+          "after": "Universitatea din București"
+        },
+        {
+          "type": "text",
+          "line": 87,
+          "before": "numeroase gradinițe",
+          "after": "numeroase grădinițe"
+        },
+        {
+          "type": "text",
+          "line": 87,
+          "before": "Gradinița Blue Fairy",
+          "after": "Grădinița Blue Fairy"
+        },
+        {
+          "type": "text",
+          "line": 87,
+          "before": "Gradinița Sfantul Andrei",
+          "after": "Grădinița Sfântul Andrei"
+        }
+      ],
+      "deferredMetadata": [
+        {
+          "target": "metadata.description",
+          "before": "Licențiată în filologie, specializarea: limba și literatura română – limba și literatura engleză, Universitatea București, 2012 Absolventă a modulului psiho-pedagogic, nivelul I și II, Facultatea de Psihologie și Științele Educației, Universitatea din București, 2012 Absolventă a programului de master “Cultura și civilizația ebraică”, Universitatea București, 2014",
+          "after": "Descoperă studiile și experiența Monicăi Arsenie în predarea limbii engleze și dezvoltarea profesională.",
+          "reason": "Descriere proprie, completă și fără fragmente importate",
+          "certainty": "certain",
+          "sourceDescriptionMatches": true
+        }
+      ],
+      "flags": [],
+      "unresolvedBoundarySuggestions": []
+    },
+    {
+      "route": "/cine-suntem/ionela-alina-croitoru/",
+      "file": "src/pages/ionela-alina-croitoru/index.tsx",
+      "changed": true,
+      "edits": [
+        {
+          "type": "text",
+          "line": 70,
+          "before": "filologie :",
+          "after": "filologie:"
+        },
+        {
+          "type": "text",
+          "line": 76,
+          "before": "Absolventa a Modulului psiho-pedagogic, Nivelul",
+          "after": "Absolventă a modulului psihopedagogic, nivelul"
+        },
+        {
+          "type": "text",
+          "line": 76,
+          "before": "pentru pregatirea",
+          "after": "pentru pregătirea"
+        },
+        {
+          "type": "text",
+          "line": 82,
+          "before": "Grad didactic :",
+          "after": "Grad didactic:"
+        }
+      ],
+      "deferredMetadata": [
+        {
+          "target": "metadata.description",
+          "before": "icențiată în filologie : Facultatea de Litere, Universitatea din Craiova, specializare: limba și literatura română – limba și literatura engleză, 2011 Licențiată în Comunicare și relații publice: Facultatea de Litere, Universitatea din Craiova, specializare: Comunicare și relații publice, 2012 Absolventa a Modulului psiho-pedagogic, Nivelul I (2011), Nivelul II (2013), Departamentului pentru pregatirea personalului didactic",
+          "after": "Ionela-Alina Croitoru, profesoară de engleză cu formare în filologie, comunicare și relații publice.",
+          "reason": "Descriere proprie, completă și fără fragmente importate",
+          "certainty": "certain",
+          "sourceDescriptionMatches": true
+        }
+      ],
+      "flags": [
+        "Numele Școala Generală „Nicolae” pare incomplet. Verificați numai cu titulara / operatorul."
+      ],
+      "unresolvedBoundarySuggestions": []
+    },
+    {
+      "route": "/cine-suntem/catalina-irimia/",
+      "file": "src/pages/catalina-irimia/index.tsx",
+      "changed": true,
+      "edits": [
+        {
+          "type": "text",
+          "line": 97,
+          "before": "specializarea limbă și literatura română – limbă și literatura engleză",
+          "after": "specializarea limba și literatura română – limba și literatura engleză"
+        },
+        {
+          "type": "text",
+          "line": 108,
+          "before": "Profesor limba engleză",
+          "after": "Profesor de limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 122,
+          "before": "Metode moderne și perspective globale în predarea limbii engleze",
+          "after": " Metode moderne și perspective globale în predarea limbii engleze"
+        }
+      ],
+      "deferredMetadata": [
+        {
+          "target": "metadata.description",
+          "before": "Cătălina Irimia Formare profesională Absolventă a Facultății de Litere și Științe, specializarea limbă și literatura română – limbă […]",
+          "after": "Descoperă formarea și experiența Cătălinei Irimia în predarea limbii engleze și participarea la conferințe profesionale.",
+          "reason": "Descriere proprie, completă și fără fragmente importate",
+          "certainty": "certain",
+          "sourceDescriptionMatches": true
+        }
+      ],
+      "flags": [],
+      "unresolvedBoundarySuggestions": [
+        "Day –Metode"
+      ]
+    },
+    {
+      "route": "/structura-anului-scolar-2018-2019/",
+      "file": "src/pages/structura-anului-scolar-2018-2019/index.tsx",
+      "changed": true,
+      "edits": [
+        {
+          "type": "text",
+          "line": 122,
+          "before": "anii antreriori",
+          "after": "anii anteriori"
+        },
+        {
+          "type": "text",
+          "line": 135,
+          "before": "cu una mai puține",
+          "after": "cu una mai puțin"
+        },
+        {
+          "type": "text",
+          "line": 135,
+          "before": "adica",
+          "after": "adică"
+        },
+        {
+          "type": "text",
+          "line": 159,
+          "before": "vacanță intersemestriala",
+          "after": "vacanță intersemestrială"
+        },
+        {
+          "type": "text",
+          "line": 185,
+          "before": "vacanță de vara",
+          "after": "vacanță de vară"
+        },
+        {
+          "type": "text",
+          "line": 220,
+          "before": "( sâmbătă",
+          "after": "(sâmbătă"
+        },
+        {
+          "type": "text",
+          "line": 246,
+          "before": "(Ziua internațională a educației)",
+          "after": " (Ziua internațională a educației)"
+        },
+        {
+          "type": "text",
+          "line": 272,
+          "before": "periodele aglomerate",
+          "after": "perioadele aglomerate"
+        },
+        {
+          "type": "text",
+          "line": 272,
+          "before": "perioda tezelor",
+          "after": "perioada tezelor"
+        },
+        {
+          "type": "text",
+          "line": 325,
+          "before": "Săptămână dinaintea",
+          "after": "Săptămâna dinaintea"
+        }
+      ],
+      "deferredMetadata": [
+        {
+          "target": "metadata.description",
+          "before": "Structura anului școlar 2018-2019 și cele mai importante activități Structura anului școlar la Pro Erudio urmează structura anului școlar din învățământul […]",
+          "after": "Calendarul Pro Erudio pentru anul școlar 2018–2019, cu vacanțe, zile libere, teste de progres și evenimente.",
+          "reason": "Descriere proprie, completă și fără fragmente importate",
+          "certainty": "certain",
+          "sourceDescriptionMatches": true
+        }
+      ],
+      "flags": [
+        "Date istorice conservate. Nomenclatura din 2018 poate fi păstrată pentru documentare."
+      ],
+      "unresolvedBoundarySuggestions": [
+        "5 octombrie(Ziua"
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/successful-writers-copii-9-12-ani/",
+      "file": "src/pages/successful-writers-copii-9-12-ani/index.tsx",
+      "changed": true,
+      "edits": [
+        {
+          "type": "layout-table",
+          "before": "Seria 1 >17– 28 iunieSeria 2 > 01– 12iulieSeria 3 > 15– 26iulieSeria 4 > 29 iulie– 09 august",
+          "after": [
+            "Seria 1: 17–28 iunie",
+            "Seria 2: 01–12 iulie",
+            "Seria 3: 15–26 iulie",
+            "Seria 4: 29 iulie–09 august"
+          ]
+        },
+        {
+          "type": "legacy-attribute",
+          "before": "id={\"wpcf7-f9190-p350-o1\"}",
+          "after": ""
+        },
+        {
+          "type": "legacy-attribute",
+          "before": "lang={\"en-US\"}",
+          "after": ""
+        },
+        {
+          "type": "legacy-attribute",
+          "before": "dir={\"ltr\"}",
+          "after": ""
+        },
+        {
+          "type": "legacy-attribute",
+          "before": "data-wpcf7-id={\"9190\"}",
+          "after": ""
+        },
+        {
+          "type": "empty-legacy-status",
+          "before": "<div>\n                                      <p role={\"status\"} aria-live={\"polite\"} aria-atomic={\"true\"}></p>\n                                      <ul></ul>\n                                    </div>",
+          "after": ""
+        },
+        {
+          "type": "legacy-placeholder",
+          "before": "Pentru a completa formularul, accesează pagina originală.",
+          "after": "removed; existing local action retained"
+        },
+        {
+          "type": "text",
+          "line": 86,
+          "before": "adică sunteți invitați să urmați modelul",
+          "after": "adică ești invitat să urmezi modelul"
+        },
+        {
+          "type": "text",
+          "line": 103,
+          "before": "scrisoarea ( oficială",
+          "after": "scrisoarea (oficială"
+        },
+        {
+          "type": "text",
+          "line": 129,
+          "before": "de vară2015",
+          "after": "de vară 2015"
+        },
+        {
+          "type": "text",
+          "line": 192,
+          "before": "120 minute",
+          "after": "120 de minute"
+        },
+        {
+          "type": "text",
+          "line": 299,
+          "before": "nivel de cunoștinte",
+          "after": "nivelul de cunoștințe"
+        },
+        {
+          "type": "text",
+          "line": 451,
+          "before": "Cursuri de vara de limba engleza",
+          "after": "Cursuri de vară de limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 472,
+          "before": "noi vom invata",
+          "after": "noi vom învăța"
+        },
+        {
+          "type": "text",
+          "line": 472,
+          "before": "cu ajutorul caruia putem sa ne deplasam in timp si spatiu si sa traim",
+          "after": "cu ajutorul căruia putem să ne deplasăm în timp și spațiu și să trăim"
+        },
+        {
+          "type": "text",
+          "line": 472,
+          "before": "la fiecare ora o alta poveste",
+          "after": "la fiecare oră o altă poveste"
+        },
+        {
+          "type": "text",
+          "line": 493,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 493,
+          "before": "vom canta",
+          "after": "vom cânta"
+        },
+        {
+          "type": "text",
+          "line": 493,
+          "before": "vom invata",
+          "after": "vom învăța"
+        },
+        {
+          "type": "text",
+          "line": 493,
+          "before": "Sunteti gata",
+          "after": "Sunteți gata"
+        },
+        {
+          "type": "text",
+          "line": 493,
+          "before": "sa inceapa distractia",
+          "after": "să înceapă distracția"
+        },
+        {
+          "type": "text",
+          "line": 493,
+          "before": "La sfarsitul cursului",
+          "after": "La sfârșitul cursului"
+        },
+        {
+          "type": "text",
+          "line": 493,
+          "before": "placerea de a citi si de a asculta povesti",
+          "after": "plăcerea de a citi și de a asculta povești"
+        },
+        {
+          "type": "text",
+          "line": 493,
+          "before": "copiii:Vor",
+          "after": "copiii: vor"
+        },
+        {
+          "type": "text",
+          "line": 514,
+          "before": "inscrie-te la cursurile de vara Be DRAMAtic si invata sa transpui",
+          "after": "Înscrie-te la cursurile de vară Be DRAMAtic și învață să transpui"
+        },
+        {
+          "type": "text",
+          "line": 514,
+          "before": "etaleaza-ti talentele actoricesti",
+          "after": "etalează-ți talentele actoricești"
+        },
+        {
+          "type": "text",
+          "line": 514,
+          "before": "Te vom initia in tainele dulcelui grai englezesc, iti vei exersa intonatia si dezvolta prezenta scenica",
+          "after": "Te vom iniția în tainele graiului englezesc, îți vei exersa intonația și îți vei dezvolta prezența scenică"
+        },
+        {
+          "type": "text",
+          "line": 556,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 640,
+          "before": "Motivarea pentru invatarea limbii germane va fi deplina",
+          "after": "Motivarea pentru învățarea limbii germane va fi deplină"
+        },
+        {
+          "type": "text",
+          "line": 640,
+          "before": "sa faca ce le place: sa se joace, sa deseneze, sa confectioneze obiecte, sa puna intrebari, sa cante, sa faca miscare, sa vizioneze episoade de film animat",
+          "after": "să facă ce le place: să se joace, să deseneze, să confecționeze obiecte, să pună întrebări, să cânte, să facă mișcare, să vizioneze episoade de film animat"
+        },
+        {
+          "type": "text",
+          "line": 640,
+          "before": "sa invete cantece si sa se prefaca",
+          "after": "să învețe cântece și să se prefacă"
+        },
+        {
+          "type": "text",
+          "line": 682,
+          "before": "9 - 12 ani amântul",
+          "after": "9 - 12 ani. Pământul"
+        },
+        {
+          "type": "text",
+          "line": 703,
+          "before": "La acest curs Vom învață jocuri noi",
+          "after": "La acest curs vom învăța jocuri noi"
+        },
+        {
+          "type": "text",
+          "line": 766,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 863,
+          "before": "Apprendre en s\\’amusant",
+          "after": "Apprendre en s’amusant"
+        },
+        {
+          "type": "text",
+          "line": 934,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        }
+      ],
+      "deferredMetadata": [
+        {
+          "target": "metadata.description",
+          "before": "Iti place sa citesti, dar ai si talent la scris? Vrei sa-ti imbunatatesti abilitatile de redactare, dar si cele de interpretare a unui text literar si nu numai? Cursul propus de noi se desfasoara pe doua coordonate: mai intai se analizeaza in detaliu un fragment literar sau chiar un text functional, iar apoi se “incearca mana”, adica sunteti invitati sa urmati modelul… Mult succes!",
+          "after": "Curs de vară de redactare în limba engleză, cu exerciții pentru povești, articole, rapoarte, recenzii și scrisori.",
+          "reason": "Descriere proprie, completă și fără fragmente importate",
+          "certainty": "certain",
+          "sourceDescriptionMatches": true
+        }
+      ],
+      "flags": [
+        "Titlul 9–12 ani, oferta 11–16 ani, numărul de cursanți apare 8 sau 6. Nu ghiciți valorile; calendarul 2019 rămâne istoric."
+      ],
+      "unresolvedBoundarySuggestions": [
+        "înscrierii.Cursanții"
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/curs-de-dezvoltare-personala-cu-psiholog/",
+      "file": "src/pages/curs-de-dezvoltare-personala-cu-psiholog/index.tsx",
+      "changed": true,
+      "edits": [
+        {
+          "type": "duplicate-introduction",
+          "before": "Dezvoltare emoțională înseamnă faptul de a fi conștient de senzații corporale (tensiune, destindere, prospețime, căldură, culoare, zgomote, contactul pielii etc.) și sentimente (frică, bucurie, furie, tristețe), de a le identifica și comunica, de a controla și de a amâna impulsurile pentru un beneficiu.",
+          "after": "removed repeated prefix; preserved introduction and paragraph continuation"
+        },
+        {
+          "type": "layout-table",
+          "before": "18– 6iulie09– 27iulie",
+          "after": [
+            "18–6 iulie",
+            "09–27 iulie"
+          ]
+        },
+        {
+          "type": "legacy-attribute",
+          "before": "id={\"wpcf7-f10047-p9131-o1\"}",
+          "after": ""
+        },
+        {
+          "type": "legacy-attribute",
+          "before": "lang={\"en-US\"}",
+          "after": ""
+        },
+        {
+          "type": "legacy-attribute",
+          "before": "dir={\"ltr\"}",
+          "after": ""
+        },
+        {
+          "type": "legacy-attribute",
+          "before": "data-wpcf7-id={\"10047\"}",
+          "after": ""
+        },
+        {
+          "type": "empty-legacy-status",
+          "before": "<div>\n                                      <p role={\"status\"} aria-live={\"polite\"} aria-atomic={\"true\"}></p>\n                                      <ul></ul>\n                                    </div>",
+          "after": ""
+        },
+        {
+          "type": "legacy-placeholder",
+          "before": "Pentru a completa formularul, accesează pagina originală.",
+          "after": "removed; existing local action retained"
+        },
+        {
+          "type": "text",
+          "line": 97,
+          "before": "pentru a dezvoltă relații",
+          "after": "pentru a dezvolta relații"
+        },
+        {
+          "type": "text",
+          "line": 127,
+          "before": "de auto-acceptare",
+          "after": "de autoacceptare"
+        },
+        {
+          "type": "text",
+          "line": 144,
+          "before": "personalăcu psiholog",
+          "after": "personală cu psiholog"
+        },
+        {
+          "type": "text",
+          "line": 163,
+          "before": "identificarea consecințele",
+          "after": "identificarea consecințelor"
+        },
+        {
+          "type": "text",
+          "line": 166,
+          "before": "identificarea emoțiile",
+          "after": "identificarea emoțiilor"
+        },
+        {
+          "type": "text",
+          "line": 190,
+          "before": "pentru a-i ajută",
+          "after": "pentru a-i ajuta"
+        },
+        {
+          "type": "text",
+          "line": 276,
+          "before": "3 saptamani consecutive",
+          "after": "3 săptămâni consecutive"
+        },
+        {
+          "type": "text",
+          "line": 282,
+          "before": "1 ședința individuală",
+          "after": "1 ședință individuală"
+        },
+        {
+          "type": "text",
+          "line": 487,
+          "before": "Cursuri de vara de limba engleza",
+          "after": "Cursuri de vară de limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 508,
+          "before": "noi vom invata",
+          "after": "noi vom învăța"
+        },
+        {
+          "type": "text",
+          "line": 508,
+          "before": "cu ajutorul caruia putem sa ne deplasam in timp si spatiu si sa traim",
+          "after": "cu ajutorul căruia putem să ne deplasăm în timp și spațiu și să trăim"
+        },
+        {
+          "type": "text",
+          "line": 508,
+          "before": "la fiecare ora o alta poveste",
+          "after": "la fiecare oră o altă poveste"
+        },
+        {
+          "type": "text",
+          "line": 529,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 529,
+          "before": "vom canta",
+          "after": "vom cânta"
+        },
+        {
+          "type": "text",
+          "line": 529,
+          "before": "vom invata",
+          "after": "vom învăța"
+        },
+        {
+          "type": "text",
+          "line": 529,
+          "before": "Sunteti gata",
+          "after": "Sunteți gata"
+        },
+        {
+          "type": "text",
+          "line": 529,
+          "before": "sa inceapa distractia",
+          "after": "să înceapă distracția"
+        },
+        {
+          "type": "text",
+          "line": 529,
+          "before": "La sfarsitul cursului",
+          "after": "La sfârșitul cursului"
+        },
+        {
+          "type": "text",
+          "line": 529,
+          "before": "placerea de a citi si de a asculta povesti",
+          "after": "plăcerea de a citi și de a asculta povești"
+        },
+        {
+          "type": "text",
+          "line": 529,
+          "before": "copiii:Vor",
+          "after": "copiii: vor"
+        },
+        {
+          "type": "text",
+          "line": 550,
+          "before": "inscrie-te la cursurile de vara Be DRAMAtic si invata sa transpui",
+          "after": "Înscrie-te la cursurile de vară Be DRAMAtic și învață să transpui"
+        },
+        {
+          "type": "text",
+          "line": 550,
+          "before": "etaleaza-ti talentele actoricesti",
+          "after": "etalează-ți talentele actoricești"
+        },
+        {
+          "type": "text",
+          "line": 550,
+          "before": "Te vom initia in tainele dulcelui grai englezesc, iti vei exersa intonatia si dezvolta prezenta scenica",
+          "after": "Te vom iniția în tainele graiului englezesc, îți vei exersa intonația și îți vei dezvolta prezența scenică"
+        },
+        {
+          "type": "text",
+          "line": 592,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 676,
+          "before": "Motivarea pentru invatarea limbii germane va fi deplina",
+          "after": "Motivarea pentru învățarea limbii germane va fi deplină"
+        },
+        {
+          "type": "text",
+          "line": 676,
+          "before": "sa faca ce le place: sa se joace, sa deseneze, sa confectioneze obiecte, sa puna intrebari, sa cante, sa faca miscare, sa vizioneze episoade de film animat",
+          "after": "să facă ce le place: să se joace, să deseneze, să confecționeze obiecte, să pună întrebări, să cânte, să facă mișcare, să vizioneze episoade de film animat"
+        },
+        {
+          "type": "text",
+          "line": 676,
+          "before": "sa invete cantece si sa se prefaca",
+          "after": "să învețe cântece și să se prefacă"
+        },
+        {
+          "type": "text",
+          "line": 718,
+          "before": "9 - 12 ani amântul",
+          "after": "9 - 12 ani. Pământul"
+        },
+        {
+          "type": "text",
+          "line": 739,
+          "before": "La acest curs Vom învață jocuri noi",
+          "after": "La acest curs vom învăța jocuri noi"
+        },
+        {
+          "type": "text",
+          "line": 802,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        },
+        {
+          "type": "text",
+          "line": 899,
+          "before": "Apprendre en s\\’amusant",
+          "after": "Apprendre en s’amusant"
+        },
+        {
+          "type": "text",
+          "line": 970,
+          "before": "limba engleza",
+          "after": "limba engleză"
+        }
+      ],
+      "deferredMetadata": [
+        {
+          "target": "metadata.description",
+          "before": "Curs de dezvoltare personală cu psiholog Dezvoltare emoțională pentru copii de 4 - 7 ani ezvoltare emoțională înseamnă faptul de a […]",
+          "after": "Arhiva atelierului de dezvoltare personală cu psiholog pentru copii de 4–7 ani, despre emoții, relații și autocunoaștere.",
+          "reason": "Descriere proprie, completă și fără fragmente importate",
+          "certainty": "certain",
+          "sourceDescriptionMatches": true
+        }
+      ],
+      "flags": [
+        "Calendar 2018 cu intrarea „18– 6iulie” incompletă. Nu adăugați luna absentă fără probă."
+      ],
+      "unresolvedBoundarySuggestions": []
+    },
+    {
+      "route": "/de-ce-limba-engleza/",
+      "file": "src/pages/de-ce-limba-engleza/index.tsx",
+      "changed": true,
+      "edits": [
+        {
+          "type": "duplicate-introduction",
+          "before": "Într-o lume dominată de internet și tehnologie – care avansează mai repede decât putem noi ține pasul – limba engleză se dovedește a fi o necesitate, nu un avantaj.",
+          "after": "removed repeated prefix; preserved introduction and paragraph continuation"
+        },
+        {
+          "type": "text",
+          "line": 28,
+          "before": "De ce limba engleza?",
+          "after": "De ce limba engleză?"
+        },
+        {
+          "type": "text",
+          "line": 51,
+          "before": "De ce limba engleza?",
+          "after": "De ce limba engleză?"
+        },
+        {
+          "type": "text",
+          "line": 52,
+          "before": "De ce limba engleza?",
+          "after": "De ce limba engleză?"
+        },
+        {
+          "type": "text",
+          "line": 54,
+          "before": "De ce limba engleza?",
+          "after": "De ce limba engleză?"
+        },
+        {
+          "type": "text",
+          "line": 100,
+          "before": "De ce limba engleza?",
+          "after": "De ce limba engleză?"
+        },
+        {
+          "type": "text",
+          "line": 102,
+          "before": "această limba de origine",
+          "after": "această limbă de origine"
+        },
+        {
+          "type": "text",
+          "line": 111,
+          "before": "nu mai putem imagina",
+          "after": "nu ne mai putem imagina"
+        },
+        {
+          "type": "text",
+          "line": 111,
+          "before": "o altă limba",
+          "after": "o altă limbă"
+        },
+        {
+          "type": "text",
+          "line": 112,
+          "before": "Această limba",
+          "after": "Această limbă"
+        },
+        {
+          "type": "text",
+          "line": 112,
+          "before": "în cultură tinerilor",
+          "after": "în cultura tinerilor"
+        },
+        {
+          "type": "text",
+          "line": 133,
+          "before": "și ușurință cu care",
+          "after": "și ușurința cu care"
+        },
+        {
+          "type": "text",
+          "line": 133,
+          "before": "formă de plural",
+          "after": "forma de plural"
+        },
+        {
+          "type": "text",
+          "line": 134,
+          "before": "își schimbă formă",
+          "after": "își schimbă forma"
+        },
+        {
+          "type": "text",
+          "line": 141,
+          "before": "putem observă",
+          "after": "putem observa"
+        },
+        {
+          "type": "text",
+          "line": 141,
+          "before": "a două limba oficială",
+          "after": "a doua limbă oficială"
+        },
+        {
+          "type": "text",
+          "line": 141,
+          "before": "prima limba străină",
+          "after": "prima limbă străină"
+        },
+        {
+          "type": "text",
+          "line": 141,
+          "before": "Cu evidențele excepții",
+          "after": "Cu evidentele excepții"
+        },
+        {
+          "type": "text",
+          "line": 174,
+          "before": "de a analiză",
+          "after": "de a analiza"
+        },
+        {
+          "type": "text",
+          "line": 174,
+          "before": "perfomanțele",
+          "after": "performanțele"
+        },
+        {
+          "type": "text",
+          "line": 174,
+          "before": "exersarea memorie,",
+          "after": "exersarea memoriei,"
+        },
+        {
+          "type": "text",
+          "line": 174,
+          "before": "găsiți in articolul:",
+          "after": "găsiți în articolul: "
+        },
+        {
+          "type": "text",
+          "line": 195,
+          "before": "abordare si metode",
+          "after": "abordare și metode"
+        },
+        {
+          "type": "text",
+          "line": 202,
+          "before": "într-o clasa",
+          "after": "într-o clasă"
+        },
+        {
+          "type": "text",
+          "line": 202,
+          "before": "O altă varianta",
+          "after": "O altă variantă"
+        },
+        {
+          "type": "text",
+          "line": 202,
+          "before": "Deși varintă",
+          "after": "Deși varianta"
+        },
+        {
+          "type": "text",
+          "line": 205,
+          "before": "putem ajută copiii",
+          "after": "putem ajuta copiii"
+        },
+        {
+          "type": "text",
+          "line": 205,
+          "before": "o perspectiva largă",
+          "after": "o perspectivă largă"
+        }
+      ],
+      "deferredMetadata": [
+        {
+          "target": "metadata.description",
+          "before": "De ce limba engleză? Într-o lume dominată de internet și tehnologie – care avansează mai repede decât putem noi ține […]",
+          "after": "Un articol despre folosirea limbii engleze și despre diferite modalități de învățare, de la studiul individual la cursurile în grup.",
+          "reason": "Descriere proprie, completă și fără fragmente importate",
+          "certainty": "certain",
+          "sourceDescriptionMatches": true
+        }
+      ],
+      "flags": [],
+      "unresolvedBoundarySuggestions": [
+        "găsiți in articolul:10"
+      ]
+    },
+    {
+      "route": "/declaratie-de-consimtamant/",
+      "file": "src/pages/declaratie-de-consimtamant/index.tsx",
+      "changed": false,
+      "edits": [],
+      "deferredMetadata": [
+        {
+          "target": "metadata.description",
+          "before": "Declar prin aceasta că sunt de acord cu participarea copilului meu/minorului aflat sub tutela mea la cursurile organizate de Centrul Pro Erudio SRL. Îmi exprim în mod expres și neechivoc acordul privind prelucrarea următoarelor date cu caracter personal ale Minorului aflat sub tutela mea: nume și prenume, vârstă, școala de proveniență, de către Organizator pe întreaga durată a desfășurării cursurilor.",
+          "after": "Citește declarația Pro Erudio privind participarea la cursuri, prelucrarea datelor personale și retragerea consimțământului.",
+          "reason": "Descriere proprie, completă și fără fragmente importate",
+          "certainty": "certain",
+          "sourceDescriptionMatches": true
+        }
+      ],
+      "flags": [
+        "Text juridic autentic: păstrat ca atare. Corectura din document și aprobarea celor declarate aparțin operatorului. Numai descriere SEO propusă."
+      ],
+      "unresolvedBoundarySuggestions": []
+    }
+  ]
+}

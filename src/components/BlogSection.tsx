@@ -6,6 +6,15 @@ import { Link } from "react-router-dom";
 const BlogSection = () => {
   const articles = [
     {
+      title: "Nivelurile de limba engleză A1–C2: ce înseamnă și cum îți afli nivelul?",
+      excerpt:
+        "Descoperă ce înseamnă fiecare nivel de engleză, de la A1 la C2, ce abilități presupune și cum îți poți evalua cunoștințele.",
+      author: "Pro Erudio",
+      date: "Articol publicat",
+      category: "Limba engleză",
+      href: "/niveluri-limba-engleza-a1-a2-b1-b2-c1-c2/",
+    },
+    {
       title: "Examen Cambridge English: de ce să îl susții?",
       excerpt:
         "Un articol despre utilitatea examenelor Cambridge English și despre felul în care acestea pot susține obiectivele academice ale copiilor și adolescenților.",
@@ -22,15 +31,6 @@ const BlogSection = () => {
       date: "Articol publicat",
       category: "Tabere",
       href: "/8-motive-sa-mi-trimit-copilul-tabara",
-    },
-    {
-      title: "Expresii din limbi străine folosite în viața de zi cu zi",
-      excerpt:
-        "O selecție de expresii intrate în comunicarea curentă, utile pentru copiii și adolescenții pasionați de limbi străine.",
-      author: "Pro Erudio",
-      date: "Articol publicat",
-      category: "Limbi străine",
-      href: "/expresii-din-limbi-straine-folosite-in-viata-de-zi-cu-zi/",
     },
     {
       title: "Copii fericiți versus copii de succes",
@@ -71,6 +71,8 @@ const BlogSection = () => {
               />
               <div className="relative h-56 overflow-hidden">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src={getPageImage(article.href)}
                   alt={article.title}
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
