@@ -2,8 +2,8 @@ import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePho
 import heroImage640w from '@/assets/optimized/71e23d55414580-640w.webp';
 import heroImage1280w from '@/assets/optimized/71e23d55414580-1280w.webp';
 import { getPageImage as getContentPageImage } from '@/lib/page-images';
-import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
-import { Languages as ContentLanguagesIcon, UsersRound as ContentUsersRoundIcon, Sprout as ContentSproutIcon, Info as ContentInfoIcon } from 'lucide-react';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { UsersRound as ContentUsersRoundIcon, Sprout as ContentSproutIcon, Info as ContentInfoIcon } from 'lucide-react';
 import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/optimized/71e23d55414580-1920w.webp';
@@ -40,14 +40,6 @@ export default function Page() {
     </section>
   }>
     <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-purple">
-      <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"Happy Confident Me"}>
-        <h1>
-          <strong>Happy Confident Me</strong>
-        </h1>
-        <p>
-          Curs de vară de dezvoltare personală prin limba engleză pentru copii de 10–13 ani.
-        </p>
-      </section>
       <div>
         <div itemProp={"mainContentOfPage"}>
           <div data-id={"12295"}></div>
@@ -60,42 +52,14 @@ export default function Page() {
                       <div>
                         <div>
                           <div>
-                            <figure className={"original-intro-image"}>
-                              <div>
-
-                              </div>
-                            </figure>
-                          </div>
-                          <div>
                             <div>
-
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <ContentHeading as="h2" data-heading-style="h4" icon={ContentLanguagesIcon}>
-                                {"Curs de vară de dezvoltare personală prin limba engleză"}
-                              </ContentHeading>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <ContentHeading as="p" data-heading-style="h5" icon={ContentUsersRoundIcon}>
-                                <span>
-                                  {"Pentru copii de 10 - 13 ani"}
-                                </span>
-                              </ContentHeading>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <ArticleIntroduction title={"Happy Confident Me"} label={"Dezvoltare și încredere"} icon={ContentSproutIcon}><p>
+                              <p>
                                 <span>
                                   {"Inteligență emoțională și socială, gândire pozitivă, mentalitate de învingător, abilități de lucru în echipă, gestionarea eficientă a timpului, empatie, stimă de sine…"}
                                   <br />
                                 </span>
                                 {"sunt doar câțiva termeni adesea vehiculați în diferite contexte în zilele noastre, fiind adesea înțeleși greșit sau superficial."}
-                              </p></ArticleIntroduction>
+                              </p>
                               <p>
                                 {"Dar ce înseamnă ei mai exact?"}
                                 <br />
@@ -139,7 +103,7 @@ export default function Page() {
                                 <div>
                                   <div>
                                     <div>
-                                      <ContentHeading as="h3" icon={ContentSproutIcon}>
+                                      <ContentHeading as="h2" icon={ContentSproutIcon}>
                                         {"Iată principalele teme de discuție:"}
                                       </ContentHeading>
                                       <ol>
@@ -163,7 +127,7 @@ export default function Page() {
                                   </div>
                                   <div>
                                     <div>
-                                      <ContentHeading as="h3" icon={ContentSproutIcon}>
+                                      <ContentHeading as="h2" icon={ContentSproutIcon}>
                                         {"Ce vor face mai exact copiii în timpul cursului?"}
                                       </ContentHeading>
                                       <p>
@@ -173,7 +137,7 @@ export default function Page() {
                                   </div>
                                   <div>
                                     <div>
-                                      <ContentHeading as="h3" icon={ContentSproutIcon}>
+                                      <ContentHeading as="h2" icon={ContentSproutIcon}>
                                         <span>
                                           {"La sfârșitul cursului copiii:"}
                                         </span>
@@ -220,19 +184,6 @@ export default function Page() {
                             </div>
                           </div>
                           <div>
-                            <span>
-                              <span></span>
-                            </span>
-                            <span>
-                              <span></span>
-                            </span>
-                          </div>
-                          <div>
-                            <div>
-                              <div>
-                                <div></div>
-                              </div>
-                            </div>
                             <div>
                               <div>
                                 <div>
@@ -252,7 +203,6 @@ export default function Page() {
   tariff={{ kind: 'standard', price: {"amount":"400","currency":"Lei","unit":"modul de 5 ședințe"} }}
   facts={<>
                                       <span>
-                                        <p></p>
                                         <ul className="course-facts-list">
                                           <li className={"course-fact"}>
                                             <span className={"course-fact-icon"}>
@@ -323,11 +273,6 @@ export default function Page() {
                                     </>}
 />
                                 </div>
-                              </div>
-                            </div>
-                            <div>
-                              <div>
-                                <div></div>
                               </div>
                             </div>
                           </div>
@@ -977,13 +922,6 @@ export default function Page() {
                     </div>
                   </div>
                 </div>
-              </div>
-            </div>
-          </section>
-          <section>
-            <div>
-              <div>
-                <div></div>
               </div>
             </div>
           </section>

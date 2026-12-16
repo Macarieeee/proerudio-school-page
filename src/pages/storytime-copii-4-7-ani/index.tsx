@@ -3,10 +3,9 @@ import heroImage640w from '@/assets/optimized/c5a6b575842341-640w.webp';
 import heroImage1280w from '@/assets/optimized/c5a6b575842341-1280w.webp';
 import ConsentEmbed from '@/components/ConsentEmbed';
 import { getPageImage as getContentPageImage } from '@/lib/page-images';
-import { ArticleIntroduction, ContentHeading } from '@/components/ContentPresentation';
+import { ContentHeading } from '@/components/ContentPresentation';
 import { BookOpen as ContentBookOpenIcon, MessageCircle as ContentMessageCircleIcon, Info as ContentInfoIcon } from 'lucide-react';
 import heroImage from '@/assets/optimized/c5a6b575842341-1920w.webp';
-import MobilePageIntro from '@/components/MobilePageIntro';
 import ContentPageLayout from '@/components/ContentPageLayout';
 import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { Button } from '@/components/ui/button';
@@ -35,11 +34,10 @@ export default function Storytime() {
         </section>
   }>
     <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
-      <MobilePageIntro hideImage slug="storytime-copii-4-7-ani" title="Storytime!" summary="Curs de vară de limba engleză prin povești pentru copii de 4–7 ani. Disponibil la sediu și online." />
-      <ArticleIntroduction title={"Storytime! – Copii 4 - 7 ani"} label={"Lectură și povești"} icon={ContentBookOpenIcon}><p>
+      <p>
         În vacanță e timpul să călătorim. Storytime este mijlocul magic de transport prin care copiii
         trăiesc aventuri de neuitat, iar limba engleză devine instrumentul prin care dezleagă mistere.
-      </p></ArticleIntroduction>
+      </p>
       <section>
         <ContentHeading as="h2" icon={ContentBookOpenIcon}>O călătorie de vară în timp, spațiu și imaginație</ContentHeading>
         <p>Fiecare oră aduce o altă poveste, iar învățarea se face prin joc, dialoguri ghidate, secvențe video, cântece, poezii cu mișcare și activități în echipă.</p>

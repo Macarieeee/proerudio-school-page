@@ -2,8 +2,8 @@ import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePho
 import heroImage640w from '@/assets/optimized/2f5abd4c651a7a-640w.webp';
 import heroImage1280w from '@/assets/optimized/2f5abd4c651a7a-1280w.webp';
 import { getPageImage as getContentPageImage } from '@/lib/page-images';
-import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
-import { MessageCircle as ContentMessageCircleIcon, Languages as ContentLanguagesIcon, UsersRound as ContentUsersRoundIcon, BookOpen as ContentBookOpenIcon, Target as ContentTargetIcon, Info as ContentInfoIcon } from 'lucide-react';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { UsersRound as ContentUsersRoundIcon, BookOpen as ContentBookOpenIcon, Target as ContentTargetIcon, Info as ContentInfoIcon } from 'lucide-react';
 import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/optimized/2f5abd4c651a7a-1920w.webp';
@@ -40,14 +40,6 @@ export default function Page() {
     </section>
   }>
     <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
-      <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"A World Of Words 2"}>
-        <h1>
-          <strong>A World Of Words 2</strong>
-        </h1>
-        <p>
-          Curs de vară de limba engleză pentru copii de 9–12 ani.
-        </p>
-      </section>
       <div>
         <div itemProp={"mainContentOfPage"}>
           <div data-id={"13438"}></div>
@@ -60,42 +52,10 @@ export default function Page() {
                       <div>
                         <div>
                           <div>
-                            <figure className={"original-intro-image"}>
-                              <div>
-
-                              </div>
-                            </figure>
-                          </div>
-                          <div>
                             <div>
-                              <ContentHeading as="h2" icon={ContentMessageCircleIcon}>
-                                <span>
-                                  <strong>{"A WORLD OF WORDS"}</strong>
-                                </span>
-                              </ContentHeading>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <ContentHeading as="h3" data-heading-style="h4" icon={ContentLanguagesIcon}>
-                                {"Curs de vară de limba engleză"}
-                              </ContentHeading>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <ContentHeading as="p" data-heading-style="h5" icon={ContentUsersRoundIcon}>
-                                <span>
-                                  {"Pentru copii de 9 - 12 ani"}
-                                </span>
-                              </ContentHeading>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <ArticleIntroduction title={"A World Of Words 2"} label={"Conversație și comunicare"} icon={ContentMessageCircleIcon}><p>
+                              <p>
                                 {"Comunicarea este mult mai mult decât o înșiruire de cuvinte: este un proces complex de transmitere a mesajelor, atât verbale, cât și nonverbale, presărat cu intenții, dorințe și speranțe. Acest proces este înrădăcinat în natura socială a omului, capacitatea de a comunica eficient fiind o abilitate ce susține dezvoltarea globală armonioasă a unui individ și formarea de relații de calitate și de lungă durată."}
-                              </p></ArticleIntroduction>
+                              </p>
                               <p>
                                 {"Abilitățile de socializare și comunicare sunt potențate de capacitatea copilului de a se exprima într-o limbă străină. Astfel, învățarea limbilor străine de la o vârstă fragedă, cu accent pe exprimare verbală, s-a dovedit a fi extrem de eficientă pentru dezvoltarea ulterioară a copilului, aceste abilități influențând pozitiv rezultatele școlare chiar și, surprinzător, la materii ce țin de aria științelor. În plus, la vârstele mici totul se învață prin joc, deci într-un mod plăcut, adecvat nevoilor copilului."}
                               </p>
@@ -117,7 +77,7 @@ export default function Page() {
                               <p>
                                 {"Caietele și penarele vor fi în general date uitării întrucât scopul principal este încurajarea comunicării orale. Toate materialele și instrumentele fizice vor fi asigurate de profesor."}
                               </p>
-                              <ContentHeading as="h3" icon={ContentBookOpenIcon}>
+                              <ContentHeading as="h2" icon={ContentBookOpenIcon}>
                                 <mark>
                                   <strong>
                                     {"Ce vom face mai exact la curs?"}
@@ -148,7 +108,7 @@ export default function Page() {
                               <div>
                                 {"Fie că împărtășim opinii, oferim păreri, ne contrazicem sau lucrăm împreună în echipe, fie că filmăm un clip sau ne imaginăm o călătorie în spațiu, "}<strong>{"A World of Words"}</strong>{" ne oferă posibilitatea să fim noi înșine și să ne facem auziți într-un spațiu lejer, distractiv și prietenos!"}
                               </div>
-                              <ContentHeading as="h3" icon={ContentTargetIcon}>
+                              <ContentHeading as="h2" icon={ContentTargetIcon}>
                                 <mark>
                                   <strong>
                                     {"Obiectivele cursului de vară:"}
@@ -192,14 +152,6 @@ export default function Page() {
                             </div>
                           </div>
                           <div>
-                            <span>
-                              <span></span>
-                            </span>
-                            <span>
-                              <span></span>
-                            </span>
-                          </div>
-                          <div>
                             <div>
                               <div>
                                 <div>
@@ -216,10 +168,9 @@ export default function Page() {
   fallbackPhoto={<div className={"course-details-photo"} style={{"backgroundImage": "url(\"" + image0 + "\")"}}>
                                         <img loading="lazy" decoding={"async"} alt={"A-WORLD-OF-WORDS-b"} src={"/media/66b218dc7e4564cc1e0a.webp"} />
                                       </div>}
-  tariff={{ kind: 'standard', price: {"amount":"450","currency":"Lei","unit":"modul de 5 ședițe"} }}
+  tariff={{ kind: 'standard', price: {"amount":"450","currency":"Lei","unit":"modul de 5 ședințe"} }}
   facts={<>
                                       <span>
-                                        <p></p>
                                         <ul className="course-facts-list">
                                           <li className={"course-fact"}>
                                             <span className={"course-fact-icon"}>
@@ -957,13 +908,6 @@ export default function Page() {
                     </div>
                   </div>
                 </div>
-              </div>
-            </div>
-          </section>
-          <section>
-            <div>
-              <div>
-                <div></div>
               </div>
             </div>
           </section>

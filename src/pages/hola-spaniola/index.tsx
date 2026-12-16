@@ -1,7 +1,7 @@
 import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
 import { getPageImage as getContentPageImage } from '@/lib/page-images';
-import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
-import { Languages as ContentLanguagesIcon, MapPin as ContentMapPinIcon, UsersRound as ContentUsersRoundIcon, Info as ContentInfoIcon } from 'lucide-react';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { UsersRound as ContentUsersRoundIcon, Info as ContentInfoIcon } from 'lucide-react';
 import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/the-average-student-myth.jpg';
@@ -41,16 +41,6 @@ export default function Page() {
     </section>
   }>
     <article className="summer-language-page language-spanish page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-blue">
-      <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"Hola Spaniola!"}>
-        <h1>
-          <strong>Hola Spaniola!</strong>
-        </h1>
-        <p>
-          Curs de vară de limba spaniolă pentru copii de 9–14 ani.
-          <br />
-          Disponibil la sediu și online.
-        </p>
-      </section>
       <div>
         <div className="course-language-label"><span aria-hidden="true" />Spaniolă<span className="course-language-season">Cursuri de vară</span></div>
       <div itemProp={"mainContentOfPage"}>
@@ -64,50 +54,10 @@ export default function Page() {
                       <div>
                         <div>
                           <div>
-                            <figure className={"original-intro-image"}>
-                              <div>
-
-                              </div>
-                            </figure>
-                          </div>
-                          <div>
                             <div>
-                              <ContentHeading as="h2" icon={ContentLanguagesIcon} className="course-copy-heading">
-                                {"Curs de vară de limba spaniolă"}
-                                <span>
-                                  <strong>{"Hola Spaniola!"}</strong>
-                                </span>
-                              </ContentHeading>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <ContentHeading as="h3" icon={ContentMapPinIcon} className="course-copy-heading">
-                                <span>
-                                  {"Disponibil "}
-                                  <span>
-                                    {"la sediu și"}
-                                  </span>
-                                  {" online!"}
-                                </span>
-                              </ContentHeading>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <div data-href={"https://www.facebook.com/proerudio"} data-layout={"standard"} data-action={"like"} data-show-faces={"false"} data-share={"false"}></div>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <ContentHeading as="p" data-heading-style="h5" icon={ContentUsersRoundIcon} className="course-copy-heading">
-                                <span>
-                                  {"Cursuri pentru copii de 9 - 14 ani"}
-                                </span>
-                              </ContentHeading>
-                              <ArticleIntroduction title={"Hola Spaniola!"} label={"Cursuri Pro Erudio"} icon={ContentLanguagesIcon}><p className="course-copy course-copy-lead">
+                              <p className="course-copy course-copy-lead">
                                 {"Îți place limba spaniolă și știi că în societatea contemporană cunoașterea a cel puțin două limbi străine a devenit o necesitate? Atunci de ce să nu profiți de timpul liber din timpul verii și să urmezi un curs de vară de limba spaniolă la Pro Erudio, fie că vrei să aprofundezi niște cunoștințe deja acumulate, fie că vrei să vezi cum este…"}
-                              </p></ArticleIntroduction>
+                              </p>
                               <p className="course-copy">
                                 {"Lumea avansează cu repeziciune, iar educația și, bineînțeles, metodele de învățare nu pot rămâne în urmă. Cu atât mai puțin cele referitoare la studiul limbilor străine, tot mai importante în orice curriculum vitae într-o societate tot mai globalizată. De aceea, la Pro Erudio credem că importanți sunt copiii, necesitățile lor, iar profesorii sunt cei care trebuie să se adapteze la aceste noi realități."}
                               </p>
@@ -135,7 +85,7 @@ export default function Page() {
                                 <div>
                                   <div>
                                     <div>
-                                      <ContentHeading as="h3" data-heading-style="h4" icon={ContentInfoIcon} className="course-copy-heading">
+                                      <ContentHeading as="h2" data-heading-style="h4" icon={ContentInfoIcon} className="course-copy-heading">
                                         {"Detalii organizatorice:"}
                                       </ContentHeading>
                                     </div>
@@ -162,7 +112,6 @@ export default function Page() {
   tariff={{ kind: 'standard', price: {"amount":"450","currency":"Lei","unit":"modul de 5 ședințe"} }}
   facts={<>
                                       <span>
-                                        <p></p>
                                         <ul className="course-facts-list">
                                           <li className={"course-fact"}>
                                             <span className={"course-fact-icon"}>
@@ -370,11 +319,6 @@ export default function Page() {
                                 </div>
                               </div>
                             </div>
-                            <div>
-                              <div>
-                                <div></div>
-                              </div>
-                            </div>
                           </div>
                           <div>
                             <div>
@@ -386,14 +330,6 @@ export default function Page() {
                                         {"Alte cursuri de vară pentru copii:"}
                                       </ContentHeading>
                                     </div>
-                                  </div>
-                                  <div>
-                                    <span>
-                                      <span></span>
-                                    </span>
-                                    <span>
-                                      <span></span>
-                                    </span>
                                   </div>
                                   <div>
                                     <div className={"related-content-grid"} id={"card-grid-0"}>
@@ -933,13 +869,6 @@ export default function Page() {
                     </div>
                   </div>
                 </div>
-              </div>
-            </div>
-          </section>
-          <section>
-            <div>
-              <div>
-                <div></div>
               </div>
             </div>
           </section>

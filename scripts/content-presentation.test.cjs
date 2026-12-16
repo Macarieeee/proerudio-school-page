@@ -41,8 +41,9 @@ for (const page of pages) {
 }
 assert(enhanced >= Math.floor(pages.length * 0.8), 'Expected presentation throughout the active site');
 assert(headingIcons >= 100, 'Expected contextual section icons in semantic headings');
-assert(introductions >= Math.floor(pages.length * 0.65), 'Expected introduction cards throughout article and course pages');
-for (const folder of ['parler-francais-cest-cool', 'a-world-of-words-2', 'cursuri-de-pregatire-pentru-examene']) {
+const summerMenu = navSummerFolders();
+assert(introductions >= Math.floor(pages.length * 0.65) - summerMenu.length, 'Expected introduction cards outside the summer pages cleaned of repeated titles');
+for (const folder of ['parler-francais-cest-cool', 'cursuri-de-pregatire-pentru-examene']) {
   const page = pages.find(entry => entry.folder === folder);
   const { document } = parseHTML(fs.readFileSync(`dist${page.path}index.html`, 'utf8'));
   assert.equal(document.querySelectorAll('.content-introduction').length, 1, `Missing or duplicated introduction: ${folder}`);
@@ -52,7 +53,24 @@ const { document: calendarDocument } = parseHTML(fs.readFileSync(`dist${calendar
 assert(calendarDocument.querySelector('.content-section-icon .lucide-calendar-days'));
 const words = pages.find(page => page.folder === 'a-world-of-words-2');
 const { document: wordsDocument } = parseHTML(fs.readFileSync(`dist${words.path}index.html`, 'utf8'));
-assert(wordsDocument.querySelector('.content-section-icon .lucide-message-circle'));
-const ageSubtitle = wordsDocument.querySelector('p.content-section-heading .content-section-icon .lucide-users-round')?.closest('p');
-assert.match(ageSubtitle?.textContent || '', /Pentru copii de 9\s*[-–]\s*12 ani/);
+assert.match(wordsDocument.querySelector('.desktop-page-hero')?.textContent || '', /pentru copii de 9\s*[-–]\s*12 ani/i);
+const repeatedAgeHeadings = [...wordsDocument.querySelectorAll('.structured-content .content-section-heading')]
+  .filter(heading => /pentru copii de 9\s*[-–]\s*12 ani/i.test(heading.textContent));
+assert.equal(repeatedAgeHeadings.length, 0, 'Course ages belong in the hero, without a repeated body heading');
+for (const folder of summerMenu) {
+  const summerPage = pages.find(page => page.folder === folder);
+  assert(summerPage, `Missing summer route: ${folder}`);
+  const { document } = parseHTML(fs.readFileSync(`dist${summerPage.path}index.html`, 'utf8'));
+  assert.equal(document.querySelectorAll('.structured-content .mobile-page-intro, .structured-content .content-introduction').length, 0, `Repeated summer introduction: ${folder}`);
+  assert(document.querySelector('.structured-content p')?.textContent.trim(), `Missing unique course description: ${folder}`);
+}
 console.log(`Content presentation verified on ${enhanced} pages, with ${icons} contextual section icons, including ${headingIcons} in semantic headings.`);
+
+function navSummerFolders() {
+  const nav = fs.readFileSync('src/components/EnhancedHeader.tsx', 'utf8');
+  const summer = nav.split('label: "Cursuri de vară"')[1]?.split('label: "Evenimente"')[0];
+  assert(summer, 'Summer navigation is present');
+  const folders = [...summer.matchAll(/c\("[^"]+", "([^"]+)"\)/g)].map(match => match[1].split('/').filter(Boolean).at(-1));
+  assert.equal(folders.length, 22, 'Expected all 22 summer course destinations');
+  return folders;
+}

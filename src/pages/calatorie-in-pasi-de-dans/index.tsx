@@ -1,6 +1,6 @@
 import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
 import { getPageImage as getContentPageImage } from '@/lib/page-images';
-import { ArticleIntroduction, ContentHeading } from '@/components/ContentPresentation';
+import { ContentHeading } from '@/components/ContentPresentation';
 import { Music as ContentMusicIcon, Info as ContentInfoIcon, UsersRound as ContentUsersRoundIcon } from 'lucide-react';
 import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
@@ -37,14 +37,6 @@ export default function Page() {
     </section>
   }>
     <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-purple">
-      <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"Călătorie în jurul lumii în pași de dans!"}>
-        <h1>
-          <strong>Călătorie în jurul lumii în pași de dans!</strong>
-        </h1>
-        <p>
-          Curs de vară de dans pentru copii de 5–12 ani.
-        </p>
-      </section>
       <div>
         <div itemProp={"mainContentOfPage"}>
           <div data-id={"13543"}></div>
@@ -57,29 +49,7 @@ export default function Page() {
                       <div>
                         <div>
                           <div>
-                            <figure className={"original-intro-image"}>
-                              <div>
-
-                              </div>
-                            </figure>
-                          </div>
-                          <div>
                             <div>
-                              <ArticleIntroduction title={"Călătorie în jurul lumii în pași de dans!"} label={"Muzică și mișcare"} icon={ContentMusicIcon}><p>
-                                <strong>
-                                  {"☀️ "}
-                                </strong>
-                                <strong>
-                                  {"VARA ACEASTA CĂLĂTORIM ÎN JURUL LUMII… ÎN PAȘI DE DANS! "}
-                                </strong>
-                                <strong>
-                                  {"🌍💃🕺"}
-                                </strong>
-                              </p></ArticleIntroduction>
-                              <p>
-                                {"Cursuri de vară pentru copii"}
-                              </p>
-                              <p></p>
                               <p>
                                 {"În perioada 22 iunie – 28 august transformăm vacanța într-o aventură plină de ritm, energie și voie bună! ✨"}
                                 <br />
@@ -88,12 +58,10 @@ export default function Page() {
                               <p>
                                 {"Dacă îți place să dansezi, dar în timpul anului școlar nu ai mereu timp pentru cursuri, sau dacă ești deja un mic dansator și vrei să încerci stiluri noi, atunci acest program este pentru tine! Te invităm să descoperim lumea pas cu pas… dans cu dans! 🌟"}
                               </p>
-                              <p></p>
-                              <ContentHeading as="h3" icon={ContentMusicIcon}>{"La fiecare întâlnire nu vor lipsi:"}</ContentHeading>
+                              <ContentHeading as="h2" icon={ContentMusicIcon}>{"La fiecare întâlnire nu vor lipsi:"}</ContentHeading>
                               <ul><li>{"încălzirea și jocurile de energizare;"}</li><li>{"exercițiile de gimnastică și stretching;"}</li><li>{"exercițiile pentru coordonare, ritm și expresivitate;"}</li><li>{"mini-coregrafii distractive;"}</li><li>{"jocurile muzicale și activitățile de echipă;"}</li><li>{"zâmbetele, aplauzele și buna dispoziție! 😊"}</li></ul>
-                              <ContentHeading as="h3" icon={ContentMusicIcon}>{"Ce dezvoltăm prin dans?"}</ContentHeading><ul><li>{"motricitatea și coordonarea;"}</li><li>{"postura și eleganța mișcărilor;"}</li><li>{"încrederea în sine și exprimarea emoțiilor;"}</li><li>{"disciplina și obiceiurile sănătoase prin mișcare;"}</li><li>{"spiritul de echipă și socializarea;"}</li><li>{"creativitatea și imaginația;"}</li><li>{"curiozitatea pentru alte culturi și tradiții."}</li></ul>
-                              <p></p>
-                              <ContentHeading as="h3" icon={ContentMusicIcon}>{"CĂLĂTORIE ÎN JURUL LUMII ÎN PAȘI DE DANS!"}</ContentHeading>
+                              <ContentHeading as="h2" icon={ContentMusicIcon}>{"Ce dezvoltăm prin dans?"}</ContentHeading><ul><li>{"motricitatea și coordonarea;"}</li><li>{"postura și eleganța mișcărilor;"}</li><li>{"încrederea în sine și exprimarea emoțiilor;"}</li><li>{"disciplina și obiceiurile sănătoase prin mișcare;"}</li><li>{"spiritul de echipă și socializarea;"}</li><li>{"creativitatea și imaginația;"}</li><li>{"curiozitatea pentru alte culturi și tradiții."}</li></ul>
+                              <ContentHeading as="h2" icon={ContentMusicIcon}>{"Programul atelierelor de dans"}</ContentHeading>
                               <ContentHeading as="h3" icon={ContentMusicIcon}>{"IUNIE"}</ContentHeading>
                               <p>
                                 {"21-26 iunie –"}
@@ -228,14 +196,6 @@ export default function Page() {
                             </div>
                           </div>
                           <div>
-                            <span>
-                              <span></span>
-                            </span>
-                            <span>
-                              <span></span>
-                            </span>
-                          </div>
-                          <div>
                             <div>
                               <div>
                                 <div>
@@ -255,7 +215,6 @@ export default function Page() {
   tariff={{ kind: 'standard', price: {"amount":"200","currency":"Lei","unit":"pachetul de 6 ședințe*"} }}
   facts={<>
                                       <span>
-                                        <p></p>
                                         <ul className="course-facts-list">
                                           <li className={"course-fact"}>
                                             <span className={"course-fact-icon"}>
@@ -975,13 +934,6 @@ export default function Page() {
                     </div>
                   </div>
                 </div>
-              </div>
-            </div>
-          </section>
-          <section>
-            <div>
-              <div>
-                <div></div>
               </div>
             </div>
           </section>

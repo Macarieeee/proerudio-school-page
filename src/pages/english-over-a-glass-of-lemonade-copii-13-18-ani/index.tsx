@@ -1,7 +1,7 @@
 import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
 import { getPageImage as getContentPageImage } from '@/lib/page-images';
-import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
-import { Languages as ContentLanguagesIcon, MapPin as ContentMapPinIcon, UsersRound as ContentUsersRoundIcon, MessageCircle as ContentMessageCircleIcon, Camera as ContentCameraIcon, Info as ContentInfoIcon } from 'lucide-react';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { UsersRound as ContentUsersRoundIcon, MessageCircle as ContentMessageCircleIcon, Camera as ContentCameraIcon, Info as ContentInfoIcon } from 'lucide-react';
 import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/3afd7962e92217458ad4e0ec5e0e03f32e9d02ca_1600x1200.jpg';
@@ -40,16 +40,6 @@ export default function Page() {
     </section>
   }>
     <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
-      <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"Find Your Voice – Copii 13 - 18 ani"}>
-        <h1>
-          <strong>Find Your Voice</strong>
-        </h1>
-        <p>
-          Curs de vară de limba engleză pentru adolescenți de 13–18 ani.
-          <br />
-          Disponibil la sediu și online.
-        </p>
-      </section>
       <div>
         <div itemProp={"mainContentOfPage"}>
           <div data-id={"355"}></div>
@@ -62,52 +52,12 @@ export default function Page() {
                       <div>
                         <div>
                           <div>
-                            <figure className={"original-intro-image"}>
-                              <div>
-
-                              </div>
-                            </figure>
-                          </div>
-                          <div>
                             <div>
-                              <ContentHeading as="h2" icon={ContentLanguagesIcon}>
-                                {"Cursuri de vară de limba engleză"}
-                                <span>
-                                  <strong>{"Find Your Voice"}</strong>{" "}
-                                </span>
-                              </ContentHeading>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <ContentHeading as="h3" icon={ContentMapPinIcon}>
-                                <span>
-                                  {"Disponibil "}
-                                </span>
-                                {"la sediu și"}
-                                <span>
-                                  {" online!"}
-                                </span>
-                              </ContentHeading>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <div data-href={"https://www.facebook.com/proerudio"} data-layout={"standard"} data-action={"like"} data-show-faces={"false"} data-share={"false"}></div>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <ContentHeading as="p" data-heading-style="h5" icon={ContentUsersRoundIcon}>
-                                <span>
-                                  {"Cursuri pentru copii de 13 - 18 ani"}
-                                </span>
-                              </ContentHeading>
-                              <ArticleIntroduction title={"Find Your Voice – Copii 13 - 18 ani"} label={"Conversație în limba engleză"} icon={ContentMessageCircleIcon}><p>
+                              <p>
                                 {"Este vară, este cald și avem mult timp de pierdut, deci momentul cel mai potrivit să ne adunăm să depănăm amintiri, să intrăm în polemici prietenoase pe teme arzătoare și de ce nu, să ne răcorim sufletul cu un pahar de limonadă în față. Dar dacă e să fie petrecere, atunci să fie în limba engleză ca să și câștigăm câte ceva, de exemplu fluență în exprimare, coerență în organizarea discursului, rapiditate în procesarea întrebării și pregătirea răspunsului, spontaneitate și creativitate în argumentație etc."}
-                              </p></ArticleIntroduction>
+                              </p>
 
-                              <ContentHeading as="h3" data-heading-style="h5" icon={ContentMessageCircleIcon}>
+                              <ContentHeading as="h2" data-heading-style="h5" icon={ContentMessageCircleIcon}>
                                 {"Dintre temele abordate amintim:"}
                               </ContentHeading>
                             </div>
@@ -134,18 +84,6 @@ export default function Page() {
                                         <li>
                                           {"Bribery and corruption (rewards, gifts, bribes, perks – is there any difference?)"}
                                         </li>
-                                      </ul>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
-                            <div>
-                              <div>
-                                <div>
-                                  <div>
-                                    <div>
-                                      <ul>
                                         <li>
                                           {"Designer people – how far should we go?"}
                                         </li>
@@ -192,11 +130,10 @@ export default function Page() {
                                 <div>
                                   <div>
                                     <div>
-                                      <ContentHeading as="h4" icon={ContentCameraIcon}>
+                                      <ContentHeading as="h3" icon={ContentCameraIcon}>
                                         {"Câteva imagini de la cursurile de vară:"}
                                       </ContentHeading>
                                       <div id={"jig1"} className={"photo-gallery"}>
-                                        <div></div>
                                       </div>
                                       <p>
                                         {"Mai multe imagini găsiți aici: Galerie “"}
@@ -222,14 +159,6 @@ export default function Page() {
                                       </ContentHeading>
                                     </div>
                                   </div>
-                                  <div>
-                                    <span>
-                                      <span></span>
-                                    </span>
-                                    <span>
-                                      <span></span>
-                                    </span>
-                                  </div>
                                 </div>
                               </div>
                             </div>
@@ -252,7 +181,6 @@ export default function Page() {
   tariff={{ kind: 'standard', price: {"amount":"450","currency":"Lei","unit":"modul de 5 ședințe"} }}
   facts={<>
                                       <span>
-                                        <p></p>
                                         <ul className="course-facts-list">
                                           <li className={"course-fact"}>
                                             <span className={"course-fact-icon"}>
@@ -475,11 +403,6 @@ export default function Page() {
                                 </div>
                               </div>
                             </div>
-                            <div>
-                              <div>
-                                <div></div>
-                              </div>
-                            </div>
                           </div>
                           <div>
                             <div>
@@ -491,14 +414,6 @@ export default function Page() {
                                         {"Alte cursuri de vară pentru copii:"}
                                       </ContentHeading>
                                     </div>
-                                  </div>
-                                  <div>
-                                    <span>
-                                      <span></span>
-                                    </span>
-                                    <span>
-                                      <span></span>
-                                    </span>
                                   </div>
                                   <div>
                                     <div className={"related-content-grid"} id={"card-grid-0"}>
@@ -1018,13 +933,6 @@ export default function Page() {
                     </div>
                   </div>
                 </div>
-              </div>
-            </div>
-          </section>
-          <section>
-            <div>
-              <div>
-                <div></div>
               </div>
             </div>
           </section>

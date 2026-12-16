@@ -2,8 +2,8 @@ import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePho
 import heroImage640w from '@/assets/optimized/d06147f58de787-640w.webp';
 import heroImage1280w from '@/assets/optimized/d06147f58de787-1280w.webp';
 import { getPageImage as getContentPageImage } from '@/lib/page-images';
-import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
-import { BookOpen as ContentBookOpenIcon, MapPin as ContentMapPinIcon, Languages as ContentLanguagesIcon, Target as ContentTargetIcon, Info as ContentInfoIcon, UsersRound as ContentUsersRoundIcon } from 'lucide-react';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { BookOpen as ContentBookOpenIcon, Target as ContentTargetIcon, Info as ContentInfoIcon, UsersRound as ContentUsersRoundIcon } from 'lucide-react';
 import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/optimized/d06147f58de787-1920w.webp';
@@ -43,16 +43,6 @@ export default function Page() {
     </section>
   }>
     <article className="summer-language-page language-french page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-blue">
-      <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"Apprendre en s\\’amusant"}>
-        <h1>
-          <strong>Apprendre en s’amusant</strong>
-        </h1>
-        <p>
-          Curs de vară de limba franceză pentru copii de 10–13 ani.
-          <br />
-          Disponibil la sediu și online.
-        </p>
-      </section>
       <div>
         <div className="course-language-label"><span aria-hidden="true" />Franceză<span className="course-language-season">Cursuri de vară</span></div>
       <div itemProp={"mainContentOfPage"}>
@@ -66,52 +56,18 @@ export default function Page() {
                       <div>
                         <div>
                           <div>
-                            <figure className={"original-intro-image"}>
-                              <div>
-
-                              </div>
-                            </figure>
-                          </div>
-                          <div>
                             <div>
-                              <ContentHeading as="h2" icon={ContentBookOpenIcon} className="course-copy-heading">
-                                {"Cursuri intensive de vară"}
-                                <br />
-                                <span>
-                                  <strong>{"Apprendre en s’amusant"}</strong>
-                                  <br />
-                                </span>
-                              </ContentHeading>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <ContentHeading as="h3" icon={ContentMapPinIcon} className="course-copy-heading">
-                                <span>
-                                  {"Disponibil "}
-                                </span>
-                                {"la sediu și"}
-                                <span>
-                                  {" online!"}
-                                </span>
-                              </ContentHeading>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <ContentHeading as="h4" icon={ContentLanguagesIcon} className="course-copy-heading">
-                                {"Cursuri de limba franceză pentru copii de 10 - 13 ani (nivel începător A1)"}
-                              </ContentHeading>
+                              <p>{"Nivel recomandat: începător (A1)."}</p>
 
                             </div>
                           </div>
                           <div>
                             <div>
-                              <ArticleIntroduction title={"Apprendre en s’amusant"} label={"Idei și povești Pro Erudio"} icon={ContentBookOpenIcon}><p className="course-copy course-copy-lead">
+                              <p className="course-copy course-copy-lead">
                                 <span>
                                   {"Îți place limba franceză și știi că în societatea contemporană cunoașterea a cel puțin două limbi străine a devenit o necesitate? Atunci de ce să nu profiți de timpul liber din vară și să urmezi un curs intensiv de limbă franceză?"}
                                 </span>
-                              </p></ArticleIntroduction>
+                              </p>
                               <p className="course-copy">
                                 <span>
                                   <strong>
@@ -142,7 +98,7 @@ export default function Page() {
                           </div>
                           <div>
                             <div>
-                              <ContentHeading as="h3" icon={ContentBookOpenIcon} className="course-copy-heading">
+                              <ContentHeading as="h2" icon={ContentBookOpenIcon} className="course-copy-heading">
                                 {"Ce vom face?"}
                               </ContentHeading>
                               <ul className="course-discovery-grid"><li>{"ne vom juca cu literele/grupurile de litere, cifrele"}</li>
@@ -156,7 +112,7 @@ export default function Page() {
                           </div>
                           <div>
                             <div>
-                              <ContentHeading as="h3" icon={ContentTargetIcon} className="course-copy-heading">
+                              <ContentHeading as="h2" icon={ContentTargetIcon} className="course-copy-heading">
                                 {"Obiective"}
                               </ContentHeading>
                               <ul className="course-discovery-grid"><li>{"familiarizarea cu regulile de citire/pronunție în limba franceză"}</li>
@@ -337,17 +293,6 @@ export default function Page() {
                                 <div>
                                   <div>
                                     <div>
-                                      <div data-href={"https://www.facebook.com/proerudio"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"false"}></div>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
-                            <div>
-                              <div>
-                                <div>
-                                  <div>
-                                    <div>
                                       <div data-href={"https://www.facebook.com/proerudio"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"false"}>
                                         <div>
                                           <div className={"course-share"}>
@@ -452,14 +397,6 @@ export default function Page() {
                                         {"Alte cursuri de vară pentru copii:"}
                                       </ContentHeading>
                                     </div>
-                                  </div>
-                                  <div>
-                                    <span>
-                                      <span></span>
-                                    </span>
-                                    <span>
-                                      <span></span>
-                                    </span>
                                   </div>
                                   <div>
                                     <div className={"related-content-grid"} id={"card-grid-0"}>
@@ -979,13 +916,6 @@ export default function Page() {
                     </div>
                   </div>
                 </div>
-              </div>
-            </div>
-          </section>
-          <section>
-            <div>
-              <div>
-                <div></div>
               </div>
             </div>
           </section>

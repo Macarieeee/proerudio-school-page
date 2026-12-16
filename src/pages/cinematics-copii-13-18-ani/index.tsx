@@ -1,7 +1,7 @@
 import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
 import { getPageImage as getContentPageImage } from '@/lib/page-images';
-import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
-import { Languages as ContentLanguagesIcon, MapPin as ContentMapPinIcon, UsersRound as ContentUsersRoundIcon, Video as ContentVideoIcon, Target as ContentTargetIcon, Info as ContentInfoIcon } from 'lucide-react';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { UsersRound as ContentUsersRoundIcon, Video as ContentVideoIcon, Target as ContentTargetIcon, Info as ContentInfoIcon } from 'lucide-react';
 import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/360_F_910386838_ieZpDKPnoAPW7yULHHohWtxqdIga2yPc.jpg';
@@ -40,16 +40,6 @@ export default function Page() {
     </section>
   }>
     <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-purple">
-      <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"Cinematics – Copii 13 - 18 ani"}>
-        <h1>
-          <strong>Cinematics</strong>
-        </h1>
-        <p>
-          Curs de vară de limba engleză prin film pentru adolescenți de 13–18 ani.
-          <br />
-          Disponibil la sediu și online.
-        </p>
-      </section>
       <div>
         <div itemProp={"mainContentOfPage"}>
           <div data-id={"360"}></div>
@@ -62,50 +52,10 @@ export default function Page() {
                       <div>
                         <div>
                           <div>
-                            <figure className={"original-intro-image"}>
-                              <div>
-
-                              </div>
-                            </figure>
-                          </div>
-                          <div>
                             <div>
-                              <ContentHeading as="h2" icon={ContentLanguagesIcon}>
-                                {"Cursuri de vară de limba engleză"}
-                                <span>
-                                  <strong>{"Cinematics"}</strong>
-                                </span>
-                              </ContentHeading>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <ContentHeading as="h3" icon={ContentMapPinIcon}>
-                                <span>
-                                  {"Disponibil "}
-                                </span>
-                                {"la sediu și"}
-                                <span>
-                                  {" online!"}
-                                </span>
-                              </ContentHeading>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <div data-href={"https://www.facebook.com/proerudio"} data-layout={"standard"} data-action={"like"} data-show-faces={"false"} data-share={"false"}></div>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <ContentHeading as="p" data-heading-style="h5" icon={ContentUsersRoundIcon}>
-                                <span>
-                                  {"Cursuri pentru copii de 13 - 18 ani"}
-                                </span>
-                              </ContentHeading>
-                              <ArticleIntroduction title={"Cinematics – Copii 13 - 18 ani"} label={"Povești pe ecran"} icon={ContentVideoIcon}><p>
+                              <p>
                                 {"Fie că te consideri un adevărat cinefil sau doar îți plac filmele, acest curs este pentru tine. Hai să explorezi alături de noi lumea filmelor, de la cele mute, alb-negru, la ultimele tehnologii ale animației și efectelor speciale. Vom parcurge împreună o întreagă istorie: mari actori și regizori ai trecutului, oameni care au revoluționat industria filmului și au pavat drumul către imaginile impresionante de care ne bucurăm astăzi."}
-                              </p></ArticleIntroduction>
+                              </p>
                               <p>
                                 {"Vom descoperi tematici și motive comune, proiectarea societății în film și, desigur, implicarea noastră ca indivizi în poveștile de pe marile ecrane. Vom discuta despre influența filmului în viețile noastre și puterea realității în lumea filmului. De asemenea, vom discuta despre dramatizarea marilor romane și diferențele dintre lectura unei cărți și vizionarea unui film."}
                               </p>
@@ -133,18 +83,6 @@ export default function Page() {
                                         <li>
                                           {"Filmul horror/thriller"}
                                         </li>
-                                      </ul>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
-                            <div>
-                              <div>
-                                <div>
-                                  <div>
-                                    <div>
-                                      <ul>
                                         <li>
                                           {"Filme SF și de acțiune"}
                                         </li>
@@ -176,7 +114,7 @@ export default function Page() {
                                         <br />
                                         {"\nSelecția filmelor ce urmează a fi discutate se va face împreună cu copiii în cadrul primului curs. Titlurile de mai sus sunt doar orientative, însă temele de discuție se vor păstra întrucât considerăm că lărgirea orizontului în privința filmului este esențială la copiii de această vârstă."}
                                       </p>
-                                      <ContentHeading as="h3" data-heading-style="h5" icon={ContentTargetIcon}>
+                                      <ContentHeading as="h2" data-heading-style="h5" icon={ContentTargetIcon}>
                                         <strong>
                                           {"Obiectivele cursului:"}
                                         </strong>
@@ -205,9 +143,9 @@ export default function Page() {
                                 <div>
                                   <div>
                                     <div>
-                                      <ContentHeading as="h4" icon={ContentVideoIcon}>
+                                      <ContentHeading as="h3" icon={ContentVideoIcon}>
                                         <a href={"/cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1/"} target={"_blank"} rel={"noopener noreferrer"}>
-                                          {"Curs"}
+                                          {"Curs "}
                                           <span>
                                             <strong>{"Cinematics"}</strong>{" "}
                                             <span>
@@ -233,16 +171,10 @@ export default function Page() {
                                         </span>
                                       </p>
                                       <p>
-                                        {"Așa cum stă bine unui curs introductiv, prima sesiune a fost dedicată primelor încercări cinematografice.Am învățat despre primul “motion picture”, prima proiecție cu public, primul film original, pentru ca apoi să discutăm despre…"}
-                                        <span>
-                                          <span>
-                                            <span>
-                                              <a href={"/cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1/"}>
-                                                {"citește mai multe"}
-                                              </a>
-                                            </span>
-                                          </span>
-                                        </span>
+                                        {"Așa cum stă bine unui curs introductiv, prima sesiune a fost dedicată primelor încercări cinematografice. Am învățat despre primul “motion picture”, prima proiecție cu public, primul film original, pentru ca apoi să discutăm despre… "}
+                                        <a href={"/cursuri-de-vara-in-limba-engleza-cinematics-sesiunea-1/"}>
+                                          {"citește mai multe"}
+                                        </a>
                                       </p>
                                     </div>
                                   </div>
@@ -260,14 +192,6 @@ export default function Page() {
                                         {"Detalii organizatorice:"}
                                       </ContentHeading>
                                     </div>
-                                  </div>
-                                  <div>
-                                    <span>
-                                      <span></span>
-                                    </span>
-                                    <span>
-                                      <span></span>
-                                    </span>
                                   </div>
                                 </div>
                               </div>
@@ -291,7 +215,6 @@ export default function Page() {
   tariff={{ kind: 'standard', price: {"amount":"400","currency":"Lei","unit":"modul de o săptămână"} }}
   facts={<>
                                       <span>
-                                        <p></p>
                                         <ul className="course-facts-list">
                                           <li className={"course-fact"}>
                                             <span className={"course-fact-icon"}>
@@ -394,17 +317,6 @@ export default function Page() {
                             </div>
                           </div>
                           <div>
-                            <div>
-                              <div>
-                                <div>
-                                  <div>
-                                    <div>
-                                      <div data-href={"https://www.facebook.com/proerudio"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"false"}></div>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
                             <div>
                               <div>
                                 <div>
@@ -514,14 +426,6 @@ export default function Page() {
                                         {"Alte cursuri de vară pentru copii:"}
                                       </ContentHeading>
                                     </div>
-                                  </div>
-                                  <div>
-                                    <span>
-                                      <span></span>
-                                    </span>
-                                    <span>
-                                      <span></span>
-                                    </span>
                                   </div>
                                   <div>
                                     <div className={"related-content-grid"} id={"card-grid-0"}>
@@ -1041,13 +945,6 @@ export default function Page() {
                     </div>
                   </div>
                 </div>
-              </div>
-            </div>
-          </section>
-          <section>
-            <div>
-              <div>
-                <div></div>
               </div>
             </div>
           </section>

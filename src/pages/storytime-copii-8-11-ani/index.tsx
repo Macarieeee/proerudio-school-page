@@ -2,8 +2,8 @@ import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePho
 import heroImage640w from '@/assets/optimized/c5a6b575842341-640w.webp';
 import heroImage1280w from '@/assets/optimized/c5a6b575842341-1280w.webp';
 import { getPageImage as getContentPageImage } from '@/lib/page-images';
-import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
-import { UsersRound as ContentUsersRoundIcon, MapPin as ContentMapPinIcon, BookOpen as ContentBookOpenIcon, Info as ContentInfoIcon } from 'lucide-react';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { UsersRound as ContentUsersRoundIcon, BookOpen as ContentBookOpenIcon, Info as ContentInfoIcon } from 'lucide-react';
 import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/optimized/c5a6b575842341-1920w.webp';
@@ -42,16 +42,6 @@ export default function Page() {
     </section>
   }>
     <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
-      <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"Storytime! – Copii 8 - 11 ani"}>
-        <h1>
-          <strong>Storytime!</strong>
-        </h1>
-        <p>
-          Curs de vară de limba engleză prin povești pentru copii de 8–11 ani.
-          <br />
-          Disponibil la sediu și online.
-        </p>
-      </section>
       <div>
         <div itemProp={"mainContentOfPage"}>
           <div data-id={"335"}></div>
@@ -64,53 +54,12 @@ export default function Page() {
                       <div>
                         <div>
                           <div>
-                            <figure className={"original-intro-image"}>
-                              <div>
-
-                              </div>
-                            </figure>
-                          </div>
-                          <div>
-                            <div>
-                              <ContentHeading as="h2" icon={ContentUsersRoundIcon}>
-                                {"Cursuri intensive de vară pentru copii"}
-                                <span>
-                                  <strong>{"Storytime!"}</strong>
-                                </span>
-                              </ContentHeading>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <ContentHeading as="h3" icon={ContentMapPinIcon}>
-                                <span>
-                                  {"Disponibil "}
-                                </span>
-                                {"la sediu"}
-                                <span>
-                                  {" și online!"}
-                                </span>
-                              </ContentHeading>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <div data-href={"https://www.facebook.com/proerudio"} data-layout={"standard"} data-action={"like"} data-show-faces={"false"} data-share={"false"}></div>
-                            </div>
-                          </div>
-                          <div>
                             <div>
                               <div>
                                 <div>
                                   <div>
                                     <div>
-                                      <ArticleIntroduction title={"Storytime! – Copii 8 - 11 ani"} label={"Lectură și povești"} icon={ContentBookOpenIcon}><p>
-                                        <strong>
-                                          <span>
-                                            {"Engleză prin povești – pentru copii de 8 - 11 ani (nivel elementar)"}
-                                          </span>
-                                        </strong>
-                                      </p></ArticleIntroduction>
+                                      <p>{"Nivel recomandat: elementar."}</p>
                                       <p>
                                         {"Literatura britanică este plină de povești și personaje celebre, iar în această vară vă invităm să le explorăm împreună."}
                                         <br />
@@ -121,7 +70,7 @@ export default function Page() {
                                         <br />
                                         {"\nFiecare poveste este o oportunitate de învățare, de exprimare a creativității prin schimbarea perspectivei narative sau a sfârșitului, prin asumarea de roluri și inventarea de replici, dar și prin formularea de opinii și argumente în cadrul discuțiilor despre lecturile parcurse. Iar fiindcă știm că în zilele noastre mijloacele media sunt atracția tuturor activităților, vom avea și momente video și jocuri interactive în care copiii vor avea ocazia să rezolve enigme, să răspundă la întrebări, să câștige concursuri etc."}
                                       </p>
-                                      <ContentHeading as="h3" icon={ContentBookOpenIcon}>
+                                      <ContentHeading as="h2" icon={ContentBookOpenIcon}>
                                         {"La sfârșitul cursului copiii:"}
                                       </ContentHeading>
                                       <ul>
@@ -151,9 +100,9 @@ export default function Page() {
                                 <div>
                                   <div>
                                     <div>
-                                      <ContentHeading as="h4" icon={ContentBookOpenIcon}>
+                                      <ContentHeading as="h3" icon={ContentBookOpenIcon}>
                                         <a href={"/storytime-13-24-iulie/"} target={"_blank"} rel={"noopener noreferrer"}>
-                                          {"Curs"}
+                                          {"Curs "}
                                           <span>
                                             <strong>{"Storytime"}</strong>{" "}
                                             <span>
@@ -206,14 +155,6 @@ export default function Page() {
                                       </ContentHeading>
                                     </div>
                                   </div>
-                                  <div>
-                                    <span>
-                                      <span></span>
-                                    </span>
-                                    <span>
-                                      <span></span>
-                                    </span>
-                                  </div>
                                 </div>
                               </div>
                             </div>
@@ -238,7 +179,6 @@ export default function Page() {
   tariff={{ kind: 'standard', price: {"amount":"400","currency":"Lei","unit":"modul de o săptămână"} }}
   facts={<>
                                       <span>
-                                        <p></p>
                                         <ul className="course-facts-list">
                                           <li className={"course-fact"}>
                                             <span className={"course-fact-icon"}>
@@ -435,11 +375,6 @@ export default function Page() {
                                 </div>
                               </div>
                             </div>
-                            <div>
-                              <div>
-                                <div></div>
-                              </div>
-                            </div>
                           </div>
                           <div>
                             <div>
@@ -451,14 +386,6 @@ export default function Page() {
                                         {"Alte cursuri de vară pentru copii:"}
                                       </ContentHeading>
                                     </div>
-                                  </div>
-                                  <div>
-                                    <span>
-                                      <span></span>
-                                    </span>
-                                    <span>
-                                      <span></span>
-                                    </span>
                                   </div>
                                   <div>
                                     <div className={"related-content-grid"} id={"card-grid-0"}>
@@ -978,13 +905,6 @@ export default function Page() {
                     </div>
                   </div>
                 </div>
-              </div>
-            </div>
-          </section>
-          <section>
-            <div>
-              <div>
-                <div></div>
               </div>
             </div>
           </section>

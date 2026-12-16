@@ -2,8 +2,8 @@ import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePho
 import heroImage640w from '@/assets/optimized/b0af525cc4648b-640w.webp';
 import heroImage1280w from '@/assets/optimized/b0af525cc4648b-1280w.webp';
 import { getPageImage as getContentPageImage } from '@/lib/page-images';
-import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
-import { Languages as ContentLanguagesIcon, UsersRound as ContentUsersRoundIcon, PencilLine as ContentPencilLineIcon, Info as ContentInfoIcon } from 'lucide-react';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { UsersRound as ContentUsersRoundIcon, PencilLine as ContentPencilLineIcon, Info as ContentInfoIcon } from 'lucide-react';
 import CourseComparison from '@/components/CourseComparison';
 import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/optimized/b0af525cc4648b-1467w.webp';
@@ -40,14 +40,6 @@ export default function Page() {
     </section>
   }>
     <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
-      <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"Editors’ Club"}>
-        <h1>
-          <strong>Editors’ Club</strong>
-        </h1>
-        <p>
-          Curs de vară de editare foto-video în limba engleză pentru copii de 10–13 ani.
-        </p>
-      </section>
       <div>
         <div itemProp={"mainContentOfPage"}>
           <div data-id={"13039"}></div>
@@ -75,44 +67,8 @@ export default function Page() {
                       <div>
                         <div>
                           <div>
-                            <figure>
-                              <div>
-
-                              </div>
-                            </figure>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  <div>
-                    <div>
-                      <div>
-                        <div>
-                          <div>
                             <div>
-
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <ContentHeading as="h2" data-heading-style="h4" icon={ContentLanguagesIcon}>
-                                {"Curs de vară – limba engleză"}
-                              </ContentHeading>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <ContentHeading as="p" data-heading-style="h5" icon={ContentUsersRoundIcon}>
-                                <span>
-                                  {"Pentru copii de 10–13 ani"}
-                                </span>
-                              </ContentHeading>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <ArticleIntroduction title={"Editors’ Club"} label={"Cuvinte și creativitate"} icon={ContentPencilLineIcon}><p>{"Într-o lume în care telefoanele mobile facilitează înregistrarea video, audio și fotografierea, din ce în ce mai mulți dintre noi explorăm opțiunile și instrumentele pe care acestea le oferă."}</p></ArticleIntroduction>
+                              <p>{"Într-o lume în care telefoanele mobile facilitează înregistrarea video, audio și fotografierea, din ce în ce mai mulți dintre noi explorăm opțiunile și instrumentele pe care acestea le oferă."}</p>
 <p>
                                 {"Internetul este o altă resursă care ne permite să ne jucăm de-a editorii și să lăsăm creativitatea să înflorească. Pentru toți cei pasionați de arta vizuală, dar și pentru cei care sunt fascinați de lumea "}
                                 <em>
@@ -143,7 +99,7 @@ export default function Page() {
                           </div>
                           <div>
                             <div>
-                              <ContentHeading as="h3" icon={ContentPencilLineIcon}>
+                              <ContentHeading as="h2" icon={ContentPencilLineIcon}>
                                 {"Ce te așteaptă în cadrul cursului:"}
                               </ContentHeading>
                               <p>
@@ -211,14 +167,6 @@ export default function Page() {
                                 {"Detalii organizatorice:"}
                               </ContentHeading>
                             </div>
-                          </div>
-                          <div>
-                            <span>
-                              <span></span>
-                            </span>
-                            <span>
-                              <span></span>
-                            </span>
                           </div>
                           <div>
                             <div>
@@ -311,13 +259,6 @@ export default function Page() {
                                     </> }
   ]}
 />
-                                </div>
-                              </div>
-                            </div>
-                            <div>
-                              <div>
-                                <div>
-
                                 </div>
                               </div>
                             </div>
@@ -968,13 +909,6 @@ export default function Page() {
                     </div>
                   </div>
                 </div>
-              </div>
-            </div>
-          </section>
-          <section>
-            <div>
-              <div>
-                <div></div>
               </div>
             </div>
           </section>

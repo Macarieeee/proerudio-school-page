@@ -1,7 +1,7 @@
 import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
 import ConsentEmbed from '@/components/ConsentEmbed';
 import { getPageImage as getContentPageImage } from '@/lib/page-images';
-import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
+import { ContentHeading } from '@/components/ContentPresentation';
 import { Theater as ContentTheaterIcon, UsersRound as ContentUsersRoundIcon, Camera as ContentCameraIcon, Info as ContentInfoIcon } from 'lucide-react';
 import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
@@ -39,14 +39,6 @@ export default function Page() {
     </section>
   }>
     <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-purple">
-      <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"Be DRAMAtic! – Copii 9 - 12 ani"}>
-        <h1>
-          <strong>Be DRAMAtic!</strong>
-        </h1>
-        <p>
-          Curs de vară de limba engleză prin teatru pentru copii de 9–12 ani.
-        </p>
-      </section>
       <div>
         <div itemProp={"mainContentOfPage"}>
           <div data-id={"342"}></div>
@@ -59,39 +51,13 @@ export default function Page() {
                       <div>
                         <div>
                           <div>
-                            <figure className={"original-intro-image"}>
-                              <div>
-
-                              </div>
-                            </figure>
-                          </div>
-                          <div>
                             <div>
-                              <ContentHeading as="h2" icon={ContentTheaterIcon}>
-                                {"Cursuri intensive de vară"}
-                                <span>
-                                  <strong>{"Be DRAMAtic!"}</strong>
-                                </span>
-                              </ContentHeading>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <div data-href={"https://www.facebook.com/proerudio"} data-layout={"standard"} data-action={"like"} data-show-faces={"false"} data-share={"false"}></div>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <ContentHeading as="p" data-heading-style="h5" icon={ContentUsersRoundIcon}>
-                                <span>
-                                  {"Engleză pentru copii de 9 - 12 ani (nivel elementar – mediu)"}
-                                </span>
-                              </ContentHeading>
-                              <ArticleIntroduction title={"Be DRAMAtic! – Copii 9 - 12 ani"} label={"Teatru și expresivitate"} icon={ContentTheaterIcon}><p>Copiii exersează exprimarea în engleză prin replici, improvizație și interpretarea unor personaje.</p></ArticleIntroduction>
+                              <p>{"Nivel recomandat: elementar–mediu."}</p>
+                              <p>Copiii exersează exprimarea în engleză prin replici, improvizație și interpretarea unor personaje.</p>
 <p>
                                 {"Ești GENEROS ca Robin Hood? PERSPICACE ca Sherlock Holmes? DESCURCĂREȚ ca Robinson Crusoe sau AMBIȚIOS ca Frankenstein? Atunci înscrie-te la cursurile de vară Be DRAMAtic și învață să transpui textul în replici, apoi etalează-ți talentele actoricești. Te vom iniția în tainele dulcelui grai englezesc, îți vei exersa intonația și îți vei dezvolta prezența scenică. Mai mult, la sfârșitul cursului vei avea chiar ocazia să dai o reprezentație alături de întreaga trupă în fața unei camere ca să te poată admira apoi toți cei dragi. Așa că, vara aceasta distrează-te și "}<strong>{"Be DRAMAtic!"}</strong>
                               </p>
-                              <ContentHeading as="h3" icon={ContentTheaterIcon}>
+                              <ContentHeading as="h2" icon={ContentTheaterIcon}>
                                 {"La sfârșitul acestui curs, copiii vor putea:"}
                               </ContentHeading>
                               <ul>
@@ -135,11 +101,10 @@ export default function Page() {
                                 <div>
                                   <div>
                                     <div>
-                                      <ContentHeading as="h4" icon={ContentCameraIcon}>
+                                      <ContentHeading as="h3" icon={ContentCameraIcon}>
                                         {"Câteva imagini de la cursurile de vară:"}
                                       </ContentHeading>
                                       <div id={"jig1"} className={"photo-gallery"}>
-                                        <div></div>
                                       </div>
                                       <p>
                                         {"Mai multe imagini găsiți în galeria „"}
@@ -165,14 +130,6 @@ export default function Page() {
                                       </ContentHeading>
                                     </div>
                                   </div>
-                                  <div>
-                                    <span>
-                                      <span></span>
-                                    </span>
-                                    <span>
-                                      <span></span>
-                                    </span>
-                                  </div>
                                 </div>
                               </div>
                             </div>
@@ -195,7 +152,6 @@ export default function Page() {
   tariff={{ kind: 'standard', price: {"amount":"400","currency":"Lei","unit":"modul de 5 ședințe"} }}
   facts={<>
                                       <span>
-                                        <p></p>
                                         <ul className="course-facts-list">
                                           <li className={"course-fact"}>
                                             <span className={"course-fact-icon"}>
@@ -291,17 +247,6 @@ export default function Page() {
                                           </span>
                                         </p>
                                       </aside>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
-                            <div>
-                              <div>
-                                <div>
-                                  <div>
-                                    <div>
-                                      <div data-href={"https://www.facebook.com/proerudio"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"false"}></div>
                                     </div>
                                   </div>
                                 </div>
@@ -416,14 +361,6 @@ export default function Page() {
                                         {"Alte cursuri de vară pentru copii:"}
                                       </ContentHeading>
                                     </div>
-                                  </div>
-                                  <div>
-                                    <span>
-                                      <span></span>
-                                    </span>
-                                    <span>
-                                      <span></span>
-                                    </span>
                                   </div>
                                   <div>
                                     <div className={"related-content-grid"} id={"card-grid-0"}>
@@ -943,13 +880,6 @@ export default function Page() {
                     </div>
                   </div>
                 </div>
-              </div>
-            </div>
-          </section>
-          <section>
-            <div>
-              <div>
-                <div></div>
               </div>
             </div>
           </section>

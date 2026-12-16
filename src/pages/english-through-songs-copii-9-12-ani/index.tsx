@@ -2,8 +2,8 @@ import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePho
 import heroImage640w from '@/assets/optimized/875f0cd2b672c1-640w.webp';
 import heroImage1280w from '@/assets/optimized/875f0cd2b672c1-1280w.webp';
 import { getPageImage as getContentPageImage } from '@/lib/page-images';
-import { ArticleIntroduction, ContentHeading } from '@/components/ContentPresentation';
-import { Music as ContentMusicIcon, MapPin as ContentMapPinIcon, UsersRound as ContentUsersRoundIcon, Target as ContentTargetIcon, Info as ContentInfoIcon } from 'lucide-react';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { UsersRound as ContentUsersRoundIcon, Target as ContentTargetIcon, Info as ContentInfoIcon } from 'lucide-react';
 import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/optimized/875f0cd2b672c1-1920w.webp';
@@ -42,16 +42,6 @@ export default function Page() {
     </section>
   }>
     <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-purple">
-      <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"English through Songs Copii 9 - 12 ani"}>
-        <h1>
-          <strong>English through Songs</strong>
-        </h1>
-        <p>
-          Curs de vară de limba engleză prin cântece pentru copii de 9–12 ani.
-          <br />
-          Disponibil la sediu și online.
-        </p>
-      </section>
       <div>
         <div itemProp={"mainContentOfPage"}>
           <div data-id={"345"}></div>
@@ -64,55 +54,16 @@ export default function Page() {
                       <div>
                         <div>
                           <div>
-                            <figure className={"original-intro-image"}>
-                              <div>
-
-                              </div>
-                            </figure>
-                          </div>
-                          <div>
                             <div>
-                              <ArticleIntroduction title={"English through Songs Copii 9 - 12 ani"} label={"Muzică și mișcare"} icon={ContentMusicIcon}><p>
-                                {"Copiii au ajuns la un nivel confortabil de limbă engleză, înțeleg mesaje simple cu ușurință, se exprimă cu încredere referitor la evenimente și obiecte din universul imediat, scriu și citesc corect, dar limitat la ceea ce au învățat până acum? Perfect! Este momentul să continuăm explorarea limbii engleze și să o folosim ca mijloc de comunicare pentru a ne îmbogăți cultura generală cu informații noi legate de viață sau a crea noi povești/situații din care să facem parte."}
-                              </p></ArticleIntroduction>
-
                               <p>
-                                <strong>
-                                  {"Iată ce vă propunem:"}
-                                </strong>
+                                {"Copiii au ajuns la un nivel confortabil de limbă engleză, înțeleg mesaje simple cu ușurință, se exprimă cu încredere referitor la evenimente și obiecte din universul imediat, scriu și citesc corect, dar limitat la ceea ce au învățat până acum? Perfect! Este momentul să continuăm explorarea limbii engleze și să o folosim ca mijloc de comunicare pentru a ne îmbogăți cultura generală cu informații noi legate de viață sau a crea noi povești/situații din care să facem parte."}
                               </p>
+
                             </div>
                           </div>
                           <div>
                             <div>
-                              <ContentHeading as="h2" icon={ContentMusicIcon}>
-                                {"Cursuri intensive de vară "}
-                                <span>
-                                  <strong>{"English through Songs"}</strong>
-                                </span>
-                              </ContentHeading>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <ContentHeading as="h3" icon={ContentMapPinIcon}>
-                                <span>
-                                  {"Disponibil "}
-                                </span>
-                                {"la sediu și "}
-                                <span>
-                                  {"online!"}
-                                </span>
-                              </ContentHeading>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <ContentHeading as="p" data-heading-style="h5" icon={ContentUsersRoundIcon}>
-                                <span>
-                                  {"Engleză pentru copii de 9 - 12 ani (nivel elementar – mediu)"}
-                                </span>
-                              </ContentHeading>
+                              <p>{"Nivel recomandat: elementar–mediu."}</p>
                               <p>
                                 {"Cu toții știm că atunci când ne place un cântec îl ascultăm până îl învățăm pe dinafară, atunci de ce să nu exploatăm această plăcere și acest obicei într-o metodă de învățare a limbii engleze. În cântece găsim tot ce ne trebuie: vocabular pe teme, gramatică structurată, expresii colocviale, puncte de plecare pentru discuții sau chiar povești în versuri. Acestea fiind spuse și fiindcă se știe că repetiția e mama învățăturii, vă propunem un curs de vară în care să împletim pasiunea noastră pentru muzică cu învățarea limbii engleze, un curs la care să ne delectăm ascultând cântecele preferate, dar și să ne întrecem la concursuri de karaoke, să ne luăm energia prin dans din melodiile ritmate sau, după caz, să reflectăm asupra versurilor încărcate de înțelesuri."}
                               </p>
@@ -124,7 +75,7 @@ export default function Page() {
                                 <div>
                                   <div>
                                     <div>
-                                      <ContentHeading as="h3" data-heading-style="h5" icon={ContentTargetIcon}>
+                                      <ContentHeading as="h2" data-heading-style="h5" icon={ContentTargetIcon}>
                                         <strong>
                                           {"Iată doar câteva dintre obiectivele acestui curs de vară:"}
                                         </strong>
@@ -170,14 +121,6 @@ export default function Page() {
                                       </ContentHeading>
                                     </div>
                                   </div>
-                                  <div>
-                                    <span>
-                                      <span></span>
-                                    </span>
-                                    <span>
-                                      <span></span>
-                                    </span>
-                                  </div>
                                 </div>
                               </div>
                             </div>
@@ -200,7 +143,6 @@ export default function Page() {
   tariff={{ kind: 'standard', price: {"amount":"400","currency":"Lei","unit":"modul de 5 ședințe"} }}
   facts={<>
                                       <span>
-                                        <p></p>
                                         <ul className="course-facts-list">
                                           <li className={"course-fact"}>
                                             <span className={"course-fact-icon"}>
@@ -303,17 +245,6 @@ export default function Page() {
                             </div>
                           </div>
                           <div>
-                            <div>
-                              <div>
-                                <div>
-                                  <div>
-                                    <div>
-                                      <div data-href={"https://www.facebook.com/proerudio"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"false"}></div>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
                             <div>
                               <div>
                                 <div>
@@ -423,14 +354,6 @@ export default function Page() {
                                         {"Alte cursuri de vară pentru copii:"}
                                       </ContentHeading>
                                     </div>
-                                  </div>
-                                  <div>
-                                    <span>
-                                      <span></span>
-                                    </span>
-                                    <span>
-                                      <span></span>
-                                    </span>
                                   </div>
                                   <div>
                                     <div className={"related-content-grid"} id={"card-grid-0"}>
@@ -950,13 +873,6 @@ export default function Page() {
                     </div>
                   </div>
                 </div>
-              </div>
-            </div>
-          </section>
-          <section>
-            <div>
-              <div>
-                <div></div>
               </div>
             </div>
           </section>

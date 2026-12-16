@@ -2,8 +2,8 @@ import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePho
 import heroImage640w from '@/assets/optimized/c990743373133c-640w.webp';
 import heroImage1280w from '@/assets/optimized/c990743373133c-1280w.webp';
 import { getPageImage as getContentPageImage } from '@/lib/page-images';
-import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
-import { Languages as ContentLanguagesIcon, MapPin as ContentMapPinIcon, PawPrint as ContentPawPrintIcon, Info as ContentInfoIcon, UsersRound as ContentUsersRoundIcon } from 'lucide-react';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { PawPrint as ContentPawPrintIcon, Info as ContentInfoIcon, UsersRound as ContentUsersRoundIcon } from 'lucide-react';
 import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/optimized/c990743373133c-1920w.webp';
@@ -42,16 +42,6 @@ export default function Page() {
     </section>
   }>
     <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-green">
-      <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"Animal Kingdom"}>
-        <h1>
-          <strong>Animal Kingdom</strong>
-        </h1>
-        <p>
-          Curs de vară de limba engleză pentru copii de 8–11 ani.
-          <br />
-          Disponibil la sediu și online.
-        </p>
-      </section>
       <div>
         <div itemProp={"mainContentOfPage"}>
           <div data-id={"11373"}></div>
@@ -64,52 +54,12 @@ export default function Page() {
                       <div>
                         <div>
                           <div>
-                            <figure className={"original-intro-image"}>
-                              <div>
-
-                              </div>
-                            </figure>
-                          </div>
-                          <div>
-                            <div>
-
-                              <div>
-                                <div>
-                                  <ContentHeading as="h2" data-heading-style="h3" icon={ContentLanguagesIcon}>
-                                    {"Curs de vară de limba engleză"}
-                                  </ContentHeading>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <ContentHeading as="h3" icon={ContentMapPinIcon}>
-                                <span>
-                                  {"Disponibil "}
-                                  <span>
-                                    {"la sediu și"}
-                                  </span>
-                                  {" online!"}
-                                </span>
-                              </ContentHeading>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <div data-href={"https://www.facebook.com/proerudio"} data-layout={"standard"} data-action={"like"} data-show-faces={"false"} data-share={"false"}></div>
-                            </div>
-                          </div>
-                          <div>
                             <div>
                               <p>
-                                {"Pentru copii de 8 - 11 ani"}
-                              </p>
-                              <ArticleIntroduction title={"Animal Kingdom"} label={"Lumea animalelor"} icon={ContentPawPrintIcon}><p>
                                 <span>
                                   {"Știați că unele șopârle pot zbura dintr-un copac în altul? Ați văzut vreodată pești care emit lumină? Ați auzit de păianjenul care face scufundări precum un scafandru? Regatul animalelor este vast și fascinant pentru copii de toate vârstele. Explorând diversitatea speciilor din întreaga lume, cei mici vor descoperi creaturi aproape fantastice, cu abilități surprinzătoare și comportamente bizare."}
                                 </span>
-                              </p></ArticleIntroduction>
+                              </p>
                               <p>
                                 <span>
                                   {"Vom face împreună înconjurul lumii în 5 sau 10 zile, vizitând toate continentele și oceanele. Vom urca pe crestele celor mai înalți munți și ne vom scufunda în cele mai întunecate adâncuri. Dacă ați crezut că elefantul este straniu, cu nasul lui lung și colții uriași, sau că girafa este o ciudățenie cu gâtul ei lung și cornițele din creștetul capului, nu ați văzut nimic! Ne vom întâlni cu ornitorincul, animalul cu corp de castor și cioc de rață, vom face cunoștință cu un pește transparent și ne vom minuna în fața iluziilor optice create de o pasăre a paradisului."}
@@ -124,7 +74,7 @@ export default function Page() {
                           </div>
                           <div>
                             <div>
-                              <ContentHeading as="h3" icon={ContentPawPrintIcon}>
+                              <ContentHeading as="h2" icon={ContentPawPrintIcon}>
                                 {"În urma acestui curs copiii:"}
                               </ContentHeading>
                               <ul>
@@ -167,14 +117,6 @@ export default function Page() {
                                       </ContentHeading>
                                     </div>
                                   </div>
-                                  <div>
-                                    <span>
-                                      <span></span>
-                                    </span>
-                                    <span>
-                                      <span></span>
-                                    </span>
-                                  </div>
                                 </div>
                               </div>
                             </div>
@@ -197,7 +139,6 @@ export default function Page() {
   tariff={{ kind: 'standard', price: {"amount":"400","currency":"Lei","unit":"modul de o săptămână"} }}
   facts={<>
                                       <span>
-                                        <p></p>
                                         <ul className="course-facts-list">
                                           <li className={"course-fact"}>
                                             <span className={"course-fact-icon"}>
@@ -298,17 +239,6 @@ export default function Page() {
                                           </span>
                                         </p>
                                       </aside>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
-                            <div>
-                              <div>
-                                <div>
-                                  <div>
-                                    <div>
-                                      <div data-href={"https://www.facebook.com/proerudio"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"false"}></div>
                                     </div>
                                   </div>
                                 </div>
@@ -423,14 +353,6 @@ export default function Page() {
                                         {"Alte cursuri de vară pentru copii:"}
                                       </ContentHeading>
                                     </div>
-                                  </div>
-                                  <div>
-                                    <span>
-                                      <span></span>
-                                    </span>
-                                    <span>
-                                      <span></span>
-                                    </span>
                                   </div>
                                   <div>
                                     <div className={"related-content-grid"} id={"card-grid-0"}>
@@ -970,13 +892,6 @@ export default function Page() {
                     </div>
                   </div>
                 </div>
-              </div>
-            </div>
-          </section>
-          <section>
-            <div>
-              <div>
-                <div></div>
               </div>
             </div>
           </section>

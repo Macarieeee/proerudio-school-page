@@ -1,7 +1,7 @@
 import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
 import { getPageImage as getContentPageImage } from '@/lib/page-images';
-import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
-import { UsersRound as ContentUsersRoundIcon, Sparkles as ContentSparklesIcon, Languages as ContentLanguagesIcon, Target as ContentTargetIcon, BookOpen as ContentBookOpenIcon, Info as ContentInfoIcon } from 'lucide-react';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { UsersRound as ContentUsersRoundIcon, Sparkles as ContentSparklesIcon, Target as ContentTargetIcon, BookOpen as ContentBookOpenIcon, Info as ContentInfoIcon } from 'lucide-react';
 import CourseComparison from '@/components/CourseComparison';
 import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/2_School-kids-in-classroom.avif';
@@ -39,14 +39,6 @@ export default function Page() {
     </section>
   }>
     <article className="summer-language-page language-japanese page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-blue">
-      <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"Japonia Cool – Introducere în limba și cultura japoneză"}>
-        <h1>
-          <strong>Japonia Cool</strong>
-        </h1>
-        <p>
-          Curs de vară de limba și cultura japoneză pentru copii de 7–13 ani.
-        </p>
-      </section>
       <div>
         <div className="course-language-label"><span aria-hidden="true" />Japoneză<span className="course-language-season">Cursuri de vară</span></div>
       <div itemProp={"mainContentOfPage"}>
@@ -60,27 +52,14 @@ export default function Page() {
                       <div>
                         <div>
                           <div>
-                            <figure className={"original-intro-image"}>
-                              <div>
-
-                              </div>
-                            </figure>
-                          </div>
-                          <div>
                             <div>
-                              <ContentHeading as="h2" icon={ContentUsersRoundIcon} className="course-copy-heading">
-                                <strong>
-                                  {"Curs de vară pentru copii și adolescenți"}
-                                </strong>
-                              </ContentHeading>
 
-                              <div></div>
-                              <ContentHeading as="h3" icon={ContentSparklesIcon} className="course-copy-heading">
+                              <ContentHeading as="h2" icon={ContentSparklesIcon} className="course-copy-heading">
                                 <strong>
                                   {"De ce cultura japoneză?"}
                                 </strong>
                               </ContentHeading>
-                              <ArticleIntroduction title={"Japonia Cool – Introducere în limba și cultura japoneză"} label={"Cursuri Pro Erudio"} icon={ContentLanguagesIcon}><p>{"Descoperă felul în care limba, tradițiile și cultura populară japoneză se întâlnesc în acest curs."}</p></ArticleIntroduction>
+                              <p>{"Descoperă felul în care limba, tradițiile și cultura populară japoneză se întâlnesc în acest curs."}</p>
 <p className="course-copy course-copy-lead">
                                 {"Răspunsul este simplu: cultura japoneză îmbină tradițiile milenare cu inovația modernă. Respectul, armonia (和, wa), minimalismul și legătura cu natura fac parte din farmecul ei. Elementele-cheie includ artele tradiționale (ceai, ikebana etc.), gastronomia rafinată, îmbrăcămintea (kimono), artele marțiale și subculturile urbane, toate reflectând valorile estetice și sociale specifice."}
                               </p>
@@ -403,13 +382,6 @@ export default function Page() {
                                 </div>
                               </div>
                             </div>
-                            <div>
-                              <div>
-                                <div>
-
-                                </div>
-                              </div>
-                            </div>
                           </div>
                           <div>
                             <div>
@@ -421,14 +393,6 @@ export default function Page() {
                                         {"Alte cursuri de vară pentru copii:"}
                                       </ContentHeading>
                                     </div>
-                                  </div>
-                                  <div>
-                                    <span>
-                                      <span></span>
-                                    </span>
-                                    <span>
-                                      <span></span>
-                                    </span>
                                   </div>
                                   <div>
                                     <div className={"related-content-grid"} id={"card-grid-0"}>
@@ -968,13 +932,6 @@ export default function Page() {
                     </div>
                   </div>
                 </div>
-              </div>
-            </div>
-          </section>
-          <section>
-            <div>
-              <div>
-                <div></div>
               </div>
             </div>
           </section>

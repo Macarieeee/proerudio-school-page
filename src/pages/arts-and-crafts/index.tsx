@@ -2,8 +2,8 @@ import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePho
 import heroImage640w from '@/assets/optimized/3263cdb5131f76-640w.webp';
 import heroImage1280w from '@/assets/optimized/3263cdb5131f76-1280w.webp';
 import { getPageImage as getContentPageImage } from '@/lib/page-images';
-import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
-import { Languages as ContentLanguagesIcon, UsersRound as ContentUsersRoundIcon, Palette as ContentPaletteIcon, BookOpen as ContentBookOpenIcon, Info as ContentInfoIcon } from 'lucide-react';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { UsersRound as ContentUsersRoundIcon, BookOpen as ContentBookOpenIcon, Info as ContentInfoIcon } from 'lucide-react';
 import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/optimized/3263cdb5131f76-1920w.webp';
@@ -40,14 +40,6 @@ export default function Page() {
     </section>
   }>
     <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-purple">
-      <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"Arts and Crafts"}>
-        <h1>
-          <strong>Arts and Crafts</strong>
-        </h1>
-        <p>
-          Curs de vară de activități creative în limba engleză pentru copii de 7–10 ani.
-        </p>
-      </section>
       <div>
         <div itemProp={"mainContentOfPage"}>
           <div data-id={"13010"}></div>
@@ -60,59 +52,8 @@ export default function Page() {
                       <div>
                         <div>
                           <div>
-                            <figure className={"original-intro-image"}>
-                              <div>
-
-                              </div>
-                            </figure>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  <div>
-                    <div>
-                      <div>
-                        <div>
-                          <div>
-                            <figure>
-                              <div>
-
-                              </div>
-                            </figure>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  <div>
-                    <div>
-                      <div>
-                        <div>
-                          <div>
                             <div>
-
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <ContentHeading as="h2" data-heading-style="h4" icon={ContentLanguagesIcon}>
-                                {"Curs de vară – limba engleză"}
-                              </ContentHeading>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <ContentHeading as="p" data-heading-style="h5" icon={ContentUsersRoundIcon}>
-                                <span>
-                                  {"Pentru copii de 7 - 10 ani"}
-                                </span>
-                              </ContentHeading>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <ArticleIntroduction title={"Arts and Crafts"} label={"Ateliere creative"} icon={ContentPaletteIcon}><p>{"La Arts and Crafts, copiii explorează tehnici de lucru manual și pun în practică propriile idei."}</p></ArticleIntroduction>
+                              <p>{"La Arts and Crafts, copiii explorează tehnici de lucru manual și pun în practică propriile idei."}</p>
 <p>
                                 <strong>
                                   {"Arts and Crafts"}
@@ -130,7 +71,7 @@ export default function Page() {
                           </div>
                           <div>
                             <div>
-                              <ContentHeading as="h3" icon={ContentBookOpenIcon}>
+                              <ContentHeading as="h2" icon={ContentBookOpenIcon}>
                                 <strong>
                                   {"Ce vei învăța:"}
                                 </strong>
@@ -153,7 +94,7 @@ export default function Page() {
                           </div>
                           <div>
                             <div>
-                              <ContentHeading as="h3" icon={ContentBookOpenIcon}>
+                              <ContentHeading as="h2" icon={ContentBookOpenIcon}>
                                 <strong>
                                   {"Activități interesante:"}
                                 </strong>
@@ -190,19 +131,6 @@ export default function Page() {
                             </div>
                           </div>
                           <div>
-                            <span>
-                              <span></span>
-                            </span>
-                            <span>
-                              <span></span>
-                            </span>
-                          </div>
-                          <div>
-                            <div>
-                              <div>
-                                <div></div>
-                              </div>
-                            </div>
                             <div>
                               <div>
                                 <div>
@@ -285,11 +213,6 @@ export default function Page() {
                                     </>}
 />
                                 </div>
-                              </div>
-                            </div>
-                            <div>
-                              <div>
-                                <div></div>
                               </div>
                             </div>
                           </div>
@@ -950,13 +873,6 @@ export default function Page() {
                     </div>
                   </div>
                 </div>
-              </div>
-            </div>
-          </section>
-          <section>
-            <div>
-              <div>
-                <div></div>
               </div>
             </div>
           </section>

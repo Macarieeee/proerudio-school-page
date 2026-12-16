@@ -1,0 +1,109 @@
+{
+  "status": "PASS",
+  "origin": "http://127.0.0.1:8080/",
+  "routes": 22,
+  "checkedRoutes": [
+    "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/cinematics-copii-13-18-ani/",
+    "/apprendre-en-samusant/"
+  ],
+  "menu": [
+    {
+      "width": 390,
+      "routes": [
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-4-7-ani/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-8-11-ani/",
+        "/animal-kingdom/",
+        "/english-summer-courses/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words/",
+        "/summer-fun-with-my-favourite-teacher/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-through-songs-copii-9-12-ani/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/be-dramatic-copii-9-12-ani/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words-2/",
+        "/cursuri-de-vara/editors-club/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-summer-boost/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-over-a-glass-of-lemonade-copii-13-18-ani/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/cinematics-copii-13-18-ani/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-5-8-ani/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-9-13-ani/",
+        "/apprendre-en-samusant/",
+        "/cursuri-de-vara/alte-cursuri-de-vara/hola-spaniola/",
+        "/cursuri-de-vara/alte-cursuri-de-vara/japonia-cool/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/happy-confident-me/",
+        "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-de-dezvoltare-emotionala-cu-psiholog/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/calatorie-in-pasi-de-dans/"
+      ],
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "routes": [
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-4-7-ani/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-8-11-ani/",
+        "/animal-kingdom/",
+        "/english-summer-courses/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words/",
+        "/summer-fun-with-my-favourite-teacher/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-through-songs-copii-9-12-ani/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/be-dramatic-copii-9-12-ani/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words-2/",
+        "/cursuri-de-vara/editors-club/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-summer-boost/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-over-a-glass-of-lemonade-copii-13-18-ani/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/cinematics-copii-13-18-ani/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-5-8-ani/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-9-13-ani/",
+        "/apprendre-en-samusant/",
+        "/cursuri-de-vara/alte-cursuri-de-vara/hola-spaniola/",
+        "/cursuri-de-vara/alte-cursuri-de-vara/japonia-cool/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/happy-confident-me/",
+        "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-de-dezvoltare-emotionala-cu-psiholog/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/calatorie-in-pasi-de-dans/"
+      ],
+      "status": "PASS"
+    }
+  ],
+  "results": [
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/cinematics-copii-13-18-ani/",
+      "width": 390,
+      "title": "Cinematics",
+      "offerCount": 1,
+      "preservedParagraphs": 4,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/apprendre-en-samusant/",
+      "width": 390,
+      "title": "Apprendre en s’amusant",
+      "offerCount": 1,
+      "preservedParagraphs": 6,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/cinematics-copii-13-18-ani/",
+      "width": 1440,
+      "title": "Cinematics",
+      "offerCount": 1,
+      "preservedParagraphs": 4,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/apprendre-en-samusant/",
+      "width": 1440,
+      "title": "Apprendre en s’amusant",
+      "offerCount": 1,
+      "preservedParagraphs": 6,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    }
+  ]
+}

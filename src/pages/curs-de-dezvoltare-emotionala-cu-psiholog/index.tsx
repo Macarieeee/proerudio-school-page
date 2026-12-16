@@ -2,7 +2,7 @@ import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePho
 import heroImage640w from '@/assets/optimized/837ab16aef5eb0-640w.webp';
 import heroImage1280w from '@/assets/optimized/837ab16aef5eb0-1280w.webp';
 import { getPageImage as getContentPageImage } from '@/lib/page-images';
-import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
+import { ContentHeading } from '@/components/ContentPresentation';
 import { Sprout as ContentSproutIcon, Target as ContentTargetIcon, BookOpen as ContentBookOpenIcon, MessageCircle as ContentMessageCircleIcon, Info as ContentInfoIcon, UsersRound as ContentUsersRoundIcon } from 'lucide-react';
 import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
@@ -40,14 +40,6 @@ export default function Page() {
     </section>
   }>
     <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-purple">
-      <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"Curs de dezvoltare emoțională cu psiholog"}>
-        <h1>
-          <strong>Emoțiile contează</strong>
-        </h1>
-        <p>
-          Curs de dezvoltare emoțională cu psiholog pentru copii de la 10 ani.
-        </p>
-      </section>
       <div>
         <div itemProp={"mainContentOfPage"}>
           <div data-id={"9472"}></div>
@@ -60,27 +52,8 @@ export default function Page() {
                       <div>
                         <div>
                           <div>
-                            <figure className={"original-intro-image"}>
-                              <div>
-
-                              </div>
-                            </figure>
-                          </div>
-                          <div>
                             <div>
-                              <ContentHeading as="h2" icon={ContentSproutIcon}>
-                                {"EMOȚIILE CONTEAZĂ!"}
-                              </ContentHeading>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <div data-href={"https://www.facebook.com/proerudio"} data-layout={"standard"} data-action={"like"} data-show-faces={"false"} data-share={"false"}></div>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <ArticleIntroduction title={"Curs de dezvoltare emoțională cu psiholog"} label={"Dezvoltare și încredere"} icon={ContentSproutIcon}><p>{"Cursul de dezvoltare a inteligenței emoționale la copii le oferă acestora posibilitatea de a se cunoaște mai bine pe sine, de a-și descoperi resursele personale și de a le valorifica în interacțiunea cu ceilalți, astfel încât aceasta să fie productivă pentru fiecare."}</p></ArticleIntroduction>
+                              <p>{"Cursul de dezvoltare a inteligenței emoționale la copii le oferă acestora posibilitatea de a se cunoaște mai bine pe sine, de a-și descoperi resursele personale și de a le valorifica în interacțiunea cu ceilalți, astfel încât aceasta să fie productivă pentru fiecare."}</p>
 <p>
                                 <span>
                                   {"Pentru micuții care se află la vârsta descoperirilor, un astfel de grup le deschide drumul pentru creionarea unei personalități adaptate cerințelor sistemului social. Succesul este asigurat de interacțiunea la nivel nonverbal, de prezentarea eficientă a propriei persoane, de modelarea interacțiunilor sociale și de luarea în calcul a nevoilor celorlalți și acționarea în consecință. Indiferent de vârstă, personalitatea și talentul copilului, cursul este gândit în așa fel încât copiii să se simtă bine, să se distreze și să plece încântați de la ore și cu un bagaj de informații utile."}
@@ -91,7 +64,7 @@ export default function Page() {
                                   {"Totul va decurge ca un joc (conform particularităților de vârstă). Jocul oferă atât libertate, cât și rigoare, dezvoltând încrederea în sine, creând posibilitatea de a-ți descoperi și folosi cele mai bune abilități, fiind cel mai bun stimulent pentru capacitatea de expresie a copilului. Jocul are scop educativ și chiar terapeutic, asigură o bază de înțelegere cu sine și cu ceilalți, dezvoltând adaptabilitatea la diverse situații sociale, influențează pozitiv procesul de învățare, dezvoltând psihicul și socialul printr-o metodă plăcută și veselă."}
                                 </span>
                               </p>
-                              <ContentHeading as="h3" icon={ContentTargetIcon}>
+                              <ContentHeading as="h2" icon={ContentTargetIcon}>
                                 {"Ce ne propunem:"}
                               </ContentHeading>
                               <ul>
@@ -129,7 +102,7 @@ export default function Page() {
                                   {" dezvoltăm abilitatea de a stabili și de a menține relații interpersonale;"}
                                 </li>
                               </ul>
-                              <ContentHeading as="h3" icon={ContentSproutIcon}>
+                              <ContentHeading as="h2" icon={ContentSproutIcon}>
                                 {"Tehnici de lucru:"}
                               </ContentHeading>
                               <ul>
@@ -158,14 +131,6 @@ export default function Page() {
                                 </li>
                               </ul>
                             </div>
-                          </div>
-                          <div>
-                            <span>
-                              <span></span>
-                            </span>
-                            <span>
-                              <span></span>
-                            </span>
                           </div>
                           <div>
                             <div>
@@ -304,14 +269,6 @@ export default function Page() {
                             </div>
                           </div>
                           <div>
-                            <span>
-                              <span></span>
-                            </span>
-                            <span>
-                              <span></span>
-                            </span>
-                          </div>
-                          <div>
                             <div>
                               <ContentHeading as="h2" icon={ContentMessageCircleIcon}>
                                 <span>
@@ -435,14 +392,6 @@ export default function Page() {
                                       </ContentHeading>
                                     </div>
                                   </div>
-                                  <div>
-                                    <span>
-                                      <span></span>
-                                    </span>
-                                    <span>
-                                      <span></span>
-                                    </span>
-                                  </div>
                                 </div>
                               </div>
                             </div>
@@ -467,7 +416,6 @@ export default function Page() {
   tariff={{ kind: 'standard', price: {"amount":"420","currency":"Lei","unit":"modul"} }}
   facts={<>
                                       <span>
-                                        <p></p>
                                         <ul className="course-facts-list">
                                           <li className={"course-fact"}>
                                             <span className={"course-fact-icon"}>
@@ -520,7 +468,6 @@ export default function Page() {
                                             {" minimum 10 ani"}
                                           </li>
                                         </ul>
-                                        <p></p>
                                       </span>
                                     </>}
   action={<>
@@ -544,17 +491,6 @@ export default function Page() {
                       <div>
                         <div>
                           <div>
-                            <div>
-                              <div>
-                                <div>
-                                  <div>
-                                    <div>
-                                      <div data-href={"https://www.facebook.com/proerudio"} data-layout={"standard"} data-action={"like"} data-show-faces={"true"} data-share={"false"}></div>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
                             <div>
                               <div>
                                 <div>
@@ -661,14 +597,6 @@ export default function Page() {
                                 {"pentru copii:"}
                               </ContentHeading>
                             </div>
-                          </div>
-                          <div>
-                            <span>
-                              <span></span>
-                            </span>
-                            <span>
-                              <span></span>
-                            </span>
                           </div>
                           <div>
                             <div className={"related-content-grid"} id={"card-grid-0"}>
@@ -904,13 +832,6 @@ export default function Page() {
                     </div>
                   </div>
                 </div>
-              </div>
-            </div>
-          </section>
-          <section>
-            <div>
-              <div>
-                <div></div>
               </div>
             </div>
           </section>

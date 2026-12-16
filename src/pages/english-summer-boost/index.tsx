@@ -1,7 +1,7 @@
 import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
 import { getPageImage as getContentPageImage } from '@/lib/page-images';
-import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
-import { Sun as ContentSunIcon, Languages as ContentLanguagesIcon, ClipboardCheck as ContentClipboardCheckIcon, Sparkles as ContentSparklesIcon, Target as ContentTargetIcon, Info as ContentInfoIcon, UsersRound as ContentUsersRoundIcon } from 'lucide-react';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { ClipboardCheck as ContentClipboardCheckIcon, Sparkles as ContentSparklesIcon, Target as ContentTargetIcon, Info as ContentInfoIcon, UsersRound as ContentUsersRoundIcon } from 'lucide-react';
 import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/english-summer-boost-cambridge.jpg';
@@ -32,20 +32,12 @@ export default function Page() {
           <strong>ENGLISH SUMMER BOOST</strong>
         </h1>
         <p className="mt-6 max-w-3xl text-lg leading-relaxed text-background/90 md:text-xl">
-          Curs de vară de pregătire pentru examenele Cambridge English.
+          Curs de vară de pregătire pentru examenele Cambridge English, pentru copii și adolescenți.
         </p>
       </div>
     </section>
   }>
     <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
-      <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"ENGLISH SUMMER BOOST – Pregătire pentru examenele Cambridge"}>
-        <h1>
-          <strong>ENGLISH SUMMER BOOST</strong>
-        </h1>
-        <p>
-          Curs de vară de pregătire pentru examenele Cambridge English.
-        </p>
-      </section>
       <div>
         <div itemProp={"mainContentOfPage"}>
           <div data-id={"13428"}></div>
@@ -58,30 +50,8 @@ export default function Page() {
                       <div>
                         <div>
                           <div>
-                            <figure className={"original-intro-image"}>
-                              <div>
-
-                              </div>
-                            </figure>
-                          </div>
-                          <div>
                             <div>
                               <section>
-                                <ContentHeading as="h2" icon={ContentSunIcon}>
-                                  {"ENGLISH SUMMER BOOST"}
-                                </ContentHeading>
-                                <div></div>
-                                <ContentHeading as="h2" icon={ContentLanguagesIcon}>
-                                  {"Curs de vară de limba engleză pentru copii și adolescenți"}
-                                </ContentHeading>
-                                <ContentHeading as="h3" icon={ContentClipboardCheckIcon}>
-                                  {"Pregătire pentru examenele Cambridge"}
-                                </ContentHeading>
-                                <div></div>
-                                <ContentHeading as="h3">
-                                  {"🌟 Transformă vara într-un avantaj pentru examen!"}
-                                </ContentHeading>
-                                <ArticleIntroduction title={"ENGLISH SUMMER BOOST – Pregătire pentru examenele Cambridge"} label={"Experiențe de vacanță"} icon={ContentSunIcon}><p>{"Engleza de vară poate fi dedicată pregătirii pentru examenele Cambridge."}</p></ArticleIntroduction>
 <p>
                                   {"Simți că în timpul anului școlar nu ai suficient timp pentru a te pregăti pentru examene? Atunci de ce să nu folosești timpul liber din timpul verii în acest scop? Pro Erudio îți propune un curs de vară dedicat, care să te sprijine în acest demers într-o perioadă lipsită de presiunea școlii, deci atunci când te poți pregăti eficient pentru a promova cu brio examenul Cambridge adecvat vârstei tale și nivelului tău de cunoștințe. Modulul este structurat în 7 ședințe, fiecare cu durata de 2 ore, și oferă un program concentrat și bine organizat, într-un ritm echilibrat și adaptat perioadei de vacanță."}
                                 </p>
@@ -95,7 +65,7 @@ export default function Page() {
                                   </strong>
                                   {", prin exerciții specifice, simulări de examen și activități interactive. Elevii vor învăța strategii utile de abordare a subiectelor, tehnici de gestionare a timpului și își vor consolida vocabularul și acuratețea gramaticală."}
                                 </p>
-                                <ContentHeading as="h3" icon={ContentSparklesIcon}>
+                                <ContentHeading as="h2" icon={ContentSparklesIcon}>
                                   {"Avantajele cursului de vară:"}
                                 </ContentHeading>
                                 <ul>
@@ -115,10 +85,7 @@ export default function Page() {
                                     {"mai mult timp pentru exercițiu și feedback individual."}
                                   </li>
                                 </ul>
-                                <ContentHeading as="h4">
-                                  {"✨ Învață eficient, fără stresul școlii!"}
-                                </ContentHeading>
-                                <ContentHeading as="h3" icon={ContentTargetIcon}>
+                                <ContentHeading as="h2" icon={ContentTargetIcon}>
                                   {"Obiectivele cursului:"}
                                 </ContentHeading>
                                 <ul>
@@ -142,17 +109,16 @@ export default function Page() {
                                   {"Cursul reprezintă o soluție ideală pentru elevii care doresc să valorifice perioada verii într-un mod util și să obțină rezultate mai bune la examenele Cambridge."}
                                 </p>
                               </section>
-                              <div></div>
                             </div>
                           </div>
                           <div>
                             <div>
-                              <ContentHeading as="h4" icon={ContentClipboardCheckIcon}>
+                              <ContentHeading as="h3" icon={ContentClipboardCheckIcon}>
                                 {"Sesiunile "}
                                 <strong>
                                   {"de examen"}
                                 </strong>
-                                {"Pro Erudio se vor desfășura în datele de:"}
+                                {" Pro Erudio se vor desfășura în datele de:"}
                               </ContentHeading>
                               <ul>
                                 <li>
@@ -195,7 +161,6 @@ export default function Page() {
                                     {" (390 lei)"}
                                   </p>
                                 </div>
-                                <div></div>
                                 <p>
                                   <strong>
                                     {"▸ "}
@@ -394,11 +359,9 @@ export default function Page() {
                                             {"Contactează-ne pentru detalii"}
                                           </li>
                                         </ul>
-                                        <div></div>
                                         <div>
                                           {"* Cartea de teste nu intra în prețul modulului, ea achiziționându-se separate de curs."}
                                         </div>
-                                        <div></div>
                                         <p>
                                           {"Orarul cursului și frecvența întâlnirilor se vor stabili în urma înscrierii. Ne rezervăm dreptul de a reprograma cursurile dacă nu se înscriu suficienți copii pentru o anumită perioadă/nivel."}
                                         </p>
@@ -436,11 +399,6 @@ export default function Page() {
                                     </div>
                                   </div>
                                 </div>
-                              </div>
-                            </div>
-                            <div>
-                              <div>
-                                <div></div>
                               </div>
                             </div>
                             <div>
@@ -541,11 +499,6 @@ export default function Page() {
                                 </div>
                               </div>
                             </div>
-                            <div>
-                              <div>
-                                <div></div>
-                              </div>
-                            </div>
                           </div>
                           <div>
                             <div>
@@ -557,14 +510,6 @@ export default function Page() {
                                         {"Alte cursuri de vară pentru copii:"}
                                       </ContentHeading>
                                     </div>
-                                  </div>
-                                  <div>
-                                    <span>
-                                      <span></span>
-                                    </span>
-                                    <span>
-                                      <span></span>
-                                    </span>
                                   </div>
                                   <div>
                                     <div className={"related-content-grid"} id={"card-grid-0"}>
@@ -1084,13 +1029,6 @@ export default function Page() {
                     </div>
                   </div>
                 </div>
-              </div>
-            </div>
-          </section>
-          <section>
-            <div>
-              <div>
-                <div></div>
               </div>
             </div>
           </section>

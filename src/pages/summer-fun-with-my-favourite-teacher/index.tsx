@@ -1,5 +1,5 @@
 import { ResponsivePhoto } from '@/components/ResponsivePhoto';
-import { ArticleIntroduction, ContentHeading } from '@/components/ContentPresentation';
+import { ContentHeading } from '@/components/ContentPresentation';
 import { Sun as ContentSunIcon } from 'lucide-react';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
@@ -34,15 +34,6 @@ export default function Page() {
     </section>
   }>
     <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
-      <section className={"mobile-page-intro"} aria-label={"Summer Fun with My Favourite Teacher"}>
-        <img loading="lazy" src={"/media/ffd75b478ed94f8a928f.webp"} alt={"Summer Fun with My Favourite Teacher"} decoding={"async"} />
-        <h1>
-          <strong>Summer Fun with My Favourite Teacher</strong>
-        </h1>
-        <p>
-          Curs de vară de limba engleză pentru copii de 5–12 ani.
-        </p>
-      </section>
       <div>
         <div itemProp={"mainContentOfPage"}>
           <div data-id={"13029"}></div>
@@ -55,43 +46,8 @@ export default function Page() {
                       <div>
                         <div>
                           <div>
-                            <figure className={"original-intro-image"}>
-                              <div>
-
-                              </div>
-                            </figure>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  <div>
-                    <div>
-                      <div>
-                        <div>
-                          <div>
-                            <figure>
-                              <div>
-
-                              </div>
-                            </figure>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  <div>
-                    <div>
-                      <div>
-                        <div>
-                          <div>
                             <div>
-
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <ArticleIntroduction title={"Summer Fun with My Favourite Teacher"} label={"Experiențe de vacanță"} icon={ContentSunIcon}><p>{"V-a spus vreodată fiul/fiica dumneavoastră că îi este dor de “doamna de engleză” în timpul vacanței de vară? Și nouă ne este dor de ei! De aceea am lansat programul de vară Summer Fun with My Favourite Teacher, care se va desfășura între 30 iunie și 1 august. Ședințele vor avea loc zilnic, de luni până vineri, orarul exact fiind stabilit în urma înscrierilor, ținând cont și de preferințele dumneavoastră."}</p></ArticleIntroduction>
+                              <p>{"V-a spus vreodată fiul/fiica dumneavoastră că îi este dor de “doamna de engleză” în timpul vacanței de vară? Și nouă ne este dor de ei! De aceea am lansat programul de vară Summer Fun with My Favourite Teacher, care se va desfășura între 30 iunie și 1 august. Ședințele vor avea loc zilnic, de luni până vineri, orarul exact fiind stabilit în urma înscrierilor, ținând cont și de preferințele dumneavoastră."}</p>
                               <p>
                                 {"În cadrul acestui program, copiii vor avea ocazia să interacționeze cu alți copii de vârste similare într-un cadru relaxat și jucăuș, alături de profesoara aleasă, participând la activități și jocuri în limba engleză. Povești, piese de teatru, activități video, cântece, dansuri, activități creative, competiții și jocuri, proiecte pe echipe, prezentări – posibilitățile sunt nenumărate! Pentru copiii cu vârste cuprinse între 5 și 8 ani, ședința va dura 90 de minute, iar pentru cei între 9 și 12 ani, 120 de minute."}
                               </p>
@@ -99,19 +55,19 @@ export default function Page() {
                           </div>
                           <div>
                             <div>
-                              <ContentHeading as="h3" icon={ContentSunIcon}>
+                              <ContentHeading as="h2" icon={ContentSunIcon}>
                                 {"Pachet “1 Week Summer Fun”"}
                               </ContentHeading>
                               <p>
                                 {"5 ședințe – 350 lei (ședința de 90 min) / 400 lei (ședința de 2 ore)"}
                               </p>
-                              <ContentHeading as="h3" icon={ContentSunIcon}>
+                              <ContentHeading as="h2" icon={ContentSunIcon}>
                                 {"Pachet “2 Weeks Summer Fun”"}
                               </ContentHeading>
                               <p>
                                 {"10 ședințe – 600 lei (ședința de 90 min) / 700 lei (ședința de 2 ore)"}
                               </p>
-                              <ContentHeading as="h3" icon={ContentSunIcon}>
+                              <ContentHeading as="h2" icon={ContentSunIcon}>
                                 {"Pachet “3 Weeks Summer Fun”"}
                               </ContentHeading>
                               <p>
@@ -125,13 +81,6 @@ export default function Page() {
                     </div>
                   </div>
                 </div>
-              </div>
-            </div>
-          </section>
-          <section>
-            <div>
-              <div>
-                <div></div>
               </div>
             </div>
           </section>

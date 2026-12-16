@@ -2,8 +2,8 @@ import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePho
 import heroImage640w from '@/assets/optimized/289a99662ee079-640w.webp';
 import heroImage1280w from '@/assets/optimized/289a99662ee079-1280w.webp';
 import { getPageImage as getContentPageImage } from '@/lib/page-images';
-import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
-import { MapPin as ContentMapPinIcon, Sun as ContentSunIcon, Info as ContentInfoIcon, CalendarDays as ContentCalendarDaysIcon, Wallet as ContentWalletIcon, UsersRound as ContentUsersRoundIcon } from 'lucide-react';
+import { ContentHeading } from '@/components/ContentPresentation';
+import { Sun as ContentSunIcon, Info as ContentInfoIcon, CalendarDays as ContentCalendarDaysIcon, Wallet as ContentWalletIcon, UsersRound as ContentUsersRoundIcon } from 'lucide-react';
 import CourseComparison from '@/components/CourseComparison';
 import { getPageImage } from "@/lib/page-images";
 import heroImage from '@/assets/optimized/289a99662ee079-1920w.webp';
@@ -42,16 +42,6 @@ export default function Page() {
     </section>
   }>
     <article className="page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-teal">
-      <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"English Summer Courses"}>
-        <h1>
-          <strong>English Summer Courses</strong>
-        </h1>
-        <p>
-          Cursuri de vară de limba engleză pentru copii de 5–13 ani.
-          <br />
-          Disponibil la sediu și online.
-        </p>
-      </section>
       <div>
         <div itemProp={"mainContentOfPage"}>
           <div data-id={"10542"}></div>
@@ -64,37 +54,12 @@ export default function Page() {
                       <div>
                         <div>
                           <div>
-                            <figure className={"original-intro-image"}>
-                              <div>
-
-                              </div>
-                            </figure>
-                          </div>
-                          <div>
                             <div>
-                              <ContentHeading as="h2" className="content-section-heading-standard" icon={ContentMapPinIcon}>
-                                <span>
-                                  {"Disponibil "}
-                                </span>
-                                {"la sediu și"}
-                                <span>
-                                  {" online!"}
-                                </span>
-                              </ContentHeading>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <div data-href={"https://www.facebook.com/proerudio"} data-layout={"standard"} data-action={"like"} data-show-faces={"false"} data-share={"false"}></div>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <ArticleIntroduction title={"English Summer Courses"} label={"Experiențe de vacanță"} icon={ContentSunIcon}><p>
+                              <p>
                                 <span>
                                   {"Doriți să vă înscrieți copilul la un curs de engleză în anul școlar următor?"}
                                 </span>
-                              </p></ArticleIntroduction>
+                              </p>
                               <p>
                                 <span>
                                   {"Copilul dumneavoastră a început deja cursuri de engleză și doriți să continue să exerseze pe timpul verii?"}
@@ -116,18 +81,7 @@ export default function Page() {
                           </div>
                           <div>
                             <div>
-                              <ContentHeading as="h2" icon={ContentSunIcon}>
-                                <span>
-                                  {"English Summer Courses"}
-                                </span>
-                              </ContentHeading>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <p>
-                                {"Curs de vară pentru copii (engleză generală)"}
-                              </p>
+                              <ContentHeading as="h2" icon={ContentSunIcon}>{"Engleză generală pe timpul verii"}</ContentHeading>
                             </div>
                           </div>
                           <div>
@@ -198,14 +152,6 @@ export default function Page() {
                                         {"Detalii organizatorice:"}
                                       </ContentHeading>
                                     </div>
-                                  </div>
-                                  <div>
-                                    <span>
-                                      <span></span>
-                                    </span>
-                                    <span>
-                                      <span></span>
-                                    </span>
                                   </div>
                                 </div>
                               </div>
@@ -372,22 +318,6 @@ export default function Page() {
                                 </div>
                               </div>
                             </div>
-                            <div>
-                              <div>
-                                <div>
-
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <div>
-                                <div>
-
-                                </div>
-                              </div>
-                            </div>
                           </div>
                           <div>
                             <div>
@@ -514,11 +444,6 @@ export default function Page() {
                                 </div>
                               </div>
                             </div>
-                            <div>
-                              <div>
-                                <div></div>
-                              </div>
-                            </div>
                           </div>
                           <div>
                             <div>
@@ -530,14 +455,6 @@ export default function Page() {
                                         {"Alte cursuri de vară pentru copii:"}
                                       </ContentHeading>
                                     </div>
-                                  </div>
-                                  <div>
-                                    <span>
-                                      <span></span>
-                                    </span>
-                                    <span>
-                                      <span></span>
-                                    </span>
                                   </div>
                                   <div>
                                     <div className={"related-content-grid"} id={"card-grid-0"}>
@@ -1057,13 +974,6 @@ export default function Page() {
                     </div>
                   </div>
                 </div>
-              </div>
-            </div>
-          </section>
-          <section>
-            <div>
-              <div>
-                <div></div>
               </div>
             </div>
           </section>

@@ -1,6 +1,6 @@
 import { CardBackgroundPhoto, ResponsivePhoto } from '@/components/ResponsivePhoto';
 import { getPageImage as getContentPageImage } from '@/lib/page-images';
-import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
+import { ContentHeading } from '@/components/ContentPresentation';
 import { Languages as ContentLanguagesIcon, UsersRound as ContentUsersRoundIcon, Camera as ContentCameraIcon, Info as ContentInfoIcon } from 'lucide-react';
 import CourseDetailsCard from '@/components/CourseDetailsCard';
 import { getPageImage } from "@/lib/page-images";
@@ -39,14 +39,6 @@ export default function Page() {
     </section>
   }>
     <article className="summer-language-page language-german page-content min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10 structured-content content-theme-blue">
-      <section className={"mobile-page-intro mobile-page-intro-no-image"} aria-label={"Sprechen und Schreiben Sie Deutsch? – Copii 9–13 ani"}>
-        <h1>
-          <strong>Sprechen und Schreiben Sie Deutsch?</strong>
-        </h1>
-        <p>
-          Curs de vară de limba germană pentru copii de 9–13 ani.
-        </p>
-      </section>
       <div>
         <div className="course-language-label"><span aria-hidden="true" />Germană<span className="course-language-season">Cursuri de vară</span></div>
       <div itemProp={"mainContentOfPage"}>
@@ -60,39 +52,11 @@ export default function Page() {
                       <div>
                         <div>
                           <div>
-                            <figure className={"original-intro-image"}>
-                              <div>
-
-                              </div>
-                            </figure>
-                          </div>
-                          <div>
                             <div>
-                              <ContentHeading as="h2" icon={ContentLanguagesIcon} className="course-copy-heading">
-                                {"Curs de vară de limba germană"}
-                                <br />
-                                <span>
-                                  <strong>{"Sprechen und Schreiben Sie Deutsch?"}</strong>{" "}
-                                </span>
-                              </ContentHeading>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <div data-href={"https://www.facebook.com/proerudio"} data-layout={"standard"} data-action={"like"} data-show-faces={"false"} data-share={"false"}></div>
-                            </div>
-                          </div>
-                          <div>
-                            <div>
-                              <ContentHeading as="p" data-heading-style="h5" icon={ContentUsersRoundIcon} className="course-copy-heading">
-                                <span>
-                                  {"Cursuri pentru copii de 9–13 ani"}
-                                </span>
-                              </ContentHeading>
                               <div className="course-copy course-copy-lead course-intro-card">
-                                <ArticleIntroduction title={"Sprechen und Schreiben Sie Deutsch? – Copii 9–13 ani"} label={"Cursuri Pro Erudio"} icon={ContentLanguagesIcon}><p>
+                                <p>
                                 {"Ai avut vreodată impresia că, în multe situații de zi cu zi, te poți descurca într-o limbă străină chiar dacă o cunoști doar la nivel elementar? Câteva expresii uzuale îți pot fi de ajuns ca să saluți, să comanzi ceva sau să întrebi cum ajungi în centrul orașului."}
-                              </p></ArticleIntroduction>
+                              </p>
                               <p>
                                 {"Înainte de o călătorie, ai încercat vreodată câteva lecții pentru începători pe Duolingo sau pe un alt site de învățare a limbilor străine? Așa poți să auzi cum sună limba, să exersezi expresii precum „Bună ziua” și „Cât costă?” și să înveți să recunoști cuvinte precum „Spre centrul orașului” sau „Farmacie”."}
                               </p>
@@ -106,7 +70,7 @@ export default function Page() {
                               <p className="course-copy">
                                 {"De asemenea, cursul pune accent pe lucrul în echipă și cooperare, deoarece prin joacă învățăm cel mai bine și prin repetiție reținem corect și pe termen lung. Menționăm faptul că se va pune accent pe achiziția de expresii uzuale în context, pe învățarea regulilor de citire și înțelegerea globală a textului audiat sau lecturat, nu pe predarea sistematică a gramaticii (limba germană este binecunoscută pentru gramatica sa stufoasă și greoaie)."}
                               </p>
-                              <ContentHeading as="h3" icon={ContentLanguagesIcon} className="course-copy-heading">
+                              <ContentHeading as="h2" icon={ContentLanguagesIcon} className="course-copy-heading">
                                 {"Structura cursului de introducere în învățarea limbii germane:"}
                               </ContentHeading>
                               <p className="course-copy">
@@ -144,7 +108,7 @@ export default function Page() {
                                 <div>
                                   <div>
                                     <div>
-                                      <ContentHeading as="h4" icon={ContentCameraIcon} className="course-copy-heading">
+                                      <ContentHeading as="h3" icon={ContentCameraIcon} className="course-copy-heading">
                                         {"Câteva imagini de la cursurile de vară:"}
                                       </ContentHeading>
                                       <p className="course-copy">
@@ -169,14 +133,6 @@ export default function Page() {
                                       </ContentHeading>
                                     </div>
                                   </div>
-                                  <div>
-                                    <span>
-                                      <span></span>
-                                    </span>
-                                    <span>
-                                      <span></span>
-                                    </span>
-                                  </div>
                                 </div>
                               </div>
                             </div>
@@ -199,7 +155,6 @@ export default function Page() {
   tariff={{ kind: 'standard', price: {"amount":"500","currency":"Lei","unit":"modul de 6 ședințe"} }}
   facts={<>
                                       <span>
-                                        <p></p>
                                         <ul className="course-facts-list">
                                           <li className={"course-fact"}>
                                             <span className={"course-fact-icon"}>
@@ -427,11 +382,6 @@ export default function Page() {
                                 </div>
                               </div>
                             </div>
-                            <div>
-                              <div>
-                                <div></div>
-                              </div>
-                            </div>
                           </div>
                           <div>
                             <div>
@@ -443,14 +393,6 @@ export default function Page() {
                                         {"Alte cursuri de vară pentru copii:"}
                                       </ContentHeading>
                                     </div>
-                                  </div>
-                                  <div>
-                                    <span>
-                                      <span></span>
-                                    </span>
-                                    <span>
-                                      <span></span>
-                                    </span>
                                   </div>
                                   <div>
                                     <div className={"related-content-grid"} id={"card-grid-0"}>
@@ -970,13 +912,6 @@ export default function Page() {
                     </div>
                   </div>
                 </div>
-              </div>
-            </div>
-          </section>
-          <section>
-            <div>
-              <div>
-                <div></div>
               </div>
             </div>
           </section>

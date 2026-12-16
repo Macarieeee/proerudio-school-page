@@ -1,0 +1,517 @@
+{
+  "status": "FAIL",
+  "origin": "http://127.0.0.1:8080/",
+  "routes": 22,
+  "menu": [
+    {
+      "width": 390,
+      "routes": [
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-4-7-ani/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-8-11-ani/",
+        "/animal-kingdom/",
+        "/english-summer-courses/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words/",
+        "/summer-fun-with-my-favourite-teacher/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-through-songs-copii-9-12-ani/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/be-dramatic-copii-9-12-ani/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words-2/",
+        "/cursuri-de-vara/editors-club/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-summer-boost/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-over-a-glass-of-lemonade-copii-13-18-ani/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/cinematics-copii-13-18-ani/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-5-8-ani/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-9-13-ani/",
+        "/apprendre-en-samusant/",
+        "/cursuri-de-vara/alte-cursuri-de-vara/hola-spaniola/",
+        "/cursuri-de-vara/alte-cursuri-de-vara/japonia-cool/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/happy-confident-me/",
+        "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-de-dezvoltare-emotionala-cu-psiholog/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/calatorie-in-pasi-de-dans/"
+      ],
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "routes": [
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-4-7-ani/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-8-11-ani/",
+        "/animal-kingdom/",
+        "/english-summer-courses/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words/",
+        "/summer-fun-with-my-favourite-teacher/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-through-songs-copii-9-12-ani/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/be-dramatic-copii-9-12-ani/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words-2/",
+        "/cursuri-de-vara/editors-club/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-summer-boost/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-over-a-glass-of-lemonade-copii-13-18-ani/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/cinematics-copii-13-18-ani/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-5-8-ani/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-9-13-ani/",
+        "/apprendre-en-samusant/",
+        "/cursuri-de-vara/alte-cursuri-de-vara/hola-spaniola/",
+        "/cursuri-de-vara/alte-cursuri-de-vara/japonia-cool/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/happy-confident-me/",
+        "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-de-dezvoltare-emotionala-cu-psiholog/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/",
+        "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/calatorie-in-pasi-de-dans/"
+      ],
+      "status": "PASS"
+    }
+  ],
+  "results": [
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-4-7-ani/",
+      "width": 390,
+      "title": "Storytime!",
+      "offerCount": 1,
+      "preservedParagraphs": 2,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-8-11-ani/",
+      "width": 390,
+      "title": "Storytime!",
+      "offerCount": 1,
+      "preservedParagraphs": 3,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/animal-kingdom/",
+      "width": 390,
+      "title": "Animal Kingdom",
+      "offerCount": 1,
+      "preservedParagraphs": 3,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/english-summer-courses/",
+      "width": 390,
+      "title": "English Summer Courses",
+      "offerCount": 3,
+      "preservedParagraphs": 5,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words/",
+      "width": 390,
+      "title": "A World of Words",
+      "offerCount": 1,
+      "preservedParagraphs": 7,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/summer-fun-with-my-favourite-teacher/",
+      "width": 390,
+      "title": "Summer Fun with My Favourite Teacher",
+      "offerCount": 0,
+      "preservedParagraphs": 3,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-through-songs-copii-9-12-ani/",
+      "width": 390,
+      "title": "English through Songs",
+      "offerCount": 1,
+      "preservedParagraphs": 2,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/be-dramatic-copii-9-12-ani/",
+      "width": 390,
+      "title": "Be DRAMAtic!",
+      "offerCount": 1,
+      "preservedParagraphs": 2,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words-2/",
+      "width": 390,
+      "title": "A World Of Words 2",
+      "offerCount": 1,
+      "preservedParagraphs": 8,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/cursuri-de-vara/editors-club/",
+      "width": 390,
+      "title": "Editors’ Club",
+      "offerCount": 2,
+      "preservedParagraphs": 10,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-summer-boost/",
+      "width": 390,
+      "title": "ENGLISH SUMMER BOOST",
+      "offerCount": 1,
+      "preservedParagraphs": 4,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-over-a-glass-of-lemonade-copii-13-18-ani/",
+      "width": 390,
+      "title": "Find Your Voice",
+      "offerCount": 1,
+      "preservedParagraphs": 3,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/cinematics-copii-13-18-ani/",
+      "width": 390,
+      "title": "Cinematics",
+      "offerCount": 1,
+      "preservedParagraphs": 4,
+      "status": "FAIL",
+      "findings": [
+        "Cinematics archive paragraph has glued sentences or link"
+      ],
+      "possibleTextJoins": [
+        "i cinematografice.Am învățat despre primul “"
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-5-8-ani/",
+      "width": 390,
+      "title": "Sprechen Sie Deutsch?",
+      "offerCount": 1,
+      "preservedParagraphs": 4,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-9-13-ani/",
+      "width": 390,
+      "title": "Sprechen und Schreiben Sie Deutsch?",
+      "offerCount": 1,
+      "preservedParagraphs": 8,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/apprendre-en-samusant/",
+      "width": 390,
+      "title": "Apprendre en s’amusant",
+      "offerCount": 1,
+      "preservedParagraphs": 6,
+      "status": "FAIL",
+      "findings": [
+        "Unique course level missing"
+      ],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/cursuri-de-vara/alte-cursuri-de-vara/hola-spaniola/",
+      "width": 390,
+      "title": "Hola Spaniola!",
+      "offerCount": 1,
+      "preservedParagraphs": 6,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/cursuri-de-vara/alte-cursuri-de-vara/japonia-cool/",
+      "width": 390,
+      "title": "Japonia Cool",
+      "offerCount": 2,
+      "preservedParagraphs": 6,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/happy-confident-me/",
+      "width": 390,
+      "title": "Happy Confident Me",
+      "offerCount": 1,
+      "preservedParagraphs": 6,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-de-dezvoltare-emotionala-cu-psiholog/",
+      "width": 390,
+      "title": "Emoțiile contează",
+      "offerCount": 1,
+      "preservedParagraphs": 3,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/",
+      "width": 390,
+      "title": "Arts and Crafts",
+      "offerCount": 1,
+      "preservedParagraphs": 3,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/calatorie-in-pasi-de-dans/",
+      "width": 390,
+      "title": "Călătorie în jurul lumii în pași de dans!",
+      "offerCount": 1,
+      "preservedParagraphs": 2,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-4-7-ani/",
+      "width": 1440,
+      "title": "Storytime!",
+      "offerCount": 1,
+      "preservedParagraphs": 2,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/storytime-copii-8-11-ani/",
+      "width": 1440,
+      "title": "Storytime!",
+      "offerCount": 1,
+      "preservedParagraphs": 3,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/animal-kingdom/",
+      "width": 1440,
+      "title": "Animal Kingdom",
+      "offerCount": 1,
+      "preservedParagraphs": 3,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/english-summer-courses/",
+      "width": 1440,
+      "title": "English Summer Courses",
+      "offerCount": 3,
+      "preservedParagraphs": 5,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words/",
+      "width": 1440,
+      "title": "A World of Words",
+      "offerCount": 1,
+      "preservedParagraphs": 7,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/summer-fun-with-my-favourite-teacher/",
+      "width": 1440,
+      "title": "Summer Fun with My Favourite Teacher",
+      "offerCount": 0,
+      "preservedParagraphs": 3,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-through-songs-copii-9-12-ani/",
+      "width": 1440,
+      "title": "English through Songs",
+      "offerCount": 1,
+      "preservedParagraphs": 2,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/be-dramatic-copii-9-12-ani/",
+      "width": 1440,
+      "title": "Be DRAMAtic!",
+      "offerCount": 1,
+      "preservedParagraphs": 2,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/a-world-of-words-2/",
+      "width": 1440,
+      "title": "A World Of Words 2",
+      "offerCount": 1,
+      "preservedParagraphs": 8,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/cursuri-de-vara/editors-club/",
+      "width": 1440,
+      "title": "Editors’ Club",
+      "offerCount": 2,
+      "preservedParagraphs": 10,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-summer-boost/",
+      "width": 1440,
+      "title": "ENGLISH SUMMER BOOST",
+      "offerCount": 1,
+      "preservedParagraphs": 4,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/english-over-a-glass-of-lemonade-copii-13-18-ani/",
+      "width": 1440,
+      "title": "Find Your Voice",
+      "offerCount": 1,
+      "preservedParagraphs": 3,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/cinematics-copii-13-18-ani/",
+      "width": 1440,
+      "title": "Cinematics",
+      "offerCount": 1,
+      "preservedParagraphs": 4,
+      "status": "FAIL",
+      "findings": [
+        "Cinematics archive paragraph has glued sentences or link"
+      ],
+      "possibleTextJoins": [
+        "i cinematografice.Am învățat despre primul “"
+      ]
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-5-8-ani/",
+      "width": 1440,
+      "title": "Sprechen Sie Deutsch?",
+      "offerCount": 1,
+      "preservedParagraphs": 4,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-germana/sprechen-sie-deutsch-copii-9-13-ani/",
+      "width": 1440,
+      "title": "Sprechen und Schreiben Sie Deutsch?",
+      "offerCount": 1,
+      "preservedParagraphs": 8,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/apprendre-en-samusant/",
+      "width": 1440,
+      "title": "Apprendre en s’amusant",
+      "offerCount": 1,
+      "preservedParagraphs": 6,
+      "status": "FAIL",
+      "findings": [
+        "Unique course level missing"
+      ],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/cursuri-de-vara/alte-cursuri-de-vara/hola-spaniola/",
+      "width": 1440,
+      "title": "Hola Spaniola!",
+      "offerCount": 1,
+      "preservedParagraphs": 6,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/cursuri-de-vara/alte-cursuri-de-vara/japonia-cool/",
+      "width": 1440,
+      "title": "Japonia Cool",
+      "offerCount": 2,
+      "preservedParagraphs": 6,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/happy-confident-me/",
+      "width": 1440,
+      "title": "Happy Confident Me",
+      "offerCount": 1,
+      "preservedParagraphs": 6,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/alte-cursuri-pentru-copii/cursuri-de-dezvoltare-personala-copii/curs-de-dezvoltare-emotionala-cu-psiholog/",
+      "width": 1440,
+      "title": "Emoțiile contează",
+      "offerCount": 1,
+      "preservedParagraphs": 3,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/arts-and-crafts/",
+      "width": 1440,
+      "title": "Arts and Crafts",
+      "offerCount": 1,
+      "preservedParagraphs": 3,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    },
+    {
+      "route": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/calatorie-in-pasi-de-dans/",
+      "width": 1440,
+      "title": "Călătorie în jurul lumii în pași de dans!",
+      "offerCount": 1,
+      "preservedParagraphs": 2,
+      "status": "PASS",
+      "findings": [],
+      "possibleTextJoins": []
+    }
+  ]
+}
