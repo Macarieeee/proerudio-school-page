@@ -1,0 +1,262 @@
+.friendly-site .english-summer-hero {
+  position: relative;
+  isolation: isolate;
+  display: grid !important;
+  align-items: center;
+  min-height: 28rem;
+  overflow: hidden;
+  border-radius: 0 0 3rem 3rem;
+  background: #102947;
+  color: white;
+}
+
+.english-summer-hero-photo {
+  position: absolute;
+  inset: 0 0 0 auto;
+  z-index: -2;
+  width: 65%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 64% 50%;
+}
+
+.english-summer-hero::before {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, #102947 31%, rgb(16 41 71 / 91%) 42%, rgb(16 41 71 / 46%) 57%, transparent 76%);
+  content: '';
+}
+
+.english-summer-hero-copy {
+  width: 100%;
+  padding: clamp(2.5rem, 5vw, 4.5rem) clamp(1.25rem, 4vw, 3rem);
+}
+
+.english-summer-hero h1 {
+  max-width: 13ch;
+  margin: 1.15rem 0 0;
+  font-size: clamp(2.6rem, 4.6vw, 4.85rem);
+  font-weight: 800;
+  line-height: 1.04;
+  text-wrap: balance;
+}
+
+.english-summer-hero p {
+  max-width: 37ch;
+  margin-block: 1rem 1.65rem;
+  color: #eef4fc;
+  font-size: clamp(1rem, 1.4vw, 1.2rem);
+  line-height: 1.6;
+}
+
+.english-summer-back,
+.english-summer-cta {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  gap: .55rem;
+  font-weight: 700;
+}
+
+.english-summer-back {
+  color: #eef4fc;
+  font-size: .9rem;
+}
+
+.english-summer-back:hover { text-decoration: underline; }
+
+.english-summer-cta {
+  min-height: 3rem;
+  padding-inline: 1.15rem;
+  border-radius: .75rem;
+  background: var(--friendly-yellow);
+  color: #102947;
+}
+
+.english-summer-cta:hover { background: #ffe481; }
+.friendly-site .english-summer-hero a:focus-visible { outline-color: white; }
+
+.english-summer-body {
+  padding-block: clamp(2rem, 4.5vw, 4.25rem) clamp(3rem, 6vw, 5.5rem);
+}
+
+.english-summer-directory {
+  display: grid;
+  gap: clamp(2.5rem, 5vw, 4rem);
+}
+
+.english-summer-directory #cursuri {
+  scroll-margin-top: calc(var(--site-header-height, 88px) + 1.25rem);
+}
+
+.english-summer-directory h2 {
+  font-size: clamp(1.7rem, 3vw, 2.7rem);
+  font-weight: 800;
+  line-height: 1.13;
+  text-wrap: balance;
+}
+
+.english-summer-intro { margin-bottom: 1.35rem; }
+.english-summer-intro p,
+.english-summer-method > p,
+.english-summer-programs p {
+  max-width: 67ch;
+  margin-top: .6rem;
+  color: #3c526d;
+  line-height: 1.65;
+}
+
+.english-summer-directory .english-summer-grid {
+  gap: clamp(.85rem, 1.8vw, 1.5rem);
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.english-summer-directory .english-summer-card {
+  overflow: clip;
+  border: 1px solid #d5e0e9;
+  border-radius: 1rem;
+  background: white;
+  color: var(--friendly-navy);
+  text-decoration: none;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.english-summer-directory .english-summer-card:hover {
+  border-color: var(--friendly-blue);
+  transform: none;
+}
+
+.english-summer-card-photo {
+  position: relative;
+  flex-shrink: 0;
+  min-height: 0;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--friendly-sky);
+}
+
+.english-summer-directory .english-summer-card-photo img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.english-summer-card-copy {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .55rem;
+  padding: 1rem;
+}
+
+.english-summer-age {
+  padding: .2rem .55rem;
+  border-radius: .4rem;
+  background: var(--friendly-mint);
+  color: #16533f;
+  font-size: .8rem;
+  font-weight: 700;
+}
+
+.english-summer-card-copy h3 {
+  font-size: clamp(1.15rem, 2vw, 1.48rem);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.english-summer-card-copy p { color: #3c526d; font-size: .9rem; line-height: 1.5; }
+
+.english-summer-card-action {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  margin-top: auto;
+  padding-top: .4rem;
+  color: var(--friendly-blue);
+  font-size: .875rem;
+  font-weight: 700;
+}
+
+.english-summer-directory .grid-more-button { display: inline-flex; gap: .5rem; }
+
+.english-summer-method {
+  padding-block-start: 1.5rem;
+  border-top: 1px solid #d5e0e9;
+}
+
+.english-summer-method ol {
+  display: grid;
+  gap: .75rem;
+  max-width: 67ch;
+  margin-top: 1rem;
+  padding-inline-start: 1.4rem;
+  color: #3c526d;
+  line-height: 1.65;
+  list-style: decimal;
+}
+
+.english-summer-method li::marker { color: var(--friendly-blue); font-weight: 700; }
+.english-summer-method strong { color: var(--friendly-navy); }
+
+.english-summer-details {
+  max-width: 67ch;
+  margin-top: 1.5rem;
+  padding-block: .9rem;
+  border-block: 1px solid #d5e0e9;
+}
+
+.english-summer-details summary { width: fit-content; cursor: pointer; font-weight: 700; }
+.english-summer-details summary:focus-visible { outline: 3px solid var(--friendly-blue); outline-offset: 4px; }
+.english-summer-details div { margin-top: 1rem; }
+.english-summer-details h3 { margin-bottom: .2rem; font-weight: 700; }
+.english-summer-details p { color: #3c526d; line-height: 1.65; }
+
+.english-summer-programs {
+  padding: clamp(1.2rem, 3vw, 2.25rem);
+  border-radius: 1rem;
+  background: var(--friendly-sky);
+}
+
+.english-summer-programs a,
+.english-summer-details a {
+  color: var(--friendly-blue);
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+
+@media (min-width: 600px) {
+  .english-summer-directory .english-summer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1200px) {
+  .english-summer-directory .english-summer-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 767px) {
+  .friendly-site .english-summer-hero {
+    min-height: 0;
+    border-radius: 0 0 1.5rem 1.5rem;
+  }
+
+  .english-summer-hero::before { content: none; }
+
+  .english-summer-hero-photo {
+    position: static;
+    width: 100%;
+    height: clamp(12rem, 49vw, 21rem);
+    object-position: 70% 50%;
+  }
+
+  .english-summer-hero-copy { padding-block: .8rem 1.75rem; }
+  .english-summer-hero h1 { margin-top: .3rem; font-size: clamp(2.15rem, 8.7vw, 3.8rem); }
+  .english-summer-hero p { margin-block: .75rem 1.1rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .english-summer-directory .english-summer-card { transition: none; }
+}

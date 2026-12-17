@@ -10,7 +10,7 @@ import image7 from '@/assets/how-to-help-your-child-focus-in-school-scaled.jpeg'
 import image8 from '@/assets/DEP827-crop.webp';
 import image9 from '@/assets/optimized/d06147f58de787-1920w.webp';
 import image10 from '@/assets/english-summer-boost-cambridge.jpg';
-import image11 from '@/assets/about-classroom.jpg';
+import image11 from '@/assets/english-summer-directory.webp';
 import image12 from '@/assets/about-classroom.jpg';
 import image13 from '@/assets/about-classroom.jpg';
 import image14 from '@/assets/the-average-student-myth.jpg';

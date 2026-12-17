@@ -3,7 +3,10 @@ import heroImage640w from '@/assets/optimized/0bf537be440946-640w.webp';
 import heroImage1280w from '@/assets/optimized/0bf537be440946-1280w.webp';
 import { ContentHeading, ArticleIntroduction } from '@/components/ContentPresentation';
 import { Sun as ContentSunIcon } from 'lucide-react';
-import { getPageImage } from "@/lib/page-images";
+import englishCategoryImage from '@/assets/english-summer-directory.webp';
+import { getPageImage } from '@/lib/page-images';
+import germanCategoryImage from '@/assets/optimized/2d7306bcf9d7ee-1920w.webp';
+import personalDevelopmentCategoryImage from '@/assets/summer-personal-development-card.webp';
 import heroImage from '@/assets/optimized/0bf537be440946-1800w.webp';
 import ContentPageLayout from '@/components/ContentPageLayout';
 
@@ -150,7 +153,7 @@ export default function Page() {
                                     <div className={"registration-course-grid summer-category-grid"}>
                                       <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/"} className={"registration-course-card"}>
                                         <div className={"registration-course-media"}>
-                                          <ResponsivePhoto variant="card" alt="" decoding={"async"}   src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/")} loading={"lazy"} />
+                                          <ResponsivePhoto variant="card" alt="" src={englishCategoryImage} />
                                         </div>
                                         <div className={"registration-course-body"}>
                                           <h3>
@@ -163,7 +166,7 @@ export default function Page() {
                                       </a>
                                       <a href={"/cursuri-de-vara/cursuri-de-vara-in-limba-germana/"} className={"registration-course-card"}>
                                         <div className={"registration-course-media"}>
-                                          <ResponsivePhoto variant="card" alt="" decoding={"async"}   src={getPageImage("/cursuri-de-vara/cursuri-de-vara-in-limba-germana/")} loading={"lazy"} />
+                                          <ResponsivePhoto variant="card" alt="" src={germanCategoryImage} />
                                         </div>
                                         <div className={"registration-course-body"}>
                                           <h3>
@@ -176,7 +179,7 @@ export default function Page() {
                                       </a>
                                       <a href={"/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/"} className={"registration-course-card"}>
                                         <div className={"registration-course-media"}>
-                                          <ResponsivePhoto variant="card" alt="" decoding={"async"}   src={getPageImage("/cursuri-de-vara/cursuri-de-vara-de-dezvoltare-personala/")} loading={"lazy"} />
+                                          <ResponsivePhoto variant="card" alt="" src={personalDevelopmentCategoryImage} />
                                         </div>
                                         <div className={"registration-course-body"}>
                                           <h3>
