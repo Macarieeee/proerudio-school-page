@@ -1,0 +1,1 @@
+const e="/proerudio-school-page/assets/c5a6b575842341-640w-CnQkawfF.webp",o="/proerudio-school-page/assets/c5a6b575842341-1280w--ZZsH5O7.webp",s="/proerudio-school-page/assets/c5a6b575842341-1920w-BBKLap_r.webp";export{e as a,o as b,s as h};
