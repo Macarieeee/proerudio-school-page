@@ -213,9 +213,9 @@ async function requestedArticles(page) {
   const trigger = nav.getByRole('button', { name: 'Submeniu Evenimente' });
   await trigger.click();
   const events = [
-    [/^Atelierul lui Moș Crăciun$/i, '/evenimente/atelierul-lui-mos-craciun/'],
-    [/^Cambridge Day$/i, '/ziua-certificatelor-cambridge/'],
-    [/^Halloween Party$/i, '/evenimente/halloween-party/'],
+    [/^Atelierul lui Moș Nicolae$/i, '/evenimente/atelierul-lui-mos-nicolae/'],
+    [/^Cambridge Day$/i, '/evenimente/cambridge-day/'],
+    [/^Halloween Party 2026$/i, '/evenimente/halloween-party/'],
     [/^Bring a Friend Week$/i, '/evenimente/bring-a-friend-week/'],
     [/^Simulare Cambridge English Exams$/i, '/evenimente/simulare-cambridge-english-exams/'],
     [/^Playday @ Pro Erudio$/i, '/evenimente/playday-pro-erudio/'],

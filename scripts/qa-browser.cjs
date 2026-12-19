@@ -13,7 +13,7 @@ const widths = [320, 375, 390, 430, 768, 1024, 1280, 1366, 1440, 1920, 2560];
 const representatives = [
   '/', '/contact/', '/inscriere-cursuri-pro-erudio/', '/inscriere-cursuri-pentru-copii-si-adolescenti/',
   '/examen-cambridge-english-de-ce-sa-il-sustii/', '/file-de-poveste/', '/articole-pro-erudio/',
-  '/niveluri-limba-engleza-a1-a2-b1-b2-c1-c2/', '/evenimente/', '/ziua-certificatelor-cambridge/',
+  '/niveluri-limba-engleza-a1-a2-b1-b2-c1-c2/', '/evenimente/', '/evenimente/cambridge-day/', '/ziua-certificatelor-cambridge/',
   pages.find(page => page.folder === 'curs-de-limba-engleza-join-us-in-englishland')?.path,
   pages.find(page => page.folder === 'storytime-copii-4-7-ani')?.path,
 ].filter(route => urls.has(route));
@@ -167,9 +167,9 @@ async function flows(browser) {
       const nav = page.getByRole('navigation', { name: 'Navigație principală' });
       const trigger = nav.getByRole('button', { name: 'Submeniu Evenimente' });
       await trigger.click();
-      await nav.getByRole('link', { name: 'Cambridge Day' }).waitFor();
+      await nav.getByRole('link', { name: 'Bring a Friend Week' }).waitFor();
       await page.keyboard.press('Escape');
-      await nav.getByRole('link', { name: 'Cambridge Day' }).waitFor({ state: 'hidden' });
+      await nav.getByRole('link', { name: 'Bring a Friend Week' }).waitFor({ state: 'hidden' });
       assert.equal(await trigger.getAttribute('aria-expanded'), 'false');
     }],
     ['Navigație mobilă, focus și destinație', async page => {
@@ -186,8 +186,8 @@ async function flows(browser) {
       assert(await trigger.evaluate(node => node === document.activeElement));
       await trigger.press('Enter');
       await dialog.getByRole('button', { name: 'Submeniu Evenimente' }).click();
-      await dialog.getByRole('link', { name: 'Cambridge Day' }).click();
-      await page.waitForURL(/ziua-certificatelor-cambridge/);
+      await dialog.getByRole('link', { name: 'Bring a Friend Week' }).click();
+      await page.waitForURL(/bring-a-friend-week/);
     }],
     ['Pagina 404', async page => {
       const response = await openPage(page, '/pagina-inexistenta-qa/');

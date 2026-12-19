@@ -1300,10 +1300,10 @@
     "url": "https://www.proerudio.ro/evenimente/",
     "type": "page",
     "title": "Evenimente Pro Erudio",
-    "excerpt": "Descoperă evenimentele Pro Erudio: ateliere, Cambridge Day, Halloween Party, simulări Cambridge English și activități Playday.",
+    "excerpt": "Descoperă evenimentele Pro Erudio: Atelierul lui Moș Nicolae, Cambridge Day, Halloween Party 2026, Bring a Friend Week, simulări Cambridge English și activități Playday.",
     "date": "2016-01-12T15:50:07",
     "image": "",
-    "description": "Descoperă evenimentele Pro Erudio: ateliere, Cambridge Day, Halloween Party, simulări Cambridge English și activități Playday.",
+    "description": "Descoperă evenimentele Pro Erudio: Atelierul lui Moș Nicolae, Cambridge Day, Halloween Party 2026, Bring a Friend Week, simulări Cambridge English și activități Playday.",
     "categories": [],
     "tags": [],
     "author": 2,
@@ -1354,7 +1354,7 @@
     "path": "/evenimente/halloween-party/",
     "url": "https://www.proerudio.ro/evenimente/halloween-party/",
     "type": "page",
-    "title": "Halloween Party la Pro Erudio",
+    "title": "Halloween Party 2026 la Pro Erudio",
     "excerpt": "Află ce presupune petrecerea de Halloween a școlii, cu jocuri, muzică, costume și provocări pentru copii.",
     "date": "2022-10-09T08:40:30",
     "image": "/media/6b7a1ee694eb68ced8f0.webp",
@@ -1362,7 +1362,7 @@
     "categories": [],
     "tags": [],
     "author": 2,
-    "seoTitle": "Halloween Party la Pro Erudio | Pro Erudio",
+    "seoTitle": "Halloween Party 2026 la Pro Erudio | Pro Erudio",
     "folder": "halloween-party"
   },
   {
@@ -1385,8 +1385,8 @@
   {
     "id": 9781,
     "slug": "atelierul-lui-mos-craciun",
-    "path": "/evenimente/atelierul-lui-mos-craciun/",
-    "url": "https://www.proerudio.ro/evenimente/atelierul-lui-mos-craciun/",
+    "path": "/atelierul-lui-mos-craciun/",
+    "url": "https://www.proerudio.ro/atelierul-lui-mos-craciun/",
     "type": "post",
     "title": "Atelierul lui Moș Crăciun – ediția 2017",
     "excerpt": "Prezentarea atelierului de creație Atelierul lui Moș Crăciun, organizat la Pro Erudio în decembrie 2017, cu activități pe grupe de vârstă.",
@@ -2588,6 +2588,25 @@
     "folder": "tomorrows-leaders"
   },
   {
+    "id": 13627,
+    "slug": "atelierul-lui-mos-nicolae",
+    "path": "/evenimente/atelierul-lui-mos-nicolae/",
+    "url": "https://www.proerudio.ro/evenimente/atelierul-lui-mos-nicolae/",
+    "type": "post",
+    "title": "Atelierul lui Moș Nicolae",
+    "excerpt": "Atelier de dans pentru copii de 5–11 ani, pe 5 decembrie 2027, la Pro Erudio Orizont. Înscrieri până pe 2 decembrie.",
+    "date": "2026-11-24T15:01:54",
+    "image": "/media/atelierul-lui-mos-nicolae1200.webp",
+    "description": "Atelier de dans pentru copii de 5–11 ani, pe 5 decembrie 2027, la Pro Erudio Orizont. Înscrieri până pe 2 decembrie.",
+    "categories": [
+      81
+    ],
+    "tags": [],
+    "author": 5,
+    "seoTitle": "Atelierul lui Moș Nicolae | Pro Erudio",
+    "folder": "atelierul-lui-mos-nicolae"
+  },
+  {
     "id": 13602,
     "slug": "ziua-certificatelor-cambridge",
     "path": "/ziua-certificatelor-cambridge/",
@@ -2605,6 +2624,25 @@
     "author": 5,
     "seoTitle": "Ziua certificatelor Cambridge | Pro Erudio",
     "folder": "ziua-certificatelor-cambridge"
+  },
+  {
+    "id": 13615,
+    "slug": "cambridge-day",
+    "path": "/evenimente/cambridge-day/",
+    "url": "https://www.proerudio.ro/evenimente/cambridge-day/",
+    "type": "post",
+    "title": "Cambridge Day",
+    "excerpt": "Descoperă Cambridge Day la Pro Erudio, festivitatea dedicată elevilor și familiilor lor, cu fotografii, videoclip și detalii despre locație.",
+    "date": "2026-09-08T14:00:18",
+    "image": "/media/cambridge-day1200.webp",
+    "description": "Descoperă Cambridge Day la Pro Erudio, festivitatea dedicată elevilor și familiilor lor, cu fotografii, videoclip și detalii despre locație.",
+    "categories": [
+      81
+    ],
+    "tags": [],
+    "author": 5,
+    "seoTitle": "Cambridge Day | Pro Erudio",
+    "folder": "cambridge-day"
   },
   {
     "id": 61,

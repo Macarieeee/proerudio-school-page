@@ -28,7 +28,7 @@ const families = {
   galleryIndex: 'galerii-foto',
   historicalGallery: 'atelierele-lui-mos-craciun-9-si-10-decembrie-2017',
   eventIndex: 'evenimente',
-  event: 'ziua-certificatelor-cambridge',
+  event: 'bring-a-friend-week',
   team: 'echipa-pro-erudio',
   profile: 'roxana-popescu',
   scheduling: 'structura-anului-scolar-2026-2027',

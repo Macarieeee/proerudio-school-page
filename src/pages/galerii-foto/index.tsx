@@ -76,6 +76,28 @@ export default function Page() {
                         <div>
                           <div>
                             <div className={"related-content-grid"} id={"card-grid-0"}>
+                              <a href="/ziua-certificatelor-cambridge/" className="related-content-card">
+                                <div className="related-content-media isolate">
+                                  <GalleryCardImage path="/ziua-certificatelor-cambridge/" width={1200} height={480} />
+                                  <h3>Ziua certificatelor Cambridge</h3>
+                                </div>
+                                <div className="related-content-body">
+                                  <span className="related-content-badge">File de poveste</span>
+                                  <p>Elevii sărbătoresc alături de familii și profesori primirea certificatelor Cambridge.</p>
+                                  <span className="related-content-action">Citește articolul <span aria-hidden="true">→</span></span>
+                                </div>
+                              </a>
+                              <a href="/atelierul-lui-mos-craciun/" className="related-content-card">
+                                <div className="related-content-media isolate">
+                                  <GalleryCardImage path="/atelierul-lui-mos-craciun/" width={1200} height={628} />
+                                  <h3>Atelierul lui Moș Crăciun – ediția 2017</h3>
+                                </div>
+                                <div className="related-content-body">
+                                  <span className="related-content-badge">File de poveste</span>
+                                  <p>Descoperă ce au creat copiii la atelierele din decembrie 2017.</p>
+                                  <span className="related-content-action">Citește articolul <span aria-hidden="true">→</span></span>
+                                </div>
+                              </a>
 <a href={"/atelier-de-dansuri-de-craciun/"} className={"related-content-card"}>
                                         <div className="related-content-media isolate">
                                           <GalleryCardImage path="/atelier-de-dansuri-de-craciun/" width={1920} height={1080} srcSet="/media/aa52d5e233b1b176a7d3.webp 300w, /media/c07c577b4a08ef8314df.webp 480w, /media/055044822be044695d88.webp 640w, /media/1a615c98ed0ba05b4f53.webp 768w" />

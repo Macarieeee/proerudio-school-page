@@ -245,7 +245,7 @@
   },
   "/evenimente/": {
     "title": "Evenimente Pro Erudio",
-    "description": "Descoperă evenimentele Pro Erudio: ateliere, Cambridge Day, Halloween Party, simulări Cambridge English și activități Playday."
+    "description": "Descoperă evenimentele Pro Erudio: Atelierul lui Moș Nicolae, Cambridge Day, Halloween Party 2026, Bring a Friend Week, simulări Cambridge English și activități Playday."
   },
   "/atelier-de-dansuri-de-craciun/": {
     "title": "Atelierul de dansuri de Crăciun",
@@ -256,14 +256,14 @@
     "description": "Descoperă atelierul de dansuri tradiționale românești, cu demonstrații, exerciții de mișcare și o horă a prieteniei."
   },
   "/evenimente/halloween-party/": {
-    "title": "Halloween Party la Pro Erudio",
+    "title": "Halloween Party 2026 la Pro Erudio",
     "description": "Află ce presupune petrecerea de Halloween a școlii, cu jocuri, muzică, costume și provocări pentru copii."
   },
   "/evenimente/bring-a-friend-week/": {
     "title": "Bring a Friend Week",
     "description": "Citește despre săptămâna în care cursanții pot invita un prieten la lecție pentru a-i arăta cum se învață la Pro Erudio."
   },
-  "/evenimente/atelierul-lui-mos-craciun/": {
+  "/atelierul-lui-mos-craciun/": {
     "title": "Atelierul lui Moș Crăciun – ediția 2017",
     "description": "Prezentarea atelierului de creație Atelierul lui Moș Crăciun, organizat la Pro Erudio în decembrie 2017, cu activități pe grupe de vârstă."
   },
@@ -495,10 +495,6 @@
     "title": "Tomorrow’s Leaders – inițiativă și lucru în echipă",
     "description": "Află cum programul Tomorrow’s Leaders îi ajută pe copii să își exerseze inițiativa, comunicarea și lucrul în echipă."
   },
-  "/ziua-certificatelor-cambridge/": {
-    "title": "Ziua certificatelor Cambridge",
-    "description": "Citește despre festivitatea din cadrul căreia Pro Erudio recunoaște efortul cursanților și le înmânează certificatele Cambridge English."
-  },
   "/cine-suntem/adelinda-selaru/": {
     "title": "Adelinda Șelaru",
     "description": "Profil de arhivă: află mai multe despre formarea Adelindei Șelaru în limba engleză și română și despre activitatea ei didactică."
@@ -662,5 +658,17 @@
   "/termeni-si-conditii-de-utilizare/": {
     "title": "Termeni și condiții de utilizare",
     "description": "Consultă termenii și condițiile de utilizare a site-ului Pro Erudio și responsabilitățile descrise pentru utilizatori."
+  },
+  "/evenimente/atelierul-lui-mos-nicolae/": {
+    "title": "Atelierul lui Moș Nicolae",
+    "description": "Atelier de dans pentru copii de 5–11 ani, pe 5 decembrie 2027, la Pro Erudio Orizont. Înscrieri până pe 2 decembrie."
+  },
+  "/ziua-certificatelor-cambridge/": {
+    "title": "Ziua certificatelor Cambridge",
+    "description": "Citește despre festivitatea din cadrul căreia Pro Erudio recunoaște efortul cursanților și le înmânează certificatele Cambridge English."
+  },
+  "/evenimente/cambridge-day/": {
+    "title": "Cambridge Day",
+    "description": "Descoperă Cambridge Day la Pro Erudio, festivitatea dedicată elevilor și familiilor lor, cu fotografii, videoclip și detalii despre locație."
   }
 }

@@ -24,22 +24,22 @@ export default function Page() {
           {"Pro Erudio · School of English"}
         </p>
         <h1 className={"max-w-5xl text-4xl font-bold leading-tight md:text-6xl"}>
-          {"Halloween Party"}
+          {"Halloween Party 2026"}
         </h1>
       </div>
     </section>
   }>
     <article className={"page-content halloween-page min-w-0 rounded-2xl border bg-card p-6 shadow-sm md:p-10"}>
-      <section className={"mobile-page-intro"} aria-label={"Halloween Party"}>
-        <img loading="lazy" src={"/media/6b7a1ee694eb68ced8f0.webp"} alt={"Halloween Party"} decoding={"async"} />
+      <section className={"mobile-page-intro"} aria-label={"Halloween Party 2026"}>
+        <img loading="lazy" src={"/media/6b7a1ee694eb68ced8f0.webp"} alt={"Halloween Party 2026"} decoding={"async"} />
         <h1>
-          {"Halloween Party"}
+          {"Halloween Party 2026"}
         </h1>
       </section>
       <section className="halloween-welcome" aria-labelledby="party-title">
         <span className="halloween-eyebrow"><Ghost aria-hidden="true" /> Halloween @ Pro Erudio</span>
-        <h2 id="party-title">No tricks.<br /><span>Just treats!</span></h2>
-        <p>Pregătește-ți costumul, adună-ți curajul și vino la o petrecere cu jocuri, muzică, provocări și multă voie bună!</p>
+        <h2 id="party-title">No tricks!<br /><span>Just treats!</span></h2>
+        <p>Join us for a Spooktacular HALLOWEEN Costume Party!*</p>
         <a className="halloween-button" href="#participare">Detalii de participare <ArrowUpRight aria-hidden="true" /></a>
         <Ghost className="halloween-decoration" aria-hidden="true" />
       </section>
@@ -47,13 +47,15 @@ export default function Page() {
       <dl className="halloween-facts">
         <div><CalendarDays aria-hidden="true" /><dt>Când ne întâlnim</dt><dd>31 octombrie 2026<span>Sâmbătă · ora se comunică prin email</span></dd></div>
         <div><MapPin aria-hidden="true" /><dt>Unde are loc</dt><dd>Pro Erudio<span><a href="https://maps.app.goo.gl/4zpWVBFp12RsiEMU7" target="_blank" rel="noopener noreferrer">Vezi locația pe hartă ↗</a></span></dd></div>
-        <div><Users aria-hidden="true" /><dt>Pentru cine</dt><dd>Copii de 6 - 14 ani<span>Activități adaptate pe grupe de vârstă</span></dd></div>
+        <div><Users aria-hidden="true" /><dt>Pentru cine</dt><dd>Copii de 6–14 ani<span>Activități adaptate pe grupe de vârstă</span></dd></div>
       </dl>
 
       <section className="halloween-section" aria-labelledby="activities-title">
         <span className="halloween-eyebrow">O zi în afara obișnuitului</span>
-        <h2 id="activities-title">Puțini fiori. Multă distracție.</h2>
-        <p>Descoperim engleza împreună cu tradițiile și cultura din spatele ei. Halloweenul, una dintre cele mai îndrăgite sărbători din lumea vorbitoare de engleză, este și una dintre activitățile noastre preferate.</p>
+        <h2 id="activities-title">Te invităm la cea mai spooktacular petrecere de Halloween!</h2>
+        <p>Halloween nu face parte din tradițiile românești, însă este una dintre cele mai cunoscute și îndrăgite sărbători din lumea vorbitoare de limba engleză. La Pro Erudio ne place să descoperim limba împreună cu tradițiile, obiceiurile și cultura din spatele ei, iar petrecerea noastră de Halloween a devenit una dintre cele mai așteptate activități ale anului.</p>
+        <p>Pregătește-ți costumul, adună-ți curajul și vino să petrecem împreună o zi plină de jocuri, muzică, provocări și multă voie bună!</p>
+        <p>Dovleci scobiți cu fețe înspăimântătoare, personaje care îți dau fiori pe șira spinării, muzică de ți se face piele de găină, dulciuri pe care doar de Halloween îți vine să le încerci, jocuri de îți vine să o iei la fugă… Dar atmosferă de veselie, cu bucuria deghizării și a întâlnirii cu prieteni vechi sau noi. Cam așa vedem noi o petrecere la cel mai înfricoșător moment al anului…</p>
         <div className="halloween-activities">
           <section><Ghost aria-hidden="true" /><h3>Personaje de poveste</h3><p>Vrăjitori, vampiri, pirați sau supereroi: bucuria deghizării aduce împreună prieteni vechi și noi.</p></section>
           <section><Music aria-hidden="true" /><h3>Muzică și jocuri</h3><p>Ritmuri de Halloween, provocări și jocuri care transformă emoțiile în râsete și voie bună.</p></section>
@@ -62,23 +64,23 @@ export default function Page() {
       </section>
 
       <section className="halloween-costumes" aria-labelledby="costumes-title">
-        <div><span className="halloween-eyebrow"><Shirt aria-hidden="true" /> Dress code: imaginație</span><h2 id="costumes-title">Tu ce personaj alegi?</h2><p>Înfricoșător, haios, creativ sau magic — alege costumul în care te simți bine. Poate fi cumpărat, făcut acasă sau improvizat!</p><div className="halloween-tags"><span>Vrăjitor</span><span>Pirat</span><span>Supererou</span><span>Prințesă</span><span>…sau surprinde-ne!</span></div></div>
-        <div className="halloween-checklist"><h3>Înainte să pornești</h3><ul><li>Vino costumat și pregătit de distracție.</li><li>Lasă acasă accesoriile care pot răni: săbii, bastoane, baghete rigide sau mături cu coadă.</li><li>Poți aduce un dovleac sculptat, fără lumânare sau flacără aprinsă.</li></ul></div>
+        <div><span className="halloween-eyebrow"><Shirt aria-hidden="true" /> Dress code: imaginație</span><h2 id="costumes-title">Cum se pregătesc participanții?</h2><p>Vă așteptăm costumați exact așa cum vă imaginați Halloweenul: înfricoșător, haios, creativ sau chiar magic! Fie că alegi să fii vrăjitor, vampir, pirat, supererou, prințesă sau orice alt personaj îți imaginezi, cel mai important este să vii pregătit de distracție!</p><div className="halloween-tags"><span>Vrăjitor</span><span>Pirat</span><span>Supererou</span><span>Prințesă</span><span>…sau surprinde-ne!</span></div></div>
+        <div className="halloween-checklist"><h3>Înainte să pornești</h3><ul><li>Costumele pot fi cumpărate, realizate acasă sau improvizate – imaginația este singura limită.</li><li>Pentru siguranța tuturor, vă rugăm ca accesoriile care pot răni accidental alți copii (săbii, bastoane, baghete rigide, mături cu coadă etc.) să rămână acasă.</li><li>Dacă doriți, puteți aduce și un dovleac sculptat, fără lumânare sau flacără aprinsă.</li></ul></div>
       </section>
 
       <section id="participare" className="halloween-section" aria-labelledby="registration-title">
         <span className="halloween-eyebrow">Tot ce trebuie să știi</span>
         <h2 id="registration-title">Cum participi la petrecere</h2>
         <div className="halloween-registration">
-          <div><ol className="halloween-steps"><li><h3>Trimite numele și vârsta copilului</h3><p>Prin email sau mesaj pe telefon, până la <strong>20 octombrie</strong>. Aceste detalii ne ajută să organizăm grupele de vârstă.</p></li><li><h3>Verifică emailul pe 22 octombrie</h3><p>Îți comunicăm ora petrecerii și repartizarea pe grupe, pentru activități potrivite intereselor copiilor.</p></li></ol><p className="halloween-note">În perioada 24–31 octombrie este vacanță, așa că organizăm înscrierile din timp.</p></div>
-          <aside className="halloween-ticket" aria-label="Tarife de participare"><span className="halloween-eyebrow">Biletul tău la distracție</span><h3>Gratuit</h3><p>pentru cursanții Pro Erudio</p><hr /><p><strong>50 lei / prieten invitat</strong><br />Cursanții pot participa împreună cu prietenii lor.</p><a className="halloween-button" href="mailto:proerudio@gmail.com"><Mail aria-hidden="true" /> Scrie-ne un email</a><a className="halloween-contact" href="sms:0771753323"><MessageCircle aria-hidden="true" /> Trimite SMS: 0771 753 323</a><span className="halloween-email">{""}<a href={"mailto:proerudio@gmail.com"}>{"proerudio@gmail.com"}</a>{""}</span></aside>
+          <div><ol className="halloween-steps"><li><h3>Înscrieri până pe 20 octombrie</h3><p>Prin email (<a href="mailto:proerudio@gmail.com">proerudio@gmail.com</a>) sau mesaj la <a href="sms:0771753323">0771 753 323</a>.</p></li><li><h3>Important!</h3><p>Ora petrecerii va fi comunicată prin email pe 22 octombrie întrucât ne dorim să împărțim copiii pe vârste pentru a adapta activitățile intereselor participanților.</p></li></ol><p className="halloween-note">În perioada 24–31 octombrie este vacanță, deci trebuie să ne organizăm mai din timp decât de obicei.</p></div>
+          <aside className="halloween-ticket" aria-label="Tarife de participare"><span className="halloween-eyebrow">Biletul tău la distracție</span><h3>Gratuit</h3><p>*Evenimentul este gratuit pentru cursanții Pro Erudio.</p><hr /><p>Dacă elevii noștri își doresc să participe la petrecere împreună cu prietenii lor, pentru aceștia taxa de participare este de 50 lei.</p><a className="halloween-button" href="mailto:proerudio@gmail.com"><Mail aria-hidden="true" /> Scrie-ne un email</a><a className="halloween-contact" href="sms:0771753323"><MessageCircle aria-hidden="true" /> Trimite SMS: 0771 753 323</a><span className="halloween-email">{""}<a href={"mailto:proerudio@gmail.com"}>{"proerudio@gmail.com"}</a>{""}</span></aside>
         </div>
       </section>
 
       <section className="halloween-memories" aria-labelledby="memories-title">
         <span className="halloween-eyebrow">Din edițiile trecute</span>
-        <h2 id="memories-title">Aruncă o privire la distracție</h2>
-        <p>Costume, zâmbete și pași de dans: descoperă atmosfera petrecerilor noastre.</p>
+        <h2 id="memories-title">Doriți să vedeți cum a fost la petrecerea de anul trecut?</h2>
+        <p>Vă invităm să accesați aceste link-uri pentru a trage puțin cu ochiul 😊.</p>
         <div className="halloween-media">
           {[
             { label: 'Album foto · partea I', href: 'https://www.facebook.com/media/set?vanity=proerudio&set=a.1418712076372820', icon: Camera },

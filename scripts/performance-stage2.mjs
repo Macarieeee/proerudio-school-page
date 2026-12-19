@@ -35,7 +35,7 @@ const additional = {
   profile: '/cine-suntem/roxana-popescu/',
   calendar: '/structura-anului-scolar-2026-2027/',
   legal: '/regulament-de-ordine-interioara/',
-  event: '/evenimente/atelierul-lui-mos-craciun/',
+  event: '/evenimente/atelierul-lui-mos-nicolae/',
   album: '/atelierele-lui-mos-craciun-9-si-10-decembrie-2017/',
   editorialDirectory: '/articole-pro-erudio/',
   organization: '/cine-suntem/',

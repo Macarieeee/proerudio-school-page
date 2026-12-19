@@ -92,7 +92,7 @@
   "/structura-anului-scolar-2025-2026/": "/structura-anului-scolar/",
   "/halloween-party/": "/evenimente/halloween-party/",
   "/bring-a-friend-week/": "/evenimente/bring-a-friend-week/",
-  "/atelierul-lui-mos-craciun/": "/evenimente/atelierul-lui-mos-craciun/",
+  "/evenimente/atelierul-lui-mos-craciun/": "/atelierul-lui-mos-craciun/",
   "/simulare-cambridge-english-exams/": "/evenimente/simulare-cambridge-english-exams/",
   "/playday-pro-erudio/": "/evenimente/playday-pro-erudio/",
   "/tabere/tabara-de-limba-engleza-si-aventura-in-romania/": "https://tabere.proerudio.ro",
@@ -114,5 +114,7 @@
   "/author/mmihai/": "/articole-pro-erudio/",
   "/structura-anului-scolar-2022-2023/": "/structura-anului-scolar-2023-2024/",
   "/structura-anului-scolar-2019-2020/": "/structura-anului-scolar-2020-2021/",
-  "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/dig-into-reading-copii-9-13-ani/": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/dig-into-reading/"
+  "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/dig-into-reading-copii-9-13-ani/": "/cursuri-de-vara/cursuri-de-vara-in-limba-engleza/dig-into-reading/",
+  "/atelierul-lui-mos-nicolae/": "/evenimente/atelierul-lui-mos-nicolae/",
+  "/cambridge-day/": "/evenimente/cambridge-day/"
 }

@@ -87,9 +87,9 @@ export default function Page() {
       </h2>
       <div id={":r0:"} className={"related-content-grid"}>
 
-        <a className={"related-content-card"} href={"/evenimente/atelierul-lui-mos-craciun/"}>
+        <a className={"related-content-card"} href={"/atelierul-lui-mos-craciun/"}>
           <div className="related-content-media isolate">
-            <CardBackgroundPhoto src={getPageImage("/evenimente/atelierul-lui-mos-craciun/")} />
+            <CardBackgroundPhoto src={getPageImage("/atelierul-lui-mos-craciun/")} />
             <h3>
               {"Atelierul lui Moș Crăciun"}
             </h3>
